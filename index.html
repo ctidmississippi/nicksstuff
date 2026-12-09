@@ -1,115 +1,71 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nick's Stuff</title>
-<meta name="description" content="Everything Nick Carr has built: sports front pages, daily papers, agates, calendars and dashboards, in one place.">
+<title>Nick's stuff</title>
+<meta name="description" content="Every page Nick Carr has built, in one searchable list: sports front pages, daily papers, agates, calendars and dashboards.">
 <style>
-:root{--bg:#f7f4dc;--ink:#14130f;--mute:#5c5a4c;--rule:#b9b497;--teal:#1f6f78;--card:#fffdf0}
-@media(prefers-color-scheme:dark){:root{--bg:#16150f;--ink:#f1eed6;--mute:#a7a38c;--rule:#3d3b2d;--teal:#6cc0c9;--card:#1d1c14}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
-a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
-.w{max-width:1100px;margin:0 auto;padding:0 20px 60px}
-header{padding:26px 0 10px;border-bottom:3px double var(--ink);text-align:center}
-h1{font-size:44px;line-height:1;margin:0;letter-spacing:.01em}
-.tag{font-style:italic;color:var(--mute);margin:8px 0 0;font-size:15px}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px 16px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px dashed var(--rule);font:500 12.5px/1 system-ui,sans-serif}
-nav a{color:var(--mute)}nav a:hover{color:var(--ink)}
-nav input{margin-left:auto;font:13px system-ui,sans-serif;padding:6px 9px;border:1px solid var(--rule);border-radius:4px;background:var(--card);color:var(--ink);min-width:170px}
-@media(max-width:600px){h1{font-size:34px}nav input{margin-left:0;width:100%}}
-h2{font:600 11px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:28px 0 10px;scroll-margin-top:56px}
-h2 em{font-style:normal;opacity:.6;margin-left:6px}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
-.c{display:flex;flex-direction:column;gap:3px;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:10px 12px;min-width:0}
-.c:hover{border-color:var(--ink);text-decoration:none}
-.c b{font-weight:600;font-size:16px;line-height:1.25}
-.c small{font:12px/1.3 system-ui,sans-serif;color:var(--mute)}
-.pub{color:var(--teal)}
-.none{color:var(--mute);font-style:italic;margin:30px 0}
-.foot{margin-top:40px;padding-top:14px;border-top:1px dashed var(--rule);font:12px/1.5 system-ui,sans-serif;color:var(--mute)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--bg:#fff;--ink:#16181d;--mute:#5d6470;--line:#e3e5e9;--hover:#f4f5f7;--accent:#0b5cad;--ok:#2e9e5b;--warn:#d99a1b;--old:#a4a9b3;--chip:#16181d;--chipfg:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#111316;--ink:#e8eaee;--mute:#9aa1ad;--line:#2a2e35;--hover:#1a1d22;--accent:#6aa8ee;--ok:#4cc27f;--warn:#e8b441;--old:#6a707b;--chip:#e8eaee;--chipfg:#111316}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+.w{max-width:1000px;margin:0 auto;padding:16px 16px 48px}
+.top{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+h1{font-size:16px;font-weight:600;margin:0;white-space:nowrap}
+#q{flex:1;min-width:0;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+#q:focus{outline:2px solid var(--accent);outline-offset:0}
+kbd{font:12px system-ui;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--mute)}
+#cn{color:var(--mute);font-size:12px;white-space:nowrap}
+.lab{font-size:11px;letter-spacing:.08em;color:var(--mute);margin:0 0 6px}
+#pin{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+#pin a{padding:6px 11px;border:1px solid var(--line);border-radius:6px;font-weight:500}
+#pin a:hover{border-color:var(--ink)}
+#ch{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.chip{font:inherit;font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--mute);cursor:pointer}
+.chip.on{background:var(--chip);color:var(--chipfg);border-color:var(--chip)}
+.chip i{font-style:normal;opacity:.65;margin-left:4px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{font-size:11px;font-weight:600;color:var(--mute);text-align:left;padding:6px 8px;border-bottom:1px solid var(--ink);cursor:pointer;user-select:none;white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+tr.r:hover td{background:var(--hover)}
+td a{font-weight:500}td a:hover{text-decoration:underline;color:var(--accent)}
+.nt{color:var(--mute);font-size:12px;margin-left:8px}
+.d{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.tg{font-size:11px;padding:1px 7px;border-radius:4px;background:var(--hover);color:var(--mute)}
+.pb{color:var(--accent)}
+.ft{color:var(--mute);font-size:12px;margin:14px 0 0}
+.none{color:var(--mute);padding:24px 0}
+@media(max-width:620px){.hc{display:none}.nt{display:none}h1{font-size:15px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div class="w">
-<header><h1>Nick's Stuff</h1><p class="tag">Everything I've built, in one place.</p></header>
-<nav id="nav"><input id="q" type="search" placeholder="Filter by name" aria-label="Filter by name"></nav>
-<main id="m"></main>
-<p class="none" id="none" hidden>Nothing matches that. Try a shorter word.</p>
-<p class="foot" id="foot"></p>
+<div class="top"><h1>Nick's stuff</h1><input id="q" type="search" placeholder="Filter by name, group or note" aria-label="Filter" autocomplete="off"><kbd>/</kbd><span id="cn"></span></div>
+<p class="lab">PINNED</p><div id="pin"></div>
+<div id="ch"></div>
+<table><thead><tr><th style="width:46%" data-k="n">Name</th><th class="hc" style="width:22%" data-k="g">Group</th><th style="width:14%" data-k="d">Updated</th><th class="hc" style="width:10%" data-k="p">Access</th><th style="width:12%" data-k="d">Fresh</th></tr></thead><tbody id="tb"></tbody></table>
+<p class="none" id="none" hidden>Nothing matches. Try a shorter word.</p>
+<p class="ft" id="ft">Click a column to sort. Press / to search, Enter to open the first match, Esc to clear. Public pages are marked; the rest open only for the site's owner.</p>
+<noscript><p>This page needs JavaScript to show its list.</p></noscript>
 <script>
-var A="https://claude.ai/artifact/";
-var D=[
-["Calendar","Sports Calendar 2027","calendar/","2026-12-09","Events, schedules and details",1],
-["Press Row","Press Row — front page","https://ctidmississippi.github.io/sportsdrudge/","2026-12-09","Updated hourly",1],
-["Press Row","Press Row — scores","https://ctidmississippi.github.io/sportsdrudge/scores.html","2026-12-09","Live scores, 14 leagues plus tennis and golf",1],
-["Press Row","Press Row — morning editions","https://ctidmississippi.github.io/sportsdrudge/edition/index.html","2026-12-09","The 6 AM front page, saved daily",1],
-["Press Row","Pregame Notes — Semafor-style mockup",A+"KNxDqeEREeuYaitv34Qdvw","2026-12-02","Design mockup"],
-["The Daily Mississippian","The Daily Mississippian",A+"XHn4FBXXGveWK3EDbCg7DR","2026-12-08","Today's paper",1],
-["The Daily Mississippian","Daily Mississippian Redesign",A+"P5SVNZk3TZtCAbDeDJtnh6","2026-12-07",""],
-["The Daily Mississippian","Ledger Agate",A+"8JcWxq6GSJU9wiUUnvGENV","2026-11-28","The Daily Mississippian"],
-["The Daily Mississippian","Ledger Look",A+"8mwq3XYWwqquMFoSYbtBAA","2026-11-27","The Daily Mississippian"],
-["The Daily Mississippian","Design Studies",A+"13CbqjbyqwdN4ZNLMPLkP5","2026-11-28","The Daily Mississippian"],
-["The Daily Mississippian","Election 2026 Special Section",A+"EumSharDTVW6LjAAF5Ztie","2026-11-12","The Daily Mississippian"],
-["The Daily Mississippian","Mississippian Election Special",A+"2L4CL9BQYj7KgC3NY1HKqL","2026-11-18","The 2026 midterms, district by district"],
-["The Daily Mississippian","Race Graphic Options",A+"FuTasdpLgJq6Adqasp2kUR","2026-11-18","Design canvas"],
-["The Daily Mississippian","Chart options · Uncalled races",A+"DR1J5vQ2PJWVGZnz25uVN5","2026-11-11",""],
-["The Daily Mississippian","Masthead mockups: Mississippian vs. Oxonian",A+"9HJ66j8LRdjkEkbHhgBg6X","2026-11-11",""],
-["Agates and scoreboards","The Agate Page",A+"AEBpiEbxopYwtfHZMAaZTe","2026-12-08",""],
-["Agates and scoreboards","Agate Hub",A+"VWBxE3sdp3r3s9QMnMKEgx","2026-12-07",""],
-["Agates and scoreboards","The Bowl Agate — Live",A+"JdGdZ9LgprF6qjj4igKJGE","2026-12-07",""],
-["Agates and scoreboards","The Bowl Agate",A+"Vc8WExuoq5gBxUZwiExTJJ","2026-12-07",""],
-["Agates and scoreboards","Soccer — Agate",A+"AaKQKEvkuxgeLuPwc8wsf8","2026-12-07","",1],
-["Agates and scoreboards","The Winter Agate",A+"QmDMprMy51PACExWvuRFy1","2026-12-07",""],
-["Agates and scoreboards","The Swim Agate",A+"CJrad1q5WsLPaJtAePYE4q","2026-12-07",""],
-["Agates and scoreboards","The Track Agate",A+"3xGavDcn49S4NSbAuKtFP1","2026-12-07",""],
-["Agates and scoreboards","The Summer Agate",A+"L7dqn6fcaiNo9crMmxJRsf","2026-11-18",""],
-["Agates and scoreboards","College Scoreboard — Agate",A+"QMoSQ7DosKHU7isLt4WXDy","2026-12-07",""],
-["Agates and scoreboards","College Standings — FBS, FCS and Basketball",A+"PdNhtAd1EGLHweQLkarRnJ","2026-11-19",""],
-["Agates and scoreboards","College Brackets",A+"F8Kq2SMCyFyXmBirE5aKSL","2026-12-07",""],
-["Agates and scoreboards","This Week's Football",A+"Getv33CUH6tqHVVUQD9PFh","2026-12-07",""],
-["Agates and scoreboards","2027 Conference Championship Week",A+"2yYMXGLdLaXwG8F3vComzj","2026-12-07",""],
-["Ole Miss game day","Fan Program vs ULM",A+"U33Gn4efvfT5BFq2EfGj2Z","2026-12-08","Design canvas"],
-["Ole Miss game day","Fan Program vs William and Mary",A+"JcFgTQ8Ts2Hw9mBFeNTS1u","2026-12-07","Design canvas"],
-["Ole Miss game day","Game Sheet vs Clemson (Maui)",A+"PftutgAkgJnB655HuWycEh","2026-11-23",""],
-["Ole Miss game day","Clemson Scouting Sheet",A+"XAzVp1KLG1WpFG1wtSJujT","2026-11-23","vs. Ole Miss (Maui)"],
-["Ole Miss game day","Feast Week — Men's Basketball",A+"5QU6poLj3powDqd8tAfx2J","2026-11-23",""],
-["Ole Miss game day","Old School CFB Helmet Schedule",A+"HBxE1SAzmFNs78Ly1jZ955","2026-11-12","Design canvas"],
-["Ole Miss game day","Basketball Coloring Sheet #6",A+"Ht4bAhuWn3UXefH7NkXtJQ","2026-11-29","Design canvas"],
-["Front pages and digests","Nick's Front Page",A+"Cdrx5Nej7YGHmkFG3ineFU","2026-11-26",""],
-["Front pages and digests","Nick's Front Page, Redesign",A+"53PhVx9i4TvXfEpzU1TDh1","2026-11-28",""],
-["Front pages and digests","Sidelines Wire",A+"UkTtSCqvSW8wKjPWoDNAqH","2026-11-14",""],
-["Front pages and digests","Left Wire",A+"3fNnPxygt8ADtar7yXiUbZ","2026-12-04",""],
-["Front pages and digests","Green Monster",A+"9LLpK2CNGNnZhEQDAeUwPV","2026-11-29",""],
-["Front pages and digests","The Digest",A+"BsuLVEnZB3nnqxrgWpyZ7r","2026-11-30",""],
-["Front pages and digests","The Digest Magazine",A+"Q3as3bpAwHNSbxfrriQtkT","2026-12-02","Daily roundup of newsletters"],
-["Front pages and digests","The Digest Post",A+"BxRtojMkr2cZ1aWhacSh4L","2026-11-30",""],
-["Front pages and digests","My News Dashboard",A+"1GdJtCLciGCncWWLMGKZpM","2026-11-28",""],
-["Front pages and digests","Capitol Notes",A+"9qLt71Mh4z9PxszPxwm9pj","2026-11-25",""],
-["Front pages and digests","Weekend TV Guide · Dec 4–6",A+"L8FiLQqN5iQ3B5ct6GV77k","2026-12-03",""],
-["Front pages and digests","Monday TV Guide — Nov. 16",A+"HTkTA18ipM9VX65SRSiGp3","2026-11-16",""],
-["Politics and civics","Congress Dashboard",A+"9E7MMo82mPeWh9pCYr58L2","2026-11-25",""],
-["Politics and civics","Mississippi Legislature Dashboard",A+"Ph1DNQX7WCCq3XnnjJE8h9","2026-11-25",""],
-["Politics and civics","The 120th Congress — Study Guide",A+"SxXm33S4J6RuZ2fX9WfZkp","2026-11-20",""],
-["Politics and civics","Better Know a District",A+"SBNZxaM2bxjBy2HeeopAF1","2026-11-21",""],
-["Politics and civics","435 District Names",A+"QNHx5J7vmhNhGMzHWciuxx","2026-11-26",""],
-["Reading lists","Books from my X likes and bookmarks",A+"V6r4VpUWKe8X4u8FuANHRQ","2026-12-03","Spreadsheet"],
-["Reading lists","Sports and politics books to read",A+"NZomjuFUHHDiWGuzLV22Tz","2026-11-27","Spreadsheet"]
-];
-var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-function fd(s){var p=s.split("-");return M[+p[1]-1]+" "+(+p[2]);}
+var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],R=[],g="All",sk="d",asc=false;
+var q=document.getElementById("q"),tb=document.getElementById("tb"),ch=document.getElementById("ch");
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-function card(d){return '<a class="c" href="'+esc(d[2])+'" rel="noopener"><b>'+esc(d[1])+'</b><small>'+(d[5]?'<span class="pub">&#9679;</span> ':'')+'Updated '+fd(d[3])+(d[4]?' · '+esc(d[4]):'')+'</small></a>';}
-var secs=[],by={};
-D.forEach(function(d){if(!by[d[0]]){by[d[0]]=[];secs.push(d[0]);}by[d[0]].push(d);});
-var recent=D.slice().sort(function(a,b){return a[3]<b[3]?1:a[3]>b[3]?-1:0;}).slice(0,8);
-function slug(s){return "s-"+s.toLowerCase().replace(/[^a-z0-9]+/g,"-");}
-function draw(q){
-  q=(q||"").toLowerCase().trim();var h="",n=0;
-  function ok(d){return !q||d[1].toLowerCase().indexOf(q)>-1||d[0].toLowerCase().indexOf(q)>-1||(d[4]||"").toLowerCase().indexOf(q)>-1;}
-  if(!q){h+='<h2 id="s-recent">Most recent<em>'+recent.length+'</em></h2><div class="g">'+recent.map(card).join("")+'</div>';}
-  secs.forEach(function(s){var l=by[s].filter(ok);if(!l.length)return;n+=l.length;h+='<h2 id="'+slug(s)+'">'+esc(s)+'<em>'+l.length+'</em></h2><div class="g">'+l.map(card).join("")+'</div>';});
-  document.getElementById("m").innerHTML=h;document.getElementById("none").hidden=!(q&&!n);
-}
-var nav=document.getElementById("nav"),q=document.getElementById("q"),links='<a href="#s-recent">Most recent</a>';
-secs.forEach(function(s){links+='<a href="#'+slug(s)+'">'+esc(s)+'</a>';});
-nav.insertAdjacentHTML("afterbegin",links);
-q.addEventListener("input",function(){draw(q.value);});
-document.getElementById("foot").textContent=D.length+" items. A teal dot marks a page anyone can open; the others open only for the site's owner.";
-draw("");
+function fd(s){var p=s.split("-");return M[+p[1]-1]+" "+(+p[2]);}
+function age(s){var p=s.split("-"),t=new Date();t.setHours(0,0,0,0);return Math.round((t-new Date(+p[0],+p[1]-1,+p[2]))/864e5);}
+function fresh(s){var a=age(s);return a<=2?["ok","fresh"]:a<=7?["warn","this week"]:["old","older"];}
+function link(r,x){return '<a href="'+esc(r.u)+'" target="_blank" rel="noopener">'+esc(x||r.n)+'</a>';}
+function chips(){var c={},h='<button class="chip'+(g=="All"?" on":"")+'" data-g="All">All<i>'+R.length+'</i></button>';
+ R.forEach(function(r){c[r.g]=(c[r.g]||0)+1;});
+ Object.keys(c).forEach(function(k){h+='<button class="chip'+(g==k?" on":"")+'" data-g="'+esc(k)+'">'+esc(k)+'<i>'+c[k]+'</i></button>';});ch.innerHTML=h;}
+function rows(){var t=q.value.toLowerCase().trim();
+ var l=R.filter(function(r){return (g=="All"||r.g==g)&&(!t||(r.n+" "+r.g+" "+r.t).toLowerCase().indexOf(t)>-1);});
+ l.sort(function(a,b){var x=a[sk],y=b[sk];return (x<y?-1:x>y?1:0)*(asc?1:-1)||(a.n<b.n?-1:1);});
+ tb.innerHTML=l.map(function(r){var f=fresh(r.d);return '<tr class="r"><td>'+link(r)+(r.t?'<span class="nt">'+esc(r.t)+'</span>':'')+'</td><td class="hc"><span class="tg">'+esc(r.g)+'</span></td><td>'+fd(r.d)+'</td><td class="hc">'+(r.p?'<span class="pb">public</span>':'private')+'</td><td><span class="d" style="background:var(--'+f[0]+')"></span>'+f[1]+'</td></tr>';}).join("");
+ document.getElementById("cn").textContent=l.length+" of "+R.length;document.getElementById("none").hidden=l.length>0;}
+document.querySelectorAll("th").forEach(function(h){h.addEventListener("click",function(){var k=h.getAttribute("data-k");if(sk==k)asc=!asc;else{sk=k;asc=(k=="n"||k=="g");}rows();});});
+ch.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;g=b.getAttribute("data-g");chips();rows();});
+q.addEventListener("input",rows);
+q.addEventListener("keydown",function(e){if(e.key=="Enter"){var a=tb.querySelector("td a");if(a)window.open(a.href,"_blank","noopener");}if(e.key=="Escape"){q.value="";rows();q.blur();}});
+document.addEventListener("keydown",function(e){if(e.key=="/"&&document.activeElement!==q&&!e.metaKey&&!e.ctrlKey){e.preventDefault();q.focus();q.select();}});
+fetch("items.json").then(function(r){return r.json();}).then(function(d){R=d;
+ document.getElementById("pin").innerHTML=R.filter(function(r){return r.pin;}).map(function(r){return link(r);}).join("");
+ chips();rows();}).catch(function(){document.getElementById("none").hidden=false;document.getElementById("none").textContent="Couldn't load the list. Reload the page.";});
 </script></div></body></html>
