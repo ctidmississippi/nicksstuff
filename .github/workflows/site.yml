@@ -1,0 +1,75 @@
+name: Build and publish the site
+
+# Publishes the hub (this repo) and builds The Big Board into /bigboard every hour.
+on:
+  schedule:
+    - cron: "7 0-8,12-23 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: hub
+      - uses: actions/checkout@v4
+        with:
+          repository: ctidmississippi/sportsdrudge
+          path: bb
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build The Big Board
+        working-directory: bb/sidelinewire
+        env:
+          HISTORY_FALLBACK: https://ctidmississippi.github.io/sportsdrudge/
+        run: |
+          python - <<'PY'
+          import json
+          c = json.load(open("config.json"))
+          c["site_url"] = "https://nicholasncarr.com/bigboard/"
+          json.dump(c, open("config.json", "w"), indent=1)
+          PY
+          if [ "${{ github.event_name }}" = "push" ] && curl -fsS --max-time 30 -o items.json https://nicholasncarr.com/bigboard/items.json; then
+            echo "Reusing last fetch (code-only push)"
+            python build.py --reuse items.json || python build.py
+          else
+            python build.py
+          fi
+      - name: Assemble the site
+        run: |
+          mkdir site
+          (cd hub && tar --exclude=.git --exclude=.github -cf - .) | (cd site && tar xf -)
+          mkdir -p site/bigboard
+          cp -a bb/sidelinewire/public/. site/bigboard/
+          cp bb/sidelinewire/feed_report.json site/bigboard/feed_report.json || true
+          test -f site/index.html
+          test -f site/calendar/index.html
+          test -f site/bigboard/index.html
+          grep -q "The Big Board" site/bigboard/index.html
+          ls site site/bigboard | head -40
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
