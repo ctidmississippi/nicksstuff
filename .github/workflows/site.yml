@@ -55,6 +55,8 @@ jobs:
           mkdir -p site/bigboard
           cp -a bb/sidelinewire/public/. site/bigboard/
           cp bb/sidelinewire/feed_report.json site/bigboard/feed_report.json || true
+          python3 hub/mississippian/build.py site/mississippian || echo "Mississippian build failed"
+          rm -rf site/mississippian/data
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
