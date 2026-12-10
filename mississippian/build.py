@@ -173,8 +173,6 @@ def league_table(slug, label, cols=None):
     d = get(f"{WEB}/soccer/{slug}/standings")
     try:
         ents = d["children"][0]["standings"]["entries"]
-        if NOTES is not None and ents:
-            NOTES.append(f"stats {slug}: " + ",".join(x.get("name", "") for x in ents[0].get("stats", [])))
         rows = "".join(
             "<tr><td class=n>{}</td><td class=t>{}</td>{}</tr>".format(
                 i + 1, E(e["team"].get("shortDisplayName") or e["team"]["displayName"]),
@@ -189,10 +187,14 @@ def league_table(slug, label, cols=None):
 
 def recent_results(path, days=3, limit=25):
     from datetime import timedelta
-    a = (NOW - timedelta(days=days)).strftime("%Y%m%d"); b = NOW.strftime("%Y%m%d")
-    d = get(f"{SITE}/{path}/scoreboard?dates={a}-{b}&limit=200")
+    # ESPN soccer scoreboards reject date ranges (HTTP 400), so ask one day at a time.
+    evs = []
+    for i in range(days + 1):
+        day = (NOW - timedelta(days=i)).strftime("%Y%m%d")
+        d = get(f"{SITE}/{path}/scoreboard?dates={day}&limit=200", tries=1)
+        evs += (d or {}).get("events", [])
     rows = []
-    for ev in (d or {}).get("events", []):
+    for ev in evs:
         try:
             c = ev["competitions"][0]
             if ev["status"]["type"]["state"] != "post":
