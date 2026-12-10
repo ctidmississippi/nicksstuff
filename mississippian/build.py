@@ -269,6 +269,32 @@ def front_page():
     return f'<section class="front"><p class="src">Front page written {E(d.get("as_of",""))}. Everything below updates hourly.</p>{"".join(out)}</section>'
 
 
+# ---------- NBA leaders ----------
+def nba_leaders():
+    season = NOW.year + (1 if NOW.month >= 9 else 0)
+    cats = [("Points", "offensive", "avgPoints"), ("Rebounds", "general", "avgRebounds"),
+            ("Assists", "offensive", "avgAssists"), ("Steals", "defensive", "avgSteals"),
+            ("Blocks", "defensive", "avgBlocks")]
+    out = []
+    for label, grp, stat_name in cats:
+        d = get("https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/statistics/byathlete"
+                f"?region=us&lang=en&contentorigin=espn&isqualified=true&page=1&limit=5&season={season}"
+                f"&seasontype=2&sort={grp}.{stat_name}%3Adesc")
+        try:
+            names = next(c["names"] for c in d["categories"] if c["name"] == grp)
+            idx = names.index(stat_name)
+            rows = ""
+            for a in d["athletes"][:5]:
+                v = next(c["values"] for c in a["categories"] if c["name"] == grp)[idx]
+                rows += (f'<tr><td class="t">{E(a["athlete"]["displayName"])} '
+                         f'<span class="st">{E(a["athlete"].get("teamShortName", ""))}</span></td>'
+                         f'<td class="n">{v:.1f}</td></tr>')
+            out.append(f'<h4>{label}</h4><table class="sd">{rows}</table>')
+        except Exception as e:
+            NOTES.append(f"nba leaders {label}: {e}")
+    return "".join(out) or '<p class="none">Leaders unavailable.</p>'
+
+
 # ---------- weather ----------
 def weather():
     p = get("https://api.weather.gov/points/34.3665,-89.5192")
@@ -333,6 +359,7 @@ cards = [
     ("NFL standings", standings("football/nfl", NFL_COLS)),
     ("NBA scores", score_table(nba)),
     ("NBA standings", standings("basketball/nba", NBA_COLS)),
+    ("NBA leaders", nba_leaders()),
     ("NHL scores", score_table(nhl)),
     ("NHL standings", standings("hockey/nhl", NHL_COLS)),
     ("Premier League", league_table("eng.1", "")),
