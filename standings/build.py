@@ -87,6 +87,8 @@ CONF_NAMES = {
     "American Athletic": "American", "American": "American",
     "Mid-Eastern Athletic": "Mid-Eastern", "Metro Atlantic Athletic": "Metro Atlantic",
     "Coastal Athletic Association": "Coastal Athletic", "Colonial Athletic Association": "Coastal Athletic",
+    "Missouri Valley Football": "Missouri Valley", "Pioneer Football League": "Pioneer League",
+    "Metro": "Metro Atlantic", "Horizon League": "Horizon",
     "ASUN": "Atlantic Sun", "FBS Independents": "Independents", "FCS Independents": "Independents",
 }
 
@@ -125,9 +127,10 @@ def standings(key):
                 rows.append([nm, stat(en, "vsconf", "vsconference", "vs. Conf."), stat(en, "total", "overall")])
             if rows:
                 out.append((cap, rows))
+    out.sort(key=lambda g: "Independent" in g[0])
     started = any(sum(wl(r[1])) for _, rows in out for r in rows)
     for cap, rows in out:
-        if started and "Independent" not in cap:
+        if any(sum(wl(r[1])) for r in rows) and "Independent" not in cap:
             rows.sort(key=lambda r: (-pct(r[1]), -wl(r[1])[0], -pct(r[2]), -wl(r[2])[0], r[0]))
         else:
             rows.sort(key=lambda r: (-pct(r[2]), -wl(r[2])[0], r[0]))
@@ -137,7 +140,7 @@ def standings(key):
 def stand_tables(groups_, started):
     h = []
     for cap, rows in groups_:
-        conf = started and "Independent" not in cap
+        conf = "Independent" not in cap and any(sum(wl(r[1])) for r in rows)
         head = "<tr><th></th><th>Conf</th><th>All</th></tr>" if conf else "<tr><th></th><th>All</th></tr>"
         body = "".join(
             f"<tr><td>{E(r[0])}</td>" + (f"<td>{E(r[1] or '0-0')}</td>" if conf else "") + f"<td>{E(r[2])}</td></tr>"
@@ -154,7 +157,9 @@ def stand_section(key, title, intro):
     n = sum(len(r) for _, r in g)
     if not g:
         return None, ids
-    order = "Sorted by conference record, then overall; official tiebreakers can differ." if started else \
+    idle = any("Independent" not in c and not any(sum(wl(r[1])) for r in rows) for c, rows in g)
+    order = ("Sorted by conference record, then overall; official tiebreakers can differ." +
+             (" Conferences that have not begun league play are listed by overall record." if idle else "")) if started else \
         "Conference play has not begun, so teams are listed by overall record."
     confs = len({c.split(" · ")[0] for c, _ in g if "Independent" not in c})
     return (f'<section><h2>{E(title)}</h2><p class="d">{n} teams in {confs} conferences{intro}. {order} '
@@ -173,7 +178,7 @@ KP_CONF = {
     "BW": "Big West", "CUSA": "Conference USA", "MAC": "Mid-American", "SB": "Sun Belt", "Horz": "Horizon",
     "CAA": "Coastal Athletic", "WAC": "Western Athletic", "UAC": "United Athletic", "ASun": "Atlantic Sun",
     "BSky": "Big Sky", "BSth": "Big South", "Ivy": "Ivy League", "MAAC": "Metro Atlantic", "MEAC": "Mid-Eastern",
-    "NEC": "Northeast", "OVC": "Ohio Valley", "Pat": "Patriot League", "SC": "Southern", "Slnd": "Southland",
+    "NEC": "Northeast", "OVC": "Ohio Valley", "Pat": "Patriot League", "PL": "Patriot League", "MC": "Metro Atlantic", "SC": "Southern", "Slnd": "Southland",
     "Sum": "Summit League", "SWAC": "Southwestern Athletic", "AE": "America East", "P12": "Pac-12",
     "ind": "Independents",
 }
