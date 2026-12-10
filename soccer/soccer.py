@@ -683,6 +683,7 @@ def build_club():
         if fall:
             fall.sort(key=lambda x: x[1]["when"])
             fblks = [blk("U.S. TV", "".join(f'<div class="note"><b>{e_(nm)}.</b> {e_((lambda t: t[:1].upper() + t[1:])(FEST_NOTES[sl].split(": ", 1)[1] if FEST_NOTES[sl].split(":")[0] == nm else FEST_NOTES[sl]))}</div>' for sl, nm in FEST_LEAGUES))]
+            fblks.append(blk("Printable", '<div class="note"><a href="../festive/festive-fixtures-2026-27.pdf">One-page PDF, in kickoff order</a> (as of Dec. 10; times can change).</div>'))
             for dy in sorted({g["when"].date() for _, g in fall}):
                 fblks.append(blk(day_label(dy), "".join(fmt_sched(g, show_group=False, label=lb) for lb, g in fall if g["when"].date() == dy)))
             tsec.append(("festive", "Festive Fixtures", '<div class="cols">' + "".join(fblks) + "</div>"))
