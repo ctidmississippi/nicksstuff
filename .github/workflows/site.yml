@@ -63,7 +63,8 @@ jobs:
           if [ -f site/bigboard/audit.json ]; then
             mkdir -p hub/audit && cp site/bigboard/audit.json hub/audit/bigboard_audit.json
             cp site/bigboard/today.html hub/audit/today_snapshot.html 2>/dev/null || true
-            rm -f site/bigboard/audit.json
+            cp site/bigboard/dfo_raw.html hub/audit/dfo_raw.html 2>/dev/null || true
+            rm -f site/bigboard/audit.json site/bigboard/dfo_raw.html
             (cd hub && git config user.name "bigboard-bot" && git config user.email "bot@users.noreply.github.com" && git add audit && (git diff --cached --quiet || git commit -qm "Big Board audit snapshot" && git push -q origin HEAD:main) ) || echo "audit save skipped"
           fi
           python3 hub/mississippian/build.py site/mississippian || echo "Mississippian build failed"
