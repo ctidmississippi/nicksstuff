@@ -55,6 +55,7 @@ const line=(g,N,cd)=>{const st=state(g,N);return `<div class="gg${cls(g,st)}"><d
 function cdn(g,N){let d=(ms(g.dt)-ms(N))/6e4;if(d<=0)return 'NOW';const D=Math.floor(d/1440),H=Math.floor(d%1440/60),M=Math.round(d%60);return D?`T-${D}d ${H}h`:H?`T-${H}h ${M}m`:`T-${M}m`}
 // ---- views
 const V={};
+V.f=()=>'<iframe id="ledger" src="/bowl-classic/?embed=1" title="Bowl ledger" style="width:100%;height:1400px;border:0" onload="try{this.style.height=this.contentDocument.documentElement.scrollHeight+20+\'px\'}catch(x){}"></iframe>';
 V.a=N=>{const T=N.slice(0,10);let h='<div class="cols">';for(const k of days){const gs=G.filter(g=>dkey(g)==k);const diff=diffDays(k,T);
  if(diff<0&&diffDays(T,k)>1){h+=`<div class="d sm past">${dlab(k)} · ${gs.length} played</div>`;continue}
  const inner=`<div class="d">*** ${dlab(k).toUpperCase()} · ${rel(diff)} ***</div>`+gs.map(g=>line(g,N)).join('');
@@ -76,13 +77,13 @@ V.d=N=>{const T=N.slice(0,10),bk=[['Morning/Noon',0,13],['Afternoon',13,17],['Ev
 V.e=N=>{const up=G.filter(g=>state(g,N)!='past');let h='<div class="cols">';let last='';
  for(const g of up){const k=dkey(g);if(k!=last){last=k;h+=`<div class="d">*** ${dlab(k).toUpperCase()} · ${rel(diffDays(k,N.slice(0,10)))} ***</div>`}h+=line(g,N,true).replace('class="gg','class="gg'+(g===up[0]?' tod':''))}
  return h+'</div>'};
-const names={a:'1 Tape',b:'2 Matrix',c:'3 Rolling tape',d:'4 Rolling matrix',e:'5 Countdown tape'};
+const names={a:'1 Tape',b:'2 Matrix',c:'3 Rolling tape',d:'4 Rolling matrix',e:'5 Countdown tape',f:'6 Ledger'};
 let cur=(location.hash||'#a').slice(1);if(!names[cur])cur='a';
 function render(){const N=nowCT();document.getElementById('clock').textContent=dlab(N.slice(0,10))+' '+N.slice(11)+' CT'+(fake?' (preview)':'');
  const up=G.find(g=>state(g,N)!='past');
  document.getElementById('nx').innerHTML=up?`${state(up,N)=='live'?'● UNDER WAY / JUST STARTED':'NEXT UP'}: ${dlab(dkey(up))} ${up.t} — ${e(up.g)}: ${e(up.mx||up.m)} (${e(up.tv)}) · ${cdn(up,N)}`:'Bowl season is over.';
  document.getElementById('tabs').innerHTML=Object.keys(names).map(k=>`<button class="${k==cur?'on':''}" data-k="${k}">${names[k]}</button>`).join('');
- const m=document.getElementById('main');m.innerHTML=`<div class="v on">${V[cur](N)}</div>`;
+ const m=document.getElementById('main');if(cur=='f'&&document.getElementById('ledger')){}else m.innerHTML=`<div class="v on">${V[cur](N)}</div>`;
  const t=document.getElementById(cur+'-today');if(t&&!render.s){t.scrollIntoView({block:'center'});render.s=1}}
 document.getElementById('tabs').onclick=ev=>{const k=ev.target.dataset.k;if(k){cur=k;location.hash=k;render.s=0;render()}};
 document.getElementById('pd').onchange=ev=>{fake=ev.target.value?ev.target.value+'T09:00':null;render.s=0;render()};

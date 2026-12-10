@@ -101,6 +101,12 @@ jobs:
           else
             echo "Scoreboard build failed; keeping the committed page"
           fi
+          # This Week's Football: ESPN-driven, rebuilt every run; if ESPN fails, the committed page is kept.
+          if (cd hub && python3 football/build.py) && test -s hub/football/index.html; then
+            cp hub/football/index.html site/football/index.html
+          else
+            echo "Football build failed; keeping the committed page"
+          fi
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
