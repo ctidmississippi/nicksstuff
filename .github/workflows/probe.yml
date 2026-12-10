@@ -8,9 +8,11 @@ jobs:
       - name: Fetch candidate endpoints and print what they return
         run: |
           probe() { echo "=== $1"; curl -sSL --compressed -m 30 -A "Mozilla/5.0 agate-winter" -w "\n[HTTP %{http_code} %{content_type}]\n" "$1" | head -c "${2:-1500}"; echo; }
-          probe "https://api.biathlonresults.com/modules/sportapi/api/Events?SeasonId=2627&Level=1" 2500
-          probe "https://api.biathlonresults.com/modules/sportapi/api/Seasons" 600
-          probe "https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&seasoncode=2027&categorycode=WC" 1200
-          probe "https://www.fil-luge.org/en/results" 1000
-          probe "https://speedskatingresults.com/api/json/skater_lookup?familyname=stolz" 600
-          probe "https://www.thegrandslamofcurling.com/" 500
+          probe "https://api.biathlonresults.com/modules/sportapi/api/Events?SeasonId=2627&Level=1&_=1" 800
+          probe "https://api.biathlonresults.com/modules/sportapi/api/Events?SeasonId=2526&Level=1" 800
+          probe "https://api.biathlonresults.com/modules/sportapi/api/Events?SeasonId=2627&Level=-1" 800
+          probe "https://biathlonresults.com/modules/sportapi/api/Events?SeasonId=2627&Level=1" 800
+          probe "https://api.biathlonresults.com/modules/sportapi/api/CupResults?CupId=BT2627SWRLCP__SMTS" 600
+          probe "https://speedskatingresults.com/api/json/skater_results?skater=48139&start=2026" 1500
+          probe "https://speedskatingresults.com/api/json/skater_lookup?familyname=ning" 400
+          probe "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=" 300
