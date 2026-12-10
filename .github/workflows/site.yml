@@ -95,6 +95,12 @@ jobs:
           else
             echo "Brackets build failed; keeping the committed page"
           fi
+          # College scoreboard: ESPN-driven, rebuilt every run; if ESPN fails, the committed page is kept.
+          if (cd hub && python3 scoreboard/build.py) && test -s hub/scoreboard/index.html; then
+            cp hub/scoreboard/index.html site/scoreboard/index.html
+          else
+            echo "Scoreboard build failed; keeping the committed page"
+          fi
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
