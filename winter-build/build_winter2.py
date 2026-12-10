@@ -13,53 +13,19 @@ exec(open('winter.py').read().split("new = '<div")[0].replace("src = open('/home
 exec(open('winter_new.py').read())
 def grp(t,*bl): return f'<div class="sportgrp"><h3 class="sport">{t}</h3>'+watch.get(t,'')+''.join(bl)+'</div>'
 def card(k,name,val,f): return f'<div class="card"><div class="k">{k}</div><div class="r w"><span>{name}</span><b>{val}</b></div><div class="f">{f}</div></div>'
-cal = block('Winter Sports Calendar · Dec. 7-31', [
-  sub('This week · Dec. 7-13'),
-  row('Luge World Cup · PyeongChang, South Korea', 'race week Dec. 7-13'),
-    row('Halfpipe World Cup · Secret Garden, China (snowboard &amp; freeski)', 'Wed.-Sat., Dec. 9-12'),
-  row('Biathlon World Cup · Le Grand-Bornand, France (women’s sprint Thu.; men’s sprint Fri.)', 'Thu.-Sun., Dec. 10-13'),
-  row('Figure skating · Grand Prix Final · Chongqing, China', 'Thu.-Sun., Dec. 10-13', 'hlr'),
-  row('Slopestyle World Cup · Breckenridge, Colo. (snowboard &amp; freeski)', 'Thu.-Sun., Dec. 10-13'),
-  row('Alpine · women’s downhill · Beaver Creek, Colo.', 'Fri., Dec. 11 · noon', 'hlr'),
-  row('Ski jumping · men’s team · Titisee-Neustadt, Germany', 'Fri., Dec. 11'),
-  row('Cross-country · Davos, Switzerland (team sprint Fri., sprint Sat., 5K Sun.)', 'Fri.-Sun., Dec. 11-13'),
-  row('Speedskating World Cup 4 · Stavanger, Norway', 'Fri.-Sun., Dec. 11-13'),
-  row('Snowboard cross · Cervinia, Italy', 'Fri.-Sun., Dec. 11-13'),
-  row('Alpine · men’s giant slalom · Val d’Isère, France', 'Sat., Dec. 12'),
-  row('Alpine · women’s downhill #2 · Beaver Creek', 'Sat., Dec. 12'),
-  row('Ski jumping · men’s and women’s individual · Titisee-Neustadt', 'Sat.-Sun., Dec. 12-13'),
-  row('Moguls World Cup opener · Ruka, Finland', 'Sat., Dec. 12'),
-    row('Alpine · men’s slalom · Val d’Isère', 'Sun., Dec. 13'),
-  row('Alpine · women’s super-G · Beaver Creek', 'Sun., Dec. 13'),
-  sub('Dec. 14-20'),
-  row('Luge World Cup · Yanqing, China', 'race week Dec. 14-20'),
-  row('Alpine · men’s downhill (make-up) · Val Gardena, Italy', 'Thu., Dec. 17'),
-  row('Halfpipe · Copper Mountain, Colo. (U.S. Grand Prix)', 'Dec. 17-20'),
-  row('Alpine · men’s super-G, downhill · Val Gardena', 'Fri.-Sat., Dec. 18-19'),
-  row('Alpine · women’s super-Gs · St. Moritz, Switzerland', 'Fri.-Sat., Dec. 18-19'),
-  row('Ski jumping · Engelberg, Switzerland', 'Sat.-Sun., Dec. 19-20'),
-  row('Alpine · women’s giant slalom · St. Moritz', 'Sun., Dec. 20'),
-  row('Alpine · men’s giant slalom · Alta Badia, Italy', 'Sun., Dec. 20'),
-    sub('Dec. 21-31'),
-  row('Alpine · men’s slalom · Alta Badia', 'Mon., Dec. 21'),
-  row('Alpine · women’s slalom · Courchevel, France', 'Tue., Dec. 22'),
-  row('Alpine · men’s slalom · Madonna di Campiglio, Italy', 'Wed., Dec. 23'),
-  row('World Junior Hockey Championship opens · Edmonton &amp; Red Deer, Alta.', 'Sat., Dec. 26', 'hlr'),
-  row('Four Hills ski jumping begins · women Oberstdorf Dec. 28; men Oberstdorf Dec. 29', 'Dec. 28-29'),
-  row('Alpine · men’s downhill, super-G · Bormio, Italy', 'Mon.-Tue., Dec. 28-29'),
-  row('Alpine · women’s giant slalom, slalom · Gosau, Austria', 'Mon.-Tue., Dec. 28-29'),
-  sub('Big dates, 2027 and beyond'),
-  row('Tour de Ski begins · Les Rousses, France', 'Jan. 1-3, 2027'),
-  row('Luge World Championships · Innsbruck-Igls, Austria', 'Feb. 1-7, 2027'),
-  row('FIS Alpine World Ski Championships · Crans-Montana, Switzerland', 'Feb. 1-14, 2027'),
-  row('Biathlon World Championships · Otepää, Estonia', 'Feb. 10-21, 2027'),
-  row('Nordic World Ski Championships · Falun, Sweden', 'Feb. 22-March 7, 2027'),
-  row('Short track World Championships · Seoul', 'March 12-14, 2027'),
-  row('Ski jumping World Cup Finals · Planica, Slovenia', 'March 19-21, 2027'),
-  row('Alpine World Cup Finals · Sun Valley, Idaho', 'March 20-25, 2027'),
-  row('Winter Olympics · French Alps', 'Feb. 2-17, 2030', 'hlr'),
-  nt('Dates from the FIS, IBU, ISU, FIL, IBSF and PWHL calendars as of Dec. 7; weather has already cancelled or moved races, so check before travelling. Times are Central and shown only where the organizer has published them. Luge dates are race-week windows.'),
-])
+import calendar_data
+def _pwhl_events():
+    try:
+        import pwhl
+        out=[]
+        for g in pwhl.fetch(0,25)[0]:
+            if g['state']=='pre':
+                d=g['when'].date()
+                out.append((d,d,'PWHL · '+pwhl._nm(g['away'])+' at '+pwhl._nm(g['home']),pwhl._day(g['when'])+' · '+pwhl._time(g['when']),False,False))
+        return out
+    except Exception:
+        return []
+cal = calendar_data.build_cal(block, sub, row, nt, _pwhl_events())
 def _pwhl_card():
     try:
         import pwhl

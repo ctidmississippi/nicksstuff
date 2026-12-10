@@ -11,3 +11,5 @@ Builds `../winter/index.html` (https://nicholasncarr.com/winter/).
 - `index.html`: head, styles and scripts template.
 
 A push to `main` republishes the site (`.github/workflows/site.yml`). Times are Central.
+
+- `calendar_data.py`: the calendar as dated data. The page picks this week / next week / later from today's date and drops finished events automatically; add new events there. PWHL games are added automatically from ESPN (`pwhl.py`).
