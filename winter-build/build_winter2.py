@@ -16,8 +16,7 @@ def card(k,name,val,f): return f'<div class="card"><div class="k">{k}</div><div 
 cal = block('Winter Sports Calendar · Dec. 7-31', [
   sub('This week · Dec. 7-13'),
   row('Luge World Cup · PyeongChang, South Korea', 'race week Dec. 7-13'),
-  row('PWHL · Minnesota at Las Vegas (Vanguards’ home opener)', 'Thu., Dec. 10 · 9 p.m.'),
-  row('Halfpipe World Cup · Secret Garden, China (snowboard &amp; freeski)', 'Wed.-Sat., Dec. 9-12'),
+    row('Halfpipe World Cup · Secret Garden, China (snowboard &amp; freeski)', 'Wed.-Sat., Dec. 9-12'),
   row('Biathlon World Cup · Le Grand-Bornand, France (women’s sprint Thu.; men’s sprint Fri.)', 'Thu.-Sun., Dec. 10-13'),
   row('Figure skating · Grand Prix Final · Chongqing, China', 'Thu.-Sun., Dec. 10-13', 'hlr'),
   row('Slopestyle World Cup · Breckenridge, Colo. (snowboard &amp; freeski)', 'Thu.-Sun., Dec. 10-13'),
@@ -30,8 +29,7 @@ cal = block('Winter Sports Calendar · Dec. 7-31', [
   row('Alpine · women’s downhill #2 · Beaver Creek', 'Sat., Dec. 12'),
   row('Ski jumping · men’s and women’s individual · Titisee-Neustadt', 'Sat.-Sun., Dec. 12-13'),
   row('Moguls World Cup opener · Ruka, Finland', 'Sat., Dec. 12'),
-  row('PWHL · New York at Detroit (first game in Detroit)', 'Sat., Dec. 12 · 11 a.m.'),
-  row('Alpine · men’s slalom · Val d’Isère', 'Sun., Dec. 13'),
+    row('Alpine · men’s slalom · Val d’Isère', 'Sun., Dec. 13'),
   row('Alpine · women’s super-G · Beaver Creek', 'Sun., Dec. 13'),
   sub('Dec. 14-20'),
   row('Luge World Cup · Yanqing, China', 'race week Dec. 14-20'),
@@ -42,8 +40,7 @@ cal = block('Winter Sports Calendar · Dec. 7-31', [
   row('Ski jumping · Engelberg, Switzerland', 'Sat.-Sun., Dec. 19-20'),
   row('Alpine · women’s giant slalom · St. Moritz', 'Sun., Dec. 20'),
   row('Alpine · men’s giant slalom · Alta Badia, Italy', 'Sun., Dec. 20'),
-  row('PWHL · Las Vegas at Seattle (Torrent’s home opener)', 'Sun., Dec. 20 · 6 p.m.'),
-  sub('Dec. 21-31'),
+    sub('Dec. 21-31'),
   row('Alpine · men’s slalom · Alta Badia', 'Mon., Dec. 21'),
   row('Alpine · women’s slalom · Courchevel, France', 'Tue., Dec. 22'),
   row('Alpine · men’s slalom · Madonna di Campiglio, Italy', 'Wed., Dec. 23'),
@@ -63,6 +60,15 @@ cal = block('Winter Sports Calendar · Dec. 7-31', [
   row('Winter Olympics · French Alps', 'Feb. 2-17, 2030', 'hlr'),
   nt('Dates from the FIS, IBU, ISU, FIL, IBSF and PWHL calendars as of Dec. 7; weather has already cancelled or moved races, so check before travelling. Times are Central and shown only where the organizer has published them. Luge dates are race-week windows.'),
 ])
+def _pwhl_card():
+    try:
+        import pwhl
+        g=[x for x in pwhl.fetch(5,0)[0] if x['state']=='post'][-1]
+        a,h=g['away'],g['home'];sa,sh=int(a['score']),int(h['score'])
+        w,l=(a,h) if sa>sh else (h,a)
+        return [card('PWHL',f"{pwhl._nm(w)} {max(sa,sh)}, {pwhl._nm(l)} {min(sa,sh)}",'Final',g['when'].strftime('%a.'))]
+    except Exception:
+        return []
 strip='<section class="strip"><div class="hd">Latest Winners<span>Through Thursday morning, Dec. 10</span></div>'+''.join([
  card('Alpine · M GS','Marco Odermatt, SUI','56th win','Beaver Creek · Sun.'),
  card('Alpine · M SG','Raphael Haaser, AUT','1:09.76','Beaver Creek · Sat.'),
@@ -71,7 +77,7 @@ strip='<section class="strip"><div class="hd">Latest Winners<span>Through Thursd
  card('Snowboard · M big air','Hiromu Watanabe, JPN','183.75','Beijing · Sat.'),
  card('Biathlon · M pursuit','Éric Perrot, FRA','31:32.6','Hochfilzen · Sat.'),
  card('Biathlon · W sprint','Elvira Öberg, SWE','19:52.4','Le Grand-Bornand · Thu.'),
- card('PWHL','Toronto 10, Hamilton 2','Simms 5 pts','Toronto · Tue.'),
+ *_pwhl_card(),
 ])+'</section>'
 names=['This Week &amp; Calendar','2026-27 Season Calendar','Alpine Skiing','Nordic','Speedskating','Figure Skating','Short Track','Sliding','Snowboard','Freestyle','Curling','Hockey']
 navn=['This Week','Alpine','Nordic','Speed','Figure','Short Track','Sliding','Snowboard','Freestyle','Curling','Hockey','<b>Full 2026-27 Calendar</b>']

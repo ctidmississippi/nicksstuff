@@ -49,6 +49,10 @@ jobs:
           else
             python build.py
           fi
+      - name: Rebuild the Winter Agate (PWHL results and schedule are automatic)
+        run: |
+          (cd hub/winter-build && python3 build_winter2.py && test -s out/index.html && grep -q "The Winter Agate" out/index.html && cp out/index.html ../winter/index.html) \
+            || echo "Winter build failed; keeping the committed page"
       - name: Assemble the site
         run: |
           mkdir site

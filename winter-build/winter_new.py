@@ -260,23 +260,22 @@ curling = block('Curling', [
   nt('Women’s National final and the Slam’s later events (Open, Players’ Championship) were not in the reports available; see thegrandslamofcurling.com. The women’s World Championship Qualifier was played Nov. 21-26 in Östersund.'),
 ])
 
+try:
+    import pwhl
+    _res = pwhl.result_rows(row, H)
+    _sch = pwhl.schedule_rows(row, H, ahead=10)
+except Exception:
+    _res, _sch = [], []
+if not _res:
+    _res = [row('PWHL results not available in this build', '')]
 hockey = block('Hockey', [
-  sub('PWHL · 2026-27 season opened Dec. 5-6 · 12 teams, two conferences'),
+  sub('PWHL · 2026-27 · 12 teams, two conferences · results (automatic from ESPN)'),
   row('East: Boston, Hamilton, Montréal, New York, Ottawa, Toronto', ''),
   row('West: Detroit, Las Vegas, Minnesota, San Jose, Seattle, Vancouver', ''),
-  sub('Results'),
-  row('<b>Toronto 10, Hamilton 2</b> · Kirsten Simms hat trick and two assists (league-record five points); Sara Stewart scored the first goal in Havoc history', 'Tue., Dec. 8', H),
-  row('New York 3, Boston 1 · Sarah Fillier 2 goals (incl. empty-netter)', 'Sun., Dec. 6'),
-  row('Toronto 3, Ottawa 2 (OT) · Claire Dalton winner 49 seconds into overtime', 'Sun., Dec. 6'),
-  row('Montréal 1, Hamilton 0 (Hamilton’s first game)', 'Sat., Dec. 5'),
-  row('Opening weekend also: Seattle at Vancouver; Minnesota at San Jose (17,435, a PWHL arena record); Detroit at Las Vegas', 'Dec. 5-6'),
-  sub('Next (CT)'),
-  row('Ottawa at Boston (Fleet’s home opener, Agganis Arena) · score not in the reports available', 'Wed., Dec. 9 · 6 p.m.'),
-  row('Minnesota at Las Vegas', 'Thu., Dec. 10 · 9 p.m.'),
-  row('New York at Detroit (first game in Detroit)', 'Sat., Dec. 12 · 11 a.m.', H),
-  row('Hamilton and Minnesota home openers', 'Sun., Dec. 13'),
-  row('Las Vegas at Seattle (Torrent’s home opener)', 'Sun., Dec. 20 · 6 p.m.'),
-  nt('Some opening-weekend scores were not in the reports available; see thepwhl.com for standings. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. The league’s first Saturday game of the week on ION was Minnesota at San Jose.'),
+  *_res,
+  sub('PWHL · coming up (CT)'),
+  *_sch,
+  nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
   sub('Women’s World Championship · Herning, Denmark · Nov. 16'),
   row('<b>United States 6, Canada 2</b> (gold) · Knight 2, Pannek 2', 'Final', H),
   sub('Milano Cortina Olympics · gold medal games'),
