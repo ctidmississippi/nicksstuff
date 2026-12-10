@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:10:07.463466+00:00",
+ "generated": "2026-12-10T17:15:39.519877+00:00",
  "raw_items": 14730,
  "raw_women": 344,
  "after_filters": 10436,
@@ -16,21 +16,21 @@
    "sport": "soccer",
    "outlets": 15,
    "rank_in_sport": 1,
-   "score": 32.6
+   "score": 32.5
   },
   {
    "title": "Canada Soccer names 16 nominees for men\u2019s and women\u2019s player of the year awards",
    "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 10.7
+   "score": 10.6
   },
   {
    "title": "Morgan Thomas Named Clemson Volleyball Head Coach",
    "sport": "mlb",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 10.5
+   "score": 10.4
   },
   {
    "title": "NCAA volleyball regionals begin Thursday. Here's what you need to know",
@@ -79,7 +79,7 @@
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 8.2
+   "score": 8.1
   },
   {
    "title": "All-DMV Awards: The Top Volleyball Players of 2026",
@@ -121,7 +121,7 @@
    "sport": "soccer",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 6.2
+   "score": 6.1
   },
   {
    "title": "Grading Every Cavaliers Starter After 20+ Games to Begin 2026-27 Season",
@@ -160,10 +160,10 @@
   },
   {
    "title": "FC Cincinnati plan to buy \u2013 and relocate \u2013 NWSL club Racing Louisville",
-   "sport": "media",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.7
+   "score": 5.6
   },
   {
    "title": "\u201cNamed Everyone In The League But Caitlin Clark\u201d \u2013 Fans React As Coco Gauff Leaves Out Fever Superstar In Favorite WNBA ",
@@ -275,7 +275,7 @@
    "title": "Hill suspended by NFL for rest of season",
    "sport": "nfl",
    "n": 29,
-   "score": 38.8,
+   "score": 38.7,
    "sources": [
     "AL.com",
     "AP News",
@@ -308,7 +308,7 @@
    "title": "Women's World Cup 2027 mascot revealed by Marta",
    "sport": "soccer",
    "n": 15,
-   "score": 32.6,
+   "score": 32.5,
    "sources": [
     "BBC",
     "CBC",
@@ -332,7 +332,7 @@
    "title": "Everything that happened at the final Fury vs Joshua press conference ahead of Friday\u2019s fight",
    "sport": "other",
    "n": 24,
-   "score": 32.5,
+   "score": 32.4,
    "sources": [
     "BBC",
     "BBC Sport",
@@ -364,7 +364,7 @@
    "title": "Man Convicted of Murdering UW-Whitewater Gymnast",
    "sport": "other",
    "n": 22,
-   "score": 32.0,
+   "score": 31.8,
    "sources": [
     "ABC7 Chicago",
     "ABC7 New York",
@@ -396,7 +396,7 @@
    "title": "Real Madrid's Champions League win at Arsenal proves Jose Mourinho has still got it",
    "sport": "soccer",
    "n": 24,
-   "score": 30.7,
+   "score": 30.6,
    "sources": [
     "BBC",
     "Bristol Bears Rugby",
@@ -429,7 +429,7 @@
    "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
    "sport": "nfl",
    "n": 22,
-   "score": 30.6,
+   "score": 30.5,
    "sources": [
     "AL.com",
     "Athlon Sports",
@@ -462,7 +462,7 @@
    "title": "Boomer Esiason doubles down on his criticism of Giants defensive end Kayvon Thibodeaux",
    "sport": "nfl",
    "n": 20,
-   "score": 29.3,
+   "score": 29.2,
    "sources": [
     "Athlon Sports",
     "Awful Announcing",
@@ -519,7 +519,7 @@
    "title": "Jake Oettinger has NHL-best 6th shutout in Stars' 3-0 win over Maple Leafs",
    "sport": "nhl",
    "n": 18,
-   "score": 27.2,
+   "score": 27.1,
    "sources": [
     "CBS Sports",
     "ClutchPoints",
@@ -546,7 +546,7 @@
    "title": "Falcons place QB Michael Penix Jr. on IR with shoulder injury, potentially ending season",
    "sport": "nfl",
    "n": 20,
-   "score": 26.4,
+   "score": 26.3,
    "sources": [
     "Bleacher Report",
     "CBS NFL",
@@ -579,7 +579,7 @@
    "title": "DJ Lagway to enter transfer portal again: Baylor QB on the move after career year in 2026",
    "sport": "cfb",
    "n": 17,
-   "score": 26.2,
+   "score": 26.1,
    "sources": [
     "247Sports",
     "AL.com",
@@ -608,7 +608,7 @@
    "title": "UConn's tumble continues in loss to Notre Dame",
    "sport": "cfb",
    "n": 16,
-   "score": 25.3,
+   "score": 25.2,
    "sources": [
     "247Sports",
     "Charlotte Observer",
@@ -640,7 +640,7 @@
    "title": "Inside Unai Emery's new Aston Villa contract: Man Utd interest, ownership talks, dynasty building",
    "sport": "other",
    "n": 17,
-   "score": 24.9,
+   "score": 24.8,
    "sources": [
     "BBC",
     "BBC Football",
@@ -684,7 +684,7 @@
    "title": "Canadian pair Pereira, Michaud 'hungry for more' in return to Grand Prix Final",
    "sport": "other",
    "n": 14,
-   "score": 23.6,
+   "score": 23.5,
    "sources": [
     "CBC",
     "Globe and Mail",
@@ -701,28 +701,6 @@
     "U.S. Figure Skating",
     "UA.NEWS",
     "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "Frances Tiafoe swaps racket for paddle to face Tommy Paul in pickleball",
-   "sport": "other",
-   "n": 13,
-   "score": 23.0,
-   "sources": [
-    "AP News",
-    "Bleacher Report",
-    "ESPN",
-    "Houston Chronicle",
-    "Medicine Hat News",
-    "Newsday",
-    "San Francisco Chronicle",
-    "Sportsnet",
-    "The News-Enterprise",
-    "The Washington Post",
-    "Toronto Star",
-    "USA Today",
-    "Yahoo Sports",
-    "theScore"
    ]
   },
   {
@@ -749,10 +727,32 @@
    ]
   },
   {
+   "title": "Frances Tiafoe swaps racket for paddle to face Tommy Paul in pickleball",
+   "sport": "other",
+   "n": 13,
+   "score": 22.9,
+   "sources": [
+    "AP News",
+    "Bleacher Report",
+    "ESPN",
+    "Houston Chronicle",
+    "Medicine Hat News",
+    "Newsday",
+    "San Francisco Chronicle",
+    "Sportsnet",
+    "The News-Enterprise",
+    "The Washington Post",
+    "Toronto Star",
+    "USA Today",
+    "Yahoo Sports",
+    "theScore"
+   ]
+  },
+  {
    "title": "Bruins place David Pastrnak on injured reserve",
    "sport": "nhl",
    "n": 13,
-   "score": 22.4,
+   "score": 22.3,
    "sources": [
     "Boston Globe Sports",
     "Boston Herald",
@@ -774,7 +774,7 @@
    "title": "Complete results of the 2026 Rule 5 Draft",
    "sport": "mlb",
    "n": 13,
-   "score": 22.2,
+   "score": 22.1,
    "sources": [
     "Baltimore Sun",
     "Baseball America",
@@ -795,7 +795,7 @@
    "title": "Takeaways from Maryland men\u2019s basketball\u2019s 76-66 loss to No. 4 Michigan State",
    "sport": "cfb",
    "n": 14,
-   "score": 21.8,
+   "score": 21.7,
    "sources": [
     "247Sports",
     "Baltimore Sun",
@@ -824,7 +824,7 @@
    "title": "YouTube content creator Peter Finch plays Mauritius Open on sponsor\u2019s invitation, opens with 75",
    "sport": "other",
    "n": 12,
-   "score": 21.8,
+   "score": 21.7,
    "sources": [
     "ESPN",
     "Golf Channel",
@@ -845,7 +845,7 @@
    "title": "Bally's files suit against Athletics over issues related to Las Vegas ballpark construction",
    "sport": "mlb",
    "n": 11,
-   "score": 21.3,
+   "score": 21.2,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -865,7 +865,7 @@
    "title": "NFL playoff scenarios: 49ers can clinch NFC West, Bills can grab playoff spot in Week 14",
    "sport": "nfl",
    "n": 12,
-   "score": 21.3,
+   "score": 21.2,
    "sources": [
     "Athlon Sports",
     "CBS NFL",
@@ -888,7 +888,7 @@
    "title": "Unexpected Texans RB Poised for Big Finish After David Montgomery Injury",
    "sport": "nfl",
    "n": 12,
-   "score": 21.2,
+   "score": 21.1,
    "sources": [
     "CBS NFL",
     "Charlotte Observer",
@@ -913,7 +913,7 @@
    "title": "Red Wings\u2019 Simon Edvinsson to make season debut against Devils",
    "sport": "nhl",
    "n": 12,
-   "score": 21.0,
+   "score": 20.9,
    "sources": [
     "ClutchPoints",
     "Daily Faceoff",
@@ -934,7 +934,7 @@
    "title": "Women\u2019s World Cup play-off draw confirms three crunch ties including Austria vs El Salvador",
    "sport": "other",
    "n": 7,
-   "score": 20.8,
+   "score": 20.7,
    "sources": [
     "Bluefield Daily Telegraph",
     "Nordic Mag",
@@ -982,7 +982,7 @@
    "title": "How Real Madrid beat Arsenal in superb Champions League match after Mbappe brilliance",
    "sport": "soccer",
    "n": 14,
-   "score": 20.7,
+   "score": 20.6,
    "sources": [
     "AP News",
     "BBC Football",
@@ -1006,7 +1006,7 @@
    "title": "Thomas pulls out of PNC Championship with back injury, replaced by Stenson",
    "sport": "other",
    "n": 11,
-   "score": 20.2,
+   "score": 20.1,
    "sources": [
     "Charlotte Observer",
     "ESPN",
@@ -1031,7 +1031,7 @@
    "title": "Miami offensive coordinator Shannon Dawson accepts FAU head coaching job: Source",
    "sport": "other",
    "n": 12,
-   "score": 20.1,
+   "score": 20.0,
    "sources": [
     "247Sports",
     "AL.com",
@@ -1058,7 +1058,7 @@
    "title": "Wake Forest's Jake Dickert acknowledges Michigan talks ahead of Rose Bowl: Sources",
    "sport": "other",
    "n": 11,
-   "score": 20.0,
+   "score": 19.9,
    "sources": [
     "Athlon Sports",
     "Bleacher Report",
@@ -1108,7 +1108,7 @@
    "title": "Raiders\u2019 Bowers (ankle) expected to play vs. Chargers, coach Kubiak says",
    "sport": "nfl",
    "n": 10,
-   "score": 19.2,
+   "score": 19.1,
    "sources": [
     "Athlon Sports",
     "Charlotte Observer",
@@ -1154,7 +1154,7 @@
    "title": "Shedeur Sanders vs. Kevin Stefanski is a perfect NFL script | Opinion",
    "sport": "nfl",
    "n": 10,
-   "score": 19.0,
+   "score": 18.9,
    "sources": [
     "247Sports",
     "Bleacher Report",
@@ -1258,7 +1258,7 @@
    "title": "Former BBC rugby union correspondent Robertson dies",
    "sport": "other",
    "n": 10,
-   "score": 17.9,
+   "score": 17.8,
    "sources": [
     "Around Prague",
     "BBC",
@@ -1274,14 +1274,14 @@
   }
  ],
  "by_sport_women": {
-  "mlb": 5,
-  "media": 4,
-  "cfb": 12,
-  "cbb": 12,
-  "other": 78,
-  "nfl": 1,
+  "media": 2,
   "nba": 5,
+  "cfb": 11,
+  "mlb": 5,
+  "other": 81,
   "nhl": 7,
-  "soccer": 11
+  "soccer": 11,
+  "cbb": 12,
+  "nfl": 1
  }
 }
