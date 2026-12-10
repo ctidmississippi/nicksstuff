@@ -6,7 +6,7 @@ forecast from public APIs, merges in the hand-refreshed tables in data/*.json
 (KenPom, prep scores), and writes one static page. Stdlib only.
 usage: build.py OUTDIR
 """
-import json, re, sys, html, urllib.request
+import base64, json, re, sys, html, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -347,23 +347,37 @@ def ears():
         return '<div class="ear"></div>', '<div class="ear"></div>'
 
 
-def score_ticker(markets, *lists):
-    items = [f'<span><b>{E(n)}</b> {E(last)} <i class="{arrow(chg)[0]}">{arrow(chg)[1]} {E(pct)}</i></span>'
-             for n, last, chg, pct in markets]
-    games = []
-    for rows in lists:
-        for r in rows:
-            if r["state"] == "pre":
-                continue
-            ra = f'{r["ar"]} ' if r["ar"] < 26 else ""
-            rh = f'{r["hr"]} ' if r["hr"] < 26 else ""
-            games.append(f'<span><b>{E(ra + r["away"])}</b> {E(str(r["as"]))}, <b>{E(rh + r["home"])}</b> '
-                         f'{E(str(r["hs"]))} <i>{E(r["detail"])}</i></span>')
-    items += games[:60]
+def ticker(label, items, extra=""):
     if not items:
         return ""
     track = "".join(items)
-    return f'<div class="tk" aria-label="Markets and scores"><div class="tk-in"><div class="tk-track">{track}</div><div class="tk-track" aria-hidden="true">{track}</div></div></div>'
+    return (f'<div class="tk{extra}" aria-label="{label}"><div class="tk-in"><div class="tk-track">{track}</div>'
+            f'<div class="tk-track" aria-hidden="true">{track}</div></div></div>')
+
+
+def market_ticker(rows):
+    items = [f'<span><b>{E(n.upper() if n in INDEXES else n)}</b> {"" if n in INDEXES else "$"}{E(last)} '
+             f'<em class="{arrow(chg)[0]}">{arrow(chg)[1]} {E(pct.lstrip("+-"))}</em></span>'
+             for n, last, chg, pct in rows]
+    if items:
+        items.insert(0, '<span><b>MARKETS</b> <i>delayed quotes, refreshed hourly</i></span>')
+    return ticker("Markets", items)
+
+
+def score_ticker(leagues):
+    items = []
+    for name, rows in leagues:
+        games = []
+        for r in [r for r in rows if r["state"] != "pre"][:20]:
+            ra = f'{r["ar"]} ' if r["ar"] < 26 else ""
+            rh = f'{r["hr"]} ' if r["hr"] < 26 else ""
+            games.append(f'<span>{E(ra + r["away"])} {E(str(r["as"]))}, {E(rh + r["home"])} '
+                         f'{E(str(r["hs"]))} <i>{E(r["detail"])}</i></span>')
+        if games:
+            items += [f'<span><b>{name}</b></span>'] + games
+    if items:
+        items.insert(0, '<span><b>SCORES</b> <i>latest finals and games in progress</i></span>')
+    return ticker("Scores", items, " tk-sc")
 
 
 # ---------- markets ----------
@@ -371,16 +385,25 @@ MARKETS = [("Dow", ".DJI", "%5EDJI"), ("S&P 500", ".SPX", "%5EGSPC"), ("Nasdaq",
            ("Russell 2000", ".RUT", "%5ERUT"), ("10-yr yield", "US10Y", "%5ETNX"), ("Crude oil", "@CL.1", "CL%3DF")]
 
 
+COMPANIES = [("Apple", "AAPL"), ("Microsoft", "MSFT"), ("Alphabet", "GOOGL"), ("Nvidia", "NVDA"), ("Amazon", "AMZN"),
+             ("SpaceX", "SPCX"), ("TSMC", "TSM"), ("Meta", "META"), ("Anthropic", "ANT"), ("Broadcom", "AVGO"),
+             ("Tesla", "TSLA"), ("Lilly", "LLY"), ("Berkshire", "BRK.B"), ("Walmart", "WMT"), ("JPMorgan", "JPM"),
+             ("Visa", "V"), ("Micron", "MU"), ("AMD", "AMD"), ("Exxon", "XOM"), ("J&J", "JNJ"),
+             ("Mastercard", "MA"), ("ASML", "ASML")]
+INDEXES = {m[0] for m in MARKETS}
+
+
 def quotes():
     """(label, last, change, percent) from CNBC, with Yahoo filling any gaps. No key needed."""
     got = {}
-    syms = "%7C".join(m[1].replace("@", "%40") for m in MARKETS)
+    wanted = MARKETS + [(n, s, s.replace(".", "-")) for n, s in COMPANIES]
+    syms = "%7C".join(m[1].replace("@", "%40") for m in wanted)
     d = get(f"https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols={syms}&output=json")
     for q in ((d or {}).get("FormattedQuoteResult") or {}).get("FormattedQuote", []):
         if q.get("last"):
             got[q.get("symbol")] = (q["last"], q.get("change", ""), q.get("change_pct", ""))
     out = []
-    for label, cnbc, yahoo in MARKETS:
+    for label, cnbc, yahoo in wanted:
         if cnbc not in got:
             y = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{yahoo}?range=1d&interval=1d", tries=1)
             try:
@@ -506,8 +529,6 @@ sup{font-size:9px;color:var(--mute)}
 .mast>*{min-width:0}
 .ear{border:1px solid var(--ink);padding:8px 10px;text-align:center;font:11px/1.35 system-ui,sans-serif;box-sizing:border-box}
 .ear .big{font:700 20px Georgia,serif}
-.nameplate{min-width:0}.nameplate h1{margin:0;line-height:0}.nameplate svg{display:block;width:100%;height:auto}
-.nameplate text{font:800 76px "Playfair Display","Didot","Bodoni 72",Georgia,serif;fill:currentColor}
 .index{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:center;font:11.5px system-ui,sans-serif;padding:6px 0;border-bottom:1px solid var(--rule)}
 .index a{color:inherit;text-decoration:none}.index a span{color:var(--mute);margin-left:4px}
 .tk{overflow:hidden;border-bottom:3px double var(--ink);font:12px system-ui,sans-serif;padding:6px 0;white-space:nowrap}
@@ -535,27 +556,60 @@ section{break-inside:auto;margin:0 0 10px;padding-top:0;border-top:0}
 @media(prefers-color-scheme:dark){.up,.tk-track i.up{color:#7fd093}.dn,.tk-track i.dn{color:#f0a8a8}:root{--ink:#e8e6e0;--mute:#a09d95;--rule:#3a3935;--paper:#15140f}tr.ole td,td.ole{background:#3a1c1c;color:#f0a8a8}}
 """
 
+CHOMSKY = base64.b64encode((HERE / "fonts" / "Chomsky.woff2").read_bytes()).decode()
+CSS = '@font-face{font-family:"Chomsky";src:url(data:font/woff2;base64,' + CHOMSKY + ') format("woff2");font-display:block}' + CSS + """
+:root{--head:"Frank Ruhl Libre",Georgia,serif;--body:"Gelasio",Georgia,serif;--sans:"Libre Franklin","Helvetica Neue",Arial,sans-serif;--ink2:#363533}
+body{font-family:var(--body)}
+.topline{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:14px 0 5px;border-bottom:3px double var(--ink);font:11px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.edswitch{white-space:nowrap}
+.edswitch button{font:inherit;letter-spacing:inherit;text-transform:inherit;background:none;border:1px solid var(--rule);padding:1px 7px;margin-left:3px;cursor:pointer;color:var(--mute)}
+.edswitch button.on{border-color:var(--ink);color:var(--ink);font-weight:700}
+.mast{grid-template-columns:190px 1fr 190px;padding:0;border-bottom:1px solid var(--ink)}
+.ear{border:2px solid var(--ink);padding:8px 10px;text-align:center;font:11px/1.35 var(--sans)}
+.ear b{display:block}.ear .big{font:700 20px var(--head)}
+.nameplate{text-align:center;min-width:0;container-type:inline-size;padding:6px 0}
+.nameplate h1{font-family:"Chomsky",serif;font-weight:400;font-size:min(92px,11cqw);line-height:1;margin:0;white-space:nowrap}
+.motto{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:3px 0;margin:6px 24px 0;font:italic 13px "Libre Caslon Text",Georgia,serif;letter-spacing:.08em;color:var(--ink2)}
+.dl,.index,.tk,table,.src,.none,.ft,.kicker,.grid h4,.grid .wx{font-family:var(--sans)}
+.dl{border-top:0}
+.tk{border-bottom:3px double var(--ink)}.tk:not(.tk-sc){border-bottom:1px solid var(--rule)}
+.tk-in{animation-duration:150s}.tk-track b{margin-right:3px}.tk-track em{font-style:italic}
+em.up,.up{color:#2f5d34}em.dn,.dn{color:var(--red)}
+.lead h2,.story h3{font-family:var(--head)}
+body.wsj{--head:"Source Serif 4",Georgia,serif;--body:"Source Serif 4",Georgia,serif;--sans:"Inter","Helvetica Neue",Arial,sans-serif}
+body.wsj .nameplate h1{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:-.8px;font-size:min(76px,8.2cqw)}
+body.wsj .motto{font-family:"Source Serif 4",Georgia,serif}
+@media(max-width:1000px){.mast{grid-template-columns:1fr 1fr;padding-bottom:8px}}
+@media(max-width:720px){.mast{grid-template-columns:1fr;padding-bottom:0}.motto{margin:6px 0 0;font-size:11.5px}.topline .hide-m{display:none}}
+@media(prefers-color-scheme:dark){:root{--ink2:#cfccc4}em.up,.up{color:#7fd093}em.dn,.dn{color:#f0a8a8}}
+"""
+
 def slug(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 
 
 body = "".join(f'<section id="{slug(t)}"><h2>{E(t)}</h2>{h}</section>' for t, h in cards)
 EAR_L, EAR_R = ears()
-TICKER = score_ticker(QUOTES, nba, nhl, nfl, ncaam)
+TICKERS = market_ticker(QUOTES) + score_ticker([("NFL", nfl), ("NBA", nba), ("NHL", nhl), ("COLLEGE HOOPS", ncaam), ("COLLEGE FOOTBALL", cfb)])
 EDNO = 16 + (NOW.date() - datetime(2026, 12, 8).date()).days
+SWITCH = """<script>(function(){function set(e){document.body.classList.toggle('wsj',e==='wsj');
+document.querySelectorAll('.edswitch button').forEach(function(x){x.classList.toggle('on',x.dataset.ed===e)});try{localStorage.setItem('ed',e)}catch(_){}}
+var s=null;try{s=localStorage.getItem('ed')}catch(_){}set(s||'nyt');
+document.querySelectorAll('.edswitch button').forEach(function(x){x.onclick=function(){set(x.dataset.ed)}})})();</script>"""
 page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Daily Mississippian</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Gelasio:ital,wght@0,400;0,600;1,400&family=Libre+Caslon+Text:ital@1&family=Libre+Franklin:wght@400;500;700;800&family=Playfair+Display:wght@700;800&family=Source+Serif+4:wght@400;700&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="w">
-<header class="mast">{EAR_L}<div class="nameplate"><h1><svg viewBox="0 0 1000 78" role="img" aria-label="The Daily Mississippian"><text x="0" y="64" textLength="1000" lengthAdjust="spacingAndGlyphs">THE DAILY MISSISSIPPIAN</text></svg></h1></div>{EAR_R}</header>
-<div class="dl"><b>VOL. I &middot; No. {EDNO}</b><span>Oxford, Miss. &mdash; {NOW.strftime("%A, %B %-d, %Y")} &middot; updated {NOW.strftime("%-I:%M %p")} CT, rebuilt hourly</span><b>ONE READER</b></div>
-{TICKER}
+<div class="topline"><span class="hide-m">Morning Edition</span><b>{NOW.strftime("%A, %B %-d, %Y")}</b><span class="edswitch">Type: <button data-ed="nyt" class="on">Times</button><button data-ed="wsj">Journal</button></span></div>
+<header class="mast">{EAR_L}<div class="nameplate"><h1>The Daily Mississippian</h1><div class="motto">&ldquo;All the News That Fits Before Coffee&rdquo;</div></div>{EAR_R}</header>
+<div class="dl"><b>VOL. I &middot; No. {EDNO}</b><span>Oxford, Miss. &mdash; updated {NOW.strftime("%-I:%M %p").replace("AM","a.m.").replace("PM","p.m.")} {NOW.strftime("%A")}</span><b>ONE READER</b></div>
+{TICKERS}
 <nav class="index" aria-label="Index"><b>Inside</b><a href="#front">Front page</a><a href="#ole-miss-basketball">Ole Miss</a><a href="#college-basketball-scores">College hoops</a><a href="#college-football-scores">College football</a><a href="#nfl-scores">NFL</a><a href="#nba-scores">NBA</a><a href="#nhl-scores">NHL</a><a href="#markets">Markets</a><a href="#premier-league">Soccer</a><a href="#mississippi-prep-scoreboard">Prep</a></nav>
 {front_page()}<div class="grid">{body}</div>
 <p class="ft"><a href="../">Nick's stuff</a> &middot; <a href="../bigboard/">The Big Board</a></p>
-</div></body></html>"""
+</div>{SWITCH}</body></html>"""
 OUT.mkdir(parents=True, exist_ok=True)
 (OUT / "index.html").write_text(page)
 (OUT / "build_notes.txt").write_text("\n".join(NOTES) or "ok")
