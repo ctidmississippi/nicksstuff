@@ -427,14 +427,13 @@ tr.g td.t{width:36%}tr.g td.n{width:9%}td.st{color:var(--mute);font-size:11px;te
 sup{font-size:9px;color:var(--mute)}
 .wx{margin:4px 0}.none,.src{color:var(--mute);font:12px system-ui,sans-serif}
 .ft{margin-top:10px;font:12px system-ui,sans-serif;color:var(--mute);border-top:1px solid var(--rule);padding-top:8px}
-@font-face{font-family:"Chomsky";src:url(fonts/Chomsky.woff2) format("woff2");font-display:swap}
-.mast{display:grid;grid-template-columns:150px 1fr 150px;align-items:center;gap:14px;padding-top:14px}
+.mast{display:grid;grid-template-columns:150px 1fr 150px;align-items:center;gap:14px;padding:16px 0 6px}
 .mast>*{min-width:0}
-.ear{border:2px solid var(--ink);padding:8px 10px;text-align:center;font:11px/1.35 system-ui,sans-serif;box-sizing:border-box}
+.ear{border:1px solid var(--ink);padding:8px 10px;text-align:center;font:11px/1.35 system-ui,sans-serif;box-sizing:border-box}
 .ear .big{font:700 20px Georgia,serif}
 .nameplate{text-align:center;padding:2px 0 8px;min-width:0;overflow:hidden}
-.nameplate h1{font-family:"Chomsky","UnifrakturMaguntia",Georgia,serif;font-weight:400;font-size:clamp(34px,7.2vw,92px);line-height:1;margin:0;letter-spacing:.5px;white-space:nowrap}
-.motto{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:3px 0;margin:6px 24px 0;font:italic 13px/1.3 Georgia,serif;letter-spacing:.08em;color:#363533}
+.nameplate h1{font-family:"Playfair Display","Didot","Bodoni 72",Georgia,serif;font-weight:800;font-size:clamp(30px,6.6vw,84px);line-height:1;margin:0;letter-spacing:-.5px;white-space:nowrap;text-transform:uppercase}
+.nameplate{border-bottom:1px solid var(--ink)}
 .index{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:center;font:11.5px system-ui,sans-serif;padding:6px 0;border-bottom:1px solid var(--rule)}
 .index a{color:inherit;text-decoration:none}.index a span{color:var(--mute);margin-left:4px}
 .tk{overflow:hidden;border-bottom:3px double var(--ink);font:12px system-ui,sans-serif;padding:6px 0;white-space:nowrap}
@@ -457,8 +456,10 @@ EDNO = 16 + (NOW.date() - datetime(2026, 12, 8).date()).days
 page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Daily Mississippian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="w">
-<header class="mast">{EAR_L}<div class="nameplate"><h1>The Daily Mississippian</h1><div class="motto">&ldquo;All the News That Fits Before Coffee&rdquo;</div></div>{EAR_R}</header>
+<header class="mast">{EAR_L}<div class="nameplate"><h1>The Daily Mississippian</h1></div>{EAR_R}</header>
 <div class="dl"><b>VOL. I &middot; No. {EDNO}</b><span>Oxford, Miss. &mdash; {NOW.strftime("%A, %B %-d, %Y")} &middot; updated {NOW.strftime("%-I:%M %p")} CT, rebuilt hourly</span><b>ONE READER</b></div>
 {TICKER}
 <nav class="index" aria-label="Index"><b>Inside</b><a href="#front">Front page</a><a href="#ole-miss-basketball">Ole Miss</a><a href="#college-basketball-scores">College hoops</a><a href="#college-football-scores">College football</a><a href="#nfl-scores">NFL</a><a href="#nba-scores">NBA</a><a href="#nhl-scores">NHL</a><a href="#premier-league">Soccer</a><a href="#mississippi-prep-scoreboard">Prep</a></nav>
@@ -466,8 +467,6 @@ page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <p class="ft"><a href="../">Nick's stuff</a> &middot; <a href="../bigboard/">The Big Board</a></p>
 </div></body></html>"""
 OUT.mkdir(parents=True, exist_ok=True)
-import shutil
-shutil.copytree(HERE / "fonts", OUT / "fonts", dirs_exist_ok=True)
 (OUT / "index.html").write_text(page)
 (OUT / "build_notes.txt").write_text("\n".join(NOTES) or "ok")
 print("\n".join(NOTES) or "ok")
