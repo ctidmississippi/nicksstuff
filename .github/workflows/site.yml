@@ -1,6 +1,7 @@
 name: Build and publish the site
 
-# Publishes the hub (this repo), builds The Big Board into /bigboard every hour, and the soccer agate into /soccer twice a day.
+# Publishes the hub (this repo), builds The Big Board into /bigboard and the college standings into /standings every hour,
+# and the soccer agate into /soccer twice a day.
 on:
   schedule:
     - cron: "7 0-8,12-23 * * *"
@@ -77,6 +78,12 @@ jobs:
           fi
           rm -rf site/soccer
           if [ -f site/soccer-new/index.html ]; then mv site/soccer-new site/soccer; else rm -rf site/soccer-new; fi
+          # Standings: ESPN-driven, rebuilt every run. KenPom is fetched once a day (12:00 UTC run) or on a push /
+          # manual run; other runs carry the published KenPom tab forward. If the build fails, keep the published page.
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$H" = "12" ]; then export KENPOM_FETCH=1; fi
+          python3 hub/standings/build.py site/standings/index.html https://nicholasncarr.com/standings/ \
+            || { echo "Standings build failed; keeping the published page"; curl -fsS --max-time 30 -o site/standings/index.html https://nicholasncarr.com/standings/ || true; }
+          unset KENPOM_FETCH
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
