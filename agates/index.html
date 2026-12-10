@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agate Hub</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Playfair+Display:wght@900&family=Roboto+Condensed:wght@400;700&display=swap">
+<style>
+/* VOICE: a newspaper's sports desk index, plain and quick
+   IDEA: the "Inside today" box on page one of a broadsheet
+   PICTURE: the index itself, dense rows with hanging section labels
+   COLOUR and TYPE: newsprint paper and ink, Oswald labels, Playfair masthead, Roboto Condensed rows
+   LAYOUT: masthead, search, sections in columns that stack on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f7f4ec,#16140f);--ink:light-dark(#141414,#ece7da);--soft:light-dark(#6b6559,#a49d8d);--rule:light-dark(#c9c2b0,#3d382e);--hl:light-dark(#e9e3d3,#262219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Roboto Condensed","Arial Narrow",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:22px max(4vw,14px) 60px}
+header{text-align:center;border-bottom:4px double var(--ink);padding-bottom:10px}
+h1{font:900 clamp(40px,7vw,68px)/1 "Playfair Display",Georgia,serif;margin:0}
+.dl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;border-top:1px solid var(--ink);margin-top:8px;padding-top:5px;font-size:13px;color:var(--soft)}
+.find{display:flex;justify-content:center;margin:16px 0 4px}
+.find input{font:inherit;font-size:16px;padding:9px 12px;width:min(420px,100%);border:1px solid var(--ink);background:var(--bg);color:var(--ink);min-height:44px}
+.find input:focus{outline:2px solid var(--ink);outline-offset:2px}
+.grid{columns:340px 3;column-gap:28px;column-rule:1px solid var(--rule);margin-top:18px}
+section{break-inside:avoid;margin:0 0 22px}
+h2{font:600 18px/1.2 Oswald,sans-serif;text-transform:uppercase;margin:0 0 4px;padding:4px 8px;background:var(--ink);color:var(--bg)}
+a.row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 2px 9px;border-bottom:1px solid var(--rule);color:inherit;text-decoration:none}
+a.row:hover b,a.row:focus-visible b{text-decoration:underline}
+a.row:focus-visible{outline:2px solid var(--ink)}
+.row b{font-weight:700;font-size:17px}
+.row time{font-size:13px;color:var(--soft);white-space:nowrap;align-self:baseline}
+.row span{grid-column:1/-1;font-size:14px;color:var(--soft);line-height:1.3}
+.row.old b{font-weight:400}
+.none{display:none;text-align:center;color:var(--soft);margin:20px 0}
+footer{border-top:4px double var(--ink);margin-top:10px;padding-top:10px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink)}
+.hide{display:none}
+</style></head><body><div class="wrap">
+<header><h1>Agate Hub</h1><div class="dl"><span>Every page in one place</span><span>Index updated Dec. 6, 2026</span><span>Refreshes on request</span></div></header>
+<div class="find"><input id="q" type="search" placeholder="Find a page" aria-label="Find a page"></div>
+<div class="grid" id="grid"></div>
+<p class="none" id="none">No page matches that.</p>
+<footer><b>To refresh a page,</b> ask by name, for example "refresh agate", "refresh brackets", "refresh football", "refresh soccer" or "refresh all". Dates show when each page was last published. Hand-entered sections such as soccer bracket paths, wrestling and tennis need an update after each round.</footer>
+</div>
+<script>{
+const S=[
+["Daily and weekly",[
+["The Daily Mississippian","XHn4FBXXGveWK3EDbCg7DR","Dec. 3","The daily paper: scores, standings, schedules and the favorite teams."],
+["The Agate Page","AEBpiEbxopYwtfHZMAaZTe","Dec. 2","The two-page Wednesday edition: scoreboards, standings, On the Air."],
+["College Scoreboard","QMoSQ7DosKHU7isLt4WXDy","Nov. 23","Today's schedule, scores and polls for every NCAA sport in season."],
+["Soccer","AaKQKEvkuxgeLuPwc8wsf8","Nov. 23","Club and International tabs: results with scorers, tables, fixtures and TV."],
+["This Week's Football","Getv33CUH6tqHVVUQD9PFh","Nov. 23","Every FBS, FCS, DII and DIII game this week with TV and Central times."],
+["Weekend TV Guide","L8FiLQqN5iQ3B5ct6GV77k","Dec. 3","What's on, Dec. 4 to 6."]]],
+["College",[
+["The Bowl Agate","Vc8WExuoq5gBxUZwiExTJJ","Dec. 6","All 49 bowl and CFP games with matchups, Central times, sites and TV. Filters for playoff, ranked and still to play."],
+["College Brackets","F8Kq2SMCyFyXmBirE5aKSL","Nov. 23","All rounds: men's and women's soccer, DII and DIII football, field hockey."],
+["2027 Conference Championship Week","2yYMXGLdLaXwG8F3vComzj","Nov. 19","Dates and sites for all 32 men's conference tournaments, Mar. 1 to 14."]]],
+["Sport by sport",[
+["The Swim Agate","CJrad1q5WsLPaJtAePYE4q","Dec. 3","This week's college swimming and diving meets."],
+["The Track Agate","3xGavDcn49S4NSbAuKtFP1","Nov. 28","Indoor track meets and results."],
+["The Winter Agate","QmDMprMy51PACExWvuRFy1","Nov. 18","Alpine, biathlon, skating and the rest of the winter calendar."],
+["Sports Calendar 2027","5ExZaVidBShqtHRPrLC4fY","Dec. 1","The year's big events, month by month."]]],
+["Politics",[
+["The 120th Congress, Study Guide","SxXm33S4J6RuZ2fX9WfZkp","Nov. 20","All 535 members by state, leadership and flashcards."],
+["Better Know a District","SBNZxaM2bxjBy2HeeopAF1","Nov. 21","District profiles, state by state. Alabama is done."],
+["435 District Names","QNHx5J7vmhNhGMzHWciuxx","Nov. 26","A name for every House district."],
+["Congress Dashboard","9E7MMo82mPeWh9pCYr58L2","Nov. 25","The new Congress at a glance."],
+["Mississippi Legislature Dashboard","Ph1DNQX7WCCq3XnnjJE8h9","Nov. 25","The state House and Senate."],
+["Mississippian Election Special","2L4CL9BQYj7KgC3NY1HKqL","Nov. 18","The 2026 midterms, district by district."]]],
+["Archive",[
+["Feast Week, Men's Basketball","5QU6poLj3powDqd8tAfx2J","Nov. 23","89 games, Nov. 17 to 28, with KenPom ranks and a tournament directory.",1],
+["Ole Miss Game Sheet vs. Clemson","PftutgAkgJnB655HuWycEh","Nov. 23","Maui Invitational.",1],
+["Clemson Scouting Sheet","XAzVp1KLG1WpFG1wtSJujT","Nov. 23","Maui Invitational.",1],
+["Monday TV Guide, Nov. 16","HTkTA18ipM9VX65SRSiGp3","Nov. 16","One day's listings.",1]]]];
+const P={"XHn4FBXXGveWK3EDbCg7DR": "/mississippian/", "AEBpiEbxopYwtfHZMAaZTe": "/agate/", "QMoSQ7DosKHU7isLt4WXDy": "/scoreboard/", "AaKQKEvkuxgeLuPwc8wsf8": "/soccer/", "Getv33CUH6tqHVVUQD9PFh": "/football/", "Vc8WExuoq5gBxUZwiExTJJ": "/bowl-classic/", "F8Kq2SMCyFyXmBirE5aKSL": "/brackets/", "2yYMXGLdLaXwG8F3vComzj": "/conference-week/", "CJrad1q5WsLPaJtAePYE4q": "/swim/", "3xGavDcn49S4NSbAuKtFP1": "/track/", "QmDMprMy51PACExWvuRFy1": "/winter/", "5ExZaVidBShqtHRPrLC4fY": "/calendar/"};
+const e=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const g=document.getElementById('grid');
+g.innerHTML=S.map(([h,r])=>`<section><h2>${e(h)}</h2>${r.map(([t,id,d,x,o])=>`<a class="row${o?' old':''}" href="${P[id]||'https://claude.ai/artifact/'+id}"><b>${e(t)}</b><time>${e(d)}</time><span>${e(x)}</span></a>`).join('')}</section>`).join('');
+const q=document.getElementById('q'),none=document.getElementById('none');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;
+for(const sec of g.children){let k=0;for(const a of sec.querySelectorAll('a.row')){const m=!v||a.textContent.toLowerCase().includes(v);a.classList.toggle('hide',!m);if(m)k++}sec.classList.toggle('hide',!k);n+=k}
+none.style.display=n?'none':'block'});
+}</script></body></html>
