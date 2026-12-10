@@ -1,6 +1,6 @@
 name: Build and publish the site
 
-# Publishes the hub (this repo) and builds The Big Board into /bigboard every hour.
+# Publishes the hub (this repo), builds The Big Board into /bigboard every hour, and the soccer agate into /soccer twice a day.
 on:
   schedule:
     - cron: "7 0-8,12-23 * * *"
@@ -63,9 +63,24 @@ jobs:
           fi
           python3 hub/mississippian/build.py site/mississippian || echo "Mississippian build failed"
           rm -rf site/mississippian/data
+          # Soccer agate: ESPN-driven, rebuilt twice a day (12:00 and 00:00 UTC), or on any push / manual run.
+          # On other hourly runs, reuse the page already published so the scores stay put.
+          H=$(date -u +%H)
+          mkdir -p site/soccer-new
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" != "12" ] && [ "$H" != "00" ] \
+             && curl -fsS --max-time 30 -o site/soccer-new/index.html https://nicholasncarr.com/soccer/ \
+             && grep -q "Soccer" site/soccer-new/index.html; then
+            echo "Soccer: reusing the published page"
+          else
+            (cd hub/soccer && python3 soccer.py both && cp soccer.html ../../site/soccer-new/index.html) \
+              || { echo "Soccer build failed; keeping the published page"; curl -fsS --max-time 30 -o site/soccer-new/index.html https://nicholasncarr.com/soccer/ || rm -f site/soccer-new/index.html; }
+          fi
+          rm -rf site/soccer
+          if [ -f site/soccer-new/index.html ]; then mv site/soccer-new site/soccer; else rm -rf site/soccer-new; fi
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
+          test -f site/soccer/index.html
           grep -q "The Big Board" site/bigboard/index.html
           ls site site/bigboard | head -40
       - uses: actions/upload-pages-artifact@v3
