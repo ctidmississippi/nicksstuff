@@ -310,16 +310,32 @@ def weather():
 
 
 def ears():
-    """Today / tomorrow boxes from the same weather.gov forecast the masthead flanks."""
+    """Today / tomorrow boxes: low / high plus the NWS forecast sentence."""
     p = get("https://api.weather.gov/points/34.3665,-89.5192")
     try:
         per = get(p["properties"]["forecast"])["properties"]["periods"]
-        first = per[0]
-        nxt = next(x for x in per[1:] if x["isDaytime"] and x["name"] != first["name"])
-        def box(x, label):
-            return (f'<div class="ear"><b>{E(label)}</b> <span class="big">{x["temperature"]}&deg;</span><br>'
-                    f'{E(x["shortForecast"])}</div>')
-        return box(first, first["name"]), box(nxt, nxt["name"])
+
+        def blurb(x):
+            sents = [t for t in re.split(r"(?<=[.!?])\s+", x["detailedForecast"]) if "wind" not in t.lower()]
+            return E(" ".join(sents[:2]))
+
+        def box(label, hi, lo, x):
+            temps = (f'<span class="big">{lo}&deg;</span> / {hi}&deg;' if lo is not None and hi is not None
+                     else f'<span class="big">{x["temperature"]}&deg;</span>')
+            return f'<div class="ear"><b>{E(label)}</b> {temps}<div class="eart">{blurb(x)}</div></div>'
+
+        a = per[0]
+        if a["isDaytime"]:
+            left = box("Today", a["temperature"], per[1]["temperature"], a)
+            j = 2
+        else:
+            left = box("Tonight", None, None, a)
+            j = 1
+        b = per[j] if per[j]["isDaytime"] else per[j + 1]
+        k = per.index(b)
+        lo = per[k + 1]["temperature"] if k + 1 < len(per) else None
+        right = box("Tomorrow" if j <= 2 else b["name"], b["temperature"], lo, b)
+        return left, right
     except Exception as e:
         NOTES.append(f"ears: {e}")
         return '<div class="ear"></div>', '<div class="ear"></div>'
@@ -427,7 +443,7 @@ tr.g td.t{width:36%}tr.g td.n{width:9%}td.st{color:var(--mute);font-size:11px;te
 sup{font-size:9px;color:var(--mute)}
 .wx{margin:4px 0}.none,.src{color:var(--mute);font:12px system-ui,sans-serif}
 .ft{margin-top:10px;font:12px system-ui,sans-serif;color:var(--mute);border-top:1px solid var(--rule);padding-top:8px}
-.mast{display:grid;grid-template-columns:150px 1fr 150px;align-items:center;gap:14px;padding:16px 0 6px}
+.mast{display:grid;grid-template-columns:200px 1fr 200px;align-items:center;gap:14px;padding:16px 0 6px}
 .mast>*{min-width:0}
 .ear{border:1px solid var(--ink);padding:8px 10px;text-align:center;font:11px/1.35 system-ui,sans-serif;box-sizing:border-box}
 .ear .big{font:700 20px Georgia,serif}
@@ -440,6 +456,20 @@ sup{font-size:9px;color:var(--mute)}
 .tk-in{display:flex;width:max-content;animation:tk 120s linear infinite}.tk:hover .tk-in{animation-play-state:paused}
 .tk-track{display:flex;gap:22px;padding-right:22px;flex:none}.tk-track i{color:var(--mute);font-style:normal}
 @keyframes tk{to{transform:translateX(-50%)}}
+.grid{columns:290px;column-gap:22px;column-rule:1px solid var(--ink);margin-top:10px}
+section{break-inside:auto;margin:0 0 10px;padding-top:0;border-top:0}
+.front{border-top:1px solid var(--ink);padding-top:6px}
+.grid h2{font:700 13.5px/1.2 "Libre Baskerville","Century Schoolbook",Georgia,serif;text-transform:none;letter-spacing:0;text-align:center;border-bottom:1px solid var(--ink);padding:4px 0 3px;margin:0 0 3px;break-after:avoid}
+.grid h4{font:700 10.5px/1.2 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin:7px 0 1px;break-after:avoid}
+.grid table{font-size:11.5px;line-height:1.22}
+.grid tr{break-inside:avoid}
+.grid td,.grid th{padding:1.5px 2px;border-bottom:1px dotted var(--rule)}
+.grid th{font-size:10px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);text-transform:uppercase}
+.grid .wx{margin:2px 0;font:11.5px/1.25 system-ui,sans-serif}
+.grid .none,.grid .src{font-size:10.5px}
+.ear{font:11px/1.3 system-ui,sans-serif;text-align:left}
+.ear b{font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.eart{margin-top:3px;color:#363533}
 @media(max-width:720px){.mast{grid-template-columns:1fr}.ear{display:none}}
 @media(prefers-reduced-motion:reduce){.tk-in{animation:none}.tk{overflow-x:auto}}
 @media(prefers-color-scheme:dark){:root{--ink:#e8e6e0;--mute:#a09d95;--rule:#3a3935;--paper:#15140f}tr.ole td,td.ole{background:#3a1c1c;color:#f0a8a8}}
