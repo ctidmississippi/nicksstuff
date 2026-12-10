@@ -1,0 +1,17 @@
+name: standings test (temporary)
+on:
+  push:
+    branches: [standings-test]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: KENPOM_FETCH=1 python3 standings/build.py out/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: standings
+          path: out
