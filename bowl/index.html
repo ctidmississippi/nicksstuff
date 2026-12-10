@@ -44,12 +44,14 @@ const diffDays=(k,t)=>Math.round((Date.parse(k+'T12:00:00Z')-Date.parse(t+'T12:0
 const rel=n=>n==0?'TODAY':n==1?'TOMORROW':n<0?Math.abs(n)+'d ago':'in '+n+' days';
 let RES={};
 const nm=m=>m.replace(/\(\d+-\d+\)/g,'').replace(/#\d+\s/g,'').split(/\s+(?:vs\.|at)\s+/).map(x=>x.trim());
+const tm=m=>m.replace(/\(\d+-\d+\)/g,'').split(/\s+(?:vs\.|at)\s+/).map(x=>x.trim());
+function resolve(g){return g.m.replace(/^(.+?)\/(.+?) winner/,(all,a,b)=>{const A=BowlLive.norm(a),B=BowlLive.norm(b);const f=G.find(h=>h!==g&&RES[h._i]&&RES[h._i].state=='post'&&RES[h._i].win>=0&&(t=>t.includes(A)&&t.includes(B))(nm(h.m).map(BowlLive.norm)));return f?tm(f.m)[RES[f._i].win]:all})}
 function resTxt(g){const r=RES[g._i];if(!r||r.state=='pre')return '';const [a,b]=nm(g.m);const sc=`${e(a)} ${r.sc[0]}, ${e(b)} ${r.sc[1]}`;return r.state=='in'?`<span class="lv">LIVE</span> <span class="rs">${sc} · ${e(r.detail)}</span>`:`<span class="rs">Final: ${sc}</span>`}
 function state(g,N){const r=RES[g._i];if(r){if(r.state=='in')return 'live';if(r.state=='post')return 'past';if(r.state=='pre')return 'up'}const s=ms(g.dt),n=ms(N);return n>=s+DUR?'past':(n>=s?'live':'up')}
 G.forEach((g,i)=>g._i=i);
 const days=[...new Set(G.map(dkey))];
 const cls=(g,st)=>(g.om?' om':'')+(g.cfp?' cfp':'')+(st=='past'?' past':'')+(RES[g._i]&&RES[g._i].state=='post'?' fin':'');
-const line=(g,N,cd)=>{const st=state(g,N);return `<div class="gg${cls(g,st)}"><div class="g"><span><b>${g.t}</b> ${e(g.g)}${st=='live'&&!RES[g._i]?' ● LIVE?':''}</span><span>${cd?cdn(g,N):e(g.tv)}</span></div><div class="m">${e(g.m)}${cd?' · '+e(g.tv):''}${resTxt(g)?'<br>'+resTxt(g):''}</div></div>`};
+const line=(g,N,cd)=>{const st=state(g,N);return `<div class="gg${cls(g,st)}"><div class="g"><span><b>${g.t}</b> ${e(g.g)}${st=='live'&&!RES[g._i]?' ● LIVE?':''}</span><span>${cd?cdn(g,N):e(g.tv)}</span></div><div class="m">${e(g.mx||g.m)}${cd?' · '+e(g.tv):''}${resTxt(g)?'<br>'+resTxt(g):''}</div></div>`};
 function cdn(g,N){let d=(ms(g.dt)-ms(N))/6e4;if(d<=0)return 'NOW';const D=Math.floor(d/1440),H=Math.floor(d%1440/60),M=Math.round(d%60);return D?`T-${D}d ${H}h`:H?`T-${H}h ${M}m`:`T-${M}m`}
 // ---- views
 const V={};
@@ -60,7 +62,7 @@ V.a=N=>{const T=N.slice(0,10);let h='<div class="cols">';for(const k of days){co
 V.b=N=>{const T=N.slice(0,10),bk=[['Morning/Noon',0,13],['Afternoon',13,17],['Evening',17,20],['Late',20,99]];const H=+N.slice(11,13);
  let h='<table><tr><th></th>'+bk.map(b=>`<th class="${H>=b[1]&&H<b[2]?'now':''}">${b[0]}</th>`).join('')+'</tr>';
  for(const k of days){const gs=G.filter(g=>dkey(g)==k),df=diffDays(k,T);
-  h+=`<tr class="${df==0?'today':df<0?'pastr':''}" ${df==0?'id="b-today"':''}><td class="dy">${dlab(k)}<br><span class="sm" style="${df==0?'color:#000':''}">${rel(df)}</span></td>`+bk.map(b=>'<td>'+gs.filter(g=>{const x=+g.dt.slice(11,13);return x>=b[1]&&x<b[2]}).map(g=>`<div class="mx${cls(g,'').replace(' past','')}"><b>${g.t}</b> ${e(g.g)}: ${e(g.m)} <span class="sm">${e(g.tv)}</span>${resTxt(g)?'<br>'+resTxt(g):''}</div>`).join('')+'</td>').join('')+'</tr>'}
+  h+=`<tr class="${df==0?'today':df<0?'pastr':''}" ${df==0?'id="b-today"':''}><td class="dy">${dlab(k)}<br><span class="sm" style="${df==0?'color:#000':''}">${rel(df)}</span></td>`+bk.map(b=>'<td>'+gs.filter(g=>{const x=+g.dt.slice(11,13);return x>=b[1]&&x<b[2]}).map(g=>`<div class="mx${cls(g,'').replace(' past','')}"><b>${g.t}</b> ${e(g.g)}: ${e(g.mx||g.m)} <span class="sm">${e(g.tv)}</span>${resTxt(g)?'<br>'+resTxt(g):''}</div>`).join('')+'</td>').join('')+'</tr>'}
  return h+'</table>'};
 V.c=N=>{const T=N.slice(0,10);const sec=[['TODAY',k=>diffDays(k,T)==0],['TOMORROW',k=>diffDays(k,T)==1],['NEXT 7 DAYS',k=>{const d=diffDays(k,T);return d>=2&&d<=7}],['AFTER THAT',k=>diffDays(k,T)>7]];
  let h='<div class="cols">';for(const [t,f] of sec){const ks=days.filter(f);if(!ks.length){if(t=='TODAY')h+='<div class="tod"><div class="d">*** TODAY ***</div><div class="gg">No games today.</div></div>';continue}
@@ -69,7 +71,7 @@ V.c=N=>{const T=N.slice(0,10);const sec=[['TODAY',k=>diffDays(k,T)==0],['TOMORRO
 V.d=N=>{const T=N.slice(0,10),bk=[['Morning/Noon',0,13],['Afternoon',13,17],['Evening',17,20],['Late',20,99]];
  const ks=days.filter(k=>diffDays(k,T)>=0).slice(0,10);if(!ks.length)return '<p>Season complete.</p>';
  let h='<p class="sm">Next ten game days, soonest first. Rows = time of day.</p><table><tr><th></th>'+ks.map(k=>`<th class="${diffDays(k,T)==0?'now':''}">${dlab(k)}<br>${rel(diffDays(k,T))}</th>`).join('')+'</tr>';
- for(const b of bk)h+=`<tr><td class="dy">${b[0]}</td>`+ks.map(k=>'<td'+(diffDays(k,T)==0?' style="background:var(--hi);color:#000"':'')+'>'+G.filter(g=>dkey(g)==k&&+g.dt.slice(11,13)>=b[1]&&+g.dt.slice(11,13)<b[2]).map(g=>`<div class="mx${cls(g,'')}"><b>${g.t}</b> ${e(g.g)}<br><span class="sm">${e(g.m)}</span>${resTxt(g)?'<br>'+resTxt(g):''}</div>`).join('')+'</td>').join('')+'</tr>';
+ for(const b of bk)h+=`<tr><td class="dy">${b[0]}</td>`+ks.map(k=>'<td'+(diffDays(k,T)==0?' style="background:var(--hi);color:#000"':'')+'>'+G.filter(g=>dkey(g)==k&&+g.dt.slice(11,13)>=b[1]&&+g.dt.slice(11,13)<b[2]).map(g=>`<div class="mx${cls(g,'')}"><b>${g.t}</b> ${e(g.g)}<br><span class="sm">${e(g.mx||g.m)}</span>${resTxt(g)?'<br>'+resTxt(g):''}</div>`).join('')+'</td>').join('')+'</tr>';
  return h+'</table>'};
 V.e=N=>{const up=G.filter(g=>state(g,N)!='past');let h='<div class="cols">';let last='';
  for(const g of up){const k=dkey(g);if(k!=last){last=k;h+=`<div class="d">*** ${dlab(k).toUpperCase()} · ${rel(diffDays(k,N.slice(0,10)))} ***</div>`}h+=line(g,N,true).replace('class="gg','class="gg'+(g===up[0]?' tod':''))}
@@ -78,12 +80,13 @@ const names={a:'1 Tape',b:'2 Matrix',c:'3 Rolling tape',d:'4 Rolling matrix',e:'
 let cur=(location.hash||'#a').slice(1);if(!names[cur])cur='a';
 function render(){const N=nowCT();document.getElementById('clock').textContent=dlab(N.slice(0,10))+' '+N.slice(11)+' CT'+(fake?' (preview)':'');
  const up=G.find(g=>state(g,N)!='past');
- document.getElementById('nx').innerHTML=up?`${state(up,N)=='live'?'● UNDER WAY / JUST STARTED':'NEXT UP'}: ${dlab(dkey(up))} ${up.t} — ${e(up.g)}: ${e(up.m)} (${e(up.tv)}) · ${cdn(up,N)}`:'Bowl season is over.';
+ document.getElementById('nx').innerHTML=up?`${state(up,N)=='live'?'● UNDER WAY / JUST STARTED':'NEXT UP'}: ${dlab(dkey(up))} ${up.t} — ${e(up.g)}: ${e(up.mx||up.m)} (${e(up.tv)}) · ${cdn(up,N)}`:'Bowl season is over.';
  document.getElementById('tabs').innerHTML=Object.keys(names).map(k=>`<button class="${k==cur?'on':''}" data-k="${k}">${names[k]}</button>`).join('');
  const m=document.getElementById('main');m.innerHTML=`<div class="v on">${V[cur](N)}</div>`;
  const t=document.getElementById(cur+'-today');if(t&&!render.s){t.scrollIntoView({block:'center'});render.s=1}}
 document.getElementById('tabs').onclick=ev=>{const k=ev.target.dataset.k;if(k){cur=k;location.hash=k;render.s=0;render()}};
 document.getElementById('pd').onchange=ev=>{fake=ev.target.value?ev.target.value+'T09:00':null;render.s=0;render()};
 render();setInterval(render,30000);
-BowlLive.start(G.map((g,i)=>({key:i,date:g.dt.slice(0,10),m:g.m})),r=>{RES=r;render()});
+const IT=G.map((g,i)=>({key:i,date:g.dt.slice(0,10),m:g.m}));
+BowlLive.start(IT,r=>{RES=r;G.forEach((g,i)=>{g.mx=resolve(g);IT[i].m=g.mx});render()});
 </script></body></html>
