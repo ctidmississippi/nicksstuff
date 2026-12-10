@@ -218,7 +218,10 @@ def kenpom_carried():
     return m.group(1) if m else None
 
 
-kp_html = (kenpom_live() if os.environ.get("KENPOM_FETCH") else None) or kenpom_carried() or \
+kp_old = None if os.environ.get("KENPOM_FETCH") else kenpom_carried()
+if kp_old and f"As of {longdate(TODAY)}" not in kp_old and NOW.hour >= 6:
+    kp_old = None   # carried tab is from an earlier day: try kenpom.com once more
+kp_html = kp_old or kenpom_live() or kenpom_carried() or \
     '<section><h2>KenPom rankings by conference</h2><p class="d">KenPom ratings are not available right now.</p></section>'
 
 
