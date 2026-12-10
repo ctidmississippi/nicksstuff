@@ -431,9 +431,9 @@ sup{font-size:9px;color:var(--mute)}
 .mast>*{min-width:0}
 .ear{border:1px solid var(--ink);padding:8px 10px;text-align:center;font:11px/1.35 system-ui,sans-serif;box-sizing:border-box}
 .ear .big{font:700 20px Georgia,serif}
-.nameplate{text-align:center;padding:2px 0 8px;min-width:0;overflow:hidden}
-.nameplate h1{font-family:"Playfair Display","Didot","Bodoni 72",Georgia,serif;font-weight:800;font-size:clamp(30px,6.6vw,84px);line-height:1;margin:0;letter-spacing:-.5px;white-space:nowrap;text-transform:uppercase}
-.nameplate{border-bottom:1px solid var(--ink)}
+.nameplate{text-align:center;padding:2px 0 8px;min-width:0}
+.nameplate h1{font-family:"Playfair Display","Didot","Bodoni 72",Georgia,serif;font-weight:800;font-size:5.3cqw;line-height:1;margin:0;letter-spacing:-.5px;white-space:nowrap;text-transform:uppercase}
+.nameplate{border-bottom:1px solid var(--ink);container-type:inline-size}
 .index{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:center;font:11.5px system-ui,sans-serif;padding:6px 0;border-bottom:1px solid var(--rule)}
 .index a{color:inherit;text-decoration:none}.index a span{color:var(--mute);margin-left:4px}
 .tk{overflow:hidden;border-bottom:3px double var(--ink);font:12px system-ui,sans-serif;padding:6px 0;white-space:nowrap}
