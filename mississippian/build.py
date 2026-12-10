@@ -6,7 +6,7 @@ forecast from public APIs, merges in the hand-refreshed tables in data/*.json
 (KenPom, prep scores), and writes one static page. Stdlib only.
 usage: build.py OUTDIR
 """
-import base64, json, re, sys, html, urllib.request
+import base64, json, math, re, sys, html, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -267,10 +267,6 @@ def front_page():
     if d.get("numbers"):
         st += '<div class="story"><div class="kicker">By the Numbers</div><table class="sd">{}</table></div>'.format(
             "".join(f"<tr><td class=t><b>{E(a)}</b></td><td class=t>{E(b)}</td></tr>" for a, b in d["numbers"]))
-    q = d.get("quiz")
-    if q:
-        st += '<div class="story"><div class="kicker">Quiz</div><p>{}</p><ol type="A">{}</ol><details><summary>Answer</summary>{}</details></div>'.format(
-            E(q.get("q", "")), "".join(f"<li>{E(o)}</li>" for o in q.get("options", [])), E(q.get("answer", "")))
     out.append(f'<div class="stories">{st}</div>')
     return f'<section class="front" id="front"><p class="src">Front page written {E(d.get("as_of",""))}. Everything below updates hourly.</p>{"".join(out)}</section>'
 
@@ -458,6 +454,191 @@ def prep():
                    for k, v in d.get("groups", {}).items()) + f'<p class="src">As of {E(d.get("as_of", "?"))}.</p>'
 
 
+# ---------- written pages (data/inside.json) ----------
+INSIDE = local("inside.json") or {}
+
+
+def story(x):
+    return '<div class="story"><div class="kicker">{}</div><h3>{}</h3>{}<p class="src">{}</p></div>'.format(
+        E(x.get("kicker", "")), E(x.get("hed", "")), "".join(f"<p>{E(p)}</p>" for p in x.get("body", [])), E(x.get("src", "")))
+
+
+def flag(anchor, title, note=""):
+    return f'<div class="flag" id="{anchor}"><h2>{E(title)}</h2><span>{E(note)}</span></div>'
+
+
+def written():
+    return f'Written {INSIDE.get("as_of", "?")}'
+
+
+def brief():
+    items = INSIDE.get("brief")
+    if not items:
+        return ""
+    return ('<section class="brief"><h3>If You Read Nothing Else</h3><ol>' + "".join(f"<li>{E(i)}</li>" for i in items)
+            + f'</ol><p class="src">{E(written())}</p></section>')
+
+
+def desk(key, title):
+    xs = INSIDE.get(key)
+    return flag(key, title, written()) + f'<div class="stories">{"".join(map(story, xs))}</div>' if xs else ""
+
+
+# ---------- college sports on TV ----------
+BIG_TV = {"ABC", "CBS", "NBC", "FOX", "ESPN", "ESPN2", "ESPNU", "FS1", "FS2", "CW", "The CW", "TNT", "TBS", "truTV",
+          "SECN", "SEC Network", "ACCN", "BTN", "CBSSN", "USA Net", "NFL Net"}
+
+
+def tv_day(path, extra, day, mark=""):
+    d = get(f"{SITE}/{path}/scoreboard?limit=300{extra}&dates={day:%Y%m%d}", tries=1)
+    rows = []
+    for ev in (d or {}).get("events", []):
+        try:
+            c = ev["competitions"][0]
+            nets = [n for b in c.get("broadcasts", []) for n in b.get("names", [])]
+            if not nets:
+                continue
+            t = {x["homeAway"]: x for x in c["competitors"]}
+            names, ranks = [], []
+            for side in ("away", "home"):
+                r = (t[side].get("curatedRank") or {}).get("current", 99)
+                ranks.append(r)
+                nm = t[side]["team"].get("shortDisplayName") or t[side]["team"]["displayName"]
+                names.append(f"{r} {nm}" if 0 < r < 26 else nm)
+            when = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/Chicago"))
+            ole = any(t[x]["team"].get("location") == "Ole Miss" for x in t)
+            big = any(n in BIG_TV for n in nets)
+            score = (0 if ole else 1, 0 if min(ranks) < 26 else 1, 0 if big else 1)
+            rows.append((score, when, names, nets[0], ole, big, mark))
+        except Exception as e:
+            NOTES.append(f"tv {path}: {e}")
+    return rows
+
+
+def tv_list(label, rows, limit=24):
+    rows = sorted(sorted(rows, key=lambda r: r[0])[:limit], key=lambda r: r[1])
+    if not rows:
+        return ""
+    out = "".join(
+        f'<div class="tvrow{" hl" if ole else ""}"><span class="tm">{when.strftime("%-I:%M %p").replace(":00", "")}</span>'
+        f'<span>{E(names[0])} at {E(names[1])}{mark}</span><span class="nw{" big" if big else ""}">{E(net)}</span></div>'
+        for _, when, names, net, ole, big, mark in rows)
+    return f'<div class="tvday"><h4>{E(label)}</h4>{out}</div>'
+
+
+def college_tv():
+    cols = []
+    for i, word in ((0, "Today"), (1, "Tomorrow")):
+        day = NOW + timedelta(days=i)
+        hoops = (tv_day("basketball/mens-college-basketball", "&groups=50", day)
+                 + tv_day("basketball/womens-college-basketball", "&groups=50", day, " (W)"))
+        cols.append(tv_list(f"Hoops {word}, {day:%A}", hoops))
+    for i in range(7):
+        day = NOW + timedelta(days=i)
+        ball = (tv_day("football/college-football", "&groups=80", day)
+                + tv_day("football/college-football", "&groups=81", day, " (FCS)"))
+        if ball:
+            cols.append(tv_list(f"Football, {day:%A, %b %-d}", ball))
+            break
+    body = "".join(cols)
+    if not body:
+        return ""
+    return flag("tv", "College Sports on TV", "Times Central; national networks in bold") + f'<div class="tv">{body}</div>'
+
+
+# ---------- almanac ----------
+def sun_times(day, lat=34.3665, lon=-89.5192):
+    """NOAA approximation; good to a couple of minutes."""
+    g = 2 * math.pi / 365 * (day.timetuple().tm_yday - 1)
+    eq = 229.18 * (0.000075 + 0.001868 * math.cos(g) - 0.032077 * math.sin(g)
+                   - 0.014615 * math.cos(2 * g) - 0.040849 * math.sin(2 * g))
+    dec = (0.006918 - 0.399912 * math.cos(g) + 0.070257 * math.sin(g) - 0.006758 * math.cos(2 * g)
+           + 0.000907 * math.sin(2 * g) - 0.002697 * math.cos(3 * g) + 0.00148 * math.sin(3 * g))
+    la = math.radians(lat)
+    ha = math.degrees(math.acos(math.cos(math.radians(90.833)) / (math.cos(la) * math.cos(dec)) - math.tan(la) * math.tan(dec)))
+    midnight = datetime(day.year, day.month, day.day, tzinfo=ZoneInfo("UTC"))
+    at = lambda mins: (midnight + timedelta(minutes=mins)).astimezone(ZoneInfo("America/Chicago"))
+    return at(720 - 4 * (lon + ha) - eq), at(720 - 4 * (lon - ha) - eq)
+
+
+def moon():
+    age = ((NOW - datetime(2000, 1, 6, 18, 14, tzinfo=ZoneInfo("UTC"))).total_seconds() / 86400) % 29.530588
+    names = ["New moon", "Waxing crescent", "First quarter", "Waxing gibbous", "Full moon",
+             "Waning gibbous", "Last quarter", "Waning crescent"]
+    return names[int((age / 29.530588) * 8 + 0.5) % 8]
+
+
+def almanac():
+    up, down = sun_times(NOW.date())
+    mins = int((down - up).total_seconds() // 60)
+    fmt = lambda t: t.strftime("%-I:%M %p")
+    return (f'<p class="wx">Sun rises {fmt(up)}, sets {fmt(down)}: {mins // 60} hr {mins % 60} min of daylight.</p>'
+            f'<p class="wx">Moon: {moon().lower()}.</p>')
+
+
+def local_pages():
+    xs = INSIDE.get("local") or []
+    around = "".join(f'<p class="wx"><b>{E(a)}.</b> {E(b)}</p>' for a, b in INSIDE.get("around_town", []))
+    side = (f'<div class="story"><div class="kicker">Around Town</div>{around}</div>' if around else "")
+    side += f'<div class="story"><div class="kicker">Almanac</div>{almanac()}</div>'
+    return flag("local", "Oxford & Lafayette County", written()) + f'<div class="stories">{"".join(map(story, xs))}{side}</div>'
+
+
+# ---------- puzzles ----------
+def crossword():
+    x = INSIDE.get("crossword") or {}
+    g = x.get("rows", [])
+    if len(g) != 5 or any(len(r) != 5 for r in g):
+        return ""
+
+    def letter(r, c):
+        return 0 <= r < 5 and 0 <= c < 5 and g[r][c] != "#"
+    n, cells, across, down = 0, "", [], []
+    for r in range(5):
+        for c in range(5):
+            if not letter(r, c):
+                cells += '<div class="blk"></div>'
+                continue
+            a = not letter(r, c - 1) and letter(r, c + 1)
+            d = not letter(r - 1, c) and letter(r + 1, c)
+            num = ""
+            if a or d:
+                n += 1
+                num = f"<small>{n}</small>"
+                across += [n] if a else []
+                down += [n] if d else []
+            cells += f'<div>{num}<input maxlength="1" data-a="{E(g[r][c])}" aria-label="Row {r + 1}, column {c + 1}"></div>'
+    if len(across) != len(x.get("across", [])) or len(down) != len(x.get("down", [])):
+        NOTES.append("crossword: clue count does not match grid")
+        return ""
+    clues = lambda title, nums, texts: f"<p><b>{title}</b></p>" + "".join(
+        f'<p class="wx"><b>{k}</b> {E(t)}</p>' for k, t in zip(nums, texts))
+    return (f'<div class="story"><div class="kicker">The Mini</div><div class="xw">{cells}</div>'
+            f'<p><button type="button" id="xwc">Check</button> <button type="button" id="xwr">Reveal</button></p>'
+            f'{clues("Across", across, x["across"])}{clues("Down", down, x["down"])}</div>')
+
+
+def puzzles():
+    out = crossword()
+    q = (local("front.json") or {}).get("quiz")
+    if q:
+        out += ('<div class="story"><div class="kicker">News Quiz</div><p>{}</p><ol type="A">{}</ol>'
+                '<details><summary>Answer</summary>{}</details></div>').format(
+            E(q.get("q", "")), "".join(f"<li>{E(o)}</li>" for o in q.get("options", [])), E(q.get("answer", "")))
+    return flag("puzzles", "Puzzles") + f'<div class="stories">{out}</div>' if out else ""
+
+
+def atlantic():
+    xs = [x for x in INSIDE.get("atlantic", []) if str(x.get("url", "")).startswith("https://www.theatlantic.com/")]
+    if not xs:
+        return ""
+    body = "".join(
+        f'<div class="story"><div class="kicker">{E(x.get("kicker", ""))}</div>'
+        f'<h3><a href="{E(x["url"])}">{E(x.get("hed", ""))}</a></h3><p>{E(x.get("summary", ""))}</p>'
+        f'<p class="src">By {E(x.get("by", "The Atlantic"))}</p></div>' for x in xs)
+    return flag("atlantic", "From The Atlantic", written()) + f'<div class="stories">{body}</div>'
+
+
 # ---------- assemble ----------
 ncaam = scoreboard("basketball/mens-college-basketball", "&groups=50")
 cfb = scoreboard("football/college-football", "&groups=80")
@@ -584,6 +765,29 @@ body.wsj .motto{font-family:"Source Serif 4",Georgia,serif}
 @media(prefers-color-scheme:dark){:root{--ink2:#cfccc4}em.up,.up{color:#7fd093}em.dn,.dn{color:#f0a8a8}}
 """
 
+CSS += """
+.brief{background:rgba(0,0,0,.05);border-left:4px solid var(--ink);padding:10px 16px;margin:14px 0 0}
+.brief h3{font:800 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.brief ol{margin:0;padding-left:20px;columns:2 340px;column-gap:28px}.brief li{margin-bottom:4px;break-inside:avoid}
+.flag{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:30px;padding:5px 0}
+.flag h2{font:900 28px var(--head);text-transform:none;letter-spacing:-.3px;margin:0}.flag span{font:12px var(--sans);color:var(--mute);text-align:right}
+.tv{columns:3 320px;column-gap:22px;column-rule:1px solid var(--rule);font:12.5px var(--sans)}
+.tv h4{font:800 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:10px 0 3px;break-after:avoid}
+.tvrow{display:grid;grid-template-columns:62px 1fr auto;gap:8px;padding:4px 0;border-bottom:1px dotted var(--rule);break-inside:avoid}
+.tvrow .nw{color:var(--mute);text-align:right}.tvrow .nw.big{color:var(--ink);font-weight:700}.tvrow.hl{font-weight:700;color:var(--red)}
+.xw{display:grid;grid-template-columns:repeat(5,48px);grid-auto-rows:48px;border:2px solid var(--ink);width:max-content}
+.xw div{position:relative;border:1px solid var(--ink);background:#fbfaf7;color:#161616}.xw div.blk{background:var(--ink)}
+.xw small{position:absolute;top:1px;left:3px;font:10px var(--sans)}
+.xw input{width:100%;height:100%;border:0;background:transparent;color:#161616;text-align:center;text-transform:uppercase;font:700 22px var(--sans);padding-top:6px}
+.xw input.ok{color:#2f5d34}.xw input.bad{color:#8b1a1a}
+.story h3 a{color:inherit}
+"""
+
+XW = """<script>(function(){var i=[].slice.call(document.querySelectorAll('.xw input'));if(!i.length)return;
+i.forEach(function(e,k){e.oninput=function(){e.className='';e.value=e.value.slice(-1);if(e.value&&i[k+1])i[k+1].focus()}});
+document.getElementById('xwc').onclick=function(){i.forEach(function(e){if(e.value)e.className=e.value.toUpperCase()===e.dataset.a?'ok':'bad'})};
+document.getElementById('xwr').onclick=function(){i.forEach(function(e){e.value=e.dataset.a;e.className='ok'})}})();</script>"""
+
 def slug(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 
@@ -606,10 +810,11 @@ page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <header class="mast">{EAR_L}<div class="nameplate"><h1>The Daily Mississippian</h1><div class="motto">&ldquo;All the News That Fits Before Coffee&rdquo;</div></div>{EAR_R}</header>
 <div class="dl"><b>VOL. I &middot; No. {EDNO}</b><span>Oxford, Miss. &mdash; updated {NOW.strftime("%-I:%M %p").replace("AM","a.m.").replace("PM","p.m.")} {NOW.strftime("%A")}</span><b>ONE READER</b></div>
 {TICKERS}
-<nav class="index" aria-label="Index"><b>Inside</b><a href="#front">Front page</a><a href="#ole-miss-basketball">Ole Miss</a><a href="#college-basketball-scores">College hoops</a><a href="#college-football-scores">College football</a><a href="#nfl-scores">NFL</a><a href="#nba-scores">NBA</a><a href="#nhl-scores">NHL</a><a href="#markets">Markets</a><a href="#premier-league">Soccer</a><a href="#mississippi-prep-scoreboard">Prep</a></nav>
-{front_page()}<div class="grid">{body}</div>
+<nav class="index" aria-label="Index"><b>Inside</b><a href="#front">Front page</a><a href="#world">World</a><a href="#business">Business</a><a href="#sports">Sports</a><a href="#markets">Markets</a><a href="#tv">College TV</a><a href="#local">Local</a><a href="#puzzles">Puzzles</a><a href="#atlantic">The Atlantic</a></nav>
+{brief()}{front_page()}{desk("world", "World")}{desk("business", "Business")}{flag("sports", "Sports", "Scores and tables, rebuilt hourly")}<div class="grid">{body}</div>
+{college_tv()}{local_pages()}{puzzles()}{atlantic()}
 <p class="ft"><a href="../">Nick's stuff</a> &middot; <a href="../bigboard/">The Big Board</a></p>
-</div>{SWITCH}</body></html>"""
+</div>{SWITCH}{XW}</body></html>"""
 OUT.mkdir(parents=True, exist_ok=True)
 (OUT / "index.html").write_text(page)
 (OUT / "build_notes.txt").write_text("\n".join(NOTES) or "ok")
