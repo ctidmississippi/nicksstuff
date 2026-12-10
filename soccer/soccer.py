@@ -179,7 +179,7 @@ FEST_NOTES = {
  "esp.1": "La Liga: every match streams on ESPN+ (English and Spanish); ESPN lists the marquee ones on ESPN Deportes.",
  "ita.1": "Serie A: every match streams on Paramount+; some air on CBS or CBS Sports Golazo.",
  "ger.1": "Bundesliga: winter break after Dec. 20 until Jan. 8. In the U.S., at least 30 matches a season are on USA Network and the rest stream free on Fandango; Telemundo/Universo/Peacock in Spanish.",
- "eng.2": "Championship: CBS Sports / Paramount+ in the U.S.; ESPN lists no channels for these dates yet.",
+ "eng.2": "Championship: every match streams on Paramount+; selected games are on CBS Sports Network and free on CBS Sports Golazo Network. CBS sets the TV picks closer to each date.",
 }
 SCORERS_ALL = True
 # (sid, nav title, [(slug, display name, show table)])
