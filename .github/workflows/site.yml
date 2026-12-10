@@ -57,6 +57,7 @@ jobs:
           cp bb/sidelinewire/feed_report.json site/bigboard/feed_report.json || true
           if [ -f site/bigboard/audit.json ]; then
             mkdir -p hub/audit && cp site/bigboard/audit.json hub/audit/bigboard_audit.json
+            cp site/bigboard/today.html hub/audit/today_snapshot.html 2>/dev/null || true
             rm -f site/bigboard/audit.json
             (cd hub && git config user.name "bigboard-bot" && git config user.email "bot@users.noreply.github.com" && git add audit && (git diff --cached --quiet || git commit -qm "Big Board audit snapshot" && git push -q origin HEAD:main) ) || echo "audit save skipped"
           fi
