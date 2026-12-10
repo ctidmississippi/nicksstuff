@@ -1,0 +1,27 @@
+
+:root{--ink:#111;--mut:#6b6b6b;--rule:#d8d4c8;--bg:#faf8f2;--acc:#8c1d18;--ln:#9a9a9a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.3 "Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1500px;margin:0 auto;padding:26px 20px 60px}
+h1{font:900 38px Georgia,serif;margin:0 0 4px}.sub{color:var(--mut);margin-bottom:18px}
+nav{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:8px 0;margin-bottom:10px;z-index:5}
+nav a{padding:7px 14px;border:2px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}nav a:hover{background:var(--ink);color:#fff}
+h2{font:800 28px Georgia,serif;border-bottom:3px solid var(--ink);padding-bottom:6px;margin:34px 0 6px}h3{font:700 18px Georgia,serif;margin:22px 0 6px}
+.key{color:var(--mut);font-size:14px;margin-bottom:14px;max-width:900px}
+.scroll{overflow-x:auto;padding:4px 2px 14px}
+.heads{display:flex;gap:0;margin-bottom:6px;font:700 12px Arial;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.heads span{width:228px;flex:none}
+.node{display:flex;align-items:center}
+.kids{display:flex;flex-direction:column}
+.kid{position:relative;padding:4px 14px 4px 0}
+.kid::after{content:"";position:absolute;right:0;top:50%;width:14px;border-top:1px solid var(--ln)}
+.kid::before{content:"";position:absolute;right:0;border-right:1px solid var(--ln)}
+.kid:first-child::before{top:50%;bottom:0}.kid:last-child::before{top:0;bottom:50%}.kid:only-child::before{display:none}
+.kid>.node>.m:last-child{}
+.m{position:relative;width:200px;flex:none;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--ink);border-radius:3px;margin-left:14px}
+.node>.m:first-child{margin-left:0}.pad{flex:none}
+.node:has(.kids)>.m::before{content:"";position:absolute;left:-15px;top:50%;width:14px;border-top:1px solid var(--ln)}
+.t{display:flex;align-items:baseline;gap:6px;padding:4px 8px;border-bottom:1px solid #eee;font-size:15px}.t:last-of-type{border-bottom:0}
+.sd{width:16px;color:var(--mut);font-size:12px;text-align:right;flex:none}.n{flex:1;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sc{font-weight:800}
+.w .n{font-weight:900}.l{color:#999}.l .n{font-weight:500}.tbd .n{color:#999;font-style:italic;font-weight:400}
+.when{padding:3px 8px;font-size:12px;color:var(--mut);background:#f4f1e8;border-top:1px solid #eee}
+.note{margin-top:34px;padding:14px 16px;background:#fff;border:1px solid var(--rule);font-size:14px;color:#333}
