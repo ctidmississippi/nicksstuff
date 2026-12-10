@@ -121,10 +121,10 @@ def standings(path, cols):
 
 
 # ---------- polls ----------
-def poll(path, label):
+def poll(path, label, match=""):
     d = get(f"{SITE}/{path}/rankings")
     try:
-        r = d["rankings"][0]
+        r = next((x for x in d["rankings"] if match.lower() in (x.get("name", "") + x.get("shortName", "")).lower()), d["rankings"][0])
         items = r["ranks"][:25]
         rows = "".join(
             f'<tr><td class="n">{i["current"]}</td><td class="t{" ole" if "Ole Miss" in i["team"].get("location", "")+i["team"].get("name", "") else ""}">'
@@ -163,6 +163,108 @@ def ole_schedule(path, n=6):
     past = [r for r in rows if r[2]][-3:]
     nxt = [r for r in rows if not r[2]][:n]
     return '<table class="sd">' + "".join(r[1] for r in past + nxt) + "</table>"
+
+
+
+# ---------- soccer / results / lines / history ----------
+def league_table(slug, label, cols=None):
+    cols = cols or [("GP", ("gamesPlayed",)), ("W", ("wins",)), ("D", ("ties", "draws")),
+                    ("L", ("losses",)), ("GD", ("pointDifferential", "goalDifference")), ("Pts", ("points",))]
+    d = get(f"{WEB}/soccer/{slug}/standings")
+    try:
+        ents = d["children"][0]["standings"]["entries"]
+        if NOTES is not None and ents:
+            NOTES.append(f"stats {slug}: " + ",".join(x.get("name", "") for x in ents[0].get("stats", [])))
+        rows = "".join(
+            "<tr><td class=n>{}</td><td class=t>{}</td>{}</tr>".format(
+                i + 1, E(e["team"].get("shortDisplayName") or e["team"]["displayName"]),
+                "".join(f"<td class=n>{E(stat(e, *c[1]))}</td>" for c in cols))
+            for i, e in enumerate(ents))
+        head = "".join(f"<th>{c[0]}</th>" for c in cols)
+        return f'<table class="sd"><tr><th>#</th><th></th>{head}</tr>{rows}</table>'
+    except Exception as e:
+        NOTES.append(f"league_table {slug}: {e}")
+        return '<p class="none">Table unavailable.</p>'
+
+
+def recent_results(path, days=3, limit=25):
+    from datetime import timedelta
+    a = (NOW - timedelta(days=days)).strftime("%Y%m%d"); b = NOW.strftime("%Y%m%d")
+    d = get(f"{SITE}/{path}/scoreboard?dates={a}-{b}&limit=200")
+    rows = []
+    for ev in (d or {}).get("events", []):
+        try:
+            c = ev["competitions"][0]
+            if ev["status"]["type"]["state"] != "post":
+                continue
+            t = {x["homeAway"]: x for x in c["competitors"]}
+            dt = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/Chicago"))
+            rows.append((dt, f'<tr class="g"><td class="st">{dt.strftime("%a")}</td>'
+                             f'<td class="t{" w" if t["home"].get("winner") else ""}">{E(t["home"]["team"]["shortDisplayName"])}</td>'
+                             f'<td class="n">{E(t["home"].get("score",""))}</td>'
+                             f'<td class="t{" w" if t["away"].get("winner") else ""}">{E(t["away"]["team"]["shortDisplayName"])}</td>'
+                             f'<td class="n">{E(t["away"].get("score",""))}</td></tr>'))
+        except Exception:
+            pass
+    rows.sort(key=lambda r: r[0], reverse=True)
+    return '<table class="sc">' + "".join(r[1] for r in rows[:limit]) + "</table>" if rows else '<p class="none">No recent results.</p>'
+
+
+def lines(path, label_limit=20):
+    d = get(f"{SITE}/{path}/scoreboard?limit=100")
+    rows = []
+    for ev in (d or {}).get("events", []):
+        try:
+            if ev["status"]["type"]["state"] != "pre":
+                continue
+            c = ev["competitions"][0]
+            o = (c.get("odds") or [{}])[0]
+            dt = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/Chicago"))
+            rows.append(f'<tr><td class="st">{dt.strftime("%a %-I:%M%p").replace("AM","a").replace("PM","p")}</td>'
+                        f'<td class="t">{E(ev["shortName"])}</td><td class="n">{E(o.get("details",""))}</td>'
+                        f'<td class="n">{E(str(o.get("overUnder","")))}</td></tr>')
+        except Exception:
+            pass
+    return '<table class="sd"><tr><th></th><th>Game</th><th>Line</th><th>O/U</th></tr>' + "".join(rows[:label_limit]) + "</table>" if rows else '<p class="none">No upcoming lines.</p>'
+
+
+def on_this_date():
+    d = get(f"https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/{NOW.month:02d}/{NOW.day:02d}")
+    try:
+        ev = sorted(d["events"], key=lambda x: -len(x.get("pages", [])))[:4]
+        ev = sorted(ev, key=lambda x: x["year"])
+        return "".join(f'<p class="wx"><b>{x["year"]}</b> &mdash; {E(x["text"])}</p>' for x in ev)
+    except Exception as e:
+        NOTES.append(f"onthisdate: {e}")
+        return ""
+
+
+def front_page():
+    d = local("front.json")
+    if not d:
+        return ""
+    out = []
+    lead = d.get("lead")
+    if lead:
+        out.append('<article class="lead"><div class="kicker">{}</div><h2>{}</h2><p class="dek">{}</p>{}<p class="src">{}</p></article>'.format(
+            E(lead.get("kicker", "")), E(lead.get("hed", "")), E(lead.get("dek", "")),
+            "".join(f"<p>{E(p)}</p>" for p in lead.get("body", [])), E(lead.get("src", ""))))
+    st = ""
+    for x in d.get("stories", []):
+        st += '<div class="story"><div class="kicker">{}</div><h3>{}</h3>{}<p class="src">{}</p></div>'.format(
+            E(x.get("kicker", "")), E(x.get("hed", "")), "".join(f"<p>{E(p)}</p>" for p in x.get("body", [])), E(x.get("src", "")))
+    if d.get("wire"):
+        st += '<div class="story"><div class="kicker">Around the Nation</div><ul>{}</ul></div>'.format(
+            "".join(f"<li><b>{E(w.get('lead',''))}.</b> {E(w.get('text',''))}</li>" for w in d["wire"]))
+    if d.get("numbers"):
+        st += '<div class="story"><div class="kicker">By the Numbers</div><table class="sd">{}</table></div>'.format(
+            "".join(f"<tr><td class=t><b>{E(a)}</b></td><td class=t>{E(b)}</td></tr>" for a, b in d["numbers"]))
+    q = d.get("quiz")
+    if q:
+        st += '<div class="story"><div class="kicker">Quiz</div><p>{}</p><ol type="A">{}</ol><details><summary>Answer</summary>{}</details></div>'.format(
+            E(q.get("q", "")), "".join(f"<li>{E(o)}</li>" for o in q.get("options", [])), E(q.get("answer", "")))
+    out.append(f'<div class="stories">{st}</div>')
+    return f'<section class="front"><p class="src">Front page written {E(d.get("as_of",""))}. Everything below updates hourly.</p>{"".join(out)}</section>'
 
 
 # ---------- weather ----------
@@ -213,18 +315,36 @@ NFL_COLS = [("W", ("wins",)), ("L", ("losses",)), ("T", ("ties",)), ("PCT", ("wi
 
 cards = [
     ("Ole Miss basketball", ole_schedule("basketball/mens-college-basketball")),
+    ("Ole Miss women's basketball", ole_schedule("basketball/womens-college-basketball")),
     ("Ole Miss football", ole_schedule("football/college-football", 3)),
     ("Oxford forecast", weather()),
+    ("On this date", on_this_date()),
     ("College basketball scores", score_table(ncaam, 45)),
     ("Top 25 men's basketball", poll("basketball/mens-college-basketball", "AP poll")),
     ("KenPom top 25", kenpom()),
+    ("Top 25 women's basketball", poll("basketball/womens-college-basketball", "AP poll")),
     ("College football scores", score_table(cfb, 30)),
+    ("College football: AP Top 25", poll("football/college-football", "AP poll", "AP")),
+    ("College football: CFP ranking", poll("football/college-football", "CFP", "playoff")),
+    ("NFL lines", lines("football/nfl")),
+    ("NFL scores", score_table(nfl)),
+    ("NFL standings", standings("football/nfl", NFL_COLS)),
     ("NBA scores", score_table(nba)),
     ("NBA standings", standings("basketball/nba", NBA_COLS)),
     ("NHL scores", score_table(nhl)),
     ("NHL standings", standings("hockey/nhl", NHL_COLS)),
-    ("NFL scores", score_table(nfl)),
-    ("NFL standings", standings("football/nfl", NFL_COLS)),
+    ("Premier League", league_table("eng.1", "")),
+    ("Premier League results", recent_results("soccer/eng.1")),
+    ("La Liga", league_table("esp.1", "")),
+    ("Serie A", league_table("ita.1", "")),
+    ("Bundesliga", league_table("ger.1", "")),
+    ("EFL Championship", league_table("eng.2", "")),
+    ("EFL League One", league_table("eng.3", "")),
+    ("EFL League Two", league_table("eng.4", "")),
+    ("Champions League", league_table("uefa.champions", "")),
+    ("Europa League", league_table("uefa.europa", "")),
+    ("Conference League", league_table("uefa.europa.conf", "")),
+    ("MLS Cup playoffs", recent_results("soccer/usa.1", 7)),
     ("Mississippi prep scoreboard", prep()),
 ]
 
@@ -236,7 +356,7 @@ CSS = """
 .np h1{font-family:"UnifrakturMaguntia",Georgia,serif;font-weight:400;font-size:clamp(44px,8vw,86px);line-height:1;margin:0}
 .dl{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);padding:7px 0;font:700 12px system-ui,sans-serif}
 .dl span{font-weight:500}
-.grid{columns:3 340px;column-gap:26px;margin-top:16px}
+.front{margin:14px 0 6px}.lead h2{font:900 34px/1.08 Georgia,serif;margin:2px 0 6px}.kicker{font:700 11px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}.dek{font-style:italic;color:var(--mute)}.stories{columns:3 300px;column-gap:26px;margin-top:10px}.story{break-inside:avoid;margin-bottom:16px;padding-top:6px;border-top:1px solid var(--rule)}.story h3{font:700 20px/1.15 Georgia,serif;margin:2px 0 6px}.lead p,.story p{margin:6px 0}.story ul{padding-left:18px;margin:4px 0}.grid{columns:3 340px;column-gap:26px;margin-top:16px}
 section{break-inside:avoid;margin:0 0 22px;padding-top:6px;border-top:2px solid var(--ink)}
 h2{font:800 13px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:4px 0 8px}
 h4{font:700 11px system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:12px 0 3px}
@@ -260,7 +380,7 @@ page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <style>{CSS}</style></head><body><div class="w">
 <header class="np"><h1>The Daily Mississippian</h1></header>
 <div class="dl"><b>{NOW.strftime("%A, %B %-d, %Y")}</b><span>Oxford, Mississippi &middot; updated {NOW.strftime("%-I:%M %p")} CT, rebuilt hourly</span></div>
-<div class="grid">{body}</div>
+{front_page()}<div class="grid">{body}</div>
 <p class="ft"><a href="../">Nick's stuff</a> &middot; <a href="../bigboard/">The Big Board</a></p>
 </div></body></html>"""
 OUT.mkdir(parents=True, exist_ok=True)
