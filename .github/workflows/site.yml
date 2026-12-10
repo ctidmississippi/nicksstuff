@@ -88,6 +88,12 @@ jobs:
           python3 hub/standings/build.py site/standings/index.html https://nicholasncarr.com/standings/ \
             || { echo "Standings build failed; keeping the published page"; curl -fsS --max-time 30 -o site/standings/index.html https://nicholasncarr.com/standings/ || true; }
           unset KENPOM_FETCH
+          # College brackets: ESPN-driven, rebuilt every run; if ESPN fails, the committed page is kept.
+          if (cd hub && python3 brackets/build.py) && test -s hub/brackets/index.html; then
+            cp hub/brackets/index.html site/brackets/index.html
+          else
+            echo "Brackets build failed; keeping the committed page"
+          fi
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
