@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10T16:07:59.818480+00:00",
+ "generated": "2026-12-10T16:16:50.155033+00:00",
  "raw_items": 14718,
  "raw_women": 335,
- "after_filters": 11624,
- "women_after_filters": 290,
- "clusters": 5461,
- "women_clusters": 150,
+ "after_filters": 11625,
+ "women_after_filters": 291,
+ "clusters": 5462,
+ "women_clusters": 151,
  "women_n2": 37,
  "all_n2": 871,
  "women_n5": 4,
@@ -16,35 +16,35 @@
    "sport": "soccer",
    "outlets": 12,
    "rank_in_sport": 1,
-   "score": 21.9
+   "score": 21.7
   },
   {
    "title": "Daily Chronicle 2026 all-area volleyball team",
    "sport": "other",
    "outlets": 8,
    "rank_in_sport": 1,
-   "score": 17.7
+   "score": 17.6
   },
   {
    "title": "TikTok and FIFA extend content deal to 2027 Women's World Cup in Brazil",
    "sport": "soccer",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 11.4
+   "score": 11.3
   },
   {
    "title": "Northwestern Wins NAIA National Volleyball Championship",
    "sport": "other",
    "outlets": 7,
    "rank_in_sport": 1,
-   "score": 11.2
+   "score": 11.1
   },
   {
    "title": "WATCH: Former NFL Star Marcus Spears\u2019 Animated Reaction as Daughter Cari Sends Texas to NCAA Volleyball Sweet 16",
    "sport": "other",
    "outlets": 5,
    "rank_in_sport": 1,
-   "score": 11.2
+   "score": 11.1
   },
   {
    "title": "Morgan Thomas Named Clemson Volleyball Head Coach",
@@ -58,21 +58,21 @@
    "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 10.1
+   "score": 10.0
   },
   {
    "title": "Gotham FC reunites with Mandy McGlynn in major goalie splash",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 9.4
+   "score": 9.3
   },
   {
    "title": "Korda partners Brennan in Grant Thornton mixed team event: Who else is playing?",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 9.4
+   "score": 9.3
   },
   {
    "title": "Canada Soccer names 16 nominees for men\u2019s and women\u2019s player of the year awards",
@@ -86,25 +86,25 @@
    "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 8.8
+   "score": 8.7
   },
   {
    "title": "Sorana Cirstea confirms she will defend WTA title in 2027 after delaying retirement",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 8.5
+   "score": 8.4
   },
   {
    "title": "Notre Dame volleyball coach Salima Rockwell steps down",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 8.1
+   "score": 8.0
   },
   {
    "title": "Kentucky Wildcats News: UK Women\u2019s Basketball\u2019s big win over Louisville",
-   "sport": "other",
+   "sport": "cbb",
    "outlets": 3,
    "rank_in_sport": 1,
    "score": 7.9
@@ -118,10 +118,10 @@
   },
   {
    "title": "Hannah Hidalgo makes history no NCAA, NBA or WNBA star has matched this century",
-   "sport": "nba",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.6
+   "score": 7.5
   },
   {
    "title": "Six sides discover Women's World Cup play-off fate",
@@ -135,7 +135,7 @@
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.3
+   "score": 7.2
   },
   {
    "title": "Wisconsin volleyball's Kristen Simon keeps growing during NCAA tournament run",
@@ -181,17 +181,17 @@
   },
   {
    "title": "Raiders' Brock Bowers Denies Sophie Cunningham Relationship Buzz, Explains Photo With WNBA Star",
-   "sport": "soccer",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.0
+   "score": 5.9
   },
   {
    "title": "FC Cincinnati plan to buy \u2013 and relocate \u2013 NWSL club Racing Louisville",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.9
+   "score": 5.8
   },
   {
    "title": "PGA TOUR AND LPGA TOUR STARS TEAM UP IN GRANT THORNTON INVITATIONAL, LIVE THIS WEEKEND ON NBC AND PEACOCK",
@@ -209,7 +209,7 @@
   },
   {
    "title": "Kentucky women's basketball wins last-second thriller over rival Louisville",
-   "sport": "other",
+   "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 5.0
@@ -271,14 +271,14 @@
   "Milos Karol/Michael Vrbensky VS Andrea Colombo/Filippo Moroni | Head 2 Head | H2H | ATP Tour | Tennis"
  ],
  "by_sport_women": {
-  "soccer": 12,
-  "nba": 2,
-  "media": 1,
-  "cfb": 11,
   "nhl": 5,
-  "mlb": 2,
+  "cbb": 11,
   "nfl": 1,
-  "other": 112,
-  "cbb": 4
+  "mlb": 2,
+  "other": 106,
+  "cfb": 11,
+  "soccer": 13,
+  "nba": 1,
+  "media": 1
  }
 }
