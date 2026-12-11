@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mississippi Legislature Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a statehouse reporter's desk at the Capitol in Jackson: plain, factual, sourced.
+   IDEA: the chamber seating chart and the clerk's printed roll-call sheet.
+   PICTURE: two hemicycles (House 122 seats, Senate 52), one seat per district, coloured by party, vacant seats hollow.
+   COLOUR and TYPE: same system as the Congress dashboard: white / deep ink, party blue and red, violet independents; Public Sans + Source Serif.
+   LAYOUT: finding as title, figures, chambers band, sticky tab row, one view at a time. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151619);--ink:light-dark(#15171c,#eceef2);--mut:light-dark(#5b6170,#a2a8b6);--line:light-dark(#e3e5ea,#2c2f36);--soft:light-dark(#f4f5f8,#1d1f24);
+--D:light-dark(#2a5bd7,#6f95f0);--R:light-dark(#d13b3b,#f06a6a);--I:light-dark(#8c6bb8,#a586d6);--X:light-dark(#c4c8d0,#4a4e57);--acc:light-dark(#1d2bd8,#8f9bff)}
+.fig circle.vac{cursor:default;fill:none;stroke:var(--X);stroke-width:1.5}
+.ev li{padding:10px 0;border-bottom:1px solid var(--line)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:28px}h3{font-size:17px;margin:1.2em 0 .4em}
+.mut{color:var(--mut)}.small{font-size:13px}a{color:var(--acc)}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 36px;margin:18px 0 6px}.kpi b{display:block;font-size:clamp(22px,3vw,30px);font-weight:800;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--mut)}
+.chambers{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:20px}
+.fig{position:relative;min-height:240px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig circle{cursor:pointer}.fig circle:hover,.fig circle:focus{stroke:var(--ink);stroke-width:2;outline:none}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px}.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav a{flex:none;padding:12px 14px;min-height:44px;text-decoration:none;color:var(--mut);font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--acc)}
+.view{display:none}.view.on{display:block}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 12px}
+button{cursor:pointer;background:var(--soft)}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mut);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr.click{cursor:pointer}tbody tr.click:hover{background:var(--soft)}
+.pill{display:inline-block;font-size:12px;font-weight:700;color:#fff;border-radius:4px;padding:1px 6px;white-space:nowrap}.pD{background:var(--D)}.pR{background:var(--R)}.pI{background:var(--I)}
+.vote{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.vote header{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.res{font-weight:700;white-space:nowrap}.bars{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3.5em;gap:4px 10px;align-items:center;margin-top:10px;font-size:13px}
+.bar{display:flex;gap:2px;height:14px}.bar i{display:block;height:100%;border-radius:3px}
+.pos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 14px;font-size:14px;margin-top:8px}
+.pos a{text-decoration:none;color:var(--ink)}.pos a:hover{text-decoration:underline}
+.sched li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sched time{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.sched ul,.plain{list-style:none;padding:0;margin:0}
+.day{margin-top:22px;font-weight:800;font-size:14px;color:var(--mut)}
+.note{background:var(--soft);border-radius:10px;padding:14px 16px;margin:0 0 16px}
+dialog{border:0;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--bg);color:var(--ink);border-radius:14px;box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#0008}.dlg{padding:22px clamp(16px,3vw,28px)}.x{float:right}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 24px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:13px;display:none;z-index:20;max-width:260px}
+.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+@media(max-width:760px){.chambers{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.sched li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:no-preference){.fig circle{transition:r .15s}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header class="band"><div class="wrap">
+<h1 id="headline">The Mississippi Legislature</h1>
+<p class="mut" id="sub">Every sitting member of the state House and Senate, how they voted on every recorded roll call of 2026, and what is on the committee calendar. The Legislature is between sessions until January.</p>
+<div class="kpis" id="kpis"></div>
+<div class="chambers">
+ <div><h3>House of Representatives <span class="mut small" id="hcount"></span></h3><div class="fig" id="figH" style="min-height:250px"></div></div>
+ <div><h3>Senate <span class="mut small" id="scount"></span></h3><div class="fig" id="figS" style="min-height:220px"></div></div>
+</div>
+<div class="legend"><span><i class="sw" style="background:var(--D)"></i>Democrat</span><span><i class="sw" style="background:var(--R)"></i>Republican</span><span><i class="sw" style="background:var(--I)"></i>Independent</span><span><i class="sw" style="border:1.5px solid var(--X)"></i>Vacant</span><span class="mut">Tap a seat to open that member.</span></div>
+</div></header>
+<nav><div class="wrap" id="tabs"><a href="#members">Members</a><a href="#votes">Votes</a><a href="#independent">Independence</a><a href="#schedule">Schedule</a><a href="#local">Find yours</a><a href="#sources">Sources</a></div></nav>
+<main class="band"><div class="wrap">
+<section class="view" id="v-members"><h2>Members</h2>
+ <div class="ctl"><input id="q" type="search" placeholder="Search name, district, county, committee" aria-label="Search members" style="flex:1 1 240px">
+ <select id="fc" aria-label="Chamber"><option value="">Both chambers</option><option value="H">House</option><option value="S">Senate</option></select>
+ <select id="fp" aria-label="Party"><option value="">All parties</option><option value="D">Democrat</option><option value="R">Republican</option><option value="I">Independent</option></select>
+ <select id="fs" aria-label="County"><option value="">All counties</option></select></div>
+ <p class="mut small" id="mcount"></p>
+ <div><table class="stack"><thead><tr><th>Name</th><th>Party</th><th>Seat</th><th class="num">In chamber since</th><th class="num">Capitol phone</th><th class="num">Missed votes</th><th class="num">With own party</th><th class="num">Broke with party</th><th class="num">On party-line votes</th></tr></thead><tbody id="mbody"></tbody></table></div>
+ <div id="vacs" class="note small" style="margin-top:18px"></div>
+</section>
+<section class="view" id="v-votes"><h2>Every 2026 roll-call vote</h2>
+ <div class="ctl"><button id="bH" aria-pressed="true">House</button><button id="bS" aria-pressed="false">Senate</button><input id="vq" type="search" placeholder="Search bill number or topic, e.g. SB 2001 or Medicaid" aria-label="Filter votes" style="flex:1 1 220px">
+ <select id="vt" aria-label="Vote type"><option value="">All vote types</option><option value="pass">Passage of bills and resolutions</option><option value="conf">Conference reports</option><option value="amend">Amendments</option><option value="veto">Veto overrides</option><option value="nom">Confirmations</option><option value="other">Motions and other</option></select>
+ <select id="vm" aria-label="Month"><option value="">Whole session</option></select>
+ <label class="small" style="display:flex;align-items:center;gap:6px;min-height:44px"><input type="checkbox" id="vc" style="min-height:0;width:20px;height:20px"> Close or split votes only</label></div>
+ <p class="mut small" id="vnote"></p><div id="vlist"></div><div class="ctl"><button id="vmore" hidden>Show 30 more</button></div>
+</section>
+<section class="view" id="v-independent"><h2>Who breaks with their party</h2>
+ <div class="note">Most roll calls are lopsided or unanimous, so nearly every member votes with their party on 97 to 100% of votes and the "with own party" figure says little. The sharper test is the <b>party-line votes</b>: roll calls where most Democrats and most Republicans in that chamber voted on opposite sides. Sort by either measure. Members who sat for only part of the year are included; former members are marked. The two House independents have no party to compare with.</div>
+ <div class="ctl"><button id="iH" aria-pressed="true">House</button><button id="iS" aria-pressed="false">Senate</button>
+ <select id="isort" aria-label="Sort by"><option value="pl">Most breaks on party-line votes</option><option value="br">Most breaks on all votes</option><option value="rate">Highest share of party-line votes broken</option></select></div>
+ <p class="mut small" id="inote"></p>
+ <table class="stack"><thead><tr><th>Member</th><th>Party</th><th class="num">Broke on party-line votes</th><th class="num">Share</th><th class="num">Broke on all votes</th><th class="num">Share</th></tr></thead><tbody id="ibody"></tbody></table>
+</section>
+<section class="view" id="v-schedule"><h2>What is coming up</h2>
+ <div class="note">The Legislature is not in session. These are the interim committee meetings on the official House and Senate committee schedules (both printed November 10, 2026), plus the special elections that will fill the three vacant seats. The 2027 regular session convenes in January. Floor calendars resume once the session starts. The Capitol is closed November 26 and 27 for Thanksgiving.</div>
+ <h3>Committee meetings</h3><ul class="plain sched" id="sched"></ul>
+ <h3>Special elections</h3><ul class="plain ev" id="events"></ul>
+ <h3>Official calendars</h3><ul>
+ <li><a href="https://billstatus.ls.state.ms.us/htms/h_sched.htm">House committee schedule</a> and <a href="https://billstatus.ls.state.ms.us/htms/s_sched.htm">Senate committee schedule</a></li>
+ <li><a href="https://www.legislature.ms.gov/calendars-and-schedules/">House and Senate floor calendars</a> (posted during session)</li>
+ <li><a href="https://www.legislature.ms.gov/media/1371/redistricting-hearing-schedule-2026-2.pdf">Joint Committee on Reapportionment and Redistricting public hearing schedule (PDF)</a></li>
+ <li><a href="https://www.legislature.ms.gov/webcastmenu/">Live webcasts</a> and the <a href="https://www.youtube.com/c/mississippilegislature">Legislature's YouTube channel</a></li></ul>
+</section>
+<section class="view" id="v-local"><h2>Find your legislators</h2>
+ <div class="note"><b>There is no official feed of town halls or local events for state legislators.</b> Most Mississippi legislators have no official website beyond their page on the Legislature's site; local appearances are usually announced through local news, county party groups, chambers of commerce or the member's own social accounts. This page does not list events it cannot verify. Pick your county to see who represents it and how to reach them. Many districts cross county lines, so a county can have several members; the official district maps settle which one is yours.</div>
+ <div class="ctl"><select id="ts" aria-label="Your county"><option value="">Pick your county</option></select></div>
+ <div id="tlist"></div>
+ <h3>District maps</h3><ul>
+ <li><a href="https://www.legislature.ms.gov/legislators/house-district-map/">House district map</a> and <a href="https://www.legislature.ms.gov/legislators/senate-district-map/">Senate district map</a></li>
+ <li><a href="https://www.sos.ms.gov/elections-voting">Secretary of State elections and voting</a> (find your polling place and districts)</li></ul>
+</section>
+<section class="view" id="v-sources"><h2>Sources and freshness</h2>
+ <p>Snapshot taken <b id="asof"></b>. Nothing on this page updates by itself yet.</p>
+ <table class="stack"><thead><tr><th>What</th><th>Source</th><th>Coverage</th></tr></thead><tbody>
+ <tr><td>Who holds each seat, party, start dates</td><td><a href="https://github.com/openstates/people/tree/main/data/ms">Open States people data</a> (updated Nov 18, 2026), checked against the Legislature's 2026 committee listings</td><td id="srcM"></td></tr>
+ <tr><td>Profiles: counties, Capitol phone and room, email, home address, committees, occupation, biography</td><td><a href="https://billstatus.ls.state.ms.us/members/ss_membs.xml">Legislature member pages</a> (billstatus.ls.state.ms.us)</td><td id="srcP"></td></tr>
+ <tr><td>House votes</td><td><a href="https://billstatus.ls.state.ms.us/sessions.htm">Legislature bill status system</a>: every roll-call sheet for the 2026 sessions, read and checked against each sheet's printed totals</td><td id="srcH"></td></tr>
+ <tr><td>Senate votes</td><td>Same</td><td id="srcS"></td></tr>
+ <tr><td>Committee meetings</td><td>House and Senate committee schedules</td><td>Printed Nov 10, 2026; meetings Nov 30 to Dec 11</td></tr>
+ <tr><td>Vacancies and special elections</td><td><a href="https://governorreeves.ms.gov/governor-tate-reeves-sets-two-special-elections/">Governor's office</a>, <a href="https://www.supertalk.fm/special-elections-for-pair-mississippi-house-seats-heading-to-runoff/">SuperTalk (Nov 5)</a>, <a href="https://www.mississippifreepress.org/mississippi-governor-sets-special-election-after-state-senator-retires/">Mississippi Free Press</a></td><td>House 70 and 77, Senate 34</td></tr>
+ </tbody></table>
+ <h3>Known gaps</h3><ul class="small">
+ <li>The Legislature's own member list (ss_membs.xml) has not caught up with the January 2026 special-election winners; this page uses Open States for who sits where. Senator Theresa Gillespie Isom has no member page yet, so her committees come from the Senate's 2026 committee listing and her profile is thin.</li>
+ <li>Some new members' official pages list no counties, so they do not appear under "Find yours" for those counties.</li>
+ <li>The Legislature publishes no photos, websites or social accounts in machine-readable form that this page can show; use each member's official page.</li>
+ <li>One April 15 House roll call (file 1000002) is listed by number but the Legislature's site returns "not found" for it, so it is left out. On one other April 15 House sheet (H. B. 1924 veto override) the printed "absent" total says 5 but lists 7 names; the page shows the 7 names.</li>
+ <li>Covers every recorded roll call in the 2026 regular session (January 8 to April 15) and the July 2026 special session: votes linked from bill histories plus 21 sheets found on the site that no bill history links to. Dates come from the legislative day number on each sheet. Voice votes and committee votes are not recorded by name and are not included.</li></ul>
+ <p class="small mut">"Missed votes" and "With own party" count every roll call of the 2026 sessions that the member was in office for. "Party-line votes" are roll calls where most Democrats and most Republicans in the chamber voted on opposite sides (56 in the House, 57 in the Senate); "With own party" is the share of a member's yes or no votes that matched the majority of their party on that vote; the two House independents have no party comparison. Members recorded as paired are counted as not voting. Former members who cast these votes (Sen. Juan Barnett, Rep. Price Wallace, Rep. Bo Brown) appear in the vote breakdowns but not in the member counts.</p>
+</section>
+</div></main>
+<dialog id="dlg"><div class="dlg" id="dbody"></div></dialog><div id="tip"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PN={D:'Democrat',R:'Republican',I:'Independent'};const POS={Y:'Yes',N:'No',P:'Present',X:'Not voting','-':'Not in office'};
+const pill=p=>`<span class="pill p${esc(p)}">${esc(p)}</span>`;
+const url=u=>/^https?:\/\//.test(u||'')?u:'';
+const link=(u,t)=>url(u)?`<a href="${esc(u)}">${esc(t)}</a>`:'';
+const ord=n=>n+(n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th'));
+const SEATS={H:122,S:52};
+let D,byId={},chamber='H',cur=[];
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;init()}).catch(()=>{$('#sub').textContent='The data file failed to load. Reload the page to try again.'});
+function seat(m){return (m.c==='S'?'Senate District ':'House District ')+m.d}
+const fd=s=>new Date(s+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+const fdl=s=>new Date(s+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+function init(){
+ D.members.forEach(m=>{byId[m.id]=m;m.st_votes=[]});cur=D.members.filter(m=>!m.former);
+ for(const ch of ['H','S']){const V=D[ch];V.mem=V.order.map(i=>byId[i]);
+  V.votes.forEach(v=>{v.ch=ch;v.maj={};for(const p of ['D','R']){let y=0,n=0;v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(m&&m.p===p){if(c==='Y')y++;if(c==='N')n++}});v.maj[p]=y===n?'':(y>n?'Y':'N')}
+   v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(m&&c!=='-')m.st_votes.push([v,c])})})}
+ D.members.forEach(m=>{const vs=m.st_votes;const cast=vs.filter(([v,c])=>c==='Y'||c==='N');const pp=m.p==='I'?null:m.p;
+  m.miss=vs.filter(([v,c])=>c==='X').length;m.nv=vs.length;const w=cast.filter(([v,c])=>pp&&v.maj[pp]&&v.maj[pp]===c).length,t=cast.filter(([v])=>pp&&v.maj[pp]).length;m.wp=t?Math.round(100*w/t):null;m.br=cast.length&&pp?cast.filter(([v,c])=>v.maj[pp]&&v.maj[pp]!==c).length:null;m.pl=0;m.plb=0;if(pp){const op=pp==='D'?'R':'D';for(const [v,c] of cast){if(v.maj.D&&v.maj.R&&v.maj.D!==v.maj.R){m.pl++;if(c!==v.maj[pp])m.plb++}}}});
+ const cnt=(c,p)=>cur.filter(m=>m.c===c&&m.p===p).length;
+ const hR=cnt('H','R'),hD=cnt('H','D'),hI=cnt('H','I'),sR=cnt('S','R'),sD=cnt('S','D');
+ const hv=SEATS.H-hR-hD-hI,sv=SEATS.S-sR-sD;
+ $('#headline').textContent=`Republicans hold the House ${hR}–${hD} and the Senate ${sR}–${sD}, with three seats vacant`;
+ $('#hcount').textContent=`${hR} R · ${hD} D · ${hI} I · ${hv} vacant`;
+ $('#scount').textContent=`${sR} R · ${sD} D · ${sv} vacant`;
+ const lh=D.H.votes[0],ls=D.S.votes[0];
+ $('#kpis').innerHTML=[[cur.length,`members seated, of ${SEATS.H+SEATS.S} seats`],[(D.H.votes.length+D.S.votes.length).toLocaleString(),'roll calls in the 2026 sessions'],[fd(lh.date),`last House roll call (${lh.msr})`],[fd(ls.date),`last Senate roll call (${ls.msr})`],[fd(D.sched[0][1]),'next committee meeting'],[fd(D.events[0][0]),'next special election (runoff)']].map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+ $('#asof').textContent='November 25, 2026';
+ $('#srcM').textContent=`${cur.length} sitting members (${hR+hD+hI} House, ${sR+sD} Senate) and ${hv+sv} vacancies`;
+ $('#srcP').textContent=`${cur.filter(m=>m.url).length} of ${cur.length} members have an official page`;
+ for(const ch of ['H','S']){const V=D[ch].votes;$('#src'+ch).textContent=`All ${V.length.toLocaleString()} recorded roll calls, ${fd(V.at(-1).date)} to ${fd(V[0].date)}, 2026`}
+ const counties=[...new Set(cur.flatMap(m=>m.co))].sort();const so=counties.map(s=>`<option>${esc(s)}</option>`).join('');$('#fs').innerHTML+=so;$('#ts').innerHTML+=so;
+ const vac=c=>Array.from({length:SEATS[c]-cur.filter(m=>m.c===c).length},()=>({vac:1,p:'X'}));
+ hemi('#figH',[...cur.filter(m=>m.c==='H'),...vac('H')],8);hemi('#figS',[...cur.filter(m=>m.c==='S'),...vac('S')],4);
+ $('#vacs').innerHTML='<b>Vacant seats.</b> '+D.members.filter(m=>m.former).map(m=>`${esc(seat(m))}, last held by ${esc(m.n)} (${esc(m.p)}): ${esc(m.note)}`).join(' ');
+ ['#q','#fc','#fp','#fs'].forEach(s=>$(s).addEventListener('input',renderMembers));renderMembers();
+ const rv=()=>{vshow=30;renderVotes()};$('#bH').onclick=()=>{chamber='H';rv()};$('#bS').onclick=()=>{chamber='S';rv()};['#vq','#vt','#vm','#vc'].forEach(s=>$(s).addEventListener('input',rv));$('#vmore').onclick=()=>{vshow+=30;renderVotes()};
+ const months=[...new Set([...D.H.votes,...D.S.votes].map(v=>v.date.slice(0,7)))].sort();$('#vm').innerHTML+=months.map(m=>`<option value="${m}">${new Date(m+'-15T12:00:00').toLocaleDateString('en-US',{month:'long',year:'numeric'})}</option>`).join('');renderVotes();
+ $('#iH').onclick=()=>{ich='H';renderInd()};$('#iS').onclick=()=>{ich='S';renderInd()};$('#isort').addEventListener('input',renderInd);renderInd();renderSched();$('#ts').addEventListener('input',renderLocal);
+ try{const s=localStorage.getItem('ms-county');if(s&&counties.includes(s)){$('#ts').value=s;renderLocal()}}catch(e){}
+ route();addEventListener('hashchange',route);
+}
+const ORDER={D:0,I:1,R:2,X:3};
+function hemi(sel,ms,rows){const box=$(sel);ms=ms.slice().sort((a,b)=>ORDER[a.p]-ORDER[b.p]||(a.d??0)-(b.d??0));
+ const draw=()=>{const W=box.clientWidth,H=box.clientHeight;const R=Math.min(W/2-14,H-24),r0=R*0.38;const N=ms.length;
+  const radii=[...Array(rows)].map((_,i)=>r0+(R-r0)*(i+.5)/rows);const tot=radii.reduce((a,b)=>a+b,0);
+  let seats=[];radii.forEach((r,i)=>{const k=i===rows-1?N-seats.length:Math.round(N*r/tot);for(let j=0;j<k;j++){const a=Math.PI*(k===1?.5:j/(k-1));seats.push({a,r})}});
+  seats.sort((x,y)=>y.a-x.a||x.r-y.r);const dot=Math.max(2,Math.min((R-r0)/rows*0.42,Math.PI*radii[0]/(seats.filter(s=>s.r===radii[0]).length||1)*0.45));
+  const cx=W/2,cy=H-dot-3;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Seat chart">${seats.map((s,i)=>{const m=ms[i];const x=(cx+s.r*Math.cos(s.a)).toFixed(1),y=(cy-s.r*Math.sin(s.a)).toFixed(1);return m.vac?`<circle class="vac" cx="${x}" cy="${y}" r="${(dot*0.85).toFixed(1)}"><title>Vacant seat</title></circle>`:`<circle tabindex="0" data-id="${esc(m.id)}" cx="${x}" cy="${y}" r="${dot.toFixed(1)}" fill="var(--${esc(m.p)})"></circle>`}).join('')}</svg>`};
+ const ro=new ResizeObserver(draw);ro.observe(box);
+ box.addEventListener('click',e=>{const id=e.target.dataset?.id;if(id)openMember(id)});
+ box.addEventListener('keydown',e=>{const id=e.target.dataset?.id;if(id&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openMember(id)}});
+ box.addEventListener('mousemove',e=>{const m=byId[e.target.dataset?.id];const t=$('#tip');if(!m){t.style.display='none';return}t.textContent=`${m.n} (${m.p}) · ${seat(m)}`;t.style.display='block';t.style.left=Math.min(e.clientX+12,innerWidth-270)+'px';t.style.top=(e.clientY+14)+'px'});
+ box.addEventListener('mouseleave',()=>$('#tip').style.display='none');}
+function renderMembers(){const q=$('#q').value.trim().toLowerCase(),c=$('#fc').value,p=$('#fp').value,s=$('#fs').value;
+ const rows=cur.filter(m=>(!c||m.c===c)&&(!p||m.p===p)&&(!s||m.co.includes(s))&&(!q||(m.n+' '+seat(m)+' '+m.co.join(' ')+' '+m.cm.map(x=>x[0]).join(' ')+' '+(m.lead||'')).toLowerCase().includes(q))).sort((a,b)=>b.c.localeCompare(a.c)||a.d-b.d);
+ $('#mcount').textContent=`${rows.length} of ${cur.length} sitting members`;
+ $('#mbody').innerHTML=rows.map(m=>`<tr class="click" data-id="${esc(m.id)}" tabindex="0"><td><b>${esc(m.n)}</b>${m.lead?`<div class="mut small">${esc(m.lead)}</div>`:''}</td><td>${pill(m.p)}</td><td>${esc(seat(m))}${m.co.length?`<div class="mut small">${esc(m.co.join(', '))}</div>`:''}</td><td class="num">${esc(m.since)}</td><td class="num">${esc(m.cp)}</td><td class="num">${m.nv?`${m.miss} of ${m.nv}`:'n/a'}</td><td class="num">${m.wp==null?'n/a':m.wp+'%'}</td><td class="num">${m.br==null?'n/a':m.br}</td><td class="num">${m.p==='I'?'n/a':`${m.plb} of ${m.pl}`}</td></tr>`).join('')||'<tr><td colspan="9">No members match.</td></tr>';}
+$('#mbody').addEventListener('click',e=>{const r=e.target.closest('tr[data-id]');if(r)openMember(r.dataset.id)});
+$('#mbody').addEventListener('keydown',e=>{const r=e.target.closest('tr[data-id]');if(r&&e.key==='Enter')openMember(r.dataset.id)});
+function tally(v,V){const t={};for(const k of ['Y','N','P','X'])t[k]={D:0,R:0,I:0,n:0};v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(t[c]&&m){t[c][m.p]++;t[c].n++}});return t}
+function bars(t,max){return ['Y','N','P','X'].filter(k=>k!=='P'||t.P.n).map(k=>`<span>${POS[k]}</span><span class="bar">${['D','I','R'].map(p=>t[k][p]?`<i style="width:${(100*t[k][p]/max).toFixed(2)}%;background:var(--${p})" title="${PN[p]}: ${t[k][p]}"></i>`:'').join('')}</span><span class="num" style="text-align:right">${t[k].n}</span>`).join('')}
+let vshow=30;
+const vtype=v=>{const a=(v.act+' '+v.q).toLowerCase();return /veto/.test(a)?'veto':/conference report/.test(a)?'conf':/amendment|amend/.test(a)&&!/concurred in amend/.test(a)?'amend':/confirm/.test(a)?'nom':/passed|adopted|concurred/.test(a)?'pass':'other'};
+function renderVotes(){$('#bH').setAttribute('aria-pressed',chamber==='H');$('#bS').setAttribute('aria-pressed',chamber==='S');
+ const V=D[chamber],q=$('#vq').value.trim().toLowerCase().replace(/\s+/g,''),max=SEATS[chamber],ty=$('#vt').value,mo=$('#vm').value,cl=$('#vc').checked;
+ const list=V.votes.filter(v=>(!q||(v.msr+v.doc+v.act+v.q).toLowerCase().replace(/\s+/g,'').includes(q))&&(!ty||vtype(v)===ty)&&(!mo||v.date.startsWith(mo))&&(!cl||(()=>{const y=v.c.split('Y').length-1,n=v.c.split('N').length-1;return n>0&&Math.min(y,n)/(y+n)>=0.2})()));
+ $('#vnote').textContent=`${list.length.toLocaleString()} of ${V.votes.length.toLocaleString()} ${chamber==='H'?'House':'Senate'} roll calls in the 2026 regular and special sessions, newest first. Bar segments are coloured by party; open a vote to see every member's position.`;
+ $('#vmore').hidden=list.length<=vshow;
+ $('#vlist').innerHTML=list.slice(0,vshow).map((v,i)=>{const t=tally(v,V);
+  const pl=['D','R'].map(p=>`${p==='D'?'Democrats':'Republicans'} ${t.Y[p]}–${t.N[p]}`).join(' · ')+(t.Y.I+t.N.I?` · Independents ${t.Y.I}–${t.N.I}`:'');
+  return `<article class="vote"><header><div><b>${esc(v.msr)} · ${esc(v.act.replace(/^\([HS]\) /,''))}</b><div>${esc(v.doc)}</div><div class="mut small">${esc(fdl(v.date))}, 2026 · ${esc(v.sess)} · ${esc(pl)}${v.pair?` · ${v.pair} pair announced`:''} · ${link(v.src,'Official roll call')}</div></div><div class="res">${esc(v.res)} ${t.Y.n}–${t.N.n}</div></header>
+  <div class="bars">${bars(t,max)}</div><details data-i="${V.votes.indexOf(v)}"><summary class="small" style="margin-top:8px;cursor:pointer;min-height:24px">How each member voted</summary><p class="small mut">${esc(v.q)}</p><div class="who"></div></details></article>`}).join('')||'<p>No votes match.</p>';}
+$('#vlist').addEventListener('toggle',e=>{const d=e.target;if(!d.open||d.dataset.done)return;d.dataset.done=1;const V=D[chamber];const v=V.votes[+d.dataset.i];
+ const g={Y:[],N:[],P:[],X:[]};v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(m&&g[c])g[c].push(m)});
+ d.querySelector('.who').innerHTML=['Y','N','P','X'].filter(k=>g[k].length).map(k=>`<h3>${POS[k]} (${g[k].length})</h3><div class="pos">${g[k].sort((a,b)=>a.last.localeCompare(b.last)).map(m=>`<a href="#members" data-id="${esc(m.id)}">${pill(m.p)} ${esc(m.n)} <span class="mut">${m.former?'former, ':''}${m.c==='S'?'SD':'HD'} ${esc(m.d)}</span></a>`).join('')}</div>`).join('')},true);
+$('#vlist').addEventListener('click',e=>{const a=e.target.closest('a[data-id]');if(a){e.preventDefault();openMember(a.dataset.id)}});
+let ich='H';
+function renderInd(){$('#iH').setAttribute('aria-pressed',ich==='H');$('#iS').setAttribute('aria-pressed',ich==='S');
+ const so=$('#isort').value,V=D[ich];const pc=V.votes.filter(v=>v.maj.D&&v.maj.R&&v.maj.D!==v.maj.R).length;
+ const rows=D.members.filter(m=>m.c===ich&&m.p!=='I'&&m.nv).map(m=>{const cast=m.st_votes.filter(([v,c])=>(c==='Y'||c==='N')&&v.maj[m.p]).length;return {m,cast,rate:m.pl?m.plb/m.pl:0}}).sort((a,b)=>so==='pl'?b.m.plb-a.m.plb||b.m.br-a.m.br:so==='br'?b.m.br-a.m.br||b.m.plb-a.m.plb:b.rate-a.rate||b.m.br-a.m.br);
+ $('#inote').textContent=`${pc} of ${V.votes.length} ${ich==='H'?'House':'Senate'} roll calls were party-line (most Democrats against most Republicans). Share = breaks divided by the votes the member actually cast in that group.`;
+ $('#ibody').innerHTML=rows.slice(0,40).map(({m,cast,rate})=>`<tr class="click" data-id="${esc(m.id)}" tabindex="0"><td><b>${esc(m.n)}</b>${m.former?' <span class="mut small">(former)</span>':''}<div class="mut small">${esc(seat(m))}</div></td><td>${pill(m.p)}</td><td class="num">${m.plb} of ${m.pl}</td><td class="num">${m.pl?Math.round(100*rate)+'%':'n/a'}</td><td class="num">${m.br} of ${cast}</td><td class="num">${cast?(100*m.br/cast).toFixed(1)+'%':'n/a'}</td></tr>`).join('')}
+$('#ibody').addEventListener('click',e=>{const r=e.target.closest('tr[data-id]');if(r)openMember(r.dataset.id)});
+$('#ibody').addEventListener('keydown',e=>{const r=e.target.closest('tr[data-id]');if(r&&e.key==='Enter')openMember(r.dataset.id)});
+function renderSched(){let last='';$('#sched').innerHTML=D.sched.map(h=>{const day=fdl(h[1]);const head=day!==last?`<li class="day" style="display:block;border:0">${esc(day)}</li>`:'';last=day;
+ return head+`<li><time>${esc(h[2])}</time><div><b>${esc(h[4])}</b> <span class="mut">· ${h[0]==='S'?'Senate':'House'}</span>${h[5]?`<div>${esc(h[5])}</div>`:''}<div class="mut small">Room ${esc(h[3])}, State Capitol</div></div></li>`}).join('');
+ $('#events').innerHTML=D.events.map(e=>`<li><b>${esc(fdl(e[0]))}</b> · ${esc(e[1])} <span class="small">${link(e[2],'source')}</span></li>`).join('')}
+function contact(m){return [m.em&&`Email: ${esc(m.em)}`,m.cp&&`Capitol: ${esc(m.cp)}${m.cr?`, Room ${esc(m.cr)}`:''}`,m.bp&&`Business: ${esc(m.bp)}`,m.hp&&`Home: ${esc(m.hp)}`].filter(Boolean).join('<br>')||'<span class="mut">None listed</span>'}
+function renderLocal(){const s=$('#ts').value;try{localStorage.setItem('ms-county',s)}catch(e){}
+ const ms=cur.filter(m=>m.co.includes(s)).sort((a,b)=>b.c.localeCompare(a.c)||a.d-b.d);
+ $('#tlist').innerHTML=s?`<p class="small mut">${ms.length} members list ${esc(s)} County among the counties they represent.</p><table class="stack"><thead><tr><th>Member</th><th>Seat</th><th>Contact</th><th>Official page</th></tr></thead><tbody>${ms.map(m=>`<tr><td><a href="#local" data-id="${esc(m.id)}">${esc(m.n)}</a> ${pill(m.p)}</td><td>${esc(seat(m))}</td><td class="small">${contact(m)}</td><td>${link(m.url,'Legislature page')}</td></tr>`).join('')}</tbody></table>`:''}
+$('#tlist').addEventListener('click',e=>{const a=e.target.closest('a[data-id]');if(a){e.preventDefault();openMember(a.dataset.id)}});
+function openMember(id){const m=byId[id];if(!m)return;
+ const ag=m.st_votes.filter(([v,c])=>(c==='Y'||c==='N')&&m.p!=='I'&&v.maj[m.p]&&v.maj[m.p]!==c).length;
+ const vt=m.st_votes.slice(0,25).map(([v,c])=>{const pp=m.p==='I'?null:m.p;const w=(c==='Y'||c==='N')&&pp&&v.maj[pp]?(v.maj[pp]===c?'with party':'against party'):'';return `<tr><td class="num">${esc(fd(v.date))}</td><td>${esc(v.msr)} · ${esc(v.act.replace(/^\([HS]\) /,''))}<div class="mut small">${esc(v.doc)}</div></td><td><b>${esc(POS[c])}</b></td><td class="mut">${w}</td></tr>`}).join('');
+ $('#dbody').innerHTML=`<button class="x" id="dx" aria-label="Close">Close</button><h2>${esc(m.n)}</h2>
+ <p>${pill(m.p)} ${esc(PN[m.p])} · ${esc(m.c==='S'?'State Senator':'State Representative')}, ${esc(seat(m))}${m.lead?` · <b>${esc(m.lead)}</b>`:''}<br><span class="mut">${m.former?esc(m.note):`In this chamber since ${esc(m.since||'n/a')} · current term ends January 2028`}</span></p>
+ ${m.co.length?`<p><b>Counties:</b> ${esc(m.co.join(', '))}</p>`:''}
+ <div class="grid2"><div><h3>Contact</h3><div class="small">${contact(m)}</div>${m.ha?`<div class="small">Mail: ${esc(m.ha)}</div>`:''}</div>
+ <div><h3>Local events</h3><div class="small">No official feed of town halls or district events. Check local news and the member's own accounts; the ${link(m.url,'Legislature page')} has contact details.</div></div></div>
+ <h3>Committees${m.cmsrc?' <span class="mut small">(from the Senate committee listing)</span>':''}</h3>${m.cm.length?`<ul>${m.cm.map(c=>`<li>${esc(c[0])}${c[1]?` <b>(${esc(c[1])})</b>`:''}</li>`).join('')}</ul>`:'<p class="mut">None listed.</p>'}
+ ${m.occ||m.edu.length||m.bio?`<h3>Background</h3><div class="small">${m.occ?`<div><b>Occupation:</b> ${esc(m.occ)}</div>`:''}${m.edu.length?`<div><b>Education:</b> ${esc(m.edu.map(x=>x.replace(/;$/,'')).join('; '))}</div>`:''}${m.bio?`<p>${esc(m.bio)}</p>`:''}</div>`:''}
+ <h3>2026 voting record</h3><p class="small mut">${m.nv} roll calls while in office · missed ${m.miss} · voted against own party's majority ${ag} times${m.wp==null?'':` (with party ${m.wp}% of the time)`}${m.p==='I'?'':` · broke with party on ${m.plb} of ${m.pl} party-line votes`}</p>
+ ${m.nv?`<div class="ctl"><input id="mq" type="search" placeholder="Search this member's votes" aria-label="Search this member's votes" style="flex:1 1 200px"><select id="mf" aria-label="Show"><option value="">All votes</option><option value="against">Against own party</option><option value="X">Missed</option><option value="N">Voted no</option></select></div><div class="scroll"><table class="stack"><thead><tr><th class="num">Date</th><th>Vote</th><th>Position</th><th>Party</th></tr></thead><tbody id="mvb">${vt}</tbody></table></div><button id="mmore" ${m.nv>25?'':'hidden'}>Show 25 more</button>`:'<p class="mut">Not in office for these votes.</p>'}
+ <h3>More about this member</h3><p>${[link(m.url,'Official Legislature page'),link(m.bpd,'Ballotpedia')].filter(Boolean).join(' · ')||'<span class="mut">No official page yet</span>'}</p>`;
+ const d=$('#dlg');d.showModal();$('#dx').onclick=()=>d.close();
+ if(m.nv){let n=25;const row=([v,c])=>{const pp=m.p==='I'?null:m.p;const w=(c==='Y'||c==='N')&&pp&&v.maj[pp]?(v.maj[pp]===c?'with party':'<b>against party</b>'):'';return `<tr><td class="num">${esc(fd(v.date))}</td><td>${esc(v.msr)} · ${esc(v.act.replace(/^\([HS]\) /,''))}<div class="mut small">${esc(v.doc)}</div></td><td><b>${esc(POS[c])}</b></td><td class="mut">${w}</td></tr>`};
+  const draw=()=>{const q=$('#mq').value.trim().toLowerCase().replace(/\s+/g,''),f=$('#mf').value;const L=m.st_votes.filter(([v,c])=>(!q||(v.msr+v.doc+v.act).toLowerCase().replace(/\s+/g,'').includes(q))&&(!f||(f==='against'?((c==='Y'||c==='N')&&m.p!=='I'&&v.maj[m.p]&&v.maj[m.p]!==c):c===f)));$('#mvb').innerHTML=L.slice(0,n).map(row).join('')||'<tr><td colspan="4">No votes match.</td></tr>';$('#mmore').hidden=L.length<=n};
+  $('#mq').oninput=$('#mf').oninput=()=>{n=25;draw()};$('#mmore').onclick=()=>{n+=25;draw()};draw()}}
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close()});
+const VIEWS=['members','votes','independent','schedule','local','sources'];
+function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'members';VIEWS.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));document.querySelectorAll('#tabs a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+}
+</script></body></html>

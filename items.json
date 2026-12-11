@@ -1,46 +1,343 @@
 {
  "_about": "The public catalog of nicholasncarr.com. tools/build_home.py turns it into the home page, the Guides page and sitemap.xml on every publish. Only public pages belong here: Claude artifacts open only for Nick, so link them from a site page or not at all. 'live' marks pages the hourly build refreshes; other pages get their date from the last commit that touched them.",
  "sections": [
-  {"id": "today", "title": "Today", "col": 1, "items": [
-   {"n": "The Big Board", "u": "/bigboard/", "d": "Front page of the day's sports news", "live": "Hourly"},
-   {"n": "Scores", "u": "/bigboard/scores.html", "d": "14 leagues, tennis and golf", "live": "Live", "sub": true},
-   {"n": "Morning editions", "u": "/bigboard/edition/", "d": "The 6 a.m. front page, saved daily", "sub": true, "live": "Daily"},
-   {"n": "College Scoreboard", "u": "/scoreboard/", "d": "Football and basketball agate", "live": "Hourly"},
-   {"n": "College Standings", "u": "/standings/", "d": "FBS, FCS and basketball, with KenPom", "live": "Hourly"},
-   {"n": "College Brackets", "u": "/brackets/", "d": "Every bracket in play, all rounds", "live": "Hourly"},
-   {"n": "This Week's Football", "u": "/football/", "d": "Yesterday through next week", "live": "Hourly"},
-   {"n": "Soccer Agate", "u": "/soccer/", "d": "Club and international", "live": "Twice daily"},
-   {"n": "The Daily Mississippian", "u": "/mississippian/", "d": "A daily sports paper", "live": "6 a.m."},
-   {"n": "The Bowl Agate, live", "u": "/bowl/", "d": "Schedule, countdowns, results", "live": "Live"}
-  ]},
-  {"id": "olemiss", "title": "Ole Miss", "col": 2, "items": [
-   {"n": "Basketball season hub", "u": "/olemiss/", "d": "Schedule, results, stats, programs", "path": "olemiss/src"},
-   {"n": "Program: vs. Youngstown State", "u": "/olemiss/#program-youngstown-state", "d": "Tues., Dec. 15, Oxford", "sub": true, "path": "olemiss/src"},
-   {"n": "Program: vs. ULM", "u": "/olemiss/programs/2026-12-12-ulm/", "d": "Sat., Dec. 12, Southaven", "sub": true},
-   {"n": "Program: vs. William & Mary", "u": "/olemiss/programs/2026-12-07-william-mary/", "d": "Mon., Dec. 7, Oxford", "sub": true},
-   {"n": "Box score: W&M", "u": "/olemiss/#box-william-mary", "d": "Ole Miss 93, William & Mary 72", "sub": true, "path": "olemiss/src"},
-   {"n": "Game sheet: vs. Clemson", "u": "/olemiss/clemson/game-sheet/", "d": "Maui Invitational, Nov. 23", "sub": true},
-   {"n": "Scouting sheet: Clemson", "u": "/olemiss/clemson/scouting/", "d": "Before Maui", "sub": true}
-  ]},
-  {"id": "guides", "title": "Guides", "col": 1, "items": [
-   {"n": "Weekend viewing guide", "u": "/guides/weekend/2026-12-11/", "d": "Dec. 11-13: what's on and where", "guide": "weekend"},
-   {"n": "Sports Calendar 2027", "u": "/calendar/", "d": "Events, schedules, details"},
-   {"n": "Weekend TV guide", "u": "/guides/tv/2026-12-04/", "d": "Dec. 4-6", "guide": "tv"},
-   {"n": "Monday TV guide", "u": "/guides/tv/2026-11-16/", "d": "Nov. 16", "guide": "tv"},
-   {"n": "Feast Week", "u": "/guides/feast-week/", "d": "Every early-season tournament game", "guide": "college"},
-   {"n": "Festive Fixtures (PDF)", "u": "/festive/festive-fixtures-2026-27.pdf", "d": "Dec. 21-Jan. 8, one page", "guide": "soccer"}
-  ]},
-  {"id": "agates", "title": "Agates", "col": 3, "items": [
-   {"n": "The Agate Page", "u": "/agate/", "d": "College scoreboard, 3 pages, 4 columns"},
-   {"n": "The Winter Agate", "u": "/winter/", "d": "Olympic winter sports, in small type"},
-   {"n": "The Bowl Agate", "u": "/bowl-classic/", "d": "2026-27 bowl season, the original"},
-   {"n": "Conference Championship Week", "u": "/conference-week/", "d": "32 basketball conference tournaments"},
-   {"n": "The Swim Agate", "u": "/swim/", "d": "Short course swimming"},
-   {"n": "The Track Agate", "u": "/track/", "d": "Track and field"},
-   {"n": "The Summer Agate", "u": "/summer/", "d": "Olympic summer sports"}
-  ]},
-  {"id": "more", "title": "Odds and ends", "col": 2, "items": [
-   {"n": "Green Monster", "u": "/fun/green-monster/", "d": "A Fenway-style scoreboard"}
-  ]}
+  {
+   "id": "today",
+   "title": "Today",
+   "col": 1,
+   "items": [
+    {
+     "n": "The Big Board",
+     "u": "/bigboard/",
+     "d": "Front page of the day's sports news",
+     "live": "Hourly"
+    },
+    {
+     "n": "Scores",
+     "u": "/bigboard/scores.html",
+     "d": "14 leagues, tennis and golf",
+     "live": "Live",
+     "sub": true
+    },
+    {
+     "n": "Morning editions",
+     "u": "/bigboard/edition/",
+     "d": "The 6 a.m. front page, saved daily",
+     "sub": true,
+     "live": "Daily"
+    },
+    {
+     "n": "College Scoreboard",
+     "u": "/scoreboard/",
+     "d": "Football and basketball agate",
+     "live": "Hourly"
+    },
+    {
+     "n": "College Standings",
+     "u": "/standings/",
+     "d": "FBS, FCS and basketball, with KenPom",
+     "live": "Hourly"
+    },
+    {
+     "n": "College Brackets",
+     "u": "/brackets/",
+     "d": "Every bracket in play, all rounds",
+     "live": "Hourly"
+    },
+    {
+     "n": "This Week's Football",
+     "u": "/football/",
+     "d": "Yesterday through next week",
+     "live": "Hourly"
+    },
+    {
+     "n": "Soccer Agate",
+     "u": "/soccer/",
+     "d": "Club and international",
+     "live": "Twice daily"
+    },
+    {
+     "n": "The Daily Mississippian",
+     "u": "/mississippian/",
+     "d": "A daily sports paper",
+     "live": "6 a.m."
+    },
+    {
+     "n": "The Bowl Agate, live",
+     "u": "/bowl/",
+     "d": "Schedule, countdowns, results",
+     "live": "Live"
+    }
+   ]
+  },
+  {
+   "id": "olemiss",
+   "title": "Ole Miss",
+   "col": 2,
+   "items": [
+    {
+     "n": "Basketball season hub",
+     "u": "/olemiss/",
+     "d": "Schedule, results, stats, programs",
+     "path": "olemiss/src"
+    },
+    {
+     "n": "Program: vs. Youngstown State",
+     "u": "/olemiss/#program-youngstown-state",
+     "d": "Tues., Dec. 15, Oxford",
+     "sub": true,
+     "path": "olemiss/src"
+    },
+    {
+     "n": "Program: vs. ULM",
+     "u": "/olemiss/programs/2026-12-12-ulm/",
+     "d": "Sat., Dec. 12, Southaven",
+     "sub": true
+    },
+    {
+     "n": "Program: vs. William & Mary",
+     "u": "/olemiss/programs/2026-12-07-william-mary/",
+     "d": "Mon., Dec. 7, Oxford",
+     "sub": true
+    },
+    {
+     "n": "Box score: W&M",
+     "u": "/olemiss/#box-william-mary",
+     "d": "Ole Miss 93, William & Mary 72",
+     "sub": true,
+     "path": "olemiss/src"
+    },
+    {
+     "n": "Game sheet: vs. Clemson",
+     "u": "/olemiss/clemson/game-sheet/",
+     "d": "Maui Invitational, Nov. 23",
+     "sub": true
+    },
+    {
+     "n": "Scouting sheet: Clemson",
+     "u": "/olemiss/clemson/scouting/",
+     "d": "Before Maui",
+     "sub": true
+    }
+   ]
+  },
+  {
+   "id": "guides",
+   "title": "Guides",
+   "col": 1,
+   "items": [
+    {
+     "n": "Weekend viewing guide",
+     "u": "/guides/weekend/2026-12-11/",
+     "d": "Dec. 11-13: what's on and where",
+     "guide": "weekend"
+    },
+    {
+     "n": "Sports Calendar 2027",
+     "u": "/calendar/",
+     "d": "Events, schedules, details"
+    },
+    {
+     "n": "Weekend TV guide",
+     "u": "/guides/tv/2026-12-04/",
+     "d": "Dec. 4-6",
+     "guide": "tv"
+    },
+    {
+     "n": "Monday TV guide",
+     "u": "/guides/tv/2026-11-16/",
+     "d": "Nov. 16",
+     "guide": "tv"
+    },
+    {
+     "n": "Feast Week",
+     "u": "/guides/feast-week/",
+     "d": "Every early-season tournament game",
+     "guide": "college"
+    },
+    {
+     "n": "Festive Fixtures (PDF)",
+     "u": "/festive/festive-fixtures-2026-27.pdf",
+     "d": "Dec. 21-Jan. 8, one page",
+     "guide": "soccer"
+    }
+   ]
+  },
+  {
+   "id": "agates",
+   "title": "Agates",
+   "col": 3,
+   "items": [
+    {
+     "n": "The Agate Page",
+     "u": "/agate/",
+     "d": "College scoreboard, 3 pages, 4 columns"
+    },
+    {
+     "n": "The Winter Agate",
+     "u": "/winter/",
+     "d": "Olympic winter sports, in small type"
+    },
+    {
+     "n": "The Bowl Agate",
+     "u": "/bowl-classic/",
+     "d": "2026-27 bowl season, the original"
+    },
+    {
+     "n": "Conference Championship Week",
+     "u": "/conference-week/",
+     "d": "32 basketball conference tournaments"
+    },
+    {
+     "n": "The Swim Agate",
+     "u": "/swim/",
+     "d": "Short course swimming"
+    },
+    {
+     "n": "The Track Agate",
+     "u": "/track/",
+     "d": "Track and field"
+    },
+    {
+     "n": "The Summer Agate",
+     "u": "/summer/",
+     "d": "Olympic summer sports"
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "title": "Odds and ends",
+   "col": 2,
+   "items": [
+    {
+     "n": "Green Monster",
+     "u": "/fun/green-monster/",
+     "d": "A Fenway-style scoreboard"
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "title": "Politics and civics",
+   "col": 3,
+   "items": [
+    {
+     "n": "Congress dashboard",
+     "u": "/politics/congress/",
+     "d": "The 119th Congress: members, votes, committees, town halls",
+     "date": "2026-11-25"
+    },
+    {
+     "n": "Mississippi Legislature",
+     "u": "/politics/mississippi-legislature/",
+     "d": "Who represents each county, and how to reach them",
+     "date": "2026-11-25"
+    },
+    {
+     "n": "The 120th Congress",
+     "u": "/politics/120th-congress/",
+     "d": "Leadership, flashcards and a directory by state",
+     "date": "2026-11-20"
+    },
+    {
+     "n": "Better Know a District",
+     "u": "/politics/better-know-a-district/",
+     "d": "One House district at a time",
+     "date": "2026-11-21"
+    },
+    {
+     "n": "435 district names",
+     "u": "/politics/district-names/",
+     "d": "Every House district, named like a constituency",
+     "date": "2026-11-26"
+    },
+    {
+     "n": "The 2026 midterms, district by district",
+     "u": "/politics/midterms-by-district/",
+     "d": "A Mississippian election special",
+     "date": "2026-11-18"
+    },
+    {
+     "n": "Election 2026 special section",
+     "u": "/politics/election-2026/",
+     "d": "The midterm results and what's still uncalled",
+     "date": "2026-11-12"
+    },
+    {
+     "n": "Capitol Notes",
+     "u": "/politics/capitol-notes/",
+     "d": "A wire of Washington headlines",
+     "date": "2026-11-25"
+    },
+    {
+     "n": "Left Wire",
+     "u": "/politics/left-wire/",
+     "d": "What the left press is covering",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "workshop",
+   "title": "Workshop",
+   "col": 2,
+   "items": [
+    {
+     "n": "Mississippian redesign",
+     "u": "/workshop/mississippian-redesign/",
+     "d": "A design sample for the daily paper",
+     "date": "2026-12-07"
+    },
+    {
+     "n": "Pregame Notes mockup",
+     "u": "/workshop/pregame-notes/",
+     "d": "The Big Board in a Semafor-style layout",
+     "date": "2026-12-02"
+    },
+    {
+     "n": "Front page studies",
+     "u": "/workshop/front-page-studies/",
+     "d": "The Mississippian on desktop and phone",
+     "date": "2026-11-28"
+    },
+    {
+     "n": "Ledger Agate",
+     "u": "/workshop/ledger-agate/",
+     "d": "The paper set as a ledger, with agate",
+     "date": "2026-11-28"
+    },
+    {
+     "n": "Ledger Look",
+     "u": "/workshop/ledger-look/",
+     "d": "The ledger, in tabbed sections",
+     "date": "2026-11-27"
+    },
+    {
+     "n": "Race graphic options",
+     "u": "/workshop/race-graphics/",
+     "d": "Four ways to show an election race",
+     "date": "2026-11-18"
+    },
+    {
+     "n": "Sideline Wire",
+     "u": "/workshop/sidelines-wire/",
+     "d": "A headline wire in the Drudge style",
+     "date": "2026-11-14"
+    },
+    {
+     "n": "Chart options",
+     "u": "/workshop/chart-options/",
+     "d": "Five ways to chart the uncalled races",
+     "date": "2026-11-11"
+    },
+    {
+     "n": "Masthead mockups",
+     "u": "/workshop/mastheads/",
+     "d": "Daily Mississippian or Daily Oxonian",
+     "date": "2026-11-11"
+    }
+   ]
+  }
  ]
 }

@@ -28,6 +28,7 @@ NAV = [
     ("Agates", "/#agates"),
     ("Guides", "/guides/"),
     ("Calendar", "/calendar/"),
+    ("Politics", "/#politics"),
     ("Mississippian", "/mississippian/"),
 ]
 # Pages that count as "Agates" for the highlighted tab.
@@ -73,6 +74,8 @@ def current(page):
         return "/olemiss/"
     if page.startswith("guides/"):
         return "/guides/"
+    if page.startswith("politics/"):
+        return "/#politics"
     if page.startswith(AGATE_DIRS):
         return "/#agates"
     for _, href in NAV:

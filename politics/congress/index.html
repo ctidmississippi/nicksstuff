@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Congress Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a newspaper graphics desk covering Capitol Hill: plain, factual, sourced.
+   IDEA: the chamber seating chart and the clerk's roll-call tally sheet.
+   PICTURE: two hemicycles (House, Senate), one seat per member, coloured by party, clickable.
+   COLOUR and TYPE: white / deep ink, party blue and red, violet for independents; Public Sans (the federal typeface) + Source Serif titles.
+   LAYOUT: title + figures, chambers band, sticky tab row, then one view at a time. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151619);--ink:light-dark(#15171c,#eceef2);--mut:light-dark(#5b6170,#a2a8b6);--line:light-dark(#e3e5ea,#2c2f36);--soft:light-dark(#f4f5f8,#1d1f24);
+--D:light-dark(#2a5bd7,#6f95f0);--R:light-dark(#d13b3b,#f06a6a);--I:light-dark(#8c6bb8,#a586d6);--X:light-dark(#c4c8d0,#4a4e57);--acc:light-dark(#1d2bd8,#8f9bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:28px}h3{font-size:17px;margin:1.2em 0 .4em}
+.mut{color:var(--mut)}.small{font-size:13px}a{color:var(--acc)}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 36px;margin:18px 0 6px}.kpi b{display:block;font-size:clamp(22px,3vw,30px);font-weight:800;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--mut)}
+.chambers{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:20px}
+.fig{position:relative;min-height:240px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig circle{cursor:pointer}.fig circle:hover,.fig circle:focus{stroke:var(--ink);stroke-width:2;outline:none}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px}.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav a{flex:none;padding:12px 14px;min-height:44px;text-decoration:none;color:var(--mut);font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--acc)}
+.view{display:none}.view.on{display:block}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 12px}
+button{cursor:pointer;background:var(--soft)}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mut);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr.click{cursor:pointer}tbody tr.click:hover{background:var(--soft)}
+.pill{display:inline-block;font-size:12px;font-weight:700;color:#fff;border-radius:4px;padding:1px 6px;white-space:nowrap}.pD{background:var(--D)}.pR{background:var(--R)}.pI{background:var(--I)}
+.vote{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.vote header{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.res{font-weight:700;white-space:nowrap}.bars{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3.5em;gap:4px 10px;align-items:center;margin-top:10px;font-size:13px}
+.bar{display:flex;gap:2px;height:14px}.bar i{display:block;height:100%;border-radius:3px}
+.pos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 14px;font-size:14px;margin-top:8px}
+.pos a{text-decoration:none;color:var(--ink)}.pos a:hover{text-decoration:underline}
+.sched li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sched time{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.sched ul,.plain{list-style:none;padding:0;margin:0}
+.day{margin-top:22px;font-weight:800;font-size:14px;color:var(--mut)}
+.note{background:var(--soft);border-radius:10px;padding:14px 16px;margin:0 0 16px}
+dialog{border:0;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--bg);color:var(--ink);border-radius:14px;box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#0008}.dlg{padding:22px clamp(16px,3vw,28px)}.x{float:right}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 24px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:13px;display:none;z-index:20;max-width:260px}
+.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+@media(max-width:760px){.chambers{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.sched li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:no-preference){.fig circle{transition:r .15s}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header class="band"><div class="wrap">
+<h1 id="headline">The 119th Congress</h1>
+<p class="mut" id="sub">Every current member of the House and Senate, how they voted on recent roll calls, and what is on the committee calendar.</p>
+<div class="kpis" id="kpis"></div>
+<div class="chambers">
+ <div><h3>House <span class="mut small" id="hcount"></span></h3><div class="fig" id="figH" style="min-height:250px"></div></div>
+ <div><h3>Senate <span class="mut small" id="scount"></span></h3><div class="fig" id="figS" style="min-height:220px"></div></div>
+</div>
+<div class="legend"><span><i class="sw" style="background:var(--D)"></i>Democrat</span><span><i class="sw" style="background:var(--R)"></i>Republican</span><span><i class="sw" style="background:var(--I)"></i>Independent</span><span class="mut">Tap a seat to open that member.</span></div>
+</div></header>
+<nav><div class="wrap" id="tabs"><a href="#members">Members</a><a href="#votes">Votes</a><a href="#schedule">Schedule</a><a href="#townhalls">Town halls</a><a href="#sources">Sources</a></div></nav>
+<main class="band"><div class="wrap">
+<section class="view" id="v-members"><h2>Members</h2>
+ <div class="ctl"><input id="q" type="search" placeholder="Search name, state, committee" aria-label="Search members" style="flex:1 1 240px">
+ <select id="fc" aria-label="Chamber"><option value="">Both chambers</option><option value="H">House</option><option value="S">Senate</option></select>
+ <select id="fp" aria-label="Party"><option value="">All parties</option><option value="D">Democrat</option><option value="R">Republican</option><option value="I">Independent</option></select>
+ <select id="fs" aria-label="State"><option value="">All states</option></select></div>
+ <p class="mut small" id="mcount"></p>
+ <div><table class="stack"><thead><tr><th>Name</th><th>Party</th><th>Seat</th><th class="num">Serving since</th><th>DC phone</th><th class="num">Missed recent votes</th><th class="num">With own party</th></tr></thead><tbody id="mbody"></tbody></table></div>
+</section>
+<section class="view" id="v-votes"><h2>Recent roll-call votes</h2>
+ <div class="ctl"><button id="bH" aria-pressed="true">House</button><button id="bS" aria-pressed="false">Senate</button><input id="vq" type="search" placeholder="Filter votes by bill or topic" aria-label="Filter votes" style="flex:1 1 220px"></div>
+ <p class="mut small" id="vnote"></p><div id="vlist"></div>
+</section>
+<section class="view" id="v-schedule"><h2>Upcoming committee meetings</h2>
+ <div class="note">Senate committee meetings below come from the Senate's official hearings feed. Neither chamber has scheduled hearings for Thanksgiving week; the Senate list resumes December 1. For the House, use the official calendars linked here, which this first version does not yet pull in.</div>
+ <ul class="plain" id="sched"></ul>
+ <h3>Official calendars</h3><ul>
+ <li><a href="https://docs.house.gov/Committee/Calendar/ByWeek.aspx">House committee calendar (docs.house.gov)</a></li>
+ <li><a href="https://www.majorityleader.gov/schedule/weekly-schedule.htm">House floor schedule (Majority Leader)</a></li>
+ <li><a href="https://www.senate.gov/committees/hearings_meetings.htm">Senate committee hearings</a> and <a href="https://www.democrats.senate.gov/floor">Senate floor activity</a></li>
+ <li><a href="https://www.congress.gov/committee-schedule">Congress.gov committee schedule</a></li></ul>
+</section>
+<section class="view" id="v-townhalls"><h2>Town halls</h2>
+ <div class="note"><b>There is no official or free nationwide feed of town halls.</b> Members announce them on their own websites, newsletters and social accounts, often only a few days ahead. The most complete tracker is LegiStorm's (paid). Reporting in August 2026 found in-person town halls at a record low. This page does not list events it cannot verify. Instead, find your members below and check their own events pages.</div>
+ <div class="ctl"><select id="ts" aria-label="Your state"><option value="">Pick your state</option></select></div>
+ <div id="tlist"></div>
+ <h3>Where town halls get posted</h3><ul>
+ <li>Member websites, usually under About, Events or Town Halls (linked per member below and in each profile)</li>
+ <li>Member social accounts (linked in each profile)</li>
+ <li><a href="https://legistorm.com/townhall.html">LegiStorm town hall tracker</a> (subscription)</li>
+ <li><a href="https://axios.com/2026/08/10/house-republicans-congress-town-halls">Axios: Congress' disappearing town halls (Aug 2026)</a></li></ul>
+</section>
+<section class="view" id="v-sources"><h2>Sources and freshness</h2>
+ <p>Snapshot taken <b id="asof"></b>. Nothing on this page updates by itself yet.</p>
+ <table class="stack"><thead><tr><th>What</th><th>Source</th><th>Coverage</th></tr></thead><tbody>
+ <tr><td>Members, offices, committees, social accounts</td><td><a href="https://github.com/unitedstates/congress-legislators">unitedstates/congress-legislators</a> (public domain, community maintained)</td><td>All 539 current members, including 6 non-voting House delegates</td></tr>
+ <tr><td>House votes</td><td><a href="https://clerk.house.gov/Votes">Office of the Clerk roll-call XML</a></td><td id="srcH"></td></tr>
+ <tr><td>Senate votes</td><td><a href="https://www.senate.gov/legislative/votes_new.htm">Senate.gov roll-call XML</a></td><td id="srcS"></td></tr>
+ <tr><td>Senate committee meetings</td><td><a href="https://www.senate.gov/committees/hearings_meetings.htm">Senate hearings feed</a></td><td>Nov 25 to Dec 3, 2026</td></tr>
+ </tbody></table>
+ <p class="small mut">"Missed recent votes" and "With own party" count only the roll calls on this page. "With own party" is the share of a member's yes or no votes that matched the majority of their party on that vote. The two independent senators are compared with Democrats, the caucus they sit with; the House independent has no party comparison. Voice votes are not recorded by name and are not included.</p>
+</section>
+</div></main>
+<dialog id="dlg"><div class="dlg" id="dbody"></div></dialog><div id="tip"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PN={D:'Democrat',R:'Republican',I:'Independent'};const POS={Y:'Yes',N:'No',P:'Present',X:'Not voting','-':'Not in office'};
+const PP=m=>m.p==='I'?(m.c==='S'?'D':null):m.p;
+const DELEG=new Set(['AS','GU','MP','PR','VI','DC']);
+const pill=p=>`<span class="pill p${esc(p)}">${esc(p)}</span>`;
+const url=u=>/^https?:\/\//.test(u||'')?u:'';
+const link=(u,t)=>url(u)?`<a href="${esc(u)}">${esc(t)}</a>`:'';
+let D,byId={},byLis={},chamber='H';
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;init()}).catch(()=>{$('#sub').textContent='The data file failed to load. Reload the page to try again.'});
+function seat(m){return m.c==='S'?`${m.st} senator`:(m.d===0?`${m.st} at-large`:`${m.st}-${m.d}`)}
+function init(){
+ D.members.forEach(m=>{byId[m.id]=m;if(m.lis)byLis[m.lis]=m;m.st_votes=[]});
+ for(const [k,ch,map] of [['house','H',byId],['senate','S',byLis]]){const V=D[k];V.ch=ch;V.mem=V.order.map(i=>map[i]);
+  V.votes.forEach(v=>{v.ch=ch;v.maj={};for(const p of ['D','R']){let y=0,n=0;v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(m&&(m.p===p||(p==='D'&&m.p==='I'&&m.c==='S'))){if(c==='Y')y++;if(c==='N')n++}});v.maj[p]=y===n?'':(y>n?'Y':'N')}
+   v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(m)m.st_votes.push([v,c])})})}
+ D.members.forEach(m=>{const vs=m.st_votes;const cast=vs.filter(([v,c])=>c==='Y'||c==='N');const pp=PP(m);
+  m.miss=vs.filter(([v,c])=>c==='X').length;m.nv=vs.length;const w=cast.filter(([v,c])=>pp&&v.maj[pp]&&v.maj[pp]===c).length,t=cast.filter(([v])=>pp&&v.maj[pp]).length;m.wp=t?Math.round(100*w/t):null});
+ const cnt=(c,p)=>D.members.filter(m=>m.c===c&&m.p===p&&!(c==='H'&&DELEG.has(m.st))).length;
+ const hR=cnt('H','R'),hD=cnt('H','D'),hI=cnt('H','I'),sR=cnt('S','R'),sD=cnt('S','D'),sI=cnt('S','I');
+ const hv=hR+hD+hI;
+ $('#headline').textContent=`Republicans hold the House ${hR}–${hD} and the Senate ${sR}–${sD+sI}`;
+ $('#hcount').textContent=`${hR} R · ${hD} D${hI?` · ${hI} I`:''} · ${435-hv} vacant · 6 delegates`;
+ $('#scount').textContent=`${sR} R · ${sD} D · ${sI} I (caucus with D)`;
+ const lh=D.house.votes[0],ls=D.senate.votes[0];const fd=s=>{const t=s.split(' ')[0];const d=/^\d{4}-/.test(t)?new Date(t+'T12:00:00'):new Date(t.replace(/-/g,' '));return isNaN(d)?t:d.toLocaleDateString('en-US',{month:'short',day:'numeric'})};
+ $('#kpis').innerHTML=[[D.members.length,'members, incl. 6 non-voting delegates'],[fd(lh.date),`last House roll call (#${lh.n})`],[fd(ls.date),`last Senate roll call (#${ls.n})`],[fd(D.hearings[0][3]),'next Senate committee meeting']].map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+ $('#asof').textContent='November 25, 2026';
+ $('#srcH').textContent=`Last ${D.house.votes.length} roll calls, #${D.house.votes.at(-1).n}–${lh.n} (${D.house.votes.at(-1).date.split(' ')[0]} to ${lh.date.split(' ')[0]})`;
+ $('#srcS').textContent=`Last ${D.senate.votes.length} roll calls, #${ls.n-D.senate.votes.length+1}–${ls.n} (${D.senate.votes.at(-1).date.split(' ')[0]} to ${ls.date.split(' ')[0]})`;
+ const states=[...new Set(D.members.map(m=>m.st))].sort();const so=states.map(s=>`<option>${esc(s)}</option>`).join('');$('#fs').innerHTML+=so;$('#ts').innerHTML+=so;
+ hemi('#figH',D.members.filter(m=>m.c==='H'&&!DELEG.has(m.st)),8);hemi('#figS',D.members.filter(m=>m.c==='S'),4);
+ ['#q','#fc','#fp','#fs'].forEach(s=>$(s).addEventListener('input',renderMembers));renderMembers();
+ $('#bH').onclick=()=>{chamber='H';renderVotes()};$('#bS').onclick=()=>{chamber='S';renderVotes()};$('#vq').addEventListener('input',renderVotes);renderVotes();
+ renderSched();$('#ts').addEventListener('input',renderTown);
+ try{const s=localStorage.getItem('cg-state');if(s){$('#ts').value=s;renderTown()}}catch(e){}
+ route();addEventListener('hashchange',route);
+}
+const ORDER={D:0,I:1,R:2};
+function hemi(sel,ms,rows){const box=$(sel);ms=ms.slice().sort((a,b)=>ORDER[a.p]-ORDER[b.p]||a.st.localeCompare(b.st));
+ const draw=()=>{const W=box.clientWidth,H=box.clientHeight;const R=Math.min(W/2-6,H-10),r0=R*0.38;const N=ms.length;
+  const radii=[...Array(rows)].map((_,i)=>r0+(R-r0)*(i+.5)/rows);const tot=radii.reduce((a,b)=>a+b,0);
+  let seats=[];radii.forEach((r,i)=>{const k=i===rows-1?N-seats.length:Math.round(N*r/tot);for(let j=0;j<k;j++){const a=Math.PI*(k===1?.5:j/(k-1));seats.push({a,r})}});
+  seats.sort((x,y)=>y.a-x.a||x.r-y.r);const dot=Math.max(2,Math.min((R-r0)/rows*0.42,Math.PI*radii[0]/(seats.filter(s=>s.r===radii[0]).length||1)*0.45));
+  const cx=W/2,cy=H-4;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Seat chart">${seats.map((s,i)=>{const m=ms[i];return `<circle tabindex="0" data-id="${esc(m.id)}" cx="${(cx+s.r*Math.cos(s.a)).toFixed(1)}" cy="${(cy-s.r*Math.sin(s.a)).toFixed(1)}" r="${dot.toFixed(1)}" fill="var(--${esc(m.p)})"></circle>`}).join('')}</svg>`};
+ const ro=new ResizeObserver(draw);ro.observe(box);
+ box.addEventListener('click',e=>{const id=e.target.dataset?.id;if(id)openMember(id)});
+ box.addEventListener('keydown',e=>{const id=e.target.dataset?.id;if(id&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openMember(id)}});
+ box.addEventListener('mousemove',e=>{const m=byId[e.target.dataset?.id];const t=$('#tip');if(!m){t.style.display='none';return}t.textContent=`${m.n} (${m.p}) · ${seat(m)}`;t.style.display='block';t.style.left=Math.min(e.clientX+12,innerWidth-270)+'px';t.style.top=(e.clientY+14)+'px'});
+ box.addEventListener('mouseleave',()=>$('#tip').style.display='none');}
+function renderMembers(){const q=$('#q').value.trim().toLowerCase(),c=$('#fc').value,p=$('#fp').value,s=$('#fs').value;
+ const rows=D.members.filter(m=>(!c||m.c===c)&&(!p||m.p===p)&&(!s||m.st===s)&&(!q||(m.n+' '+m.st+' '+seat(m)+' '+m.cm.map(x=>x[0]).join(' ')).toLowerCase().includes(q))).sort((a,b)=>a.st.localeCompare(b.st)||b.c.localeCompare(a.c)||(a.d??0)-(b.d??0));
+ $('#mcount').textContent=`${rows.length} of ${D.members.length} members`;
+ $('#mbody').innerHTML=rows.map(m=>`<tr class="click" data-id="${esc(m.id)}" tabindex="0"><td><b>${esc(m.n)}</b></td><td>${pill(m.p)}</td><td>${esc(m.c==='S'?'Senate · '+m.st:'House · '+seat(m))}</td><td class="num">${esc(m.since)}</td><td class="num">${esc(m.ph)}</td><td class="num">${m.nv?`${m.miss} of ${m.nv}`:'n/a'}</td><td class="num">${m.wp==null?'n/a':m.wp+'%'}</td></tr>`).join('')||'<tr><td colspan="7">No members match.</td></tr>';}
+$('#mbody').addEventListener('click',e=>{const r=e.target.closest('tr[data-id]');if(r)openMember(r.dataset.id)});
+$('#mbody').addEventListener('keydown',e=>{const r=e.target.closest('tr[data-id]');if(r&&e.key==='Enter')openMember(r.dataset.id)});
+function tally(v,V){const t={};for(const k of ['Y','N','P','X'])t[k]={D:0,R:0,I:0,n:0};v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(t[c]&&m){t[c][m.p]++;t[c].n++}});return t}
+function bars(t,max){return ['Y','N','X'].map(k=>`<span>${POS[k]}</span><span class="bar">${['D','I','R'].map(p=>t[k][p]?`<i style="width:${(100*t[k][p]/max).toFixed(2)}%;background:var(--${p})" title="${PN[p]}: ${t[k][p]}"></i>`:'').join('')}</span><span class="num" style="text-align:right">${t[k].n}</span>`).join('')}
+function renderVotes(){$('#bH').setAttribute('aria-pressed',chamber==='H');$('#bS').setAttribute('aria-pressed',chamber==='S');
+ const V=chamber==='H'?D.house:D.senate,q=$('#vq').value.trim().toLowerCase(),max=chamber==='H'?440:100;
+ $('#vnote').textContent=`${V.votes.length} most recent ${chamber==='H'?'House':'Senate'} roll calls. Bar segments are coloured by party; open a vote to see every member's position.`;
+ $('#vlist').innerHTML=V.votes.filter(v=>!q||(v.q+' '+v.doc).toLowerCase().includes(q)).map(v=>{const t=tally(v,V);
+  const pl=['D','R'].map(p=>{const y=t.Y[p]+(p==='D'&&chamber==='S'?t.Y.I:0),n=t.N[p]+(p==='D'&&chamber==='S'?t.N.I:0);return `${p==='D'?'Democrats':'Republicans'} ${y}–${n}`}).join(' · ');
+  return `<article class="vote"><header><div><b>${esc(v.q)}</b><div>${esc(v.doc)}</div><div class="mut small">${esc(v.date)} · Roll call ${esc(v.n)} · ${esc(pl)}</div></div><div class="res">${esc(v.res)}</div></header>
+  <div class="bars">${bars(t,max)}</div><details data-n="${esc(v.n)}"><summary class="small" style="margin-top:8px;cursor:pointer;min-height:24px">How each member voted</summary><div class="who"></div></details></article>`}).join('')||'<p>No votes match.</p>';}
+$('#vlist').addEventListener('toggle',e=>{const d=e.target;if(!d.open||d.dataset.done)return;d.dataset.done=1;const V=chamber==='H'?D.house:D.senate;const v=V.votes.find(x=>String(x.n)===d.dataset.n);
+ const g={Y:[],N:[],P:[],X:[]};v.c.split('').forEach((c,i)=>{const m=V.mem[i];if(m&&g[c])g[c].push(m)});
+ d.querySelector('.who').innerHTML=['Y','N','P','X'].filter(k=>g[k].length).map(k=>`<h3>${POS[k]} (${g[k].length})</h3><div class="pos">${g[k].sort((a,b)=>a.last.localeCompare(b.last)).map(m=>`<a href="#members" data-id="${esc(m.id)}">${pill(m.p)} ${esc(m.n)} <span class="mut">${esc(seat(m))}</span></a>`).join('')}</div>`).join('')},true);
+$('#vlist').addEventListener('click',e=>{const a=e.target.closest('a[data-id]');if(a){e.preventDefault();openMember(a.dataset.id)}});
+function renderSched(){let last='';$('#sched').innerHTML=D.hearings.map(h=>{const dt=new Date(h[3]+'T12:00:00');const day=dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});const head=day!==last?`<li class="day" style="display:block;border:0">${esc(day)}</li>`:'';last=day;
+ return head+`<li><time>${esc(h[4])}</time><div><b>${esc(h[1])}</b>${h[2]?` <span class="mut">· ${esc(h[2])}</span>`:''}<div>${esc(h[6])}</div><div class="mut small">Room ${esc(h[5])}</div></div></li>`}).join('')}
+function renderTown(){const s=$('#ts').value;try{localStorage.setItem('cg-state',s)}catch(e){}
+ const ms=D.members.filter(m=>m.st===s).sort((a,b)=>b.c.localeCompare(a.c)||(a.d??0)-(b.d??0));
+ $('#tlist').innerHTML=s?`<table class="stack"><thead><tr><th>Member</th><th>Seat</th><th>Website</th><th>Social</th></tr></thead><tbody>${ms.map(m=>`<tr><td><a href="#townhalls" data-id="${esc(m.id)}">${esc(m.n)}</a> ${pill(m.p)}</td><td>${esc(m.c==='S'?'Senate':seat(m))}</td><td>${link(m.url,m.url.replace(/^https?:\/\/(www\.)?/,''))}</td><td>${social(m)}</td></tr>`).join('')}</tbody></table>`:''}
+$('#tlist').addEventListener('click',e=>{const a=e.target.closest('a[data-id]');if(a){e.preventDefault();openMember(a.dataset.id)}});
+function social(m){return [m.tw&&link('https://x.com/'+encodeURIComponent(m.tw),'X'),m.fb&&link('https://facebook.com/'+encodeURIComponent(m.fb),'Facebook'),m.ig&&link('https://instagram.com/'+encodeURIComponent(m.ig),'Instagram'),m.yt&&link((/^UC/.test(m.yt)?'https://youtube.com/channel/':'https://youtube.com/')+encodeURIComponent(m.yt),'YouTube')].filter(Boolean).join(' · ')||'<span class="mut">none listed</span>'}
+function openMember(id){const m=byId[id];if(!m)return;const age=m.bd?Math.floor((new Date('2026-11-25')-new Date(m.bd))/31557600000):'';
+ const main=m.cm.filter(c=>!c[2]),sub=m.cm.filter(c=>c[2]);
+ const vt=m.st_votes.map(([v,c])=>{const pp=PP(m);const w=(c==='Y'||c==='N')&&pp&&v.maj[pp]?(v.maj[pp]===c?'with party':'against party'):'';return `<tr><td class="num">${esc(v.date.split(' ')[0])}</td><td>${esc(v.q)}<div class="mut small">${esc(v.doc)}</div></td><td><b>${esc(POS[c])}</b></td><td class="mut">${w}</td></tr>`}).join('');
+ $('#dbody').innerHTML=`<button class="x" id="dx" aria-label="Close">Close</button><h2>${esc(m.n)}</h2>
+ <p>${pill(m.p)} ${esc(PN[m.p])} · ${esc(m.c==='S'?'U.S. Senator, '+m.st:'U.S. Representative, '+seat(m))}${DELEG.has(m.st)&&m.c==='H'?' (non-voting delegate)':''}<br><span class="mut">In this chamber since ${esc(m.since)} · current term ends ${esc(m.end)}${age?` · age ${age}`:''}</span></p>
+ <div class="grid2"><div><h3>Contact in Washington</h3><div>${esc(m.off)}</div><div>Phone: ${esc(m.ph)}</div><div>${link(m.url,'Official website')}${m.cf?' · '+link(m.cf,'Contact form'):''}</div></div>
+ <div><h3>Social</h3><div>${social(m)}</div><h3>Town halls</h3><div class="small">No verified feed. Check the ${link(m.url,'official website')} and social accounts for announced events.</div></div></div>
+ ${m.of.length?`<h3>District and state offices (${m.of.length})</h3><div class="grid2 small">${m.of.map(o=>`<div><b>${esc(o.city)}</b> ${esc(o.phone)}</div>`).join('')}</div>`:''}
+ <h3>Committees</h3>${main.length?`<ul>${main.map(c=>`<li>${esc(c[0])}${c[1]?` <b>(${esc(c[1])})</b>`:''}</li>`).join('')}</ul>`:'<p class="mut">None listed.</p>'}
+ ${sub.length?`<details><summary>Subcommittees (${sub.length})</summary><ul class="small">${sub.map(c=>`<li>${esc(c[0])}${c[1]?` (${esc(c[1])})`:''}</li>`).join('')}</ul></details>`:''}
+ <h3>Recent roll calls</h3><p class="small mut">Missed ${m.miss} of ${m.nv} · voted with own party ${m.wp==null?'n/a':m.wp+'%'} of the time</p>
+ ${vt?`<div class="scroll"><table class="stack"><thead><tr><th class="num">Date</th><th>Vote</th><th>Position</th><th>Party</th></tr></thead><tbody>${vt}</tbody></table></div>`:''}
+ <h3>More about this member</h3><p>${link('https://bioguide.congress.gov/search/bio/'+encodeURIComponent(m.id),'Official biography')}${m.gt?' · '+link('https://www.govtrack.us/congress/members/'+encodeURIComponent(m.gt),'GovTrack'):''}${m.os?' · '+link('https://www.opensecrets.org/members-of-congress/summary?cid='+encodeURIComponent(m.os),'OpenSecrets (money)'):''}</p>`;
+ const d=$('#dlg');d.showModal();$('#dx').onclick=()=>d.close();}
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close()});
+function route(){const h=(location.hash||'#members').slice(1);const v=['members','votes','schedule','townhalls','sources'].includes(h)?h:'members';
+ document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v))}
+route();
+}
+</script></body></html>
