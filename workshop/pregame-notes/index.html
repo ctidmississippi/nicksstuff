@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pregame Notes — Semafor-style mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f4dc;--ink:#14130f;--mute:#5c5a4c;--rule:#b9b497;--teal:#1f6f78;--red:#b3361b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Newsreader',Georgia,serif}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sans{font-family:'Inter',system-ui,sans-serif}
+.dash-b{border-bottom:1px dashed var(--rule)}
+.dash-t{border-top:1px dashed var(--rule)}
+
+/* top strip */
+.strip{display:flex;justify-content:space-between;align-items:center;padding:14px 0 6px;font:500 11px/1 'Inter',sans-serif;color:var(--mute);letter-spacing:.02em}
+.pill{display:inline-block;border:1px solid var(--teal);color:var(--teal);border-radius:4px;padding:3px 7px;margin-right:6px;font-weight:600;background:#fff9}
+.pill.o{border-color:#d9a43a;color:#7a5a12}
+.tag{font:600 10px/1 'Inter',sans-serif;letter-spacing:.12em;color:var(--teal)}
+
+/* masthead */
+.mast{text-align:center;padding:6px 0 14px;position:relative}
+.mast .tagline{font:italic 400 13px/1 'Newsreader',serif;color:var(--mute);margin-bottom:10px}
+.logo{font:900 64px/1 'Playfair Display',serif;letter-spacing:.01em;margin:0;text-transform:uppercase}
+.mrow{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px}
+.clocks{display:flex;gap:12px;align-items:flex-end}
+.clocks.l{justify-content:flex-start}.clocks.r{justify-content:flex-end}
+.clk{display:flex;flex-direction:column;align-items:center;gap:4px;font:600 8.5px/1 'Inter',sans-serif;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.clk svg{width:30px;height:30px;display:block}
+.clk .face{fill:#fffdf0;stroke:var(--ink);stroke-width:1.3}
+.clk.night .face{fill:var(--ink)}
+.clk .h,.clk .m{stroke:var(--ink);stroke-linecap:round}
+.clk.night .h,.clk.night .m{stroke:#f7f4dc}
+.clk .h{stroke-width:2.2}.clk .m{stroke-width:1.5}
+.clk .tm{font-weight:500;letter-spacing:0;color:var(--ink);text-transform:none;font-size:9px}
+.dt{display:flex;gap:10px;align-items:center;font:500 11px/1 'Inter',sans-serif;color:var(--mute)}
+.dt b{color:var(--ink)}
+.live{font:600 11px/1 'Inter',sans-serif;color:var(--red);display:inline-flex;gap:6px;align-items:center}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block;box-shadow:0 0 0 3px #b3361b22}
+
+/* nav */
+nav{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:11px 0;font:500 13px/1 'Inter',sans-serif}
+nav a:first-child{color:var(--teal)}
+nav a.end{margin-left:14px;font-weight:600}
+
+/* main grid */
+.grid{display:grid;grid-template-columns:290px 1fr 300px;gap:0}
+.grid>section{padding:22px 22px}
+.grid>section:first-child{padding-left:0}
+.grid>section:last-child{padding-right:0}
+.grid>section+section{border-left:1px dashed var(--rule)}
+
+h2.glance{font:500 30px/1.05 'Newsreader',serif;margin:0 0 6px;letter-spacing:-.01em}
+.upd{font:500 11px/1 'Inter',sans-serif;color:var(--mute);display:flex;gap:6px;align-items:center;margin-bottom:16px}
+.upd i{width:7px;height:7px;border-radius:50%;background:var(--red);display:inline-block}
+ol.g{list-style:none;margin:0;padding:0;counter-reset:n}
+ol.g li{counter-increment:n;display:grid;grid-template-columns:18px 1fr;gap:6px;padding:12px 0;border-top:1px dashed var(--rule)}
+ol.g li:first-child{border-top:0;padding-top:0}
+ol.g li:before{content:counter(n);font:400 16px/1.3 'Newsreader',serif}
+ol.g a{font:600 16.5px/1.25 'Newsreader',serif;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+ol.g small{display:block;font:500 11px/1.4 'Inter',sans-serif;color:var(--mute);margin-top:5px;text-decoration:none}
+
+/* lead */
+.lead{text-align:center}
+.lead .tag{display:block;margin-bottom:14px}
+.lead h1{font:500 44px/1.04 'Newsreader',serif;letter-spacing:-.015em;margin:0 8px 14px}
+.lead p.dek{font:400 18px/1.35 'Newsreader',serif;color:var(--mute);margin:0 18px 18px}
+.photo{aspect-ratio:4/3;background:
+ repeating-linear-gradient(135deg,#e7e2c2 0 14px,#ddd7b3 14px 28px);border:1px solid var(--rule);display:flex;align-items:flex-end;justify-content:flex-start;position:relative;overflow:hidden}
+.photo span{font:500 10px/1 'Inter',sans-serif;color:var(--mute);padding:8px 10px;background:#f7f4dccc}
+.credit{font:500 10.5px/1 'Inter',sans-serif;color:var(--mute);text-align:left;margin-top:8px}
+
+/* right col story */
+.side h3{font:500 25px/1.1 'Newsreader',serif;margin:0 0 10px;letter-spacing:-.01em}
+.side p.dek{font:400 15px/1.35 'Newsreader',serif;color:var(--mute);margin:0 0 14px}
+.side .tag{display:block;margin-bottom:10px}
+.side .photo{aspect-ratio:3/2}
+.sub{margin-top:22px;padding-top:16px;border-top:1px dashed var(--rule)}
+.sub h4{font:600 17px/1.2 'Newsreader',serif;margin:6px 0 0}
+.sub small{display:block;font:500 11px/1.4 'Inter',sans-serif;color:var(--mute);margin-top:6px}
+
+/* sport sections */
+.band{padding:10px 0 4px;display:flex;align-items:baseline;gap:14px;border-top:1px dashed var(--rule);margin-top:6px}
+.band h5{margin:14px 0 0;font:600 11px/1 'Inter',sans-serif;letter-spacing:.14em;color:var(--teal);text-transform:uppercase}
+.cols{display:grid;grid-template-columns:repeat(3,1fr)}
+.cols>div{padding:6px 22px 22px}
+.cols>div:first-child{padding-left:0}
+.cols>div:last-child{padding-right:0}
+.cols>div+div{border-left:1px dashed var(--rule)}
+.item{padding:13px 0;border-top:1px dashed var(--rule)}
+.item:first-child{border-top:0}
+.item .tag{display:block;margin-bottom:6px;font-size:9.5px}
+.item a{font:500 19px/1.2 'Newsreader',serif;letter-spacing:-.005em;display:block}
+.item small{display:block;font:500 11px/1.4 'Inter',sans-serif;color:var(--mute);margin-top:6px}
+.item.big a{font-size:24px;font-weight:500;line-height:1.12}
+
+footer{border-top:1px dashed var(--rule);margin-top:10px;padding:18px 0 40px;font:500 11.5px/1.6 'Inter',sans-serif;color:var(--mute);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.note{background:#fff8;border:1px dashed var(--rule);padding:10px 14px;margin:14px 0 0;font:500 12px/1.5 'Inter',sans-serif;color:var(--mute);border-radius:4px}
+
+@media(max-width:900px){
+ .logo{font-size:40px}.grid{grid-template-columns:1fr}.grid>section{padding:20px 0!important;border-left:0!important;border-top:1px dashed var(--rule)}
+ .cols{grid-template-columns:1fr}.cols>div{padding:6px 0!important;border-left:0!important}
+ .lead h1{font-size:34px}
+ .mrow{grid-template-columns:1fr}.logo{order:-1}.clocks{justify-content:center!important;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="strip">
+    <div><a class="pill" href="https://www.espn.com/scoreboard" target="_blank" rel="noopener">Scores</a><span class="pill o">Email Briefing</span></div>
+    <div class="dt"><span class="live"><i></i> 2 games live</span><span><b id="today">Wednesday, December 2, 2026</b></span><span>SIGN IN</span></div>
+  </div>
+  <div class="dash-t"></div>
+  <header class="mast">
+    <div class="tagline">Everything in sports, from every outlet, in one place</div>
+    <div class="mrow">
+      <div class="clocks l" id="cl"></div>
+      <h1 class="logo">Pregame Notes</h1>
+      <div class="clocks r" id="cr"></div>
+    </div>
+  </header>
+  <div class="dash-t dash-b"><nav>
+    <a href="#">Home</a><a href="#">NFL</a><a href="#">College Football</a><a href="#">NBA</a><a href="#">College Hoops</a><a href="#">MLB</a><a href="#">NHL</a><a href="#">Soccer</a><a href="#">Golf</a><a href="#">Tennis</a><a href="#">Motorsports</a><a href="#">Olympic Sports</a><a href="#">Sports Media</a><a class="end" href="https://www.espn.com/scoreboard" target="_blank" rel="noopener">All Scores →</a>
+  </nav></div>
+
+  <main class="grid">
+    <!-- LEFT: at a glance -->
+    <section>
+      <h2 class="glance">The Day<br>at a Glance</h2>
+      <div class="upd sans"><i></i> Updated 6:50 AM CT</div>
+      <ol class="g">
+        <li><div><a href="#">Max Verstappen confirms entry to Rolex 24 at Daytona</a><small>29 outlets · The Athletic, Autosport, BBC Sport</small></div></li>
+        <li><div><a href="#">Lions sign Pro Bowl linebacker Bobby Wagner ahead of playoff push</a><small>30 outlets · ESPN, NFL.com, The Athletic</small></div></li>
+        <li><div><a href="#">Colorado State fires football coach Jim Mora for cause</a><small>30 outlets · AP News, ESPN, USA Today</small></div></li>
+        <li><div><a href="#">Cowboys' Jerry Jones backs head coach Brian Schottenheimer</a><small>29 outlets · CBS NFL, Dallas News, ESPN</small></div></li>
+      </ol>
+    </section>
+
+    <!-- CENTER: lead -->
+    <section class="lead">
+      <span class="tag">COLLEGE FOOTBALL</span>
+      <h1><a href="#">2026 College Football Playoff rankings</a></h1>
+      <p class="dek">Reported by 83 outlets, including 247Sports, AL.com, AP News, ESPN and CBS Sports.</p>
+      <div class="photo"><span>Lead photo slot — your existing lead image goes here</span></div>
+      <div class="credit">Photo: (credit line from the lead image)</div>
+    </section>
+
+    <!-- RIGHT: second story -->
+    <section class="side">
+      <span class="tag">MLB</span>
+      <h3><a href="#">MLB locks out players after reaching deadlock over salary cap</a></h3>
+      <p class="dek">34 outlets, including AP News, Baltimore Sun and ESPN, are covering the stoppage.</p>
+      <div class="photo"><span>Photo slot</span></div>
+      <div class="sub">
+        <span class="tag">MLB</span>
+        <h4><a href="#">MLBPA says it won't be bullied into salary cap amid lockout</a></h4>
+        <small>15 outlets · AP News, Baltimore Sun</small>
+      </div>
+    </section>
+  </main>
+
+  <div class="band"><h5>Football &amp; College</h5></div>
+  <div class="cols">
+    <div>
+      <div class="item"><span class="tag">NFL</span><a href="#">Saints QB Tyler Shough to miss time with shoulder injury: Source</a><small>26 outlets · Arrowhead Pride, Baltimore Sun</small></div>
+      <div class="item"><span class="tag">NFL</span><a href="#">Seahawks put QB Drew Lock on IR due to lingering elbow injury</a><small>25 outlets · Bleacher Report, CBS NFL</small></div>
+      <div class="item"><span class="tag">COLLEGE</span><a href="#">SEC postpones vote on whether to expel LSU until Monday</a><small>18 outlets · AL.com, Buffalo News</small></div>
+      <div class="item"><span class="tag">NFL</span><a href="#">Warren Sapp arrested, accused of shoving officer after records request</a><small>16 outlets · AP News, Awful Announcing</small></div>
+      <div class="item"><span class="tag">RECRUITING</span><a href="#">Oregon Football 2027 Signing Day: Ducks land 4-star IOL Gus Corsair</a><small>15 outlets · 247Sports, ClutchPoints</small></div>
+    </div>
+    <div>
+      <div class="item"><span class="tag">NFL</span><a href="#">How Deshaun Watson's contract dictated the Browns' exit plan even before the injury</a><small>13 outlets · Charlotte Observer, Cleveland.com</small></div>
+      <div class="item"><span class="tag">RECRUITING</span><a href="#">Ranking the top 75 college football recruiting classes for 2027</a><small>12 outlets · CBS College Football, CBS Sports</small></div>
+      <div class="item"><span class="tag">COLLEGE HOOPS</span><a href="#">Yigitoglu scores 20, No. 19 Indiana defeats Rutgers 77-61</a><small>15 outlets · AP News, Charlotte Observer</small></div>
+      <div class="item"><span class="tag">COLLEGE HOOPS</span><a href="#">Florida dismisses three, including SEC scoring leader Kiyomi McMiller</a><small>14 outlets · Charlotte Observer, ESPN</small></div>
+      <div class="item"><span class="tag">COLLEGE FOOTBALL</span><a href="#">Maryland hires Western Michigan's Lance Taylor, who opened 2026 with Michigan near-upset</a><small>18 outlets · 247Sports, Baltimore Sun</small></div>
+    </div>
+    <div>
+      <div class="item"><span class="tag">COLLEGE FOOTBALL</span><a href="#">New Mexico's Jason Eck reaches deal to become TCU football coach</a><small>20 outlets · AL.com, Bleacher Report</small></div>
+      <div class="item"><span class="tag">NHL</span><a href="#">Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith</a><small>15 outlets · Bleacher Report, ClutchPoints</small></div>
+      <div class="item"><span class="tag">COLLEGE</span><a href="#">Skinner, Volleyball Cats ready for NCAA Tournament</a><small>18 outlets · Baltimore Sun, Cronkite News</small></div>
+      <div class="item"><span class="tag">COLLEGE HOOPS</span><a href="#">Georgia hosts Williams and Boston College</a><small>20 outlets · AP News, Charlotte Observer</small></div>
+    </div>
+  </div>
+
+  <div class="band"><h5>Baseball, Hockey &amp; Hoops</h5></div>
+  <div class="cols">
+    <div>
+      <div class="item"><span class="tag">MLB</span><a href="#">Red Sox trade Jarren Duran to Padres for trio of prospects</a><small>27 outlets · Baseball America, Baltimore Sun</small></div>
+      <div class="item"><span class="tag">MLB</span><a href="#">Michael Soroka, Brewers agree to 1-year, $16.5 million deal: Source</a><small>21 outlets · Baltimore Sun, Boston Herald</small></div>
+      <div class="item"><span class="tag">MLB</span><a href="#">Free agent Nick Pivetta signs with Nationals</a><small>15 outlets · ESPN, MLB Trade Rumors</small></div>
+    </div>
+    <div>
+      <div class="item"><span class="tag">NHL</span><a href="#">Red Wings match? A trade on the way? The six Simon Edvinsson offer sheet scenarios, explained</a><small>25 outlets · Bleacher Report, DAZN</small></div>
+      <div class="item"><span class="tag">NHL</span><a href="#">Bruins' Lindholm has surgery, to be reevaluated in 4 months</a><small>18 outlets · Boston Herald, Boston.com</small></div>
+      <div class="item"><span class="tag">MLB</span><a href="#">What did we learn about the MLB free-agency market before the lockout?</a><small>13 outlets · AL.com, Front Office Sports</small></div>
+    </div>
+    <div>
+      <div class="item"><span class="tag">NBA</span><a href="#">Mavericks reverse plans, will build new arena in downtown Dallas</a><small>14 outlets · CBS News, Charlotte Observer</small></div>
+      <div class="item"><span class="tag">NBA</span><a href="#">Darko Rajaković criticizes officials, says Raptors played 'five versus eight' vs. Rockets</a><small>15 outlets · Athlon Sports, CBS NBA</small></div>
+    </div>
+  </div>
+
+  <div class="band"><h5>Around the World of Sports</h5></div>
+  <div class="cols">
+    <div>
+      <div class="item"><span class="tag">SWIMMING</span><a href="#">Swimming World Championships: Six more short-course world records fall; U.S. adds three</a><small>21 outlets · AFP, Athens Daily Review</small></div>
+    </div>
+    <div>
+      <div class="item"><span class="tag">SOCCER</span><a href="#">Spence scores and Jamaica stuns the US 1-0 in the W Championship semifinal</a><small>17 outlets · AP News, Dallas News</small></div>
+    </div>
+    <div>
+      <div class="item"><span class="tag">SOCCER</span><a href="#">None of the 'Big Six' in our top six and Man United bottom again. Who won the Premier League weekend?</a><small>13 outlets · Athlon Sports, BBC</small></div>
+    </div>
+  </div>
+
+  <div class="note">Mockup only. Your live site at ctidmississippi.github.io/sportsdrudge is unchanged. Headlines, outlet counts and sources above are today's real data; links are inert here.</div>
+  <footer><span>Wednesday, December 2, 2026 · updated 6:50 AM · 294 of 295 sources reporting.</span><span>Headlines link to the original outlets.</span></footer>
+</div>
+<script>
+(function(){
+  var C=[["LA","America/Los_Angeles","cl"],["CHI","America/Chicago","cl"],["NYC","America/New_York","cl"],["LON","Europe/London","cl"],
+         ["PAR","Europe/Paris","cr"],["MOW","Europe/Moscow","cr"],["TYO","Asia/Tokyo","cr"],["MEL","Australia/Melbourne","cr"]];
+  var NS="http://www.w3.org/2000/svg";
+  function parts(tz){
+    var f=new Intl.DateTimeFormat("en-US",{timeZone:tz,hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+    var h=0,m=0;f.forEach(function(p){if(p.type==="hour")h=+p.value%24;if(p.type==="minute")m=+p.value;});return[h,m];
+  }
+  function fmt(tz){return new Intl.DateTimeFormat("en-US",{timeZone:tz,hour:"numeric",minute:"2-digit"}).format(new Date());}
+  var els=C.map(function(c){
+    var d=document.createElement("div");d.className="clk";
+    d.innerHTML='<svg viewBox="0 0 30 30"><circle class="face" cx="15" cy="15" r="13.5"/><line class="h" x1="15" y1="15" x2="15" y2="8"/><line class="m" x1="15" y1="15" x2="15" y2="4.5"/></svg><span>'+c[0]+'</span><span class="tm"></span>';
+    document.getElementById(c[2]).appendChild(d);return d;
+  });
+  function tick(){
+    C.forEach(function(c,i){
+      var t=parts(c[1]),h=t[0],m=t[1],d=els[i];
+      d.querySelector(".h").setAttribute("transform","rotate("+(((h%12)+m/60)*30)+" 15 15)");
+      d.querySelector(".m").setAttribute("transform","rotate("+(m*6)+" 15 15)");
+      d.classList.toggle("night",h<6||h>=18);
+      d.querySelector(".tm").textContent=fmt(c[1]);
+      d.title=c[1].replace("_"," ");
+    });
+    var t=document.getElementById("today");
+    t.textContent=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"long",month:"long",day:"numeric",year:"numeric"}).format(new Date());
+  }
+  tick();setInterval(tick,15000);
+})();
+</script>
+</body>
+</html>

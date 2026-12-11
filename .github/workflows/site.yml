@@ -25,6 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: hub
+          fetch-depth: 0   # full history, so the home page can date each page by its last change
       - uses: actions/checkout@v4
         with:
           repository: ctidmississippi/sportsdrudge
@@ -113,6 +114,14 @@ jobs:
           test -f site/soccer/index.html
           grep -q "The Big Board" site/bigboard/index.html
           ls site site/bigboard | head -40
+      - name: Home page, guides and the site bar
+        run: |
+          # The home page, /guides/, the weekend guides and sitemap.xml are rebuilt from items.json every run,
+          # so the date, the next Ole Miss game and this weekend's picks stay current. If that fails, the
+          # committed copies stay. Then every page gets the one site bar (tools/sitebar.py), on the built copy only.
+          python3 hub/tools/build_home.py site || echo "Home build failed; keeping the committed home page"
+          python3 hub/tools/sitebar.py site
+          grep -q 'id="sitebar"' site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
