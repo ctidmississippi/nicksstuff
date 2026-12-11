@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-11",
+ "title": "Weekend viewing guide",
+ "dates": "Fri., Dec. 11 to Sun., Dec. 13, 2026",
+ "lede": "Every game worth a look this weekend, with where to watch it. Picks are shaded. All times Central.",
+ "must": [
+  "<b>Manchester City v Chelsea</b>, Saturday at 11:30 a.m. on NBC. Erling Haaland comes in off his 100th home goal for City, which made him the club's second-highest scorer of all time (Premier League).",
+  "<b>Rangers v Hibernian</b> in the Scottish League Cup final at Hampden Park, Sunday at 9 a.m. A trophy is on the line; Hibs reached the final by beating Hearts (Edinburgh Evening News, Irish News).",
+  "<b>An Ole Miss doubleheader</b> Saturday. The women host South Carolina State at noon in Oxford, and the men play UL Monroe at 1 p.m. in Southaven. Both stream on SEC Network+ (Ole Miss Athletics).",
+  "<b>Army–Navy</b>, Saturday at 2 p.m. on CBS from MetLife Stadium, then the <b>Heisman</b> at 6 p.m. on ABC. The finalists are Utah QB Devon Dampier, Wake Forest QB Gio Lopez, Miami QB Darian Mensah and Ohio State WR Jeremiah Smith (NCAA).",
+  "<b>The NFL Sunday</b>: Titans at Lions at noon and Giants at Seahawks at 3:25 p.m., both on FOX where your station carries them (NFL.com).",
+  "<b>Next Gen ATP Finals</b> close in Reggio Calabria: semifinals Saturday from noon, the final Sunday at 1 p.m. on Tennis TV."
+ ],
+ "collide": [
+  "<b>Saturday, 11:30 a.m. to 1:30 p.m.</b> City–Chelsea runs into the Ole Miss women at noon and the Next Gen semifinals.",
+  "<b>Saturday, 1 to 3 p.m.</b> The Ole Miss men overlap the first hour of Army–Navy.",
+  "<b>Sunday, 9 to 10 a.m.</b> The Rangers final overlaps the second halves of the three 8 a.m. Premier League games.",
+  "<b>Sunday, noon to 1 p.m.</b> The Titans kick off as Coventry–Villa ends; at 1 p.m. Palace–United, the Next Gen final and NBC's golf all begin."
+ ],
+ "days": [
+  {
+   "name": "Friday, Dec. 11",
+   "rows": [
+    {
+     "time": "7:00 a.m.",
+     "tag": "Tennis",
+     "event": "Next Gen ATP Finals, last round-robin day, Reggio Calabria (evening session not before 12:30 p.m.)",
+     "watch": "Tennis TV",
+     "pick": false
+    },
+    {
+     "time": "Noon–3 p.m.",
+     "tag": "Golf",
+     "event": "Grant Thornton Invitational, Round 1 (scramble), Tiburon GC, Naples, Fla.",
+     "watch": "Golf Channel",
+     "pick": false
+    }
+   ],
+   "notes": [
+    "A light day for team sports.",
+    "Next Gen ATP Finals times are posted in Italian time, seven hours ahead of Central."
+   ]
+  },
+  {
+   "name": "Saturday, Dec. 12",
+   "rows": [
+    {
+     "time": "9:00 a.m.",
+     "tag": "Premier League",
+     "event": "Liverpool v Leeds United",
+     "watch": "USA Network, Telemundo",
+     "pick": false
+    },
+    {
+     "time": "9:00 a.m.",
+     "tag": "Premier League",
+     "event": "Ipswich Town v Newcastle United",
+     "watch": "Peacock",
+     "pick": false
+    },
+    {
+     "time": "9:00 a.m.",
+     "tag": "Premier League",
+     "event": "Fulham v Brentford",
+     "watch": "Peacock",
+     "pick": false
+    },
+    {
+     "time": "11:00 a.m.",
+     "tag": "Bowl Season",
+     "event": "Celebration Bowl: South Carolina State v Prairie View A&amp;M, Atlanta",
+     "watch": "ABC",
+     "pick": false
+    },
+    {
+     "time": "11:30 a.m.",
+     "tag": "Premier League",
+     "event": "Manchester City v Chelsea",
+     "watch": "NBC, Telemundo",
+     "pick": true
+    },
+    {
+     "time": "Noon",
+     "tag": "Ole Miss",
+     "event": "Women’s basketball v South Carolina State, Oxford",
+     "watch": "SEC Network+ (ESPN app)",
+     "pick": true
+    },
+    {
+     "time": "Noon",
+     "tag": "Tennis",
+     "event": "Next Gen ATP Finals, semifinal 1 (semifinal 2 about 1:30 p.m.)",
+     "watch": "Tennis TV",
+     "pick": false
+    },
+    {
+     "time": "1:00 p.m.",
+     "tag": "Ole Miss",
+     "event": "Men’s basketball v UL Monroe, Southaven",
+     "watch": "SEC Network+ (ESPN app)",
+     "pick": true
+    },
+    {
+     "time": "1–4 p.m.",
+     "tag": "Golf",
+     "event": "Grant Thornton Invitational, Round 2 (alternate shot)",
+     "watch": "Golf Channel 1–2, NBC 2–4",
+     "pick": false
+    },
+    {
+     "time": "2:00 p.m.",
+     "tag": "College Football",
+     "event": "Army v Navy, MetLife Stadium",
+     "watch": "CBS, Paramount+",
+     "pick": true
+    },
+    {
+     "time": "5:30 p.m.",
+     "tag": "MLS",
+     "event": "Eastern Conference final: New England v Charlotte FC",
+     "watch": "Apple TV",
+     "pick": false
+    },
+    {
+     "time": "6:00 p.m.",
+     "tag": "College Football",
+     "event": "Heisman Trophy presentation",
+     "watch": "ABC",
+     "pick": false
+    },
+    {
+     "time": "8:00 p.m.",
+     "tag": "MLS",
+     "event": "Western Conference final: Vancouver v St. Louis City SC",
+     "watch": "Apple TV",
+     "pick": false
+    },
+    {
+     "time": "9:00 p.m.",
+     "tag": "Predators",
+     "event": "Nashville at Seattle Kraken",
+     "watch": "Predators TV (Scripps), ESPN+",
+     "pick": false
+    }
+   ],
+   "notes": [
+    "Premier League channels are from the league's own fixture calendar, updated Thursday.",
+    "The Celebration Bowl opens bowl season.",
+    "The Predators game is at Climate Pledge Arena in Seattle; theScore lists Scripps, Prime and ESPN+ among U.S. broadcasters."
+   ]
+  },
+  {
+   "name": "Sunday, Dec. 13",
+   "rows": [
+    {
+     "time": "8:00 a.m.",
+     "tag": "Premier League",
+     "event": "Brighton &amp; Hove Albion v Everton",
+     "watch": "USA Network",
+     "pick": false
+    },
+    {
+     "time": "8:00 a.m.",
+     "tag": "Premier League",
+     "event": "Sunderland v Nottingham Forest",
+     "watch": "Peacock",
+     "pick": false
+    },
+    {
+     "time": "8:00 a.m.",
+     "tag": "Premier League",
+     "event": "Arsenal v AFC Bournemouth",
+     "watch": "Peacock",
+     "pick": false
+    },
+    {
+     "time": "9:00 a.m.",
+     "tag": "Rangers",
+     "event": "Scottish League Cup final: Hibernian v Rangers, Hampden Park",
+     "watch": "Paramount+ (likely; see note)",
+     "pick": true
+    },
+    {
+     "time": "10:30 a.m.",
+     "tag": "Premier League",
+     "event": "Coventry City v Aston Villa",
+     "watch": "USA Network, Telemundo",
+     "pick": false
+    },
+    {
+     "time": "Noon",
+     "tag": "Titans",
+     "event": "Tennessee at Detroit Lions",
+     "watch": "FOX (regional)",
+     "pick": true
+    },
+    {
+     "time": "Noon–3 p.m.",
+     "tag": "Golf",
+     "event": "Grant Thornton Invitational, final round (four-ball)",
+     "watch": "Golf Channel noon–1, NBC 1–3",
+     "pick": false
+    },
+    {
+     "time": "1:00 p.m.",
+     "tag": "Premier League",
+     "event": "Crystal Palace v Manchester United",
+     "watch": "USA Network",
+     "pick": false
+    },
+    {
+     "time": "1:00 p.m.",
+     "tag": "Tennis",
+     "event": "Next Gen ATP Finals, final",
+     "watch": "Tennis TV",
+     "pick": false
+    },
+    {
+     "time": "3:25 p.m.",
+     "tag": "Giants",
+     "event": "New York at Seattle Seahawks",
+     "watch": "FOX (regional)",
+     "pick": true
+    }
+   ],
+   "notes": [
+    "The Scottish League Cup final kicks off at 3 p.m. in Glasgow and airs on Premier Sports in Britain. Paramount+ has carried Scottish League Cup games in the U.S., but this final is not confirmed.",
+    "FOX shows the Titans and Giants regionally, so check which one your local FOX station carries.",
+    "MLS Cup is next Friday, Dec. 18, between Saturday's two conference winners."
+   ]
+  }
+ ],
+ "sources": "Checked Friday morning, Dec. 11, against the Premier League, NFL.com, Ole Miss Athletics, MLSsoccer.com, NCAA.com, the ATP Tour, Golf.com, theScore, Paramount+ and the Edinburgh Evening News. Kickoff times can move; the league sites have the last word."
+}

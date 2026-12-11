@@ -1,0 +1,20 @@
+/* The site bar: one thin navy strip at the top of every page on nicholasncarr.com.
+   tools/sitebar.py inlines this file (with font paths filled in) into each page at build time,
+   so it needs no JavaScript and no extra request. Every rule is scoped to #sitebar so it
+   cannot disturb a page's own design, and a page's own CSS cannot easily disturb it. */
+@font-face{font-family:"Libre Franklin";font-style:normal;font-weight:100 900;font-display:swap;src:url(__FONTS__/LibreFranklin.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-style:italic;font-weight:100 900;font-display:swap;src:url(__FONTS__/LibreFranklin-Italic.woff2) format("woff2")}
+#sitebar{all:initial;display:block;position:relative;z-index:50;background:#14213d;border-bottom:3px solid #ce1126;
+  font:900 italic 12px/1 "Libre Franklin","Avenir Next","Arial Narrow",Arial,sans-serif;color:#fff;text-transform:uppercase;letter-spacing:.01em}
+#sitebar *{all:unset;box-sizing:border-box}
+#sitebar .sb-in{display:flex;align-items:stretch;max-width:1180px;margin:0 auto;padding:0 6px;overflow-x:auto;scrollbar-width:none}
+#sitebar .sb-in::-webkit-scrollbar{display:none}
+#sitebar a{display:flex;align-items:center;flex:none;min-height:32px;padding:0 9px;color:#fff;cursor:pointer;text-decoration:none;white-space:nowrap}
+#sitebar a.sb-home{font-size:14px;padding-right:14px;margin-right:4px;border-right:1px solid rgba(255,255,255,.35)}
+#sitebar a:hover{text-decoration:underline;text-underline-offset:3px}
+#sitebar a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+#sitebar a[aria-current]{background:#ce1126}
+#sitebar .sb-sp{flex:1 0 8px}
+#sitebar .sb-date{display:flex;align-items:center;flex:none;padding:0 9px;font-weight:700;font-style:normal;font-size:11px;opacity:.85;white-space:nowrap}
+@media (max-width:640px){#sitebar .sb-date{display:none}#sitebar a{padding:0 7px}}
+@media print{#sitebar{display:none!important}}
