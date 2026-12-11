@@ -22,7 +22,7 @@
    {"n": "Game sheet: vs. Clemson", "u": "/olemiss/clemson/game-sheet/", "d": "Maui Invitational, Nov. 23", "sub": true},
    {"n": "Scouting sheet: Clemson", "u": "/olemiss/clemson/scouting/", "d": "Before Maui", "sub": true}
   ]},
-  {"id": "guides", "title": "Guides", "col": 2, "items": [
+  {"id": "guides", "title": "Guides", "col": 1, "items": [
    {"n": "Weekend viewing guide", "u": "/guides/weekend/2026-12-11/", "d": "Dec. 11-13: what's on and where", "guide": "weekend"},
    {"n": "Sports Calendar 2027", "u": "/calendar/", "d": "Events, schedules, details"},
    {"n": "Weekend TV guide", "u": "/guides/tv/2026-12-04/", "d": "Dec. 4-6", "guide": "tv"},
@@ -39,7 +39,7 @@
    {"n": "The Track Agate", "u": "/track/", "d": "Track and field"},
    {"n": "The Summer Agate", "u": "/summer/", "d": "Olympic summer sports"}
   ]},
-  {"id": "more", "title": "Odds and ends", "col": 3, "items": [
+  {"id": "more", "title": "Odds and ends", "col": 2, "items": [
    {"n": "Green Monster", "u": "/fun/green-monster/", "d": "A Fenway-style scoreboard"}
   ]}
  ]

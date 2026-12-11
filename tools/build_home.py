@@ -119,13 +119,13 @@ def weekend_guides():
 
 
 # ------------------------------------------------------------------ pieces
-def rows(page, items):
+def rows(page, items, mark_new=False):
     li = []
     for it in items:
         if it.get("live"):
             meta = f'<span class="m live">{e(it["live"])}</span>' if it["live"] in ("Live", "Hourly") else f'<span class="m">{e(it["live"])}</span>'
         elif it["_date"]:
-            new = (TODAY - it["_date"]).days <= 3
+            new = mark_new and (TODAY - it["_date"]).days <= 3
             meta = f'<span class="m{" new" if new else ""}">{"New " if new else ""}{ap(it["_date"])}</span>'
         else:
             meta = ""
@@ -178,7 +178,7 @@ def weekend_box(page, wg):
 def newest_box(page):
     dated = [it for s in cat["sections"] for it in s["items"] if it["_date"] and "#" not in it["u"]]
     dated.sort(key=lambda it: it["_date"], reverse=True)
-    return (f'<section aria-label="Newest pages"><h2 class="h2b">New on the site</h2>{rows(page, dated[:6])}</section>')
+    return (f'<section aria-label="Newest pages"><h2 class="h2b">New on the site</h2>{rows(page, dated[:8], mark_new=True)}</section>')
 
 
 # ------------------------------------------------------------------ pages
@@ -186,15 +186,14 @@ def build_home():
     page = "index.html"
     wg = weekend_guides()
     secs = {s["id"]: s for s in cat["sections"]}
-    cols = {1: [], 2: [], 3: []}
+    cols = {1: [next_up(page)], 2: [weekend_box(page, wg)], 3: [newest_box(page)]}
     for s in cat["sections"]:
         cols[s["col"]].append(f'<section id="{s["id"]}" aria-labelledby="h-{s["id"]}"><h2 class="h2b" id="h-{s["id"]}">{e(s["title"])}</h2>{rows(page, s["items"])}</section>')
     dateline = f'{DAYFULL[TODAY.weekday()]}, {ap(TODAY, year=True)} | Scoreboards, agate and game programs | All times Central'
     body = (head(page, "Nick’s Stuff: scoreboards, agate and game programs",
                  "Hourly college scoreboards and standings, small-type agate pages, Ole Miss basketball game programs and weekend TV guides. Fan-made.")
             + mast("Nick&#8217;s Stuff", dateline, "Fan-made sports pages, set in small type. Rebuilt every hour.")
-            + f'<main id="main" class="wrap"><div class="lead3">{next_up(page)}{weekend_box(page, wg)}{newest_box(page)}</div>'
-            + '<div class="front">' + "".join(f'<div class="col">{"".join(cols[c])}</div>' for c in (1, 2, 3)) + "</div></main>"
+            + '<main id="main" class="wrap"><div class="front">' + "".join(f'<div class="col">{"".join(cols[c])}</div>' for c in (1, 2, 3)) + "</div></main>"
             + footer() + "\n</body>\n</html>\n")
     write(page, body)
 

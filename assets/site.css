@@ -62,7 +62,7 @@ h1,h2,h3,p{margin:0}
 .go:hover{text-decoration:underline}
 .picks{list-style:none;margin:2px 0 0;padding:0;font-size:12px;line-height:15.5px}
 .picks li{padding:2px 0;border-bottom:1px solid var(--rule);display:flex;gap:6px}
-.picks .tm{flex:none;width:62px;font-weight:800}
+.picks .tm{flex:none;width:86px;font-weight:800;white-space:nowrap}
 .picks .w{color:var(--muted)}
 
 /* page body text */
