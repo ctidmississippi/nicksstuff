@@ -2,7 +2,7 @@ import re, os
 s=open('index.html').read()
 head=s[:s.index('</head>')]
 head=re.sub(r'<title>.*?</title>','<title>The Winter Agate</title>',head,flags=re.S)
-head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Thursday, December 10, 2026')
+head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Friday, December 11, 2026')
 head+='<style>.agblock.watch{border:1px solid currentColor;padding:4px 6px 2px;background:rgba(127,127,127,.07)}.agblock.watch h5{margin-top:0}@media print{.seasonpage{break-before:page;margin-top:0}}</style>'
 scripts=s[s.index('<script>', s.index('<div class="colophon">')):]
 exec(open('winter_more.py').read())
@@ -35,14 +35,14 @@ def _pwhl_card():
         return [card('PWHL',f"{pwhl._nm(w)} {max(sa,sh)}, {pwhl._nm(l)} {min(sa,sh)}",'Final',g['when'].strftime('%a.'))]
     except Exception:
         return []
-strip='<section class="strip"><div class="hd">Latest Winners<span>Through Thursday morning, Dec. 10</span></div>'+''.join([
- card('Alpine · M GS','Marco Odermatt, SUI','56th win','Beaver Creek · Sun.'),
- card('Alpine · M SG','Raphael Haaser, AUT','1:09.76','Beaver Creek · Sat.'),
- card('Cross-country · M 20K','J.H. Klæbo, NOR','45:42.6','Trondheim · Sun.'),
- card('Speed · M 1,000','Jordan Stolz, USA','1:07.150','Heerenveen · Sat.'),
- card('Snowboard · M big air','Hiromu Watanabe, JPN','183.75','Beijing · Sat.'),
- card('Biathlon · M pursuit','Éric Perrot, FRA','31:32.6','Hochfilzen · Sat.'),
+strip='<section class="strip"><div class="hd">Latest Winners<span>Through Friday morning, Dec. 11</span></div>'+''.join([
+ card('Figure · men','Ilia Malinin, USA','298.23','Chongqing · Fri.'),
+ card('Figure · ice dance','Fournier Beaudry-Cizeron, FRA','215.69','Chongqing · Fri.'),
+ card('Biathlon · M sprint','Sebastian Samuelsson, SWE','22:55.4','Le Grand-Bornand · Fri.'),
  card('Biathlon · W sprint','Elvira Öberg, SWE','19:52.4','Le Grand-Bornand · Thu.'),
+ card('Speed · W 500','Femke Kok, NED','37.58','Stavanger · Fri.'),
+ card('Snowboard · M halfpipe','Ryusei Yamada, JPN','90.00','Secret Garden · Fri.'),
+ card('Snowboard · W halfpipe','Patti Zhou, CHN','91.25','Secret Garden · Fri.'),
  *_pwhl_card(),
 ])+'</section>'
 names=['This Week &amp; Calendar','2026-27 Season Calendar','Alpine Skiing','Nordic','Speedskating','Figure Skating','Short Track','Sliding','Snowboard','Freestyle','Curling','Hockey']
@@ -56,13 +56,13 @@ body=f'''</head>
 <h1>The Winter Agate</h1>
 <div class="motto">“Every slalom, every jump, every split. The Olympic winter sports, in small type.”</div>
 </header>
-<div class="dl"><span><b>Thursday Edition</b> · December 10, 2026</span><span>Oxford, Miss. — Results through Thursday morning, Dec. 10 · checked Thursday</span><span><b>Grand Prix Final opens today</b> · Chongqing · Women’s downhill Friday · Beaver Creek</span></div>
+<div class="dl"><span><b>Friday Edition</b> · December 11, 2026</span><span>Oxford, Miss. — Results through Friday morning, Dec. 11 · checked Friday</span><span><b>Malinin wins fourth Grand Prix Final</b> · Chongqing · Women’s downhill at noon · Beaver Creek</span></div>
 {nav}
 {strip}
 <div class="agate">
 {grp(names[0],cal)}{grp(names[2],alpine_m,alpine_w,alpine_sched)}{grp(names[3],nordic,xc,biath)}{grp(names[4],speed)}{grp(names[5],figure)}{grp(names[6],shorttrack)}{grp(names[7],sliding)}{grp(names[8],snow)}{grp(names[9],free)}{grp(names[10],curling)}{grp(names[11],hockey,wjc_block)}</div>
 <div class="agate seasonpage">{grp(names[1],season_blocks)}</div>
-<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, ProXCskiing and FasterSkier reports, checked Thursday, Dec. 10. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
+<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing and FasterSkier reports, checked Friday, Dec. 11. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
 </div>
 '''
 os.makedirs('out',exist_ok=True)
