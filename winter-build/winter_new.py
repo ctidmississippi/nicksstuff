@@ -1,7 +1,15 @@
-# Winter Agate refresh · Dec. 11, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 12, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
-alpine_m = block('Alpine World Cup · Men · Beaver Creek, Colo. · Dec. 4-6', [
+alpine_m = block('Alpine World Cup · Men · 2026-27', [
+  sub('Giant slalom · Val d’Isère, France · Sat., Dec. 12'),
+  row('1. Lucas Pinheiro Braathen, Brazil', '2:06.66', H),
+  row('2. Loïc Meillard, Switzerland', '+0.44'),
+  row('3. River Radamus, USA', '+0.50'),
+  row('4. Stefan Brennsteiner, Austria', '+0.68'),
+  row('5. Raphael Haaser, Austria', '+0.97'),
+  nt('Pinheiro Braathen led by 1.16 seconds after the first run and held on for his third giant slalom win of the season. Radamus had the fastest second run and climbed from 11th to third. Timon Haugan of Norway crashed in the first run and was taken down the hill on a sled.'),
+  sub('Beaver Creek, Colo. · Dec. 4-6'),
   sub('Giant slalom · Sun., Dec. 6'),
   row('1. Marco Odermatt, Switzerland', '56th career win', H),
   row('2. Lucas Pinheiro Braathen, Brazil', '+0.64'),
@@ -16,10 +24,18 @@ alpine_m = block('Alpine World Cup · Men · Beaver Creek, Colo. · Dec. 4-6', [
   row('2. Marco Schwarz, Austria', '+0.45'),
   row('3. Stefan Rogentin, Switzerland', '+0.46'),
   row('4. Giovanni Franzoni, Italy · 10. Cochran-Siegle, USA · 13. Franjo von Allmen, Switzerland', ''),
-  nt('Haaser’s first World Cup win came in his 111th start. Odermatt’s GS win was his 30th in the discipline, making him the third man to reach that mark (after Ingemar Stenmark and Marcel Hirscher), and it ended Pinheiro Braathen’s five-race GS winning streak. Thursday’s downhill and the men’s super-G at Copper Mountain were cancelled by weather; the lost downhill is rescheduled for Val Gardena.'),
+  nt('Haaser’s first World Cup win came in his 111th start. Odermatt’s GS win was his 30th in the discipline, making him the third man to reach that mark (after Ingemar Stenmark and Marcel Hirscher), and it ended Pinheiro Braathen’s five-race GS winning streak (before Val d’Isère). Thursday’s downhill and the men’s super-G at Copper Mountain were cancelled by weather; the lost downhill is rescheduled for Val Gardena.'),
 ])
 
-alpine_w = block('Alpine World Cup · Women · Killington, Vt. · Nov. 28-29', [
+alpine_w = block('Alpine World Cup · Women · 2026-27', [
+  sub('Downhill · Beaver Creek, Colo. · Fri., Dec. 11'),
+  row('1. Cornelia Hütter, Austria', '1:06.82', H),
+  row('2. Allison Mollin, USA', '+0.12'),
+  row('3. Ester Ledecká, Czechia', '+0.21'),
+  row('4. Sofia Goggia, Italy', '+0.34'),
+  row('5. Ricarda Haaser, Austria · 7. Jacqueline Wiles, USA', '+0.53'),
+  nt('Mollin reached a World Cup podium for the first time. Isabella Wright tied for eighth and Lauren Macuga, back from injury, was 14th. A second downhill is set for noon today.'),
+  sub('Killington, Vt. · Nov. 28-29'),
   sub('Slalom · Sun., Nov. 29'),
   row('1. Camille Rast, Switzerland', '5th career win', H),
   row('2. Lara Colturi, Albania', '+0.09'),
@@ -32,16 +48,14 @@ alpine_w = block('Alpine World Cup · Women · Killington, Vt. · Nov. 28-29', [
   row('Sölden GS (Oct. 24): 1. Moltzan; 2. Colturi; 3. Emma Aicher', ''),
   row('Levi SL (Nov. 14): 1. Aicher; 2. Colturi; 3. Katharina Truppe', ''),
   row('Overall leader after Killington: Lara Colturi, Albania', '', H),
-  nt('Shiffrin, in what she calls an “exploration season,” skipped the first two slaloms and stood on the podium in both Killington races. The two women’s giant slaloms at Tremblant, Que. (Dec. 5-6) were cancelled for lack of snow; FIS is looking for a new date. The women return Friday at Beaver Creek.'),
+  nt('Shiffrin, in what she calls an “exploration season,” skipped the first two slaloms and stood on the podium in both Killington races. The two women’s giant slaloms at Tremblant, Que. (Dec. 5-6) were cancelled for lack of snow; FIS is looking for a new date.'),
 ])
 
 alpine_sched = block('Alpine World Cup · Next two weeks', [
   sub('Women · Beaver Creek, Colo.'),
-  row('Downhill', 'today, Fri., Dec. 11 · noon CT', H),
-  row('Downhill', 'Sat., Dec. 12'),
+  row('Downhill', 'today, Sat., Dec. 12 · noon CT', H),
   row('Super-G (Mikaela Shiffrin set to race)', 'Sun., Dec. 13'),
   sub('Men'),
-  row('Val d’Isère, France · giant slalom', 'Sat., Dec. 12'),
   row('Val d’Isère, France · slalom', 'Sun., Dec. 13'),
   row('Val Gardena, Italy · downhill (rescheduled from Beaver Creek)', 'Thu., Dec. 17'),
   row('Val Gardena, Italy · super-G', 'Fri., Dec. 18'),
@@ -61,6 +75,11 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
 
 # ---- Nordic
 nordic = block('Ski Jumping · World Cup · 2026-27', [
+  sub('Titisee-Neustadt, Germany · Dec. 11-12'),
+  row('Men (Sat.): 1. Marius Lindvik, Norway; 2. Ryoyu Kobayashi, Japan 303.4; 3. Stephan Embacher, Austria 303.1', '307.9', H),
+  row('Women (Sat.): 1. Nika Prevc, Slovenia; 2. Ingvild Synnøve Midtskogen, Norway 276.8; 3. Yuki Ito, Japan 275.6', '279.5', H),
+  row('Men’s team (Fri.): 1. Austria; 2. Japan 1,073.1; 3. Norway 1,031.9', '1,086.9'),
+  row('Women’s overall: 1. Prevc 480; 2. Midtskogen 421; 3. Anna Odine Strøm 340', '', H),
   sub('Men'),
   row('Wisła, Poland · Sun., Dec. 6: 1. Stephan Embacher, Austria', '309.4 · 4th win', H),
   row('Wisła · Sat., Dec. 5: 1. Anže Lanišek, Slovenia; 2. Maximilian Ortner, Austria; 3. Jan Hörl, Austria', '299.6'),
@@ -68,7 +87,7 @@ nordic = block('Ski Jumping · World Cup · 2026-27', [
   row('Ruka · Nov. 28: 1. Embacher; 2. Sandro Hauswirth, Switzerland; 3. Marius Lindvik, Norway', '+6.9'),
   row('Lillehammer, Norway · Nov. 22: 1. Kristoffer Sundal, Norway; 2. Raffael Zimmermann, Austria; 3. Langmo', ''),
   row('Lillehammer · Nov. 21: 1. Embacher; 2. Halvor Egner Granerud, Norway', ''),
-  row('Overall leader: Stephan Embacher, Austria', '', H),
+  row('Overall leader after Wisła: Stephan Embacher, Austria', '', H),
   sub('Women'),
   row('Wisła · Sat., Dec. 5: 1. Ingvild Synnøve Midtskogen, Norway (18; hill record 133.0 m); 2. Nika Prevc, Slovenia', '+3.5', H),
   row('Wisła · Fri., Dec. 4: 1. Frida Westman, Sweden (first Swedish woman to win a World Cup event)', ''),
@@ -78,9 +97,8 @@ nordic = block('Ski Jumping · World Cup · 2026-27', [
   row('Lillehammer · Nov. 21: 1. Eirin Maria Kvandal; 2. Midtskogen; 3. Gyda Westvold Hansen (Norway 1-2-3, and 1-through-5)', ''),
   row('Mixed team · Lillehammer · Nov. 20: Norway', 'win'),
   sub('Next'),
-  row('Titisee-Neustadt, Germany · men’s team (result not in the reports available at press time)', 'today, 9:10 a.m.'),
-  row('Titisee-Neustadt · men’s individual', 'Sat. 8:40 a.m. · Sun. 8:30 a.m.'),
-  row('Titisee-Neustadt · women’s individual', 'Dec. 12-13'),
+  row('Titisee-Neustadt · men’s individual', 'Sun. 8:30 a.m.'),
+  row('Titisee-Neustadt · women’s individual', 'Sun. 6 a.m.'),
   row('Engelberg, Switzerland · men and women', 'Dec. 19-20'),
   row('Four Hills · women: Oberstdorf Dec. 28, Garmisch Dec. 31, Innsbruck Jan. 2, Bischofshofen Jan. 5', ''),
   row('Four Hills · men: Oberstdorf Dec. 29, Garmisch Jan. 1, Innsbruck Jan. 3, Bischofshofen Jan. 6', ''),
@@ -90,6 +108,10 @@ nordic = block('Ski Jumping · World Cup · 2026-27', [
 ])
 
 xc = block('Cross-Country · World Cup · 2026-27', [
+  sub('Davos, Switzerland · team sprints · Fri., Dec. 11'),
+  row('Men: 1. Norway (Johannes Høsflot Klæbo-Lars Heggen); 2. Italy (Davide Graz-Elia Barp); 3. Switzerland (Valerio Grond-Janik Riebli)', 'by 2.29', H),
+  row('Women: 1. Sweden (Maja Dahlqvist-Linn Svahn); 2. Germany II +4.37; 3. Sweden II +4.46', '18:11.10', H),
+  row('JC Schoonmaker-Gus Schumacher, USA', '8th'),
   sub('Trondheim, Norway · Dec. 4-6'),
   row('Men’s 20K skiathlon (Sun.): 1. Johannes Høsflot Klæbo; 2. Andreas Fjorden Ree; 3. Martin Løwstrøm Nyenget', '45:42.6', H),
   row('Men’s sprint, free (Sat.): 1. Lars Heggen; 2. Klæbo; 3. Harald Østberg Amundsen (all Norway)', '2:42.06'),
@@ -104,8 +126,7 @@ xc = block('Cross-Country · World Cup · 2026-27', [
   row('Men’s overall: 1. Klæbo 631; 2. Heggen 419; 3. Nyenget 410; 4. Iversen 355', ''),
   row('Men’s sprint: 1. Klæbo 203; 2. Heggen 191; 3. Jules Chappaz, France 151', ''),
   sub('Next'),
-  row('Davos, Switzerland · team sprint finals (results not in the reports available at press time)', 'today, from 11 a.m.'),
-  row('Davos · sprint finals: women 10 a.m., men 10:30 a.m.', 'Sat., Dec. 12'),
+  row('Davos · sprint: women 10 a.m., men 10:30 a.m. (results not in the reports available at press time)', 'today'),
   row('Davos · 5K heat mass start: men 4 a.m., women 7 a.m.', 'Sun., Dec. 13'),
   row('Tour de Ski · Les Rousses Jan. 1-3; Oberstdorf Jan. 5-6; Val di Fiemme Jan. 8-10', 'Jan. 1-10', H),
   row('Engadin, Switzerland', 'Jan. 22-24'),
@@ -118,13 +139,17 @@ xc = block('Cross-Country · World Cup · 2026-27', [
 
 biath = block('Biathlon · IBU World Cup · 2026-27', [
   sub('Le Grand-Bornand, France · Dec. 10-13 · stage 3'),
+  row('Men’s 12.5K pursuit (Sat.): 1. Sturla Holm Lægreid, Norway; 2. Tommaso Giacomel, Italy +6.8; 3. Éric Perrot, France +7.8', '29:53.9', H),
+  row('4. Sebastian Samuelsson, Sweden +7.9; 5. Martin Ponsiluoma, Sweden +9.0', ''),
+  row('Women’s 10K pursuit (Sat.): 1. Maren Kirkeeide, Norway (20 for 20 shooting); 2. Elvira Öberg, Sweden +18.0; 3. Océane Michelon, France +24.5', '27:14.3', H),
+  row('4. Lisa Vittozzi, Italy +34.1; 5. Lou Jeanmonnot, France +44.1', ''),
   row('Men’s 10K sprint (Fri.): 1. Sebastian Samuelsson, Sweden (clean); 2. Campbell Wright, USA +0.8; 3. Martin Ponsiluoma, Sweden +12.7', '22:55.4', H),
   row('4. Johan-Olav Botn, Norway +14.2; 5. Sturla Holm Lægreid, Norway +20.2; 6. Éric Perrot, France +32.9', ''),
   row('Women’s 7.5K sprint (Thu.): 1. Elvira Öberg, Sweden (10 for 10 shooting); 2. Lisa Vittozzi, Italy +20.5; 3. Karoline Offigstad Knotten, Norway +24.3', '19:52.4', H),
   row('4. Maren Kirkeeide, Norway +29.8; 5. Julia Kink, Germany; 6. Océane Michelon, France', ''),
-  row('Men’s overall: 1. Wright 355; 2. Perrot 320; 3. Lægreid 223', '', H),
-  row('Pursuits: women 5:15 a.m., men 7:45 a.m.', 'Sat., Dec. 12'),
-  nt('Wright missed his second World Cup win by eight tenths of a second and lengthened his lead in the yellow bib. Mass starts follow Sunday.'),
+  row('Men’s overall after Friday’s sprint: 1. Wright 355; 2. Perrot 320; 3. Lægreid 223', '', H),
+  row('Mass starts', 'Sun., Dec. 13'),
+  nt('Wright missed his second World Cup win by eight tenths of a second and lengthened his lead in the yellow bib.'),
   sub('Hochfilzen, Austria · Dec. 4-6'),
   row('Men’s 12.5K pursuit (Sat.): 1. Éric Perrot, France; 2. Sturla Holm Lægreid, Norway; 3. Campbell Wright, USA', '31:32.6', H),
   row('Men’s 10K sprint (Fri.): 1. Einar Hedegart, Norway; 2. Philipp Nawrath, Germany; 3. Perrot', ''),
@@ -151,9 +176,14 @@ biath = block('Biathlon · IBU World Cup · 2026-27', [
 
 speed = block('Speedskating · World Cup · 2026-27', [
   sub('World Cup 4 · Stavanger, Norway · Dec. 11-13'),
-  row('Women’s 500 (Fri.): 1. Femke Kok; 2. Angel Daleman; 3. Suzanne Schulting (all Netherlands)', '37.58', H),
-  nt('Kok’s second straight World Cup win at 500. The rest of Friday’s results (men’s 500, both 1,500s) were not in the reports available at press time.'),
-  sub('Saturday: both 1,000s, women’s 3,000, men’s 5,000'),
+  row('Men’s 1,000 (Sat.): 1. Ning Zhongyan, China (track record); 2. Jordan Stolz, USA 1:08.40; 3. Kjeld Nuis, Neth. 1:08.76', '1:07.92', H),
+  row('Women’s 1,000 (Sat.): 1. Ragne Wiklund, Norway; 2. Angel Daleman, Neth. 1:14.89; 3. Femke Kok, Neth. 1:14.93', '1:14.79', H),
+  row('Women’s 3,000 (Sat.): Ragne Wiklund, Norway', 'winner'),
+  row('Men’s 500 (Fri.): Jordan Stolz, USA (track record)', '34.42', H),
+  row('Men’s 1,500 (Fri.): 1. Ning Zhongyan; 2. Stolz 1:44.92; 3. Peder Kongshaug, Norway 1:45.35', '1:44.66'),
+  row('Women’s 1,500 (Fri.): 1. Wiklund; 2. Joy Beune, Neth. 1:55.80; 3. Valérie Maltais, Canada 1:56.45', '1:54.44'),
+  row('Women’s 500 (Fri.): 1. Kok; 2. Daleman 37.81; 3. Suzanne Schulting, Neth. 37.97', '37.58'),
+  nt('Saturday’s men’s 5,000 was not in the reports available at press time.'),
   sub('Sunday: second 500s, mass starts, team sprints'),
   sub('World Cup 3 · Heerenveen · Dec. 4-6 · Men'),
   row('500 (Sun.): Jordan Stolz, USA', '34.21', H),
@@ -177,11 +207,9 @@ figure = block('Figure Skating · Grand Prix', [
   row('Men (final): 1. Ilia Malinin, USA; 2. Daniel Grassl, Italy 287.01; 3. Kévin Aymoz, France 267.79', '298.23', H),
   row('4. Adam Siao Him Fa, France; 5. Kao Miura, Japan; 6. Mihhail Selevko, Estonia', ''),
   row('Ice dance (final): 1. Laurence Fournier Beaudry-Guillaume Cizeron, France; 2. Emilea Zingas-Vadym Kolesnik, USA 205.77; 3. Christina Carreira-Anthony Ponomarenko, USA 197.18', '215.69', H),
-  row('Women, short program: 1. Mao Shimada, Japan 85.11; 2. Ami Nakai, Japan 82.02; 3. Mone Chiba, Japan 76.49', 'free Sat. 5:30 a.m.'),
-  row('4. Alexandra Ignatova, neutral 75.38; 5. Niina Petrokina, Estonia 74.74; 6. Anastasiia Gubanova, Georgia 62.29', ''),
-  row('Pairs, short program: 1. Minerva Hase-Nikita Volodin, Germany 79.33; 2. Anastasiia Metelkina-Luka Berulava, Georgia 76.97; 3. Lia Pereira-Trennt Michaud, Canada 74.65', 'free Sat. 3:30 a.m.'),
-  row('4. Hocke-Kunkel, Germany 69.55; 5. Nagaoka-Moriguchi, Japan 69.32; 6. Efimova-Mitrofanov, USA 68.71', ''),
-  nt('Malinin shook off an early fall in the free skate to win his fourth straight Final, equaling Yuzuru Hanyu. He led Grassl by only 0.49 after the short program, in which he landed a quadruple Axel.'),
+  row('Women (final): 1. Mao Shimada, Japan; 2. Ami Nakai, Japan 234.41; 3. Mone Chiba, Japan 224.40', '247.42', H),
+  row('Pairs (final): 1. Minerva Hase-Nikita Volodin, Germany; 2. Anastasiia Metelkina-Luka Berulava, Georgia 210.59; 3. Lia Pereira-Trennt Michaud, Canada 205.24', '214.76', H),
+  nt('Malinin shook off an early fall in the free skate to win his fourth straight Final, equaling Yuzuru Hanyu. He led Grassl by only 0.49 after the short program, in which he landed a quadruple Axel. Japan swept the women’s podium.'),
   sub('NHK Trophy · Tokyo · Nov. 27-29 (final qualifier)'),
   row('Men: 1. Ilia Malinin, USA; 2. Kévin Aymoz, France; 3. Lukas Britschgi, Switzerland', '305.31', H),
   row('Women: 1. Jia Shin, South Korea; Mone Chiba, Japan second', ''),
@@ -210,14 +238,27 @@ shorttrack = block('Short Track · ISU World Tour', [
 ])
 
 sliding = block('Sliding · Luge, Bobsled, Skeleton', [
+  sub('Luge · PyeongChang, South Korea · Sat., Dec. 12'),
+  row('Women’s singles: 1. Ashley Farquharson, USA; 2. Madeleine Egle, Austria; 3. Julia Taubitz, Germany', 'by 0.082', H),
+  row('Women’s doubles: 1. Chevonne Forgan-Sophia Kirkby, USA; 2. Andrea Votter-Marion Oberhofer, Italy', 'by 0.391', H),
+  row('Men’s doubles: 1. Marcus Mueller-Ansel Haugsjaa, USA; 2. Thomas Steu-Wolfgang Kindl, Austria; 3. Zack Di Gregorio-Sean Hollander, USA', 'by 0.333', H),
+  row('Men’s singles', 'Sun., Dec. 13'),
   sub('Luge · Winterberg, Germany · Nov. 28-29'),
-  row('Women’s singles: 1. Dorothea Schwarz, Austria; 2. Julia Taubitz, Germany; 3. Madeleine Egle, Austria', '', H),
+  row('Women’s singles: 1. Dorothea Schwarz, Austria; 2. Julia Taubitz, Germany; 3. Madeleine Egle, Austria', ''),
   row('Team relay: 1. Austria (3:11.820); 2. United States; 3. Germany (3:12.288)', ''),
   nt('The U.S. took three top-three finishes in the opening weekend, including a team relay silver; Ashley Farquharson, the Olympic women’s bronze medalist, led the Americans. Men’s and doubles podiums were not in the reports available.'),
-  row('PyeongChang, South Korea', 'race week Dec. 7-13'),
   row('Yanqing, China', 'race week Dec. 14-20'),
   row('World Championships · Innsbruck-Igls, Austria', 'Feb. 1-7'),
-  sub('Bobsled · Altenberg, Germany'),
+  sub('Bobsled · Innsbruck-Igls, Austria'),
+  row('Monobob (Sat.): 1. Kaysha Love-Powell, USA (track record); 2. Kristen Bujnowski, USA; 3. Lisa Buckwitz, Germany +0.33', '', H),
+  row('4-man (Sat.): final result not in the reports available at press time', ''),
+  row('2-woman, then 4-man', 'Sun. 2 a.m. · 6 a.m.'),
+  row('4-man (Dec. 6): 1. Francesco Friedrich, Germany; 2. Adam Ammour, Germany +0.21; 3. Markus Treichl, Austria', ''),
+  row('2-woman (Dec. 6): 1. Laura Nolte-Deborah Levi, Germany; 2. Buckwitz +0.56; 3. Fiebig-Love-Powell', ''),
+  sub('Skeleton · Innsbruck-Igls · Fri., Dec. 11'),
+  row('Women: 1. Julia Erlacher, Austria (first World Cup win); Hannah Neise, Germany, and Zhao Dan, China, +0.05', '', H),
+  row('Men: tie for first, Amedeo Bagnis, Italy, and Jung Seunggi, South Korea; 3. Felix Keisinger, Germany +0.02', '', H),
+  sub('Bobsled · Altenberg, Germany · Nov. 27-29'),
   row('Two-woman: 1. Laura Nolte-Leonie Kluwig; 2. Lisa Buckwitz-Lauryn Siebert (+0.70); 3. Beierl (all Germany)', '', H),
   nt('Nolte, the Olympic two-woman champion, won the 2026-27 opener with the best time in both heats. Other Altenberg results (Nov. 27-29) were not in the reports available.'),
   sub('Defending 2025-26 champions'),
@@ -227,6 +268,9 @@ sliding = block('Sliding · Luge, Bobsled, Skeleton', [
 ])
 
 snow = block('Snowboard', [
+  sub('Snowboard cross · Cervinia, Italy · Sat., Dec. 12'),
+  row('Men: 1. Aidan Chollet, France; 2. Alessandro Hämmerle, Austria; 3. Jonas Chollet, France', '', H),
+  row('Women: 1. Josie Baff, Australia; 2. Léa Casta, France; 3. Fiona Caiolo Serra, France', '', H),
   sub('Halfpipe · Secret Garden, China · Fri., Dec. 11'),
   row('Men: 1. Ryusei Yamada, Japan; 2. Ruka Hirano, Japan 88.50; 3. David Hablützel, Switzerland 69.25', '90.00', H),
   row('Women: 1. Patti Zhou, China; 2. Rise Kudo, Japan 73.50; 3. Wu Shaotong, China 65.50', '91.25', H),
@@ -236,7 +280,6 @@ snow = block('Snowboard', [
   nt('Murase, the Olympic and world champion, has won both big air events this season. Kira Kimura, the Olympic big air champion, was fourth in the men’s final.'),
   sub('Next'),
   row('Slopestyle final · Breckenridge, Colo.', 'Sun., Dec. 13 · 1 p.m.', H),
-  row('Snowboard cross · Cervinia, Italy', 'Dec. 11-13'),
   row('Halfpipe · Copper Mountain, Colo. (U.S. Grand Prix)', 'Dec. 17-19'),
   nt('Women’s slopestyle qualifying at Breckenridge was moved up a day to Thursday because of forecast wind.'),
   row('Big air · Kreischberg, Austria', 'January'),
@@ -248,11 +291,19 @@ snow = block('Snowboard', [
 ])
 
 free = block('Freestyle Skiing', [
+  sub('Moguls · Ruka, Finland · Sat., Dec. 12'),
+  row('Women: 1. Jaelin Kauf, USA; 2. Rino Yanagimoto, Japan (0.12 back); 3. Alli Macuga, USA 74.59', '78.42', H),
+  nt('Kauf’s 19th World Cup win. The men’s result was not in the reports available at press time.'),
+  sub('Ski cross · Val Thorens, France'),
+  row('Men (Sat.): 1. Simone Deromedis, Italy; 2. Tim Hronek, Germany; 3. Florian Fischer, Germany', '', H),
+  row('Women (Sat.): 1. Sandra Näslund, Sweden; 2. Fanny Smith, Switzerland; 3. Katrin Ofner, Austria', '', H),
+  row('Dec. 10: Näslund (women; Daniela Maier, Germany, second); Youri Duplessis-Kergomard, France (men)', ''),
+  sub('Halfpipe · Secret Garden, China · Sat., Dec. 12'),
+  row('Women: 1. Indra Brown, Australia; 2. Liu Yishan, China 86.25; 3. Amy Fraser, Canada 83.75', '91.00', H),
+  row('Men: 1. Finley Melville Ives, N.Z.; 2. Matthew Labaugh, USA 89.75; 3. Hunter Hess, USA 88.00', '92.75', H),
   sub('Next'),
-  row('Moguls opener · Ruka, Finland', 'Sat., Dec. 12', H),
-  row('Slopestyle final · Breckenridge, Colo.', 'Sat., Dec. 12 · 1 p.m.'),
-  row('Halfpipe · Secret Garden, China', 'Dec. 9-12'),
-  row('Ski cross · season opener', 'December'),
+  row('Slopestyle final · Breckenridge, Colo.', 'today · 1 p.m.', H),
+  row('Moguls and dual moguls · Val St-Côme, Que.', 'Jan. 15-16'),
   row('Aerials · Lac-Beauport, Que.', 'Jan. 9-10'),
   row('World Championships · Montafon, Austria', 'March'),
   sub('Defending crystal globes · Men / Women'),
@@ -260,10 +311,12 @@ free = block('Freestyle Skiing', [
   row('Ski cross: Reece Howden, Canada / Sandra Näslund, Sweden', ''),
   row('Freeski overall: Henry Sildaru, Estonia / Kirsty Muir, Britain', ''),
   row('Halfpipe: Finley Melville Ives, N.Z. / Zoe Atkin, Britain', ''),
-  nt('Beijing freeski big air and Secret Garden freeski halfpipe results were not in the reports available. Eileen Gu won Olympic halfpipe gold in Livigno in February.'),
+  nt('Beijing freeski big air results were not in the reports available. Eileen Gu won Olympic halfpipe gold in Livigno in February.'),
 ])
 
 curling = block('Curling', [
+  sub('Next'),
+  row('Grand Slam · Players’ Cup · Kingston, Ont.', 'Dec. 15-20', H),
   sub('Grand Slam · Goldline Open · Thunder Bay, Ont. · Dec. 6'),
   row('Men’s final: Matt Dunstone, Canada 9, Grant Hardie, Scotland 4', 'second Slam this season', H),
   row('Women’s final: Ikue Kitazawa, Japan 8, Rachel Homan, Canada 6 (extra end)', 'first Slam title', H),
