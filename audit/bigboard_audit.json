@@ -1,90 +1,97 @@
 {
- "generated": "2026-12-12T01:40:51.108903+00:00",
- "raw_items": 15247,
- "raw_women": 485,
- "after_filters": 10930,
- "women_after_filters": 379,
- "clusters": 5114,
- "women_clusters": 120,
- "women_n2": 37,
- "all_n2": 811,
- "women_n5": 8,
- "all_n5": 158,
+ "generated": "2026-12-12T03:32:42.428449+00:00",
+ "raw_items": 15102,
+ "raw_women": 477,
+ "after_filters": 10794,
+ "women_after_filters": 368,
+ "clusters": 4994,
+ "women_clusters": 116,
+ "women_n2": 33,
+ "all_n2": 806,
+ "women_n5": 9,
+ "all_n5": 152,
  "top_women_clusters": [
   {
    "title": "Women's World Cup 2027: A group-by-group guide to all 32 teams",
    "sport": "soccer",
-   "outlets": 56,
+   "outlets": 58,
    "rank_in_sport": 1,
-   "score": 95.0
+   "score": 99.1
   },
   {
    "title": "New York Liberty hire James Wade as head coach",
    "sport": "other",
-   "outlets": 18,
+   "outlets": 17,
    "rank_in_sport": 1,
-   "score": 38.3
+   "score": 34.3
   },
   {
    "title": "England drawn against Morocco, Colombia and Denmark at Women's World Cup",
    "sport": "soccer",
    "outlets": 9,
    "rank_in_sport": 1,
-   "score": 27.9
+   "score": 29.1
   },
   {
-   "title": "Did FIFA break its own rules in drawing groups for the Women's World Cup?",
-   "sport": "soccer",
-   "outlets": 6,
-   "rank_in_sport": 1,
-   "score": 18.5
-  },
-  {
-   "title": "BYU\u2019s season comes to a close in Sweet 16 loss to Florida",
+   "title": "Nebraska volleyball vs. Texas: How to stream NCAA Sweet 16 game for FREE",
    "sport": "other",
    "outlets": 9,
    "rank_in_sport": 1,
-   "score": 17.2
+   "score": 18.2
   },
   {
-   "title": "Badger Volleyball Advances to Region Final",
-   "sport": "other",
+   "title": "Adam Silver says interim WNBA head will be NBA deputy commissioner Mark Tatum",
+   "sport": "nba",
    "outlets": 8,
    "rank_in_sport": 1,
-   "score": 16.7
+   "score": 17.0
   },
   {
-   "title": "UCLA women\u2019s volleyball hires Megan Moenoa as new coach",
+   "title": "UCLA women\u2019s volleyball snags USC coach in latest rivalry saga twist",
+   "sport": "other",
+   "outlets": 7,
+   "rank_in_sport": 1,
+   "score": 13.7
+  },
+  {
+   "title": "PHOTOS: Indiana volleyball falls to Wisconsin in Sweet 16",
+   "sport": "other",
+   "outlets": 7,
+   "rank_in_sport": 1,
+   "score": 13.7
+  },
+  {
+   "title": "Kentucky volleyball sweeps No. 4 seed Purdue to advance to Elite Eight",
    "sport": "other",
    "outlets": 5,
    "rank_in_sport": 1,
-   "score": 12.0
+   "score": 12.1
+  },
+  {
+   "title": "Elite Eight: Florida Volleyball Advances to NCAA Region Final",
+   "sport": "cbb",
+   "outlets": 5,
+   "rank_in_sport": 1,
+   "score": 11.0
   },
   {
    "title": "GEORGALAS RESIGNS; AIAZZI ELEVATED TO HEAD COACH",
    "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 10.6
+   "score": 9.9
   },
   {
-   "title": "Kentucky volleyball sweeps No. 4 seed Purdue to advance to Elite Eight",
+   "title": "Nebraska artist paints Husker volleyball picture",
    "sport": "other",
-   "outlets": 4,
+   "outlets": 3,
    "rank_in_sport": 1,
-   "score": 10.5
+   "score": 9.4
   },
   {
-   "title": "Vanderbilt & Duke Chase Program-1st Titles in 2026 College Cup Final",
+   "title": "Did FIFA break its own rules in drawing groups for the Women's World Cup?",
    "sport": "soccer",
-   "outlets": 4,
-   "rank_in_sport": 1,
-   "score": 9.2
-  },
-  {
-   "title": "NY Liberty Taps James Wade as Bev Yanez Heads to Atlanta City FC",
-   "sport": "other",
-   "outlets": 4,
+   "outlets": 2,
    "rank_in_sport": 1,
    "score": 9.0
   },
@@ -93,139 +100,132 @@
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 8.5
+   "score": 7.9
   },
   {
    "title": "Syracuse football roster news: Transfers, returning players and coaching changes (tracker)",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 8.5
+   "score": 7.9
   },
   {
-   "title": "Three Ways the Eagles Can Put a Stop to George Washington's Success on Saturday",
-   "sport": "cbb",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 8.3
-  },
-  {
-   "title": "Kentucky Volleyball sweeps Purdue and now faces Wisconsin in a Final Four rematch",
+   "title": "NCAA volleyball bracket 2026: Full list of selections, schedule and seeds for college tournament",
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.5
+   "score": 7.1
   },
   {
-   "title": "Penn State Volleyball Takes Care of Oregon, 1 Win Away from Final 4",
+   "title": "Steve Aird 'proud' of Indiana volleyball assistant coaches leaving for pro team",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.4
+   "score": 6.7
   },
   {
    "title": "IU volleyball caps historic year showing toughness, gratitude in NCAA Sweet Sixteen loss",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.8
+   "score": 6.3
   },
   {
    "title": "Sophie Cunningham enters free agency after costly trade",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.8
+   "score": 6.3
   },
   {
    "title": "Kansas volleyball brings in top Big 12 freshman Addison Massey from bitter rival K-State",
    "sport": "cfb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.7
-  },
-  {
-   "title": "Lara Somfai scores 23 points, No. 12 TCU women's homecourt win streak reaches 52 games",
-   "sport": "cfb",
-   "outlets": 5,
-   "rank_in_sport": 1,
-   "score": 6.6
-  },
-  {
-   "title": "No. 2 SMU vs. No. 1 Louisville Volleyball Regional Final",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.5
-  },
-  {
-   "title": "Nebraska volleyball vs. Texas: How to stream NCAA Sweet 16 game for FREE",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.5
+   "score": 6.2
   },
   {
    "title": "Sources: Vicky Jepson, U.S. Women's National Team U20 head coach, finalizing terms to be next Washington Spirit manager",
-   "sport": "soccer",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.5
+   "score": 6.1
   },
   {
    "title": "Indiana coach 'wouldn't be surprised' if Wisconsin volleyball reaches Final Four",
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.4
-  },
-  {
-   "title": "Lady Vols and UConn to square off Saturday",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.4
-  },
-  {
-   "title": "No. 2 Florida Sweeps No. 3 BYU in 2026 NCAA Volleyball Regionals Semifinal",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.4
+   "score": 6.0
   },
   {
    "title": "PWHL Detroit signs first player, three Olympic gold medalists",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 6.4
+   "score": 6.0
   },
   {
-   "title": "Longhorns Daily News: Texas volleyball\u2019s record-setting Sweet 16 streak continues",
+   "title": "No. 2 Florida Sweeps No. 3 BYU in 2026 NCAA Volleyball Regionals Semifinal",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
+   "score": 5.9
+  },
+  {
+   "title": "KC Current say goodbye to four assistant coaches after NWSL championship season",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.8
+  },
+  {
+   "title": "Former USWNT player: Brazil World Cup won\u2019t be a \u2018vacation\u2019",
+   "sport": "soccer",
+   "outlets": 1,
+   "rank_in_sport": 1,
    "score": 5.5
+  },
+  {
+   "title": "2027 Women's World Cup: Ireland can compete with 'world-class' USWNT, says boss",
+   "sport": "soccer",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 5.4
+  },
+  {
+   "title": "Adam Silver eyes early 2027 to name Engelbert's successor as WNBA commissioner",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 5.1
   },
   {
    "title": "Detroit women's sports bar faces zoning hurdle with city",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.0
+   "score": 4.7
+  },
+  {
+   "title": "Lara Somfai scores 23 points, No. 12 TCU women's homecourt win streak reaches 52 games",
+   "sport": "cfb",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 4.5
   },
   {
    "title": "Only 8% of Caitlin Clark-only WNBA viewers watched Aces-free Finals, Samba TV data shows",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.6
+   "score": 4.4
   }
  ],
  "women_dropped_by_filters": [
   "2027 FIFA Women's World Cup schedule: Dates, kickoff times for every match in Brazil",
+  "NCAA volleyball tournament bracket 2026: Updated schedule, TV channels, scores for college regional games",
   "Where to watch Nebraska vs. Texas volleyball today: Channel, live stream, time, TV schedule for NCAA game",
-  "USWNT schedule 2027: USA women's soccer games, dates, times, live stream and TV channel including World Cup",
   "Women\u2019s World Cup 2027 draw live updates: USWNT to face Sweden, Ireland, Philippines in Group H",
   "How to watch CSU Bakersfield vs. UCLA women's basketball: TV channel and streaming options for December 11",
   "How to watch Michigan vs. Maryland women's basketball: TV channel and streaming options for December 11",
@@ -234,7 +234,7 @@
   "Everything you need to know about the 2027 Women's World Cup draw",
   "England 2027 Women's World Cup draw: When, where are the games? How to watch, get tickets",
   "USWNT 2027 Women's World Cup Bracket, Full Schedule and Group Predictions After Draw",
-  "PGA and LPGA Tour Highlights: 2026 Grant Thornton Invitational, Round 1",
+  "Helena Franko Stats | Player Stats & More \u2013 WTA Official",
   "Here's what to know after the 2027 Women's World Cup draw in Brazil",
   "Here's what to know after the 2027 Women's World Cup draw in Brazil",
   "Newsday's 2026 All-Long Island girls volleyball team",
@@ -242,7 +242,6 @@
   "Why TSSAA voted to table potential boys volleyball sanctioning until April meeting",
   "What to know about Lady Vols vs UConn rivalry including Pat Summitt, Geno Auriemma",
   "TSSAA Legislative Council pushes back boys volleyball, addresses NIL collectives",
-  "What channel is Louisville volleyball vs. Tennessee in NCAA Tournament on today?",
   "What channel is Kentucky volleyball vs. Purdue in Sweet 16 on today?",
   "What channel is Wisconsin volleyball on today? Time, TV, streaming",
   "Aubrey Toti powers Lafayette in trying season: All-Metro girls volleyball player of the year",
@@ -256,13 +255,14 @@
   "Women's World Cup group stage predictions: Favorites USWNT, Spain to top groups, Jamaica to advance",
   "2027 FIFA Women's World Cup schedule: Dates, kickoff times for every match in Brazil",
   "Women's International Friendlies News, Scores, & Standings",
-  "USWNT 2027 Women's World Cup Bracket, Full Schedule and Group Predictions After Draw",
-  "Watch WSL build-up: Leaders Chelsea host high-flying London City Lionesses",
-  "Latest news and updates from the LPGA Tour",
-  "WNBA Ogs: Behind the Lens & Beyond the Court",
+  "Adam Silver eyes early 2027 to name Engelbert's successor as WNBA commissioner",
+  "Adam Silver says interim WNBA commissioner will be NBA deputy commissioner Mark Tatum",
+  "Mark Tatum Returns to Lead the WNBA on an Interim Basis",
   "Adam Silver: No Replacement Yet for WNBA\u2019s Engelbert",
+  "WNBA Ogs: Behind the Lens & Beyond the Court",
   "Indiana Fever, New York Liberty make Big hiring decisions | WNBA Today",
-  "WNBA commissioner search will likely extend into 2027, Adam Silver names interim leader"
+  "WNBA star Aziaha James has jersey retired at Princess Anne High School",
+  "\u201cTalked About Nothing Committal\u201d: WNBA Insider Offers Insight Into Her Conversation with Kelsey Mitchell Before WNBA Fre"
  ],
  "tone_dropped": [
   "Knicks Bulletin: \u2018He was a little bit of an idiot\u2019"
@@ -271,7 +271,7 @@
   {
    "title": "Women's World Cup 2027: A group-by-group guide to all 32 teams",
    "sport": "soccer",
-   "n": 56,
+   "n": 58,
    "sources": [
     "AP News",
     "BBC",
@@ -281,16 +281,16 @@
     "Bleacher Report",
     "Boston Globe Sports",
     "Boston Herald",
+    "CBC",
     "CBS Sports",
     "CNN",
-    "DAZN",
-    "Dallas News"
+    "DAZN"
    ]
   },
   {
    "title": "New York Liberty hire James Wade as head coach",
    "sport": "other",
-   "n": 18,
+   "n": 17,
    "sources": [
     "12newsnow.com",
     "9News",
@@ -324,40 +324,84 @@
    ]
   },
   {
-   "title": "Did FIFA break its own rules in drawing groups for the Women's World Cup?",
-   "sport": "soccer",
-   "n": 6,
-   "sources": [
-    "Boston Globe Sports",
-    "ClutchPoints",
-    "MARCA",
-    "Olympics",
-    "SB Nation",
-    "The Athletic",
-    "The New York Times"
-   ]
-  },
-  {
-   "title": "BYU\u2019s season comes to a close in Sweet 16 loss to Florida",
+   "title": "Nebraska volleyball vs. Texas: How to stream NCAA Sweet 16 game for FREE",
    "sport": "other",
    "n": 9,
    "sources": [
-    "Badger of Honor",
+    "Daily Emerald",
     "Deseret News",
+    "Fort Worth Star-Telegram",
+    "Lookout Eugene-Springfield",
+    "NJ.com",
+    "Omaha World-Herald",
+    "Onward State",
+    "OregonLive.com",
+    "PennLive",
+    "The Daily Collegian",
+    "The Register-Guard"
+   ]
+  },
+  {
+   "title": "Adam Silver says interim WNBA head will be NBA deputy commissioner Mark Tatum",
+   "sport": "nba",
+   "n": 8,
+   "sources": [
+    "Fort Worth Star-Telegram",
+    "HoopsHype",
+    "IndyStar",
+    "Sacramento Bee",
+    "Sporting News",
+    "Sportsnet.ca",
+    "The Athletic",
+    "The Seattle Times",
+    "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "UCLA women\u2019s volleyball snags USC coach in latest rivalry saga twist",
+   "sport": "other",
+   "n": 7,
+   "sources": [
+    "Daily Bruin",
+    "Los Angeles Daily News",
+    "NY Post Sports",
+    "New York Post",
+    "Orange County Register",
+    "UCLA Bruins",
+    "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "PHOTOS: Indiana volleyball falls to Wisconsin in Sweet 16",
+   "sport": "other",
+   "n": 7,
+   "sources": [
     "Indiana Daily Student",
     "IndyStar",
-    "Kansas City Star",
     "Milwaukee Journal Sentinel",
     "Sports Illustrated",
     "The Courier-Journal",
+    "The Hutchinson News",
     "The Topeka Capital-Journal",
     "Yahoo Sports"
    ]
   },
   {
-   "title": "Badger Volleyball Advances to Region Final",
+   "title": "Kentucky volleyball sweeps No. 4 seed Purdue to advance to Elite Eight",
    "sport": "other",
-   "n": 8,
+   "n": 5,
+   "sources": [
+    "A Sea Of Blue",
+    "FOX 56 News",
+    "Lexington Herald Leader",
+    "The Courier-Journal",
+    "WKYT"
+   ]
+  },
+  {
+   "title": "Elite Eight: Florida Volleyball Advances to NCAA Region Final",
+   "sport": "cbb",
+   "n": 5,
    "sources": [
     "Charlotte Observer",
     "Fort Worth Star-Telegram",
@@ -366,23 +410,8 @@
     "Pittsburgh Post-Gazette",
     "Raleigh News & Observer",
     "Sun Herald",
-    "WDEZ",
-    "WQOW",
     "WRUF 98.1 FM",
-    "WXOW",
     "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "UCLA women\u2019s volleyball hires Megan Moenoa as new coach",
-   "sport": "other",
-   "n": 5,
-   "sources": [
-    "Daily Bruin",
-    "Los Angeles Daily News",
-    "New York Post",
-    "Orange County Register",
-    "UCLA Bruins"
    ]
   },
   {
@@ -398,36 +427,13 @@
    ]
   },
   {
-   "title": "Kentucky volleyball sweeps No. 4 seed Purdue to advance to Elite Eight",
+   "title": "Nebraska artist paints Husker volleyball picture",
    "sport": "other",
-   "n": 4,
+   "n": 3,
    "sources": [
-    "FOX 56 News",
-    "Lexington Herald Leader",
-    "The Courier-Journal",
-    "WKYT"
-   ]
-  },
-  {
-   "title": "Vanderbilt & Duke Chase Program-1st Titles in 2026 College Cup Final",
-   "sport": "soccer",
-   "n": 4,
-   "sources": [
-    "Atlantic Coast Conference",
-    "ESPN",
-    "Just Women's Sports",
-    "Soccer America"
-   ]
-  },
-  {
-   "title": "NY Liberty Taps James Wade as Bev Yanez Heads to Atlanta City FC",
-   "sport": "other",
-   "n": 4,
-   "sources": [
-    "ESPN",
-    "Just Women's Sports",
-    "The Guardian",
-    "USA Today"
+    "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "KSNB",
+    "WOWT"
    ]
   },
   {
@@ -453,34 +459,6 @@
    ]
   },
   {
-   "title": "Three Ways the Eagles Can Put a Stop to George Washington's Success on Saturday",
-   "sport": "cbb",
-   "n": 3,
-   "sources": [
-    "247Sports",
-    "The Courier-Journal",
-    "Yahoo College Basketball"
-   ]
-  },
-  {
-   "title": "Kentucky Volleyball sweeps Purdue and now faces Wisconsin in a Final Four rematch",
-   "sport": "cbb",
-   "n": 2,
-   "sources": [
-    "A Sea Of Blue",
-    "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "Penn State Volleyball Takes Care of Oregon, 1 Win Away from Final 4",
-   "sport": "other",
-   "n": 2,
-   "sources": [
-    "Nittany Sports Now",
-    "The Daily Collegian"
-   ]
-  },
-  {
    "title": "IU volleyball caps historic year showing toughness, gratitude in NCAA Sweet Sixteen loss",
    "sport": "other",
    "n": 2,
@@ -496,29 +474,6 @@
    "sources": [
     "Clarin.com",
     "Lyndy's Sports Annuals"
-   ]
-  },
-  {
-   "title": "Lara Somfai scores 23 points, No. 12 TCU women's homecourt win streak reaches 52 games",
-   "sport": "cfb",
-   "n": 5,
-   "sources": [
-    "Houston Chronicle",
-    "Newsday",
-    "San Antonio Express-News",
-    "San Francisco Chronicle",
-    "The Washington Post",
-    "Toronto Star",
-    "theScore"
-   ]
-  },
-  {
-   "title": "No. 2 SMU vs. No. 1 Louisville Volleyball Regional Final",
-   "sport": "other",
-   "n": 2,
-   "sources": [
-    "Atlantic Coast Conference",
-    "Dallas Hoops Journal"
    ]
   },
   {
@@ -538,17 +493,29 @@
    "sources": [
     "Belleville News-Democrat",
     "Bellingham Herald",
+    "Bradenton Herald",
     "Charlotte Observer",
     "Raleigh News & Observer"
    ]
   },
   {
-   "title": "Longhorns Daily News: Texas volleyball\u2019s record-setting Sweet 16 streak continues",
+   "title": "KC Current say goodbye to four assistant coaches after NWSL championship season",
    "sport": "other",
    "n": 2,
    "sources": [
-    "Burnt Orange Nation",
+    "Kansas City Star",
     "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "Lara Somfai scores 23 points, No. 12 TCU women's homecourt win streak reaches 52 games",
+   "sport": "cfb",
+   "n": 3,
+   "sources": [
+    "Houston Chronicle",
+    "San Francisco Chronicle",
+    "Toronto Star",
+    "theScore"
    ]
   },
   {
@@ -561,19 +528,8 @@
    ]
   },
   {
-   "title": "Louisville volleyball survives 5-set scare vs. Tennessee in Sweet 16",
-   "sport": "other",
-   "n": 3,
-   "sources": [
-    "Knoxville News Sentinel",
-    "Lexington Herald Leader",
-    "The Courier-Journal",
-    "The Tennessean"
-   ]
-  },
-  {
    "title": "Paige Bueckers Talks Unrivaled, Azzi Fudd, Wings' WNBA Playoffs Loss and More in B/R Interview",
-   "sport": "nba",
+   "sport": "nfl",
    "n": 2,
    "sources": [
     "Bleacher Report",
@@ -585,6 +541,7 @@
    "sport": "other",
    "n": 2,
    "sources": [
+    "Cincinnati Enquirer",
     "The Des Moines Register",
     "The Detroit News",
     "The Tennessean"
@@ -595,8 +552,8 @@
   {
    "title": "MLB players reject proposal to shorten season in lockout talks",
    "sport": "mlb",
-   "n": 12,
-   "score": 343.5,
+   "n": 11,
+   "score": 330.9,
    "sources": [
     "AP News",
     "Baltimore Sun",
@@ -611,7 +568,6 @@
     "Orlando Sentinel",
     "San Diego Union-Tribune",
     "Sun Sentinel",
-    "Tampa Bay Times",
     "The Denver Post",
     "USA Today"
    ]
@@ -620,26 +576,13 @@
    "title": "MLB Lockout: Union Rejects Shorter Season, Expanded Playoffs",
    "sport": "mlb",
    "n": 6,
-   "score": 271.8,
+   "score": 271.1,
    "sources": [
     "CBS Sports",
     "Cleveland.com Sports",
     "Front Office Sports",
     "MLB Trade Rumors",
-    "RealGM",
-    "USA Today"
-   ]
-  },
-  {
-   "title": "\u201cAnti-American\u201d \u2013 Rep. Dave Min Criticizes \u201cGreedy\u201d MLB Owners and Commissioner Rob Manfred Over Salary Cap Is",
-   "sport": "mlb",
-   "n": 5,
-   "score": 259.5,
-   "sources": [
-    "Baltimore Sun",
-    "College Football Network",
-    "RealGM",
-    "Sports Business Journal",
+    "Sportsnet",
     "USA Today"
    ]
   },
@@ -647,7 +590,7 @@
    "title": "MLB\u2019s lockout could cost the Cactus League millions. They sent Rob Manfred a letter.",
    "sport": "mlb",
    "n": 4,
-   "score": 249.4,
+   "score": 248.8,
    "sources": [
     "AP News",
     "Sports Business Journal",
@@ -656,10 +599,22 @@
    ]
   },
   {
+   "title": "\u201cAnti-American\u201d \u2013 Rep. Dave Min Criticizes \u201cGreedy\u201d MLB Owners and Commissioner Rob Manfred Over Salary Cap Is",
+   "sport": "mlb",
+   "n": 4,
+   "score": 247.8,
+   "sources": [
+    "Baltimore Sun",
+    "College Football Network",
+    "Sports Business Journal",
+    "USA Today"
+   ]
+  },
+  {
    "title": "Women's World Cup 2027: A group-by-group guide to all 32 teams",
    "sport": "soccer",
-   "n": 56,
-   "score": 95.0,
+   "n": 58,
+   "score": 99.1,
    "sources": [
     "AP News",
     "BBC",
@@ -669,6 +624,7 @@
     "Bleacher Report",
     "Boston Globe Sports",
     "Boston Herald",
+    "CBC",
     "CBS Sports",
     "CNN",
     "DAZN",
@@ -684,15 +640,14 @@
     "Hartford Courant",
     "Houston Chronicle",
     "Just Women's Sports",
-    "LA Times Sports",
-    "London Evening Standard"
+    "LA Times Sports"
    ]
   },
   {
-   "title": "Wake Forest GM Rob Schlaeger to join Jake Dickert at Michigan: Source",
+   "title": "Wake Forest is in the CFP but lost its coach. How good is the job replacing Jake Dickert?",
    "sport": "cfb",
    "n": 45,
-   "score": 73.5,
+   "score": 68.4,
    "sources": [
     "247Sports",
     "AL.com",
@@ -725,7 +680,7 @@
    "title": "Pelicans trade Trey Murphy III, Jordan Poole to Nets for Michael Porter Jr. and more",
    "sport": "nba",
    "n": 36,
-   "score": 51.1,
+   "score": 51.5,
    "sources": [
     "AP News",
     "Baltimore Sun",
@@ -755,78 +710,14 @@
    ]
   },
   {
-   "title": "Tyson Fury vs. Anthony Joshua LIVE round-by-round updates",
+   "title": "Matt Patricia resigns after two years as Ohio State defensive coordinator",
    "sport": "other",
-   "n": 33,
-   "score": 50.1,
-   "sources": [
-    "AP News",
-    "BBC",
-    "BBC Sport",
-    "Baltimore Sun",
-    "Bleacher Report",
-    "Bloody Elbow",
-    "Boxing Scene",
-    "DAZN",
-    "Diario AS",
-    "ESPN",
-    "London Evening Standard",
-    "MMA Junkie",
-    "NY Post Sports",
-    "Netflix",
-    "Newsday",
-    "Orange County Register",
-    "Orlando Sentinel",
-    "San Francisco Chronicle",
-    "Sherdog",
-    "Sporting Life",
-    "Sporting News",
-    "Sports Business Journal",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN"
-   ]
-  },
-  {
-   "title": "Jake Dickert leaving Wake Forest is the product of a broken system. It's only going to get worse",
-   "sport": "cfb",
-   "n": 26,
-   "score": 49.4,
+   "n": 27,
+   "score": 51.4,
    "sources": [
     "247Sports",
     "AL.com",
     "Athlon Sports",
-    "Baltimore Sun",
-    "Bleacher Report",
-    "Buffalo News",
-    "CBS College Football",
-    "CBS News",
-    "Charlotte Observer",
-    "ClutchPoints",
-    "College Football Network",
-    "Defector",
-    "Detroit Free Press",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Milwaukee Journal Sentinel",
-    "Omaha World-Herald",
-    "On3",
-    "Pro Football Network",
-    "Raleigh News & Observer",
-    "SB Nation",
-    "STLtoday.com",
-    "Sacramento Bee"
-   ]
-  },
-  {
-   "title": "Matt Patricia resigns after two years as Ohio State defensive coordinator",
-   "sport": "other",
-   "n": 25,
-   "score": 47.5,
-   "sources": [
-    "AL.com",
     "Baltimore Sun",
     "Bleacher Report",
     "Boston Globe Sports",
@@ -848,16 +739,179 @@
     "Saturday Down South",
     "Sports Illustrated",
     "Sportsnet.ca",
+    "Sun Herald"
+   ]
+  },
+  {
+   "title": "Anthony Joshua beats Tyson Fury on majority decision, crowd boos negative tactics",
+   "sport": "other",
+   "n": 34,
+   "score": 49.9,
+   "sources": [
+    "BBC",
+    "Baltimore Sun",
+    "Bleacher Report",
+    "Bloody Elbow",
+    "Boxing Scene",
+    "CNN",
+    "DAZN",
+    "Diario AS",
+    "ESPN",
+    "Las Vegas Review-Journal",
+    "London Evening Standard",
+    "MMA Fighting",
+    "MMA Junkie",
+    "Max Boxing",
+    "Netflix",
+    "Newsday",
+    "Orange County Register",
+    "San Francisco Chronicle",
+    "Sherdog",
+    "Sporting Life",
+    "Sporting News",
+    "Sports Illustrated",
+    "Sportsnet",
+    "Sportsnet.ca",
+    "The Athletic"
+   ]
+  },
+  {
+   "title": "Jake Dickert leaving Wake Forest is the product of a broken system. It's only going to get worse",
+   "sport": "cfb",
+   "n": 27,
+   "score": 46.5,
+   "sources": [
+    "247Sports",
+    "AL.com",
+    "Athlon Sports",
+    "Baltimore Sun",
+    "Bleacher Report",
+    "Buffalo News",
+    "CBS College Football",
+    "CBS News",
+    "Charlotte Observer",
+    "ClutchPoints",
+    "College Football Network",
+    "Defector",
+    "Detroit Free Press",
+    "Fort Worth Star-Telegram",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Milwaukee Journal Sentinel",
+    "NY Post Sports",
+    "Omaha World-Herald",
+    "On3",
+    "Pro Football Network",
+    "Raleigh News & Observer",
+    "SB Nation",
+    "STLtoday.com",
+    "Sacramento Bee"
+   ]
+  },
+  {
+   "title": "Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse",
+   "sport": "nba",
+   "n": 21,
+   "score": 42.4,
+   "sources": [
+    "AP News",
+    "Bleacher Report",
+    "Boston Herald",
+    "Boston.com",
+    "CBS NBA",
+    "CBS Sports",
+    "ClutchPoints",
+    "Deadspin",
+    "Fox News",
+    "HoopsHype",
+    "Houston Chronicle",
+    "IndyStar",
+    "NBA.com",
+    "Newsday",
+    "Orlando Sentinel",
+    "San Antonio Express-News",
+    "San Francisco Chronicle",
+    "Sportando",
+    "Sports Illustrated",
+    "The New York Times",
+    "The Washington Post",
+    "Toronto Star",
+    "Yahoo NBA",
+    "Yahoo Sports",
+    "Yardbarker"
+   ]
+  },
+  {
+   "title": "Lions, tight end Sam LaPorta agree to 4-year, $76 million contract extension",
+   "sport": "nfl",
+   "n": 23,
+   "score": 37.9,
+   "sources": [
+    "Bleacher Report",
+    "CBS NFL",
+    "Charlotte Observer",
+    "ClutchPoints",
+    "Detroit Free Press",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "Fox News",
+    "Fox Sports",
+    "Miami Herald",
+    "NBC Sports",
+    "NFL.com",
+    "NY Post Sports",
+    "Pro Football Rumors",
+    "Pro Football Talk",
+    "Raleigh News & Observer",
+    "RealGM",
+    "Reuters",
+    "Sacramento Bee",
+    "San Francisco Chronicle",
+    "Sportsnet",
+    "TSN",
+    "The Athletic",
+    "The Athletic NFL",
+    "The Detroit News"
+   ]
+  },
+  {
+   "title": "LSU offensive coordinator Charlie Weis Jr. accepts same role at Alabama",
+   "sport": "cfb",
+   "n": 22,
+   "score": 37.7,
+   "sources": [
+    "247Sports",
+    "Bleacher Report",
+    "CBS College Football",
+    "CBS Sports",
+    "ClutchPoints",
+    "Dallas News",
+    "ESPN",
+    "Football Scoop",
+    "Fort Worth Star-Telegram",
+    "Houston Chronicle",
+    "Kansas City Star",
+    "Miami Herald",
+    "Newsday",
+    "On3",
+    "Reuters",
+    "San Francisco Chronicle",
+    "Saturday Down South",
+    "Sports Illustrated",
     "Sun Herald",
     "TSN",
-    "The Athletic"
+    "The Athletic",
+    "The New York Times",
+    "The Washington Post",
+    "Toronto Star",
+    "USA Today"
    ]
   },
   {
    "title": "Netflix outspends Fox to win U.S.\u00a0TV rights to men\u2019s World Cup in 2030, 2034: Sources",
    "sport": "soccer",
-   "n": 17,
-   "score": 41.2,
+   "n": 16,
+   "score": 35.7,
    "sources": [
     "Awful Announcing",
     "BBC",
@@ -871,7 +925,6 @@
     "NBC Sports",
     "Pro Football Talk",
     "Sportico",
-    "Sporting News",
     "Sports Business Journal",
     "Sports Media Watch",
     "The Athletic",
@@ -882,68 +935,40 @@
    ]
   },
   {
-   "title": "Why the NBA Cup is in Indiana, not Vegas, and how Hinkle Fieldhouse is transforming",
-   "sport": "nba",
-   "n": 26,
-   "score": 38.9,
-   "sources": [
-    "AP News",
-    "Bleacher Report",
-    "Boston Globe Sports",
-    "Boston Herald",
-    "Boston.com",
-    "CBS NBA",
-    "CBS Sports",
-    "ClutchPoints",
-    "Deadspin",
-    "Deseret News",
-    "Eurohoops",
-    "Fox News",
-    "HoopsHype",
-    "Houston Chronicle",
-    "IndyStar",
-    "NBA.com",
-    "Newsday",
-    "Orlando Sentinel",
-    "San Antonio Express-News",
-    "San Francisco Chronicle",
-    "Sportando",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Athletic NBA"
-   ]
-  },
-  {
-   "title": "Hugo Lloris: LAFC goalkeeper and France World Cup winner announces retirement",
-   "sport": "soccer",
+   "title": "Texas OL Paris Patterson to enter the NCAA transfer portal",
+   "sport": "cfb",
    "n": 15,
-   "score": 38.5,
+   "score": 35.7,
    "sources": [
+    "247Sports",
+    "AL.com",
+    "Bleacher Report",
+    "Charlotte Observer",
+    "ClutchPoints",
+    "College Football Network",
+    "Dallas News",
     "ESPN",
-    "Goal.com",
-    "Houston Chronicle",
-    "LA Times Sports",
-    "London Evening Standard",
-    "MLSsoccer.com",
-    "NY Post Sports",
-    "Newsday",
-    "Orange County Register",
+    "Fort Worth Star-Telegram",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "On3",
+    "Orlando Sentinel",
+    "Raleigh News & Observer",
     "Reuters",
-    "San Francisco Chronicle",
-    "The Athletic",
-    "The Independent",
-    "The New York Times",
-    "The Washington Post",
-    "Toronto Star",
-    "Yahoo Soccer"
+    "Sacramento Bee",
+    "Sports Illustrated",
+    "Sun Herald",
+    "Sun Sentinel",
+    "The State",
+    "Yahoo College Football",
+    "theScore"
    ]
   },
   {
    "title": "New York Liberty hire James Wade as head coach",
    "sport": "other",
-   "n": 18,
-   "score": 38.3,
+   "n": 17,
+   "score": 34.3,
    "sources": [
     "12newsnow.com",
     "9News",
@@ -963,254 +988,88 @@
     "WCNC",
     "Winsidr",
     "Yahoo NBA",
-    "Yahoo Sports",
-    "\u61c2\u7403\u5e1d"
-   ]
-  },
-  {
-   "title": "Lions, tight end Sam LaPorta agree to 4-year, $76 million contract extension",
-   "sport": "nfl",
-   "n": 21,
-   "score": 37.5,
-   "sources": [
-    "Bleacher Report",
-    "Charlotte Observer",
-    "ClutchPoints",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "Fox News",
-    "Fox Sports",
-    "Miami Herald",
-    "NBC Sports",
-    "NFL.com",
-    "Pro Football Rumors",
-    "Pro Football Talk",
-    "Raleigh News & Observer",
-    "RealGM",
-    "Reuters",
-    "Sacramento Bee",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The Athletic NFL",
-    "The Detroit News",
-    "The New York Times",
-    "The Washington Post",
-    "Toronto Star",
-    "USA Today"
-   ]
-  },
-  {
-   "title": "Rangers trade Braden Schneider to Sabres for Ryan McLeod",
-   "sport": "nhl",
-   "n": 26,
-   "score": 36.2,
-   "sources": [
-    "Bleacher Report",
-    "Buffalo News",
-    "DAZN",
-    "Daily Faceoff",
-    "ESPN",
-    "Houston Chronicle",
-    "Kansas City Star",
-    "Miami Herald",
-    "NBC Sports NHL",
-    "NHL Trade Rumors",
-    "NHL.com",
-    "Newsday",
-    "Pro Hockey Rumors",
-    "PuckGM | PuckPedia",
-    "PuckPedia",
-    "Raleigh News & Observer",
-    "RealGM",
-    "Reuters",
-    "San Francisco Chronicle",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The Hockey News",
-    "The New York Times"
-   ]
-  },
-  {
-   "title": "Adam Silver 'hopeful' for NBA expansion to Seattle, Las Vegas in 2029-30; Seattle team would be SuperSonics",
-   "sport": "nba",
-   "n": 19,
-   "score": 34.5,
-   "sources": [
-    "AP News",
-    "Bleacher Report",
-    "CBS NBA",
-    "College Football Network",
-    "ESPN",
-    "Globe and Mail",
-    "HoopsHype",
-    "Houston Chronicle",
-    "IndyStar",
-    "LA Times Sports",
-    "Las Vegas Review-Journal",
-    "Newsday",
-    "Orlando Sentinel",
-    "San Antonio Express-News",
-    "San Francisco Chronicle",
-    "Sportsnet",
-    "Sportsnet.ca",
-    "TSN",
-    "The Washington Post",
-    "Yahoo Sports",
-    "theScore"
-   ]
-  },
-  {
-   "title": "LSU offensive coordinator Charlie Weis Jr. accepts same role at Alabama",
-   "sport": "cfb",
-   "n": 20,
-   "score": 33.7,
-   "sources": [
-    "247Sports",
-    "AL.com",
-    "Bleacher Report",
-    "CBS College Football",
-    "CBS Sports",
-    "ClutchPoints",
-    "Dallas News",
-    "ESPN",
-    "Football Scoop",
-    "Fort Worth Star-Telegram",
-    "Newsday",
-    "On3",
-    "Reuters",
-    "Saturday Down South",
-    "Sun Herald",
-    "The Arkansas Democrat-Gazette",
-    "The Athletic",
-    "The Clarion-Ledger",
-    "The New York Times",
-    "USA Today",
-    "Yahoo College Football",
-    "Yardbarker",
-    "theScore"
+    "Yahoo Sports"
    ]
   },
   {
    "title": "Allison Mollin, youngest skier in Beaver Creek downhill, authors a World Cup breakthrough",
    "sport": "other",
    "n": 14,
-   "score": 32.2,
+   "score": 33.7,
    "sources": [
     "Athens Daily Review",
+    "Audacy",
     "CBC",
-    "Corsicana Daily Sun",
     "Dayton Daily News",
     "Houston Chronicle",
+    "Idaho Press",
     "International Ski and Snowboard Federation (FIS)",
-    "KTVN",
     "NBC Sports",
     "Nordic Mag",
     "Olympics",
     "San Francisco Chronicle",
+    "The Herald Journal",
     "Toronto Star",
     "WV News",
-    "Yahoo Sports",
     "couriernews.com"
    ]
   },
   {
-   "title": "Zaire Wade, son of Dwyane Wade, charged with attempted murder, animal cruelty",
-   "sport": "nba",
-   "n": 19,
-   "score": 30.9,
+   "title": "Ohio State's Jeremiah Smith wins Maxwell and Biletnikoff awards a day before Heisman ceremony",
+   "sport": "cfb",
+   "n": 14,
+   "score": 32.4,
    "sources": [
-    "AP News",
-    "Boston Herald",
-    "CBS NBA",
-    "CBS News",
-    "Charlotte Observer",
-    "Chicago Sun-Times",
+    "247Sports",
+    "Big Ten Conference",
+    "CBS College Football",
+    "CBS Sports",
     "Chicago Tribune",
-    "College Football Network",
-    "ESPN",
-    "Hartford Courant",
+    "Cleveland.com Sports",
+    "ClutchPoints",
+    "Fort Worth Star-Telegram",
     "Houston Chronicle",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "NBC News",
+    "Newsday",
+    "Raleigh News & Observer",
+    "Sacramento Bee",
+    "Saturday Down South",
+    "Sun Herald",
+    "The Columbus Dispatch",
+    "The Salt Lake Tribune",
+    "Toronto Star",
+    "Yahoo College Football",
+    "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "Hugo Lloris: LAFC goalkeeper and France World Cup winner announces retirement",
+   "sport": "soccer",
+   "n": 14,
+   "score": 32.3,
+   "sources": [
+    "ESPN",
+    "Goal.com",
+    "Houston Chronicle",
+    "LA Times Sports",
+    "London Evening Standard",
+    "MLSsoccer.com",
+    "Newsday",
     "Orange County Register",
     "Reuters",
-    "San Diego Union-Tribune",
     "San Francisco Chronicle",
-    "Sun Sentinel",
-    "The Athletic NBA",
-    "The Detroit News",
-    "The Guardian",
-    "The Mercury News",
-    "The New York Times"
-   ]
-  },
-  {
-   "title": "Hundreds of rugby brain injury claims thrown out by High Court",
-   "sport": "other",
-   "n": 19,
-   "score": 30.0,
-   "sources": [
-    "All Out Rugby League",
-    "BBC",
-    "BBC Sport",
-    "Bluefield Daily Telegraph",
-    "Bozeman Daily Chronicle",
-    "Channel 4",
-    "Eagle-Tribune",
-    "Globe and Mail",
-    "Newswav",
-    "Sky News",
-    "Sporting News AU",
     "The Athletic",
+    "The Independent",
     "The New York Times",
-    "The Spec",
-    "The Straits Times",
-    "The Times",
+    "The Washington Post",
     "Toronto Star",
-    "UA.NEWS",
-    "Yahoo",
-    "\u61c2\u7403\u5e1d"
-   ]
-  },
-  {
-   "title": "Ilia Malinin, with unprecedented combo, wins fourth straight Grand Prix Final",
-   "sport": "other",
-   "n": 18,
-   "score": 29.3,
-   "sources": [
-    "Bleacher Report",
-    "China Daily",
-    "Houston Chronicle",
-    "Japan Today",
-    "KarloBag.eu",
-    "Kelowna Courier",
-    "NBC Olympics",
-    "NBC Sports",
-    "Olympic Channel",
-    "Olympics",
-    "Penticton Herald",
-    "Reuters",
-    "Sacramento Bee",
-    "San Francisco Chronicle",
-    "Sportsnet",
-    "TODAY.com",
-    "The Athletic",
-    "The New York Times",
-    "Toronto Star",
-    "U.S. Figure Skating",
-    "\u6bce\u65e5\u65b0\u805e"
+    "Yahoo Soccer"
    ]
   },
   {
    "title": "England drawn against Morocco, Colombia and Denmark at Women's World Cup",
    "sport": "soccer",
    "n": 9,
-   "score": 27.9,
+   "score": 29.1,
    "sources": [
     "BBC",
     "BBC Football",
@@ -1225,38 +1084,164 @@
    ]
   },
   {
-   "title": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
-   "sport": "nfl",
-   "n": 15,
-   "score": 27.1,
+   "title": "Rangers acquire Ryan McLeod from Sabres for Braden Schneider",
+   "sport": "nhl",
+   "n": 20,
+   "score": 28.9,
    "sources": [
     "Bleacher Report",
-    "CBS NFL",
-    "Chicago Sun-Times",
-    "Deseret News",
-    "Detroit Free Press",
-    "Forbes",
-    "Globe and Mail",
-    "Lexington Herald Leader",
-    "NFL.com",
-    "Orange County Register",
+    "DAZN",
+    "Daily Faceoff",
+    "ESPN",
+    "Houston Chronicle",
+    "Kansas City Star",
+    "Miami Herald",
+    "NBC Sports NHL",
+    "NHL Trade Rumors",
+    "NHL.com",
+    "Newsday",
+    "PuckGM | PuckPedia",
+    "Raleigh News & Observer",
+    "Reuters",
+    "San Francisco Chronicle",
+    "Sports Illustrated",
+    "Sportsnet",
+    "The Hockey News",
+    "The New York Times",
+    "The Washington Post",
+    "Toronto Star",
+    "Yahoo NHL",
+    "Yardbarker"
+   ]
+  },
+  {
+   "title": "UMass mutually parts ways with basketball coach Frank Martin 1 week after audio leak",
+   "sport": "other",
+   "n": 9,
+   "score": 27.9,
+   "sources": [
+    "Boston Globe Sports",
+    "CBS College Basketball",
+    "CBS Sports",
+    "ClutchPoints",
+    "ESPN",
+    "Newsday",
+    "On3",
+    "The Athletic",
+    "The New York Times",
+    "Toronto Star",
+    "Yahoo College Basketball",
+    "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "Watch Tyson Fury-Anthony Joshua ref scold boxers for boring fight",
+   "sport": "other",
+   "n": 13,
+   "score": 27.6,
+   "sources": [
+    "AP News",
+    "ESPN",
+    "Houston Chronicle",
+    "London Evening Standard",
     "Orlando Sentinel",
-    "PGA.com",
+    "Reuters",
+    "Sky Sports",
+    "Sports Business Journal",
+    "TSN",
+    "The Independent",
+    "The Washington Post",
+    "Toronto Star",
+    "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "Golden Knights owner abandons pursuit to bring NBA team to Las Vegas",
+   "sport": "nba",
+   "n": 14,
+   "score": 27.6,
+   "sources": [
+    "AP News",
+    "Bleacher Report",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "Globe and Mail",
+    "Houston Chronicle",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "Newsday",
+    "Raleigh News & Observer",
+    "Reuters",
     "Sacramento Bee",
-    "Sun Sentinel",
-    "The Denver Post",
-    "Truist Championship \u2013 PGA TOUR",
+    "San Antonio Express-News",
+    "San Francisco Chronicle",
+    "Sportsnet",
+    "Sportsnet.ca",
+    "TSN",
+    "The State",
+    "The Washington Post",
+    "theScore"
+   ]
+  },
+  {
+   "title": "Hundreds of rugby brain injury claims thrown out by High Court",
+   "sport": "other",
+   "n": 18,
+   "score": 26.9,
+   "sources": [
+    "All Out Rugby League",
+    "BBC",
+    "BBC Sport",
+    "Bozeman Daily Chronicle",
+    "Channel 4",
+    "Eagle-Tribune",
+    "Globe and Mail",
+    "Herald Bulletin",
+    "Sky News",
+    "Sporting News AU",
+    "The Athletic",
+    "The New York Times",
+    "The Spec",
+    "The Straits Times",
+    "The Times",
+    "Toronto Star",
+    "UA.NEWS",
+    "Yahoo",
+    "\u61c2\u7403\u5e1d"
+   ]
+  },
+  {
+   "title": "Adam Silver says Seattle would get SuperSonics name, history back in NBA expansion",
+   "sport": "nba",
+   "n": 14,
+   "score": 26.8,
+   "sources": [
+    "Bleacher Report",
+    "CBS NBA",
+    "ClutchPoints",
+    "College Football Network",
+    "Deseret News",
+    "Front Office Sports",
+    "HoopsHype",
+    "LA Times Sports",
+    "Las Vegas Review-Journal",
+    "RealGM",
+    "Sportsnet",
+    "Sportsnet.ca",
+    "The Athletic",
+    "The Athletic NBA",
+    "The New York Times",
+    "Yahoo NBA",
     "Yahoo Sports"
    ]
   },
   {
    "title": "Bills OLB Rousseau (knee) ruled out for SNF vs. Packers",
    "sport": "nfl",
-   "n": 14,
-   "score": 26.9,
+   "n": 13,
+   "score": 26.8,
    "sources": [
     "Buffalo News",
-    "ClutchPoints",
     "ESPN",
     "Houston Chronicle",
     "Miami Herald",
@@ -1275,38 +1260,126 @@
    ]
   },
   {
-   "title": "Ohio State\u2019s Jeremiah Smith wins 2026 Biletnikoff Award",
-   "sport": "cfb",
-   "n": 15,
-   "score": 26.8,
+   "title": "Browns starting running back Quinshon Judkins out for huge Week 14 game",
+   "sport": "nfl",
+   "n": 13,
+   "score": 26.7,
    "sources": [
     "247Sports",
-    "AP News",
-    "Buffalo News",
-    "CBS College Football",
-    "Charlotte Observer",
-    "Chicago Tribune",
     "Cleveland.com Sports",
     "ClutchPoints",
-    "Fort Worth Star-Telegram",
-    "Omaha World-Herald",
+    "ESPN",
+    "Houston Chronicle",
+    "Lexington Herald Leader",
+    "NY Post Sports",
     "Raleigh News & Observer",
-    "STLtoday.com",
-    "Sacramento Bee",
-    "Saturday Down South",
+    "San Francisco Chronicle",
     "Sun Herald",
-    "The Columbus Dispatch",
-    "The Salt Lake Tribune",
-    "Yahoo College Football",
-    "Yahoo Sports",
+    "TSN",
+    "The Atlanta Journal-Constitution",
+    "The Washington Post",
+    "Toronto Star",
+    "Yahoo NFL",
     "Yardbarker"
+   ]
+  },
+  {
+   "title": "Lions RB Gibbs (ankle) returns to practice, feels \u2018really good\u2019",
+   "sport": "nfl",
+   "n": 12,
+   "score": 25.7,
+   "sources": [
+    "Bleacher Report",
+    "Detroit Free Press",
+    "ESPN",
+    "NBC Sports",
+    "Newsday",
+    "San Francisco Chronicle",
+    "Sports Illustrated",
+    "TSN",
+    "The Washington Post",
+    "Toronto Star",
+    "Yardbarker",
+    "theScore"
+   ]
+  },
+  {
+   "title": "Martin Bakole scores crushing third-round KO of Deontay Wilder on Tyson Fury vs. Anthony Joshua undercard",
+   "sport": "other",
+   "n": 12,
+   "score": 25.2,
+   "sources": [
+    "Bleacher Report",
+    "Bloody Elbow",
+    "Boxing News 24/7",
+    "Boxing Scene",
+    "CBS Sports",
+    "DAZN",
+    "ESPN",
+    "Sky Sports",
+    "Sun Herald",
+    "The Independent",
+    "The Tuscaloosa News",
+    "Yardbarker"
+   ]
+  },
+  {
+   "title": "Ilia Malinin, with unprecedented combo, wins fourth straight Grand Prix Final",
+   "sport": "other",
+   "n": 16,
+   "score": 25.1,
+   "sources": [
+    "Bleacher Report",
+    "China Daily",
+    "Devdiscourse",
+    "Houston Chronicle",
+    "Japan Today",
+    "NBC Olympics",
+    "NBC Sports",
+    "Olympic Channel",
+    "Olympics",
+    "Penticton Herald",
+    "Reuters",
+    "Sacramento Bee",
+    "San Francisco Chronicle",
+    "TODAY.com",
+    "The Athletic",
+    "The New York Times",
+    "Toronto Star",
+    "U.S. Figure Skating",
+    "\u6bce\u65e5\u65b0\u805e"
+   ]
+  },
+  {
+   "title": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
+   "sport": "nfl",
+   "n": 15,
+   "score": 25.0,
+   "sources": [
+    "Bleacher Report",
+    "CBS NFL",
+    "Chicago Sun-Times",
+    "Deseret News",
+    "Detroit Free Press",
+    "Forbes",
+    "Globe and Mail",
+    "Lexington Herald Leader",
+    "NFL.com",
+    "Orange County Register",
+    "Orlando Sentinel",
+    "PGA.com",
+    "Sacramento Bee",
+    "San Diego Union-Tribune",
+    "Sun Sentinel",
+    "The Denver Post",
+    "Yahoo Sports"
    ]
   },
   {
    "title": "NBA trade rumors 2026-27: Anthony Davis headlines a flood of trade rumors",
    "sport": "nba",
    "n": 10,
-   "score": 26.7,
+   "score": 24.8,
    "sources": [
     "Bleacher Report",
     "CBS NBA",
@@ -1321,142 +1394,40 @@
    ]
   },
   {
-   "title": "Former Wisconsin-Whitewater wrestler convicted of killing gymnast Kara Welsh",
+   "title": "Zaire Wade, son of Dwyane Wade, charged with attempted murder, animal cruelty",
    "sport": "other",
-   "n": 16,
-   "score": 25.7,
-   "sources": [
-    "101 WIXX",
-    "Chicago Tribune",
-    "Fox News",
-    "NBC 5 Chicago",
-    "NBC News",
-    "New York Post",
-    "Patch",
-    "People.com",
-    "Spectrum News",
-    "TMJ4 News",
-    "The New York Times",
-    "The Quad-City Times",
-    "True Crime News",
-    "WFTV",
-    "WLUK",
-    "WSAW",
-    "whas11.com"
-   ]
-  },
-  {
-   "title": "Browns running back Quinshon Judkins out for Sunday's game vs. Falcons because of a concussion",
-   "sport": "nfl",
-   "n": 12,
-   "score": 25.0,
-   "sources": [
-    "247Sports",
-    "Athlon Sports",
-    "Cleveland.com Sports",
-    "ClutchPoints",
-    "ESPN",
-    "Lexington Herald Leader",
-    "NBC Sports",
-    "NY Post Sports",
-    "Raleigh News & Observer",
-    "Sun Herald",
-    "The Atlanta Journal-Constitution",
-    "Toronto Star",
-    "Yahoo NFL",
-    "Yahoo Sports",
-    "Yardbarker"
-   ]
-  },
-  {
-   "title": "Dianna Russini shuts down Bill Belichick-Cowboys speculation",
-   "sport": "nfl",
-   "n": 12,
-   "score": 24.9,
-   "sources": [
-    "Awful Announcing",
-    "Bleacher Report",
-    "Charlotte Observer",
-    "College Football Network",
-    "Kansas City Star",
-    "MARCA",
-    "Miami Herald",
-    "On3",
-    "Pro Football Network",
-    "Pro Football Rumors",
-    "Raleigh News & Observer",
-    "Reuters",
-    "Sports Illustrated",
-    "Sun Herald",
-    "The State",
-    "Yardbarker"
-   ]
-  },
-  {
-   "title": "Shooter kills 1, injures another at Milwaukee mosque",
-   "sport": "other",
-   "n": 12,
-   "score": 24.3,
+   "n": 15,
+   "score": 24.1,
    "sources": [
     "AP News",
-    "CNN",
-    "Fox News",
+    "Boston Herald",
+    "CBS NBA",
+    "Charlotte Observer",
+    "Chicago Sun-Times",
+    "Chicago Tribune",
+    "College Football Network",
+    "Fort Worth Star-Telegram",
     "Hartford Courant",
-    "MARCA",
-    "Milwaukee Journal Sentinel",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
     "NBC News",
     "Orange County Register",
-    "Orlando Sentinel",
-    "Sun Sentinel",
-    "The Denver Post",
-    "The Guardian",
-    "The Mercury News",
-    "WSJ"
-   ]
-  },
-  {
-   "title": "Jaxson Dart unlikely to return to the Giants for the playoffs",
-   "sport": "nfl",
-   "n": 11,
-   "score": 23.9,
-   "sources": [
-    "Bleacher Report",
-    "ESPN",
-    "Miami Herald",
-    "NBC Sports",
-    "NJ.com",
-    "Newsday",
-    "Pro Football Rumors",
-    "Pro Football Talk",
     "Reuters",
-    "TSN",
-    "Yardbarker"
-   ]
-  },
-  {
-   "title": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
-   "sport": "nfl",
-   "n": 11,
-   "score": 23.8,
-   "sources": [
-    "Bleacher Report",
-    "Detroit Free Press",
-    "ESPN",
-    "NBC Sports",
-    "Newsday",
-    "San Francisco Chronicle",
-    "Sports Illustrated",
-    "The Washington Post",
-    "Toronto Star",
-    "Yardbarker",
-    "theScore"
+    "San Diego Union-Tribune",
+    "Sun Sentinel",
+    "The Athletic NBA",
+    "The Detroit News",
+    "The Mercury News",
+    "The New York Times",
+    "Yahoo NBA"
    ]
   },
   {
    "title": "Falcons Extend K Jake Moody",
    "sport": "nfl",
    "n": 11,
-   "score": 23.6,
+   "score": 23.3,
    "sources": [
     "Charlotte Observer",
     "ESPN",
@@ -1479,55 +1450,56 @@
    ]
   },
   {
-   "title": "Zverev and Rybakina named World Tennis champions of the year",
+   "title": "Aftermath of a deadly shooting at a Milwaukee mosque, in photos",
    "sport": "other",
-   "n": 14,
-   "score": 23.3,
+   "n": 12,
+   "score": 22.9,
    "sources": [
     "AP News",
-    "Bozeman Daily Chronicle",
-    "ESPN",
-    "Kursiv Media",
-    "Newsday",
-    "Reuters",
-    "RiverBender.com",
-    "San Francisco Chronicle",
-    "Tennis Now",
-    "The Washington Post",
-    "Toronto Star",
-    "USTA",
-    "WHIO TV",
-    "Yahoo Sports"
+    "CNN",
+    "Diario AS",
+    "Fox News",
+    "MARCA",
+    "Milwaukee Journal Sentinel",
+    "NBC News",
+    "Sun Sentinel",
+    "The Denver Post",
+    "The Guardian",
+    "The Mercury News",
+    "WSJ"
    ]
   },
   {
-   "title": "Charles Oliveira believes he's redefining what it means to hold the BMF title ahead of UFC 335",
+   "title": "Jaxson Dart unlikely to return to the Giants for the playoffs",
+   "sport": "nfl",
+   "n": 11,
+   "score": 22.3,
+   "sources": [
+    "Bleacher Report",
+    "ESPN",
+    "Miami Herald",
+    "NBC Sports",
+    "NJ.com",
+    "Newsday",
+    "Pro Football Rumors",
+    "Pro Football Talk",
+    "Reuters",
+    "TSN",
+    "Yardbarker"
+   ]
+  },
+  {
+   "title": "QB Keelon Russell re-signs to return to Alabama in 2027",
    "sport": "other",
    "n": 11,
-   "score": 22.8,
-   "sources": [
-    "Bloody Elbow",
-    "CBS Sports",
-    "MARCA",
-    "MMA Fighting",
-    "MMA Junkie",
-    "Sherdog",
-    "Sportsnet",
-    "The Washington Post",
-    "Toronto Star",
-    "UFC.com",
-    "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "Alabama football re-signs Lotzeir Brooks for 2027 season",
-   "sport": "cfb",
-   "n": 10,
-   "score": 22.7,
+   "score": 22.2,
    "sources": [
     "AL.com",
+    "Charlotte Observer",
     "ClutchPoints",
     "ESPN",
+    "Lexington Herald Leader",
+    "Miami Herald",
     "On3",
     "PennLive",
     "Raleigh News & Observer",
@@ -1535,20 +1507,41 @@
     "Saturday Down South",
     "Sun Herald",
     "The Seattle Times",
-    "Yahoo College Football",
+    "The State",
     "Yahoo Sports",
+    "theScore"
+   ]
+  },
+  {
+   "title": "Team Romero & Koivun take the lead in day one",
+   "sport": "other",
+   "n": 10,
+   "score": 22.2,
+   "sources": [
+    "Athlon Sports",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "Houston Chronicle",
+    "Kansas City Star",
+    "Newsday",
+    "Orlando Sentinel",
+    "San Francisco Chronicle",
+    "Sky Sports",
+    "The Washington Post",
+    "Toronto Star",
     "theScore"
    ]
   },
   {
    "title": "NBA's new prize for Dunk Contest winner: A trading card worth $1 million",
    "sport": "nba",
-   "n": 10,
-   "score": 21.9,
+   "n": 11,
+   "score": 22.2,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
     "ESPN",
+    "Fox News",
     "HoopsHype",
     "Sacramento Bee",
     "TSN",
@@ -1559,57 +1552,17 @@
     "azcentral.com and The Arizona Republic",
     "theScore"
    ]
-  },
-  {
-   "title": "President Trump signs Muhammad Ali American Boxing Revival Act backed by Dana White",
-   "sport": "other",
-   "n": 11,
-   "score": 21.0,
-   "sources": [
-    "AP News",
-    "Boston Herald",
-    "Boxing Scene",
-    "FOX 9 Minneapolis-St. Paul",
-    "Fox News",
-    "Hartford Courant",
-    "Las Vegas Review-Journal",
-    "London Evening Standard",
-    "Orange County Register",
-    "Orlando Sentinel",
-    "Sun Sentinel",
-    "The Athletic",
-    "WDRB",
-    "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "Bukayo Saka 'a week or 10 days' away from team training, says Arsenal manager Mikel Arteta",
-   "sport": "soccer",
-   "n": 9,
-   "score": 20.5,
-   "sources": [
-    "BBC",
-    "Diario AS",
-    "ESPN",
-    "Football London",
-    "Goal.com",
-    "London Evening Standard",
-    "RealGM",
-    "The Athletic",
-    "The Independent",
-    "The New York Times"
-   ]
   }
  ],
  "by_sport_women": {
-  "other": 79,
-  "nba": 3,
-  "cfb": 5,
-  "mlb": 3,
-  "cbb": 9,
-  "nfl": 1,
+  "mlb": 2,
+  "other": 78,
+  "cbb": 7,
+  "nba": 5,
   "media": 1,
-  "soccer": 17,
-  "nhl": 2
+  "nhl": 1,
+  "nfl": 2,
+  "cfb": 5,
+  "soccer": 15
  }
 }
