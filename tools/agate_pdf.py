@@ -32,6 +32,8 @@ NAMES = {
 # script in tabs; its ledger is the full table of every game, with live scores.
 SOURCE = {"bowl": "bowl/ledger/"}
 QUERY = {"bowl": "?embed=1"}
+# Agates that build their own one-page PDF (agatekit/pdf.py, 8 pt landscape). Keep that file; just link it.
+OWN_PDF = ("playoffs", "sec", "tennis", "madness", "worldcup")
 
 PRINT_CSS = """<style id="agate-pdf-css">
 @media print{
@@ -91,19 +93,25 @@ def add_link(index, pdf_name):
 
 def main():
     site = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "site")
+    made, failed = [], []
+    for name in OWN_PDF:
+        index, pdf_name = os.path.join(site, name, "index.html"), NAMES[name] + ".pdf"
+        if os.path.isfile(index) and os.path.isfile(os.path.join(site, name, pdf_name)) and add_link(index, pdf_name):
+            made.append(f"{name}/{pdf_name} (own)")
     engine = "weasyprint" if os.environ.get("PDF_ENGINE") == "weasyprint" else chrome()
     if not engine:
         print("agate PDFs: no Chrome found; skipped")
         return
     srv = serve(site)
     base = f"http://127.0.0.1:{srv.server_address[1]}/"
-    made, failed = [], []
     start = time.time()
     for d in AGATE_DIRS + EXTRA_DIRS:
         if time.time() - start > 480:  # keep the hourly publish quick
             failed.append(f"{d}: out of time")
             continue
         name = d.strip("/")
+        if name in OWN_PDF:
+            continue
         index = os.path.join(site, d, "index.html")
         src_dir = SOURCE.get(name, d)
         src = os.path.join(site, src_dir, "index.html")

@@ -221,7 +221,6 @@ def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a tea
     flt = (f'<div class="filter"><input id="q" type="search" placeholder="{e_(filter_hint)}" aria-label="Filter"></div>'
            if filter_hint else "")
     lede_h = f'<p class="lede">{lede}</p>' if lede else ""
-    pdf_link = f'<a href="{pdf}.pdf" style="font-weight:700">Print it (PDF)</a>' if pdf else ""
     html_ = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e_(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -230,7 +229,7 @@ def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a tea
 <header class="mast"><div class="kick">{e_(kicker)}</div><h1>{e_(title)}</h1>
 <div class="dateline"><span>{TODAY.strftime('%A, %B %-d, %Y')}</span><span>All times Central</span><span>Updated {stamp}</span></div></header>
 {lede_h}
-<nav><a href="/#agates" style="font-weight:700">← Agates</a>{nav}{pdf_link}</nav>
+<nav><a href="/#agates" style="font-weight:700">← Agates</a>{nav}</nav>
 {flt}
 <main>{body}</main>
 <footer><p>{footer}</p></footer>
