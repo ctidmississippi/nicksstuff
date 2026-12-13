@@ -133,6 +133,11 @@ jobs:
           python3 hub/tools/build_home.py site || echo "Home build failed; keeping the committed home page"
           python3 hub/tools/sitebar.py site
           grep -q 'id="sitebar"' site/index.html
+      - name: Agate PDFs
+        run: |
+          # Every agate page gets a print-ready PDF, printed by headless Chrome from this run's fresh page,
+          # and a PDF link in its site bar (tools/agate_pdf.py). A page that fails to print keeps no link.
+          timeout 600 python3 hub/tools/agate_pdf.py site || echo "Agate PDFs failed; pages publish without them"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
