@@ -5,19 +5,8 @@ from zoneinfo import ZoneInfo
 D = lambda m, d, y=2026: dt.date(y, m, d)
 # (start, end, text, label, highlight, big)  big=True also appears in "Big dates" after the near-term weeks
 EV = [
- (D(12,7), D(12,13), 'Luge World Cup · PyeongChang, South Korea', 'Men’s singles Sun.', False, False),
- (D(12,10), D(12,13), 'Biathlon World Cup · Le Grand-Bornand, France', 'Mass starts Sun., Dec. 13', False, False),
- (D(12,10), D(12,13), 'Slopestyle World Cup · Breckenridge, Colo. (snowboard &amp; freeski)', 'Finals Sat. (ski), Sun. (board) · 1 p.m.', False, False),
- (D(12,12), D(12,13), 'Bobsled World Cup · Innsbruck-Igls, Austria', 'Sun.: 2-woman 2 a.m., 4-man 6 a.m.', False, False),
- (D(12,11), D(12,11), 'Alpine · women’s downhill · Beaver Creek, Colo.', 'Fri., Dec. 11 · noon', True, False),
- (D(12,11), D(12,11), 'Ski jumping · men’s team · Titisee-Neustadt, Germany', 'Fri., Dec. 11 · 9:10 a.m.', False, False),
- (D(12,11), D(12,13), 'Cross-country · Davos, Switzerland (team sprint Fri., sprint Sat., 5K Sun.)', 'Fri.-Sun., Dec. 11-13', False, False),
- (D(12,11), D(12,13), 'Speedskating World Cup 4 · Stavanger, Norway', 'Fri.-Sun., Dec. 11-13', False, False),
- (D(12,11), D(12,13), 'Snowboard cross · Cervinia, Italy', 'Fri.-Sun., Dec. 11-13', False, False),
- (D(12,12), D(12,12), 'Alpine · women’s downhill #2 · Beaver Creek', 'Sat., Dec. 12 · noon', True, False),
- (D(12,12), D(12,13), 'Ski jumping · men’s and women’s individual · Titisee-Neustadt', 'Sun.: women 6 a.m., men 8:30 a.m.', False, False),
- (D(12,13), D(12,13), 'Alpine · men’s slalom · Val d’Isère', 'Sun., Dec. 13', False, False),
- (D(12,13), D(12,13), 'Alpine · women’s super-G · Beaver Creek', 'Sun., Dec. 13', False, False),
+ (D(12,10), D(12,13), 'Slopestyle World Cup · Breckenridge, Colo. (snowboard &amp; freeski)', 'Snowboard finals Sun., Dec. 13 · 1 p.m.', False, False),
+ (D(12,13), D(12,13), 'Alpine · women’s super-G · Beaver Creek', 'Sun., Dec. 13 · noon', True, False),
  (D(12,14), D(12,20), 'Luge World Cup · Yanqing, China', 'race week Dec. 14-20', False, False),
  (D(12,15), D(12,20), 'Curling · Grand Slam Players’ Cup · Kingston, Ont.', 'Dec. 15-20', False, False),
  (D(12,17), D(12,17), 'Alpine · men’s downhill (make-up) · Val Gardena, Italy', 'Thu., Dec. 17', False, False),
