@@ -34,7 +34,8 @@ NAV = [
 ]
 # Pages that count as "Agates" for the highlighted tab.
 AGATE_DIRS = ("agate/", "winter/", "summer/", "swim/", "track/", "bowl/", "soccer/",
-              "standings/", "brackets/", "football/", "conference-week/")
+              "standings/", "brackets/", "football/", "conference-week/",
+              "playoffs/", "sec/", "tennis/", "madness/", "worldcup/")
 SKIP_DIRS = ("audit/", "assets/", ".task-notes/")
 SKIP_NAMES = ("agnav.html",)
 # Pages that stand on their own: they get the link fixes and basics, but no site bar (Nick, Dec. 13).

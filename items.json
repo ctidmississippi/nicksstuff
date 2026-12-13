@@ -139,6 +139,36 @@
    "col": 3,
    "items": [
     {
+     "n": "The Playoff Agate",
+     "u": "/playoffs/",
+     "d": "CFP bracket and NFL playoff picture, with TV",
+     "live": "Hourly"
+    },
+    {
+     "n": "The SEC Agate",
+     "u": "/sec/",
+     "d": "Standings, results and best games, Ole Miss marked",
+     "live": "Hourly"
+    },
+    {
+     "n": "The Tennis Agate",
+     "u": "/tennis/",
+     "d": "Australian Open, Jan. 17-31, by round",
+     "live": "Hourly"
+    },
+    {
+     "n": "The Bracket Agate",
+     "u": "/madness/",
+     "d": "March Madness, men's and women's",
+     "live": "Hourly"
+    },
+    {
+     "n": "The World Cup Agate",
+     "u": "/worldcup/",
+     "d": "Women's World Cup 2027, built off the draw",
+     "live": "Hourly"
+    },
+    {
      "n": "The Agate Page",
      "u": "/agate/",
      "d": "College scoreboard, 3 pages, 4 columns"

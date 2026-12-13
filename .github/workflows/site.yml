@@ -109,6 +109,16 @@ jobs:
           else
             echo "Football build failed; keeping the committed page"
           fi
+          # Playoff, SEC, Tennis, Bracket and World Cup agates (Dec. 13): ESPN-driven, rebuilt every run with a one-page
+          # print PDF each (WeasyPrint). If a build fails, the committed page and PDF are kept.
+          python3 -m pip install -q weasyprint || echo "WeasyPrint not installed; agate PDFs keep the committed copies"
+          for a in playoffs sec tennis madness worldcup; do
+            if (cd hub && python3 $a/build.py) && test -s hub/$a/index.html; then
+              cp hub/$a/index.html hub/$a/*.pdf site/$a/
+            else
+              echo "$a build failed; keeping the committed page"
+            fi
+          done
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
