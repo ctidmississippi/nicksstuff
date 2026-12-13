@@ -36,7 +36,7 @@ h2.sec{{font:900 7.6pt "LF";letter-spacing:.09em;text-transform:uppercase;border
 .om,.om td{{font-weight:700}}
 .live{{font-weight:700}}
 .hide{{display:none}}
-table.st{{width:100%;border-collapse:collapse}}
+table.st{{width:100%;border-collapse:collapse;break-inside:avoid}}
 table.st th{{font-weight:700;text-align:right;font-size:{fs - 0.8:.1f}pt;border-bottom:0.5pt solid #161616}}
 table.st td{{text-align:right;padding:0;border-bottom:0.4pt dotted #b9b5ab}}
 table.st th:first-child,table.st td:first-child,table.st td:nth-child(2),table.st th:nth-child(2){{text-align:left}}
