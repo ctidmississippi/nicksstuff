@@ -137,6 +137,7 @@ jobs:
         run: |
           # Every agate page gets a print-ready PDF, printed by headless Chrome from this run's fresh page,
           # and a PDF link in its site bar (tools/agate_pdf.py). A page that fails to print keeps no link.
+          python3 -m pip install -q playwright || echo "Playwright not installed; printing with Chrome alone"
           timeout 600 python3 hub/tools/agate_pdf.py site || echo "Agate PDFs failed; pages publish without them"
       - uses: actions/upload-pages-artifact@v3
         with:

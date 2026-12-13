@@ -4,8 +4,8 @@ Agate pages were made to be printed, so each one gets a fresh PDF on every publi
 Run after tools/sitebar.py:  python3 tools/agate_pdf.py site
 
 - The agate pages are the folders in sitebar.AGATE_DIRS (a new agate added there gets a PDF too).
-- Each page is printed by headless Chrome from a local web server, so its own @page and @media print
-  rules apply and its scripts (live scores, finders) run first. Pages with no @page rule print on
+- Each page is printed by headless Chrome (through Playwright, which waits for the page's own scripts,
+  such as live scores, to finish) from a local web server, so its own @page and @media print rules apply. Pages with no @page rule print on
   letter paper, landscape. The site bar, menus, finders and buttons are left off the paper, and the
   page's tinted background prints white.
 - A page whose print fails keeps no PDF and gets no link, so a link never points at a missing file.
@@ -31,7 +31,7 @@ NAMES = {
 # Pages whose printable version lives at another address. The Bowl Agate's own page is drawn by
 # script in tabs; its ledger is the full table of every game, with live scores.
 SOURCE = {"bowl": "bowl/ledger/"}
-QUERY = {"bowl": "?embed=1"}
+QUERY = {}
 # Agates that build their own one-page PDF (agatekit/pdf.py, 8 pt landscape). Keep that file; just link it.
 OWN_PDF = ("playoffs", "sec", "tennis", "madness", "worldcup")
 
@@ -65,7 +65,36 @@ def serve(root):
     return srv
 
 
+def playwright_printer():
+    """One Chrome for every page, driven by Playwright, so each page's own scripts (the bowl ledger's live
+    ESPN scores) finish loading before it prints. Uses the runner's installed Chrome; downloads nothing."""
+    try:
+        from playwright.sync_api import sync_playwright
+        pw = sync_playwright().start()
+        browser = pw.chromium.launch(channel="chrome", args=["--no-sandbox"])
+    except Exception as e:
+        print("agate PDFs: Playwright not available, printing with Chrome alone:", str(e).splitlines()[0][:200])
+        return None
+
+    def run(url, out):
+        page = browser.new_page(viewport={"width": 1280, "height": 900})
+        try:
+            page.goto(url, wait_until="networkidle", timeout=60000)
+            page.wait_for_timeout(1000)
+            page.pdf(path=out, prefer_css_page_size=True, print_background=True, format="Letter")
+        finally:
+            page.close()
+
+    def close():
+        browser.close()
+        pw.stop()
+    return run, close
+
+
 def print_page(engine, url, local, out):
+    if callable(engine):
+        engine(url, out)
+        return
     if engine == "weasyprint":
         import logging
         logging.getLogger("weasyprint").setLevel(logging.ERROR)
@@ -98,7 +127,12 @@ def main():
         index, pdf_name = os.path.join(site, name, "index.html"), NAMES[name] + ".pdf"
         if os.path.isfile(index) and os.path.isfile(os.path.join(site, name, pdf_name)) and add_link(index, pdf_name):
             made.append(f"{name}/{pdf_name} (own)")
-    engine = "weasyprint" if os.environ.get("PDF_ENGINE") == "weasyprint" else chrome()
+    engine, close = None, None
+    if os.environ.get("PDF_ENGINE") == "weasyprint":
+        engine = "weasyprint"
+    elif chrome():
+        pw = playwright_printer()
+        engine, close = pw if pw else (chrome(), None)
     if not engine:
         print("agate PDFs: no Chrome found; skipped")
         return
@@ -141,6 +175,8 @@ def main():
             if os.path.exists(tmp):
                 os.remove(tmp)
     srv.shutdown()
+    if close:
+        close()
     print("agate PDFs made:", ", ".join(made) or "none")
     if failed:
         print("agate PDFs failed:", "; ".join(failed))
