@@ -141,6 +141,7 @@ def leaders(gs, cats=(("points", "Points", 10), ("rebounds", "Rebounds", 5), ("a
 
 
 SECTIONS = []
+PRINT = []  # the one-page PDF: a tighter cut of the same data
 # --- today across the league
 today_parts = []
 for k, title in (("mbb", "Men's Basketball"), ("wbb", "Women's Basketball"), ("fb", "Football"), ("vb", "Volleyball")):
@@ -158,6 +159,7 @@ if om_next:
 if not today_parts:
     today_parts.append(note("Today", "No SEC games today in the sports ESPN carries." if not OFFLINE else "Today's games fill in from ESPN on the next hourly build."))
 SECTIONS.append(("today", "Today in the SEC", "".join(today_parts)))
+PRINT.append(SECTIONS[-1])
 
 for k in ("mbb", "wbb"):
     title, *_ = SPORTS[k]
@@ -169,6 +171,8 @@ for k in ("mbb", "wbb"):
     if ap:
         parts.append(blk("SEC in the AP Top 25", "".join(f'<div class="g{" om" if NAMES.get(OLE_MISS_ID) == n else ""}" data-t="{e_(n)}"><span class="seed">{r}</span>{e_(n)}</div>' for r, n in ap)))
     SECTIONS.append((k, title, "".join(parts)))
+    near = [g for g in gs if -1 <= (g["when"].date() - TODAY).days <= 2]
+    PRINT.append((k, title, "".join([standings_table(k, "Standings")] + day_blocks(near) + leaders(gs, (("points", "Points", 5),)))))
 
 fbg = sec_games("fb")
 fb_parts = [standings_table("fb", "Final standings")]
@@ -178,6 +182,7 @@ if not post:
     fb_parts.append(note("Bowls and playoff", "SEC bowl and CFP games appear here for the three days before each one and stay three days after. "
                          "The full slate is on the Bowl Agate and the Playoff Agate."))
 SECTIONS.append(("fb", "Football", "".join(fb_parts)))
+PRINT.append(("fb", "Football", "".join([standings_table("fb", "Final standings")] + day_blocks([g for g in post if (g["when"].date() - TODAY).days <= 7]))))
 
 vb = sec_games("vb")
 if vb:
@@ -193,4 +198,4 @@ page(HERE, "The SEC Agate", "The Agate Page · The Southeastern Conference, ever
      "<b>Sources.</b> Standings, scores, schedules, TV, polls and game leaders: ESPN public data, rebuilt every hour. "
      "Small numbers are AP Top 25 ranks (football: CFP rankings). Ole Miss is marked in yellow. Times Central.",
      lede="Standings, results, the day's schedule with TV, and the best individual games, for every SEC sport in season.",
-     filter_hint="Find a school or player…", pdf="sec-agate")
+     filter_hint="Find a school or player…", pdf="sec-agate", pdf_sections=PRINT)

@@ -212,7 +212,7 @@ def sval(entry, *names):
     return s.get("displayValue") or s.get("summary") or ("" if s.get("value") is None else str(s.get("value")))
 
 
-def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a team…", extra_css="", pdf=None):
+def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a team…", extra_css="", pdf=None, pdf_sections=None):
     """sections: list of (id, title, html). Writes path/index.html, and path/<pdf>.pdf (one landscape page) if pdf is given."""
     css = open(os.path.join(HERE, "style.css")).read() + extra_css
     nav = "".join(f'<a href="#{sid}">{e_(t)}</a>' for sid, t, _ in sections)
@@ -247,7 +247,7 @@ document.querySelectorAll("section.sport").forEach(s=>s.classList.toggle("hide",
     if pdf:
         import pdf as pdfmod
         try:
-            pdfmod.make(path, pdf, title, kicker, sections, "nicholasncarr.com/" + os.path.basename(path.rstrip("/")) + "/")
+            pdfmod.make(path, pdf, title, kicker, pdf_sections or sections, "nicholasncarr.com/" + os.path.basename(path.rstrip("/")) + "/")
         except Exception as ex:
             print("  PDF failed:", str(ex)[:200])
     print(os.path.basename(path), "bytes:", len(html_), "| fetch errors:", len(ERRORS))

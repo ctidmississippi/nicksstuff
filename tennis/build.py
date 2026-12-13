@@ -42,10 +42,18 @@ ROUND_NAME = {0: "Qualifying", 1: "First round", 2: "Second round", 3: "Third ro
               5: "Quarterfinals", 6: "Semifinals", 7: "Final", 8: "Other matches"}
 
 
+def flag_of(a):
+    f = a.get("flag")
+    if isinstance(f, dict) and f.get("alt"): return f["alt"]
+    cc = a.get("citizenshipCountry") or a.get("citizenship") or ""
+    if isinstance(cc, dict): return cc.get("abbreviation") or cc.get("name") or ""
+    return cc if isinstance(cc, str) else ""
+
+
 def player(c):
     a = c.get("athlete") or c.get("roster") or {}
     nm = a.get("shortName") or a.get("displayName") or c.get("displayName") or "TBD"
-    flag = (a.get("flag") or {}).get("alt") or (a.get("citizenshipCountry") or {}).get("abbreviation") or ""
+    flag = flag_of(a)
     sd = c.get("seed") or ""
     if not sd:
         r = (c.get("curatedRank") or {}).get("current")
@@ -138,7 +146,7 @@ for draw, tour in (("Men's singles", "atp"), ("Women's singles", "wta")):
         for r in ((rk.get("rankings") or [{}])[0].get("ranks") or [])[:32]:
             a = r.get("athlete") or {}
             rows.append([str(r.get("current", "")), e_(a.get("displayName") or a.get("shortName") or ""),
-                         e_((a.get("flag") or {}).get("alt") or (a.get("citizenshipCountry") or {}).get("abbreviation") or ""),
+                         e_(flag_of(a)),
                          e_(str(r.get("points") or ""))])
         if rows:
             parts.append(table(f"{'ATP' if tour == 'atp' else 'WTA'} top 32: the likely seeds", ["", "Player", "", "Pts"], rows, "rank"))
