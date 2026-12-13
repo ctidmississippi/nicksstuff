@@ -33,7 +33,7 @@ NAV = [
     ("Mississippian", "/mississippian/"),
 ]
 # Pages that count as "Agates" for the highlighted tab.
-AGATE_DIRS = ("agate/", "winter/", "summer/", "swim/", "track/", "bowl/", "bowl-classic/", "soccer/",
+AGATE_DIRS = ("agate/", "winter/", "summer/", "swim/", "track/", "bowl/", "soccer/",
               "standings/", "brackets/", "football/", "conference-week/")
 SKIP_DIRS = ("audit/", "assets/", ".task-notes/")
 SKIP_NAMES = ("agnav.html",)
