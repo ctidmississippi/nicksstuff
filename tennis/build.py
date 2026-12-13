@@ -42,6 +42,11 @@ ROUND_NAME = {0: "Qualifying", 1: "First round", 2: "Second round", 3: "Third ro
               5: "Quarterfinals", 6: "Semifinals", 7: "Final", 8: "Other matches"}
 
 
+def pts(v):
+    try: return f"{int(round(float(v))):,}"
+    except (TypeError, ValueError): return str(v or "")
+
+
 def flag_of(a):
     f = a.get("flag")
     if isinstance(f, dict) and f.get("alt"): return f["alt"]
@@ -147,7 +152,7 @@ for draw, tour in (("Men's singles", "atp"), ("Women's singles", "wta")):
             a = r.get("athlete") or {}
             rows.append([str(r.get("current", "")), e_(a.get("displayName") or a.get("shortName") or ""),
                          e_(flag_of(a)),
-                         e_(str(r.get("points") or ""))])
+                         e_(pts(r.get("points")))])
         if rows:
             parts.append(table(f"{'ATP' if tour == 'atp' else 'WTA'} top 32: the likely seeds", ["", "Player", "", "Pts"], rows, "rank"))
             parts.append(note("Seeds", "The 32 seeds follow the rankings on the Monday before the tournament, minus withdrawals; "
