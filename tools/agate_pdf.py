@@ -37,7 +37,8 @@ OWN_PDF = ("playoffs", "sec", "tennis", "madness", "worldcup")
 
 PRINT_CSS = """<style id="agate-pdf-css">
 @media print{
- #sitebar,#agnav,.agnav,.tabs,input,button,select,.no-print,.finder{display:none!important}
+ #sitebar,#agnav,.agnav,.tabs,input,button,select,.no-print,.finder,nav:not([class]):not([id]){display:none!important}
+ .scroll{overflow:visible!important}
  .pg{display:block!important}
  html,body{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
  .cols>.blk{break-inside:auto!important}
@@ -46,6 +47,8 @@ PRINT_CSS = """<style id="agate-pdf-css">
 }
 %s</style>"""
 DEFAULT_PAGE = "@page{size:letter landscape;margin:.35in .35in .4in}"
+# Pages built at web size print smaller, closer to agate type, and a whole bracket fits across the page.
+ZOOM = {"brackets": .6, "football": .7, "conference-week": .7}
 
 
 def chrome():
@@ -156,6 +159,8 @@ def main():
             continue
         html = open(src, encoding="utf-8").read()
         css = PRINT_CSS % ("" if re.search(r"@page\s*\{", html) else DEFAULT_PAGE)
+        if name in ZOOM:
+            css = css.replace("</style>", "@media print{html{zoom:%s}}</style>" % ZOOM[name], 1)
         html = html.replace("</head>", css + "</head>", 1) if "</head>" in html else css + html
         tmp = os.path.join(site, src_dir, "_print.html")
         pdf_name = NAMES.get(name, f"{name}-agate") + ".pdf"
