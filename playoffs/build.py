@@ -30,8 +30,8 @@ SECTIONS = []
 SECTIONS.append(("dates", "Key Dates", "".join([
     facts("College Football Playoff", [
         ("First round", "Fri.-Sat., Dec. 18-19, on campus"),
-        ("Quarterfinals", "Wed., Dec. 30, and Thurs.-Fri., Dec. 31-Jan. 1"),
-        ("Semifinals", "Jan. 14-15"),
+        ("Quarterfinals", "Wed., Dec. 30, and Fri., Jan. 1"),
+        ("Semifinals", "Thurs.-Fri., Jan. 14-15"),
         ("Championship", "Mon., Jan. 25, Allegiant Stadium, Las Vegas")]),
     facts("NFL playoffs", [
         ("Regular season ends", "Week 18, Jan. 9-10"),
@@ -154,6 +154,9 @@ SECTIONS.append(("nfl", "NFL Playoff Picture", "".join(nfl_parts)))
 # ---------- NFL playoffs (January) ----------
 post = [parse_game(ev, nfl=True, max_seed=7) for ev in events(v for k, v in RES.items() if k.startswith("nflpost|"))]
 post = [g for g in post if g["when"].date() in ROUND_OF]
+# ESPN posts placeholder "TBD at TBD" games well ahead; show the round only once a team is in it
+if not any(t["name"] not in ("TBD", "") for g in post for t in g["teams"]):
+    post = []
 if post:
     parts = []
     for rd in ("Wild Card", "Divisional", "Conference Championships", "Super Bowl LXI"):
