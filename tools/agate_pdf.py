@@ -40,6 +40,9 @@ PRINT_CSS = """<style id="agate-pdf-css">
  #sitebar,#agnav,.agnav,.tabs,input,button,select,.no-print,.finder{display:none!important}
  .pg{display:block!important}
  html,body{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .cols>.blk{break-inside:auto!important}
+ h2,h3{break-after:avoid}
+ .g,tr{break-inside:avoid}
 }
 %s</style>"""
 DEFAULT_PAGE = "@page{size:letter landscape;margin:.35in .35in .4in}"
