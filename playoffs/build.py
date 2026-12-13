@@ -155,7 +155,7 @@ SECTIONS.append(("nfl", "NFL Playoff Picture", "".join(nfl_parts)))
 post = [parse_game(ev, nfl=True, max_seed=7) for ev in events(v for k, v in RES.items() if k.startswith("nflpost|"))]
 post = [g for g in post if g["when"].date() in ROUND_OF]
 # ESPN posts placeholder "TBD at TBD" games well ahead; show the round only once a team is in it
-if not any(t["name"] not in ("TBD", "") for g in post for t in g["teams"]):
+if not any(t["name"] for g in post for t in g["teams"]):
     post = []
 if post:
     parts = []
