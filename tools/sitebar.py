@@ -9,6 +9,7 @@ It works on the built copy only, so the routines that edit pages in this repo ne
 conflict. For each HTML page it:
   * removes the old "agnav" strip (style, nav and the script that moved it),
   * inserts the navy site bar right after <body>, with its CSS inlined (no JavaScript needed),
+    except on pages under NO_BAR_DIRS (the Big Board stands on its own),
   * points links to Claude artifacts that now live on the site at the site page, and turns
     links to other Claude artifacts (which open only for Nick) into plain text,
   * adds lang="en", a viewport tag and the favicon where a page lacks them.
@@ -36,6 +37,8 @@ AGATE_DIRS = ("agate/", "winter/", "summer/", "swim/", "track/", "bowl/", "bowl-
               "standings/", "brackets/", "football/", "conference-week/")
 SKIP_DIRS = ("audit/", "assets/", ".task-notes/")
 SKIP_NAMES = ("agnav.html",)
+# Pages that stand on their own: they get the link fixes and basics, but no site bar (Nick, Dec. 13).
+NO_BAR_DIRS = ("bigboard/",)
 
 MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
 DAYS = ["Mon.", "Tues.", "Wed.", "Thurs.", "Fri.", "Sat.", "Sun."]
@@ -117,13 +120,16 @@ def process(text, page, css, amap, explicit, date, stats):
         head_add += '<meta name="viewport" content="width=device-width, initial-scale=1">'
     if not re.search(r'<link[^>]+rel=["\'](?:shortcut )?icon', text, re.I):
         head_add += f'<link rel="icon" href="{rel(page, "/assets/favicon.svg", False)}" type="image/svg+xml">'
-    fonts = rel(page, "/assets/fonts/", False).rstrip("/")
-    head_add += '<style id="sitebar-css">' + css.replace("__FONTS__", fonts) + "</style>"
-    if re.search(r"</head>", text, re.I):
+    bar = not page.startswith(NO_BAR_DIRS)
+    if bar:
+        fonts = rel(page, "/assets/fonts/", False).rstrip("/")
+        head_add += '<style id="sitebar-css">' + css.replace("__FONTS__", fonts) + "</style>"
+    if head_add and re.search(r"</head>", text, re.I):
         text = re.sub(r"</head>", lambda _: head_add + "</head>", text, count=1, flags=re.I)
-    else:
+    elif head_add:
         text = re.sub(r"(<body\b[^>]*>)", lambda m: head_add + m.group(1), text, count=1, flags=re.I)
-    text = re.sub(r"(<body\b[^>]*>)", lambda m: m.group(1) + bar_html(page, explicit, date), text, count=1, flags=re.I)
+    if bar:
+        text = re.sub(r"(<body\b[^>]*>)", lambda m: m.group(1) + bar_html(page, explicit, date), text, count=1, flags=re.I)
     return text
 
 
