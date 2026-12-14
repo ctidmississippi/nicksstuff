@@ -716,13 +716,14 @@ sup{font-size:9px;color:var(--mute)}
 .tk-in{display:flex;width:max-content;animation:tk 180s linear infinite}.tk:hover .tk-in{animation-play-state:paused}
 .tk-track{display:flex;gap:22px;padding-right:22px;flex:none}.tk-track i{color:var(--mute);font-style:normal}
 @keyframes tk{to{transform:translateX(-50%)}}
-.grid{columns:290px;column-gap:22px;column-rule:1px solid var(--ink);margin-top:10px}
+.grid{columns:4 240px;column-gap:18px;column-rule:1px solid var(--ink);margin-top:10px}
 section{break-inside:auto;margin:0 0 10px;padding-top:0;border-top:0}
 .front{margin-top:8px}
 .grid h2{font:700 13.5px/1.2 "Libre Baskerville","Century Schoolbook",Georgia,serif;text-transform:none;letter-spacing:0;text-align:center;border-bottom:1px solid var(--ink);padding:4px 0 3px;margin:0 0 3px;break-after:avoid}
 .grid h4{font:700 10.5px/1.2 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin:7px 0 1px;break-after:avoid}
 .grid table{font-size:11.5px;line-height:1.22}
 .grid tr{break-inside:avoid}
+.grid td.st{white-space:normal;font-size:10.5px;line-height:1.15}
 .grid td,.grid th{padding:1.5px 2px;border-bottom:1px dotted var(--rule)}
 .grid th{font-size:10px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);text-transform:uppercase}
 .grid .wx{margin:2px 0;font:11.5px/1.25 system-ui,sans-serif}
