@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:36:42.349742+00:00",
+ "generated": "2026-12-14T07:40:38.720861+00:00",
  "raw_items": 13883,
  "raw_women": 429,
  "after_filters": 9912,
@@ -16,21 +16,21 @@
    "sport": "other",
    "outlets": 31,
    "rank_in_sport": 1,
-   "score": 37.6
+   "score": 37.5
   },
   {
    "title": "Spirit hire Jepson as coach after three straight losses in NWSL title game",
    "sport": "soccer",
    "outlets": 13,
    "rank_in_sport": 1,
-   "score": 33.1
+   "score": 33.0
   },
   {
    "title": "Duke women's soccer beats short-handed Vanderbilt for first NCAA title on Avery Oder's golden goal in double OT",
    "sport": "soccer",
    "outlets": 9,
    "rank_in_sport": 1,
-   "score": 18.9
+   "score": 18.8
   },
   {
    "title": "NCAA volleyball bracket 2026: Full list of selections, schedule and seeds for college tournament",
@@ -44,7 +44,7 @@
    "sport": "cfb",
    "outlets": 5,
    "rank_in_sport": 1,
-   "score": 12.2
+   "score": 12.1
   },
   {
    "title": "Chawinga voted BBC Women's Footballer of the Year",
@@ -58,7 +58,7 @@
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 9.8
+   "score": 9.7
   },
   {
    "title": "Women's Wrestling Battles at North Central Open",
@@ -83,7 +83,7 @@
   },
   {
    "title": "Wisconsin upsets Kentucky, return to Final Four for second straight year",
-   "sport": "cbb",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.9
@@ -409,7 +409,7 @@
   },
   {
    "title": "Wisconsin upsets Kentucky, return to Final Four for second straight year",
-   "sport": "cbb",
+   "sport": "other",
    "n": 2,
    "sources": [
     "Bucky's 5th Quarter",
@@ -460,7 +460,7 @@
    "title": "49ers clinch NFC West with victory over Rams",
    "sport": "nfl",
    "n": 28,
-   "score": 42.2,
+   "score": 42.0,
    "sources": [
     "AP News",
     "Athlon Sports",
@@ -493,7 +493,7 @@
    "title": "Judge Again Rebuffs Trump Plan to Remake D.C. Golf Course",
    "sport": "other",
    "n": 31,
-   "score": 41.2,
+   "score": 41.1,
    "sources": [
     "AP News",
     "Al Jazeera",
@@ -526,7 +526,7 @@
    "title": "NFL playoff picture, Week 14: 49ers conquer NFC West; Bills keep AFC lead with dramatic win",
    "sport": "nfl",
    "n": 36,
-   "score": 41.0,
+   "score": 40.9,
    "sources": [
     "Athlon Sports",
     "Bengals Wire",
@@ -559,7 +559,7 @@
    "title": "Lopes knocks out Oliveira in 58 seconds to win BMF title",
    "sport": "other",
    "n": 26,
-   "score": 39.2,
+   "score": 39.1,
    "sources": [
     "AP News",
     "Al Jazeera",
@@ -592,7 +592,7 @@
    "title": "Penn State women\u2019s volleyball stuns top-ranked Nebraska",
    "sport": "other",
    "n": 31,
-   "score": 37.6,
+   "score": 37.5,
    "sources": [
     "Altoona Mirror",
     "Big Ten Conference",
@@ -625,7 +625,7 @@
    "title": "Maryland makes history with 57-0 first-half shutout of Mount St. Mary\u2019s",
    "sport": "cfb",
    "n": 22,
-   "score": 35.6,
+   "score": 35.5,
    "sources": [
     "247Sports",
     "AP News",
@@ -689,7 +689,7 @@
    "title": "England captain Harry Kane named 2026 BBC Sports Personality of the Year",
    "sport": "other",
    "n": 23,
-   "score": 34.6,
+   "score": 34.5,
    "sources": [
     "AP News",
     "BBC",
@@ -722,7 +722,7 @@
    "title": "Julian Sayin announces he'll return to Ohio State in 2027",
    "sport": "other",
    "n": 23,
-   "score": 34.2,
+   "score": 34.1,
    "sources": [
     "247Sports",
     "AL.com",
@@ -755,7 +755,7 @@
    "title": "LeBron James records his first hole-in-one with Grant Hill and Usher watching at Isleworth",
    "sport": "other",
    "n": 20,
-   "score": 33.8,
+   "score": 33.7,
    "sources": [
     "247Sports",
     "Chicago Tribune",
@@ -788,7 +788,7 @@
    "title": "Ohio State\u2019s Jeremiah Smith awarded Heisman Trophy",
    "sport": "cfb",
    "n": 24,
-   "score": 33.5,
+   "score": 33.4,
    "sources": [
     "247Sports",
     "AL.com",
@@ -821,7 +821,7 @@
    "title": "Spirit hire Jepson as coach after three straight losses in NWSL title game",
    "sport": "soccer",
    "n": 13,
-   "score": 33.1,
+   "score": 33.0,
    "sources": [
     "Demokratis.co.id",
     "ESPN",
@@ -1044,7 +1044,7 @@
    "title": "How Arsenal beat Bournemouth 4-1 to extend their Premier League lead to six points",
    "sport": "soccer",
    "n": 18,
-   "score": 27.9,
+   "score": 27.8,
    "sources": [
     "BBC",
     "BBC Football",
@@ -1094,7 +1094,7 @@
    "title": "Italy Tastes Rare World Cup Success By Beating Spain To Take Under-17 Title",
    "sport": "soccer",
    "n": 11,
-   "score": 27.0,
+   "score": 26.9,
    "sources": [
     "DAZN",
     "ESPN",
@@ -1139,7 +1139,7 @@
    "title": "Packers\u2019 Kraft, Cisse carted off in first quarter of game with Bills",
    "sport": "nfl",
    "n": 13,
-   "score": 25.8,
+   "score": 25.7,
    "sources": [
     "AP News",
     "Charlotte Observer",
@@ -1192,7 +1192,7 @@
    "title": "Spurs' De'Aaron Fox (hamstring strain) expected to miss at least a few weeks",
    "sport": "nba",
    "n": 13,
-   "score": 25.1,
+   "score": 25.0,
    "sources": [
     "Charlotte Observer",
     "College Football Network",
@@ -1243,7 +1243,7 @@
    "title": "No. 2 Illinois cruises past visiting Penn State",
    "sport": "cfb",
    "n": 14,
-   "score": 24.2,
+   "score": 24.1,
    "sources": [
     "AP News",
     "Charlotte Observer",
@@ -1288,7 +1288,7 @@
    "title": "Lee Majors, star of \u2018The Six Million Dollar Man\u2019 and \u2018The Fall Guy,\u2019 dies at 87",
    "sport": "other",
    "n": 16,
-   "score": 23.9,
+   "score": 23.8,
    "sources": [
     "AP News",
     "Baltimore Sun",
@@ -1315,7 +1315,7 @@
    "title": "Leo Carlsson scores twice to help the Ducks beat the Maple Leafs 4-3",
    "sport": "nhl",
    "n": 12,
-   "score": 23.7,
+   "score": 23.6,
    "sources": [
     "CBS News",
     "CBS Sports",
@@ -1384,7 +1384,7 @@
    "title": "NBA: Jayson Tatum anot\u00f3 36 puntos en victoria de Celtics 115-105 sobre Nets",
    "sport": "nba",
    "n": 13,
-   "score": 23.5,
+   "score": 23.4,
    "sources": [
     "AP News",
     "Boston Globe Sports",
@@ -1406,7 +1406,7 @@
    "title": "No. 12 UCLA rolls over Washington 91-78",
    "sport": "cfb",
    "n": 11,
-   "score": 22.8,
+   "score": 22.7,
    "sources": [
     "CBS News",
     "Charlotte Observer",
@@ -1450,7 +1450,7 @@
    "title": "USC Trojans Men's Basketball Topples No. 8 Texas Tech",
    "sport": "cfb",
    "n": 12,
-   "score": 22.5,
+   "score": 22.4,
    "sources": [
     "CBS News",
     "Dallas News",
@@ -1473,7 +1473,7 @@
    "title": "Patriots QB Tommy DeVito Suffers Rib Injury; Week 15 Status Uncertain",
    "sport": "nfl",
    "n": 14,
-   "score": 22.3,
+   "score": 22.2,
    "sources": [
     "Boston Globe Sports",
     "Boston Herald",
@@ -1498,7 +1498,7 @@
    "title": "Thunder use fourth quarter rally to down visiting Raptors",
    "sport": "nba",
    "n": 13,
-   "score": 21.4,
+   "score": 21.3,
    "sources": [
     "Charlotte Observer",
     "Globe and Mail",
@@ -1524,7 +1524,7 @@
    "title": "Rams QB Matthew Stafford sidesteps questions about report of UCL sprain",
    "sport": "nfl",
    "n": 11,
-   "score": 20.9,
+   "score": 20.8,
    "sources": [
     "ESPN",
     "NBC Sports",
@@ -1544,14 +1544,14 @@
   }
  ],
  "by_sport_women": {
-  "media": 2,
-  "nba": 6,
-  "cfb": 7,
   "nhl": 4,
+  "nfl": 2,
   "other": 63,
-  "mlb": 2,
   "soccer": 11,
-  "cbb": 6,
-  "nfl": 1
+  "media": 2,
+  "mlb": 2,
+  "nba": 5,
+  "cfb": 8,
+  "cbb": 5
  }
 }
