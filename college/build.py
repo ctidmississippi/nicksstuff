@@ -35,9 +35,12 @@ for k, (_, path, q, back, ahead, _) in LIVE.items():
 REQ["rk|mbb"] = SITE + "basketball/mens-college-basketball/rankings"
 REQ["rk|wbb"] = SITE + "basketball/womens-college-basketball/rankings"
 REQ["rk|fb"] = SITE + "football/college-football/rankings"
-# Bowls and the playoffs: the postseason scoreboard from today through the title game.
-for k, grp in (("fbs", 80), ("fcs", 81)):
-    REQ[f"bowl|{k}"] = f"{SITE}football/college-football/scoreboard?limit=300&groups={grp}&seasontype=3&dates={ymd(TODAY - dt.timedelta(days=1))}-20270126"
+# Bowls and the playoffs, yesterday through each title game. ESPN answers 400 to a date range here, so a day at a time.
+for k, grp, last in (("fbs", 80, dt.date(2027, 1, 25)), ("fcs", 81, dt.date(2027, 1, 11))):
+    d = TODAY - dt.timedelta(days=1)
+    while d <= last:
+        REQ[f"bowl|{k}|{ymd(d)}"] = f"{SITE}football/college-football/scoreboard?limit=300&groups={grp}&dates={ymd(d)}"
+        d += dt.timedelta(days=1)
 # Finals still to come: if ESPN shows the game as played, the champion is filled in from it.
 PENDING = {}
 for _, rows in D["seasons"]:
@@ -277,7 +280,7 @@ def short_head(h):
 
 
 def post_games(k):
-    gs = [parse_game(ev, max_seed=25) for ev in (RES.get(f"bowl|{k}") or {}).get("events", []) or []]
+    gs = [parse_game(ev, max_seed=25) for ev in events(v for kk, v in RES.items() if kk.startswith(f"bowl|{k}|"))]
     gs = [g for g in gs if len(g["teams"]) == 2 and g["when"].date() >= TODAY - dt.timedelta(days=1)]
     for g in gs:
         for t in g["teams"]:
