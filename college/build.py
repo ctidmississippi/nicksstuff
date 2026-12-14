@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""The College Agate: every NCAA sport in season, the polls, the week's big games,
-reigning champions in every sport and the 2026-27 championship calendar (nicholasncarr.com/college/).
+"""The College Agate: every NCAA sport. Polls, the week's games, Top 25 matchups, bowls, the big meets and
+duals ahead, season starts, reigning champions and the 2026-27 championship calendar (nicholasncarr.com/college/).
+
+NCAA.com rankings pages (fetched each build) for the polls in every other sport, with checked copies in data.json.
 
 ESPN public scoreboard and rankings JSON for live data; college/data.json holds the champions and
 championship calendar, checked against NCAA.com and NCAA.org (date in data.json). Stdlib only.
 Run: python3 college/build.py   (AGATE_OFFLINE=1 builds the shell without fetching)
 """
-import datetime as dt, json, os, sys
+import datetime as dt, html as H, json, os, re, sys, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "agatekit"))
 from kit import *  # noqa
 
@@ -15,14 +18,14 @@ D = json.load(open(os.path.join(HERE, "data.json")))
 
 # key: (title, espn path, extra query, days back, days ahead, keep)  keep: "ranked" = only games with an AP team
 LIVE = {
-    "mbb": ("Men's Basketball", "basketball/mens-college-basketball", "&groups=50", 1, 2, "ranked"),
-    "wbb": ("Women's Basketball", "basketball/womens-college-basketball", "&groups=50", 1, 2, "ranked"),
+    "mbb": ("Men's Basketball", "basketball/mens-college-basketball", "&groups=50", 1, 14, "ranked"),
+    "wbb": ("Women's Basketball", "basketball/womens-college-basketball", "&groups=50", 1, 14, "ranked"),
     "fbs": ("Football (FBS)", "football/college-football", "&groups=80", 1, 7, "all"),
     "fcs": ("Football (FCS)", "football/college-football", "&groups=81", 1, 7, "all"),
     "vb": ("Volleyball", "volleyball/womens-college-volleyball", "", 1, 7, "all"),
     "msoc": ("Men's Soccer", "soccer/usa.ncaa.m.1", "", 1, 1, "all"),
-    "mhk": ("Men's Hockey", "hockey/mens-college-hockey", "", 1, 1, "all"),
-    "whk": ("Women's Hockey", "hockey/womens-college-hockey", "", 1, 1, "all"),
+    "mhk": ("Men's Hockey", "hockey/mens-college-hockey", "", 1, 7, "ranked"),
+    "whk": ("Women's Hockey", "hockey/womens-college-hockey", "", 1, 7, "ranked"),
 }
 REQ = {}
 for k, (_, path, q, back, ahead, _) in LIVE.items():
@@ -32,6 +35,9 @@ for k, (_, path, q, back, ahead, _) in LIVE.items():
 REQ["rk|mbb"] = SITE + "basketball/mens-college-basketball/rankings"
 REQ["rk|wbb"] = SITE + "basketball/womens-college-basketball/rankings"
 REQ["rk|fb"] = SITE + "football/college-football/rankings"
+# Bowls and the playoffs: the postseason scoreboard from today through the title game.
+for k, grp in (("fbs", 80), ("fcs", 81)):
+    REQ[f"bowl|{k}"] = f"{SITE}football/college-football/scoreboard?limit=300&groups={grp}&seasontype=3&dates={ymd(TODAY - dt.timedelta(days=1))}-20270126"
 # Finals still to come: if ESPN shows the game as played, the champion is filled in from it.
 PENDING = {}
 for _, rows in D["seasons"]:
@@ -43,6 +49,89 @@ for _, rows in D["seasons"]:
                 PENDING[r[0]] = key
                 REQ[key] = f'{SITE}{p["path"]}/scoreboard?limit=500{"&groups=%d" % p["groups"] if p.get("groups") else ""}&dates={ymd(day)}'
 RES = fetch_all(REQ)
+
+# --- NCAA.com rankings pages (every sport's poll, as NCAA.com posts it). Server-rendered HTML:
+# a title like "College wrestling rankings: NWCA Coaches poll", a "Through Games Dec. 6, 2026" line and one table.
+SPORTS = [(grp, sp) for grp, rows in D["sports"] for sp in rows]
+MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+
+
+def fetch_html(url):
+    if OFFLINE: return ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "agate-builder (nicholasncarr.com)", "Accept": "text/html"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.read().decode("utf-8", "replace")
+    except Exception as ex:
+        ERRORS.append(f"{url}: {ex}")
+        return ""
+
+
+def strip(x):
+    return re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+
+
+def parse_date(t):
+    m = re.search(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2}),?\s+(20\d\d)", t, re.I)
+    return dt.date(int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2))) if m else None
+
+
+def parse_rankings(doc):
+    """{title, through, cols, rows} from an NCAA.com rankings page, or None if it doesn't look like one."""
+    tbl = re.search(r"<table.*?</table>", doc, re.S | re.I)
+    if not tbl: return None
+    rows = [[strip(c) for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", tr, re.S | re.I)]
+            for tr in re.findall(r"<tr.*?</tr>", tbl.group(0), re.S | re.I)]
+    rows = [r for r in rows if r]
+    if len(rows) < 6: return None
+    head = [c.upper() for c in rows[0]]
+    def col(*names):
+        for i, c in enumerate(head):
+            if any(n in c for n in names): return i
+        return None
+    ci = dict(rk=col("RANK", "#"), team=col("TEAM", "SCHOOL", "COLLEGE", "NAME"), rec=col("RECORD", "W-L"),
+              pts=col("POINTS", "PTS", "SCORE"), prev=col("PREVIOUS", "PREV", "LAST"))
+    if ci["rk"] is None or ci["team"] is None: return None
+    out = []
+    for r in rows[1:]:
+        g = lambda k: r[ci[k]] if ci[k] is not None and ci[k] < len(r) else ""
+        if not re.match(r"^T?-?\d+$", g("rk")) or not g("team"): continue
+        out.append(dict(rk=g("rk").replace("-", ""), team=g("team"), rec=g("rec"), pts=g("pts"), prev=g("prev")))
+    if len(out) < 5: return None
+    title = re.search(r"<title>(.*?)</title>", doc, re.S | re.I)
+    title = strip(title.group(1)) if title else ""
+    title = re.sub(r"\s*\|\s*NCAA\.com.*$", "", title)
+    label = title.split(":", 1)[1].strip() if ":" in title else re.sub(r"^.*?Rankings\s*-\s*", "", title)
+    thr = re.search(r"Through[^<]{0,40}", doc, re.I)
+    return dict(label=label, through=parse_date(thr.group(0)) if thr else None, rows=out)
+
+
+def ncaa_poll(sp):
+    doc = fetch_html("https://www.ncaa.com/rankings/" + sp["rank"])
+    p = parse_rankings(doc) if doc else None
+    if p and not p["through"]:
+        p["through"] = parse_date(doc[:200000])  # the figure's date, when there's no "Through" line
+    return p
+
+
+POLL_NC = {}
+with ThreadPoolExecutor(8) as ex:
+    for sp, p in zip([sp for _, sp in SPORTS if sp.get("rank")],
+                     ex.map(ncaa_poll, [sp for _, sp in SPORTS if sp.get("rank")])):
+        if p: POLL_NC[sp["name"]] = p
+
+
+def sport_poll(sp):
+    """The newest poll we have for a sport, live from NCAA.com or the checked copy in data.json; None if neither is recent."""
+    live = POLL_NC.get(sp["name"])
+    snap = sp.get("snap")
+    if snap:
+        snap = dict(label=sp.get("label", ""), through=dt.date.fromisoformat(snap["through"]), word=snap.get("label", "through"),
+                    rows=[dict(rk=r[0], team=r[1], rec=r[2] if len(r) > 2 else "", pts="", prev="") for r in snap["rows"]])
+    best = live if live and live["through"] and (not snap or live["through"] >= snap["through"]) else snap or live
+    if not best or not best.get("through") or (TODAY - best["through"]).days > 50:
+        return None
+    return best
 
 POLL = {"mbb": "AP Top 25", "wbb": "AP Top 25", "fb": "Playoff Committee Rankings"}
 RANKS, POLLS = {}, {}
@@ -63,6 +152,19 @@ for k, want in POLL.items():
         break
 
 
+def norm(n):
+    n = re.sub(r"\(.*?\)", "", (n or "").lower()).replace("&", "and").replace("st.", "state")
+    return re.sub(r"[^a-z]", "", re.sub(r"\buniversity\b|\bof\b", "", n))
+
+
+HOCKEY = {"mhk": "Ice hockey (M)", "whk": "Ice hockey (W)"}
+for k, nm in HOCKEY.items():
+    sp = next((s for _, s in SPORTS if s["name"] == nm), None)
+    p = sport_poll(sp) if sp else None
+    if p:
+        RANKS[k] = {norm(re.sub(r"\s*\(\d+\)$", "", r["team"])): r["rk"] for r in p["rows"]}
+
+
 def games(k):
     _, _, _, _, _, keep = LIVE[k]
     gs = [parse_game(ev, max_seed=25) for ev in events(v for kk, v in RES.items() if kk.startswith(f"sb|{k}|"))]
@@ -70,9 +172,9 @@ def games(k):
     rk = RANKS.get("fb" if k == "fbs" else k, {})
     for g in gs:
         for t in g["teams"]:
-            r = rk.get(t["id"]) if k in ("mbb", "wbb", "fbs") else t.get("rank")
+            r = rk.get(t["id"]) if k in ("mbb", "wbb", "fbs") else rk.get(norm(t["name"])) if k in HOCKEY else t.get("rank")
             t["seed"] = str(r) if r and (not str(r).isdigit() or int(r) <= 25) else ""
-    if keep == "ranked":
+    if keep == "ranked" and (k not in HOCKEY or k in RANKS):
         gs = [g for g in gs if any(t["seed"] for t in g["teams"]) or is_om(g)]
     return sorted(gs, key=lambda g: g["when"])
 
@@ -153,29 +255,121 @@ if not wk:
 SECTIONS.append(("week", "This Week", "".join(wk)))
 PRINT.append(("week", "This Week", "".join(wk_print)))
 
-# --- basketball: polls and ranked games
+# --- basketball: polls, ranked games and the Top 25 matchups ahead
 for k in ("mbb", "wbb"):
     title = LIVE[k][0]
     gs = games(k)
-    parts = [poll_table(k, "AP Top 25")] + day_blocks("Ranked games", gs)
-    if not gs and not OFFLINE:
+    soon = [g for g in gs if (g["when"].date() - TODAY).days <= 2]
+    big = [g for g in gs if (g["when"].date() - TODAY).days > 2 and (all(t["seed"] for t in g["teams"]) or is_om(g))]
+    parts = [poll_table(k, "AP Top 25")] + day_blocks("Ranked games", soon)
+    if not soon and not OFFLINE:
         parts.append(note("Ranked games", "No games involving AP Top 25 teams from yesterday through the next two days."))
+    if big:
+        parts.append(blk("Top 25 vs. Top 25, next two weeks", "".join(game_line(g) for g in big)))
     SECTIONS.append((k, title, "".join(parts)))
     PRINT.append((k, title, "".join([poll_table(k, "AP Top 25")] + day_blocks("Ranked games", [g for g in gs if g["when"].date() >= TODAY], max_ahead=1))))
 
-# --- football: CFP rankings and the postseason
-fb = [poll_table("fb", "Playoff committee rankings"),
-      facts("Postseason", [(n, e_(t)) for n, t in D["notes"] if n in ("Football playoff", "Heisman")])]
+
+# --- football: CFP rankings, the bowls and the playoffs
+def short_head(h):
+    h = re.split(r"\s+(?:presented|powered|hosted|brought to you)\s+by\s+", h or "", flags=re.I)[0]
+    return re.sub(r"^College Football Playoff\s*", "CFP ", h).strip(" -")
+
+
+def post_games(k):
+    gs = [parse_game(ev, max_seed=25) for ev in (RES.get(f"bowl|{k}") or {}).get("events", []) or []]
+    gs = [g for g in gs if len(g["teams"]) == 2 and g["when"].date() >= TODAY - dt.timedelta(days=1)]
+    for g in gs:
+        for t in g["teams"]:
+            r = RANKS.get("fb", {}).get(t["id"]) if k == "fbs" else t.get("rank")
+            t["seed"] = str(r) if r and str(r).isdigit() and int(r) <= 25 else ""
+    return sorted(gs, key=lambda g: g["when"])
+
+
+fbs_post, fcs_post = post_games("fbs"), post_games("fcs")
+fb = [poll_table("fb", "Playoff committee rankings")]
+if fbs_post:
+    fb.append(blk("Bowls and playoff (FBS)", "".join(game_line(g, extra=short_head(g["head"])) for g in fbs_post)))
+if fcs_post:
+    fb.append(blk("FCS playoffs", "".join(game_line(g, extra=short_head(g["head"])) for g in fcs_post)))
+fb.append(facts("Postseason", [(n, e_(t)) for n, t in D["notes"] if n in ("Football playoff", "Heisman")]))
 SECTIONS.append(("fb", "Football", "".join(fb)))
 
-# --- champions and what's next, by season
+
+# --- every other sport: reigning champion, the poll, what's coming and when the season starts
+def span(a, b=""):
+    a = dt.date.fromisoformat(a); b = dt.date.fromisoformat(b) if b else None
+    return md(a) + (f"-{md(b) if b.month != a.month else b.day}" if b else "")
+
+
+def ev_line(e):
+    place = f', {e_(e[3])}' if e[3] else ""
+    return f'<div class="fact g" data-t="{e_(e[2])}"><span class="dt">{span(e[0], e[1])}</span> {e_(e[2])}{place}</div>'
+
+
+def upcoming(sp):
+    return [e for e in sp.get("events", []) if dt.date.fromisoformat(e[1] or e[0]) >= TODAY]
+
+
+def poll_label(p):
+    word = p.get("word", "through")
+    when_ = "" if word == "preseason" else f', {"released" if word == "released" else "through"} {md(p["through"])}'
+    return (p.get("label") or "Poll") + when_
+
+
+def sport_poll_table(sp, p, n=None):
+    n = n or sp.get("top", 25)
+    rows, om = [], set()
+    has_rec = any(r["rec"] for r in p["rows"]); has_prev = any(r["prev"] for r in p["rows"])
+    for i, r in enumerate(p["rows"][:n]):
+        m = re.match(r"^(.*?)\s*\((\d+)\)$", r["team"])
+        team = e_(m.group(1)) + f' <span class="note">({m.group(2)})</span>' if m else e_(r["team"])
+        rows.append([e_(r["rk"]), team] + ([e_(r["rec"])] if has_rec else []) + ([e_(r["prev"])] if has_prev else []))
+        if re.match(r"^(Ole Miss|Mississippi)\b(?! State| Valley)", r["team"]): om.add(i)
+    cols = ["#", "Team"] + (["Rec"] if has_rec else []) + (["Prv"] if has_prev else [])
+    # one table, never cut into pieces: a poll split across columns loses its sport's name
+    th = "".join(f"<th>{c}</th>" for c in cols)
+    tr = "".join(f'<tr class="g{" om" if i in om else ""}" data-t="{e_(sp["name"])}">' + "".join(f"<td>{c}</td>" for c in r) + "</tr>"
+                 for i, r in enumerate(rows))
+    return f'<div class="blk rank"><h3>{e_(sp["name"] + ": " + poll_label(p))}</h3><table class="st"><tr>{th}</tr>{tr}</table></div>'
+
+
+
+def sport_blocks(sp):
+    lines = [f'<div class="fact">{run_in("Champion")} {e_(sp["champ"])}</div>']
+    if sp.get("start") and not any(e[2] in ("Opening day", "Opening weekend", "ITA Kickoff Weekend") for e in upcoming(sp)) and "Season opener" not in " ".join(e[2] for e in upcoming(sp)):
+        lines.append(f'<div class="fact">{e_(sp["start"])}.</div>')
+    lines += [f'<div class="fact">{run_in("Latest")} {e_(r)}</div>' for r in sp.get("recent", [])]
+    lines += [ev_line(e) for e in upcoming(sp)]
+    out = [blk(sp["name"], "".join(lines))]
+    p = sport_poll(sp)
+    if p: out.append(sport_poll_table(sp, p))
+    return "".join(out)
+
+
+def sport_line(sp):
+    """One print line per sport: the poll's top five (or the champion), then the next date that matters."""
+    p = sport_poll(sp)
+    head = ", ".join(f'{r["rk"]}. {e_(re.sub(r"\s*\(\d+\)$", "", r["team"]))}' for r in p["rows"][:5]) if p else "Champion " + e_(sp["champ"])
+    nxt = upcoming(sp)
+    nxt = f' <span class="note">· {e_(nxt[0][2].split(":")[0])} {span(nxt[0][0], nxt[0][1])}</span>' if nxt else ""
+    return f'<div class="fact g" data-t="{e_(sp["name"])}">{run_in(sp["name"])} {head}{nxt}</div>'
+
+
+for grp, rows in D["sports"]:
+    key = "winter" if grp.startswith("Winter") else "spring"
+    SECTIONS.append((key, grp, "".join(sport_blocks(sp) for sp in rows)))
+    PRINT.append((key, grp, blk(grp + (": polls and next dates" if key == "winter" else ": champions and next dates"), "".join(sport_line(sp) for sp in rows))))
+
+
+# --- fall champions
 def champ_line(r, with_next=True):
     won = final_result(r[0])
     nxt = "Season complete" if won and len(r) > 3 else r[2]
     tail = f' <span class="note">· {e_(nxt)}</span>' if with_next and nxt else ""
-    return f'<div class="fact g" data-t="{e_(r[0] + " " + r[1])}">{e_(r[0])}: {won or e_(r[1])}{tail}</div>'
-SECTIONS.append(("champs", "Champions, Every Sport", "".join(blk(season, "".join(champ_line(r) for r in rows)) for season, rows in D["seasons"])))
-PRINT.append(("champs", "Champions, Every Sport", "".join(blk(season, "".join(champ_line(r, False) for r in rows)) for season, rows in D["seasons"])))
+    return f'<div class="fact g" data-t="{e_(r[0] + " " + r[1])}">{run_in(r[0])} {won or e_(r[1])}{tail}</div>'
+SECTIONS.append(("champs", "Fall Champions", "".join(blk(season, "".join(champ_line(r) for r in rows)) for season, rows in D["seasons"])))
+PRINT.append(("champs", "Fall Champions", "".join(blk(season, "".join(champ_line(r, False) for r in rows)) for season, rows in D["seasons"])))
 
 # --- the championship calendar
 later = [r for r in D["calendar"] if dt.date.fromisoformat(r[1] or r[0]) >= TODAY]
@@ -188,7 +382,8 @@ PRINT.append(("cal", "Championship Calendar", blk("Coming up", "".join(cal_line(
 page(HERE, "The College Agate", "The Agate Page · NCAA sports, every season", SECTIONS,
      "<b>Sources.</b> Polls, rankings, scores, schedules and TV: ESPN public data, rebuilt every hour. "
      f"Champions and championship dates, as of {e_(D['as_of'])}: " + "; ".join(e_(s) for s in D["sources"]) + ". "
-     "Small numbers are AP Top 25 ranks (football: playoff committee rankings; hockey and soccer: ESPN ranks). "
+     "Other polls come from NCAA.com's rankings pages each build, with checked copies as a fallback; a poll older than 50 days is left off. "
+     "Small numbers are ranks: AP Top 25 in basketball, the playoff committee in football, USCHO in hockey, ESPN in soccer. "
      "Ole Miss is marked in yellow. Times Central.",
-     lede="The polls, this week's big games and finals, the reigning champion in every NCAA sport, and every 2026-27 championship date.",
+     lede="Every NCAA sport: the polls, this week's games, the Top 25 matchups and bowls ahead, the big meets and duals coming up, each reigning champion, when each season starts and every 2026-27 championship date.",
      filter_hint="Find a school or sport…", pdf="college-agate", pdf_sections=PRINT)

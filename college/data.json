@@ -1,93 +1,1604 @@
 {
-  "as_of": "Dec. 14, 2026",
-  "heisman": "Jeremiah Smith, Ohio State (2026)",
-  "notes": [
-    ["Men's tournament", "Grows to 76 teams in 2027. Selection Sunday is March 14."],
-    ["Football playoff", "First round Dec. 18-19 on campus, quarterfinals Dec. 30-Jan. 1, semifinals Jan. 14-15, title game Jan. 25 in Las Vegas."],
-    ["Heisman", "Jeremiah Smith, Ohio State (2026)."]
+ "as_of": "Dec. 14, 2026",
+ "heisman": "Jeremiah Smith, Ohio State (2026)",
+ "notes": [
+  [
+   "Men's tournament",
+   "Grows to 76 teams in 2027. Selection Sunday is March 14."
   ],
-  "seasons": [
-    ["Fall 2026", [
-      ["Football (FBS)", "Indiana (2025), 27-21 over Miami", "Playoff first round Dec. 18-19; title game Jan. 25, Las Vegas", {"path": "football/college-football", "groups": 80, "date": "2027-01-25", "label": "2026"}],
-      ["Football (FCS)", "Montana State (2025), 35-34 OT over Illinois State", "Semifinals Dec. 19; final Jan. 11, Nashville", {"path": "football/college-football", "groups": 81, "date": "2027-01-11", "label": "2026"}],
-      ["Volleyball (W)", "Texas A&M (2025), 3-0 over Kentucky", "Semifinals Dec. 17, final Dec. 20, San Antonio", {"path": "volleyball/womens-college-volleyball", "date": "2026-12-20", "label": "2026"}],
-      ["Soccer (M)", "Washington (2025)", "Final Dec. 14: Oregon State vs. Marshall, Cary, N.C.", {"path": "soccer/usa.ncaa.m.1", "date": "2026-12-14", "label": "2026"}],
-      ["Soccer (W)", "Duke (2026), 2-1 in double OT over Vanderbilt", "Duke's first title"],
-      ["Field hockey", "Northwestern (2026), 3-1 over Maryland", "Final played in Louisville"],
-      ["Water polo (M)", "UCLA (2026), over California", "Third title in a row"],
-      ["Cross country (M)", "New Mexico (2026)", ""],
-      ["Cross country (W)", "Alabama (2026)", ""]
-    ]],
-    ["Winter 2025-26", [
-      ["Basketball (M)", "Michigan, 69-63 over UConn", "Final Four Detroit, Apr. 3 and 5"],
-      ["Basketball (W)", "UCLA, 79-51 over South Carolina", "Final Four Columbus, Apr. 2 and 4"],
-      ["Ice hockey (M)", "Denver, 2-1 over Wisconsin", "Frozen Four Washington, Apr. 8 and 10"],
-      ["Ice hockey (W)", "Wisconsin, 3-2 over Ohio State", "Frozen Four Duluth, final Mar. 21"],
-      ["Wrestling (M)", "Penn State", "Championships Mar. 18-20, St. Louis"],
-      ["Wrestling (W)", "McKendree", "First NCAA season was 2025-26"],
-      ["Swimming (M)", "Texas", "Championships Mar. 24-27, Austin"],
-      ["Swimming (W)", "Virginia", "Championships Mar. 17-20, Austin"],
-      ["Indoor track (M)", "Arkansas", "Championships Mar. 12-13, Fayetteville"],
-      ["Indoor track (W)", "Georgia", "Championships Mar. 12-13, Fayetteville"],
-      ["Gymnastics (M)", "Stanford", "Season opens in January"],
-      ["Gymnastics (W)", "Oklahoma", "Season opens in January"],
-      ["Fencing", "Notre Dame", ""],
-      ["Rifle", "West Virginia", ""],
-      ["Skiing", "Utah", ""],
-      ["Bowling (W)", "Jacksonville State", ""]
-    ]],
-    ["Spring 2026", [
-      ["Baseball", "Oklahoma, 2-1 over North Carolina", "Regionals Jun. 4; College World Series Jun. 18-28, Omaha"],
-      ["Softball", "Texas, 2-0 over Texas Tech", "Regionals May 20; College World Series Jun. 3-11, Oklahoma City"],
-      ["Outdoor track (M)", "Arkansas", "Championships Jun. 9-12, Eugene"],
-      ["Outdoor track (W)", "Georgia", "Championships Jun. 9-12, Eugene"],
-      ["Lacrosse (M)", "Princeton, 16-9 over Notre Dame", ""],
-      ["Lacrosse (W)", "Northwestern", ""],
-      ["Golf (M)", "Auburn", ""],
-      ["Golf (W)", "Stanford", ""],
-      ["Tennis (M)", "Virginia", "Championships May 20-23, Athens, Ga."],
-      ["Tennis (W)", "Texas A&M", "Championships May 20-23, Athens, Ga."],
-      ["Beach volleyball (W)", "UCLA", "Championship May 7-9, Gulf Shores"],
-      ["Volleyball (M)", "Hawai'i", ""],
-      ["Rowing (W)", "Texas", ""],
-      ["Water polo (W)", "USC", ""]
-    ]]
+  [
+   "Football playoff",
+   "First round Dec. 18-19 on campus, quarterfinals Dec. 30-Jan. 1, semifinals Jan. 14-15, title game Jan. 25 in Las Vegas."
   ],
-  "calendar": [
-    ["2026-12-14", "", "Men's soccer final: Oregon State vs. Marshall", "Cary, N.C."],
-    ["2026-12-17", "", "Volleyball semifinals: Louisville vs. Penn State, Pitt vs. Wisconsin", "San Antonio"],
-    ["2026-12-18", "2026-12-19", "Football playoff first round", "Campus sites"],
-    ["2026-12-19", "", "DII football final", "McKinney, Texas"],
-    ["2026-12-19", "", "FCS and DIII football semifinals", "Campus sites"],
-    ["2026-12-20", "", "Volleyball final", "Alamodome, San Antonio"],
-    ["2026-12-30", "2027-01-01", "Football playoff quarterfinals", "Fiesta Bowl and three others"],
-    ["2027-01-03", "", "DIII football final (Stagg Bowl)", "Salem, Va."],
-    ["2027-01-11", "", "FCS football final", "Nashville"],
-    ["2027-01-14", "2027-01-15", "Football playoff semifinals", ""],
-    ["2027-01-25", "", "Football playoff title game", "Las Vegas"],
-    ["2027-03-12", "2027-03-13", "Indoor track and field", "Fayetteville, Ark."],
-    ["2027-03-14", "", "Selection Sunday (basketball)", ""],
-    ["2027-03-16", "2027-04-05", "Men's basketball tournament (76 teams)", "Final Four Detroit"],
-    ["2027-03-17", "2027-03-20", "Women's swimming and diving", "Austin"],
-    ["2027-03-18", "2027-03-20", "Wrestling", "St. Louis"],
-    ["2027-03-21", "", "Women's hockey final", "Duluth"],
-    ["2027-03-24", "2027-03-27", "Men's swimming and diving", "Austin"],
-    ["2027-03-25", "2027-04-10", "Men's hockey tournament", "Frozen Four Washington"],
-    ["2027-04-02", "2027-04-04", "Women's Final Four", "Columbus"],
-    ["2027-04-03", "2027-04-05", "Men's Final Four", "Detroit"],
-    ["2027-05-07", "2027-05-09", "Beach volleyball", "Gulf Shores, Ala."],
-    ["2027-05-20", "2027-05-23", "Tennis", "Athens, Ga."],
-    ["2027-05-20", "", "Softball regionals begin", ""],
-    ["2027-05-26", "2027-05-29", "Outdoor track first rounds", ""],
-    ["2027-06-03", "2027-06-11", "Women's College World Series", "Oklahoma City"],
-    ["2027-06-04", "", "Baseball regionals begin", ""],
-    ["2027-06-09", "2027-06-12", "Outdoor track and field", "Eugene, Ore."],
-    ["2027-06-18", "2027-06-28", "Men's College World Series", "Omaha"]
-  ],
-  "sources": [
-    "NCAA.com championship pages and news (fall schedule, College Cups, water polo, field hockey), Dec. 14, 2026",
-    "NCAA.org list of current champions, cross-checked with Wikipedia's list of current Division I champions",
-    "Duke, UCLA and ACC releases for the women's soccer and men's water polo finals",
-    "Stats Perform (FCS key dates); ESPN public data for polls, rankings and live games"
+  [
+   "Heisman",
+   "Jeremiah Smith, Ohio State (2026)."
   ]
+ ],
+ "seasons": [
+  [
+   "Fall 2026",
+   [
+    [
+     "Football (FBS)",
+     "Indiana (2025), 27-21 over Miami",
+     "Playoff first round Dec. 18-19; title game Jan. 25, Las Vegas",
+     {
+      "path": "football/college-football",
+      "groups": 80,
+      "date": "2027-01-25",
+      "label": "2026"
+     }
+    ],
+    [
+     "Football (FCS)",
+     "Montana State (2025), 35-34 OT over Illinois State",
+     "Semifinals Dec. 19; final Jan. 11, Nashville",
+     {
+      "path": "football/college-football",
+      "groups": 81,
+      "date": "2027-01-11",
+      "label": "2026"
+     }
+    ],
+    [
+     "Volleyball (W)",
+     "Texas A&M (2025), 3-0 over Kentucky",
+     "Semifinals Dec. 17, final Dec. 20, San Antonio",
+     {
+      "path": "volleyball/womens-college-volleyball",
+      "date": "2026-12-20",
+      "label": "2026"
+     }
+    ],
+    [
+     "Soccer (M)",
+     "Washington (2025)",
+     "Final Dec. 14: Oregon State vs. Marshall, Cary, N.C.",
+     {
+      "path": "soccer/usa.ncaa.m.1",
+      "date": "2026-12-14",
+      "label": "2026"
+     }
+    ],
+    [
+     "Soccer (W)",
+     "Duke (2026), 2-1 in double OT over Vanderbilt",
+     "Duke's first title"
+    ],
+    [
+     "Field hockey",
+     "Northwestern (2026), 3-1 over Maryland",
+     "Final played in Louisville"
+    ],
+    [
+     "Water polo (M)",
+     "UCLA (2026), over California",
+     "Third title in a row"
+    ],
+    [
+     "Cross country (M)",
+     "New Mexico (2026)",
+     ""
+    ],
+    [
+     "Cross country (W)",
+     "Alabama (2026)",
+     ""
+    ]
+   ]
+  ]
+ ],
+ "calendar": [
+  [
+   "2026-12-14",
+   "",
+   "Men's soccer final: Oregon State vs. Marshall",
+   "Cary, N.C."
+  ],
+  [
+   "2026-12-17",
+   "",
+   "Volleyball semifinals: Louisville vs. Penn State, Pitt vs. Wisconsin",
+   "San Antonio"
+  ],
+  [
+   "2026-12-18",
+   "2026-12-19",
+   "Football playoff first round",
+   "Campus sites"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "DII football final",
+   "McKinney, Texas"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "FCS and DIII football semifinals",
+   "Campus sites"
+  ],
+  [
+   "2026-12-20",
+   "",
+   "Volleyball final",
+   "Alamodome, San Antonio"
+  ],
+  [
+   "2026-12-30",
+   "2027-01-01",
+   "Football playoff quarterfinals",
+   "Fiesta Bowl and three others"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "DIII football final (Stagg Bowl)",
+   "Salem, Va."
+  ],
+  [
+   "2027-01-11",
+   "",
+   "FCS football final",
+   "Nashville"
+  ],
+  [
+   "2027-01-14",
+   "2027-01-15",
+   "Football playoff semifinals",
+   ""
+  ],
+  [
+   "2027-01-25",
+   "",
+   "Football playoff title game",
+   "Las Vegas"
+  ],
+  [
+   "2027-03-05",
+   "2027-03-06",
+   "Women's wrestling",
+   "Coralville, Iowa"
+  ],
+  [
+   "2027-03-10",
+   "2027-03-13",
+   "Skiing",
+   ""
+  ],
+  [
+   "2027-03-12",
+   "2027-03-13",
+   "Indoor track and field",
+   "Fayetteville, Ark."
+  ],
+  [
+   "2027-03-12",
+   "2027-03-13",
+   "Rifle",
+   "Statesboro, Ga."
+  ],
+  [
+   "2027-03-14",
+   "",
+   "Selection Sunday (basketball)",
+   ""
+  ],
+  [
+   "2027-03-16",
+   "2027-04-05",
+   "Men's basketball tournament (76 teams)",
+   "Final Four Detroit"
+  ],
+  [
+   "2027-03-17",
+   "2027-03-20",
+   "Women's swimming and diving",
+   "Austin"
+  ],
+  [
+   "2027-03-18",
+   "2027-03-20",
+   "Wrestling",
+   "St. Louis"
+  ],
+  [
+   "2027-03-21",
+   "",
+   "Women's hockey final",
+   "Duluth"
+  ],
+  [
+   "2027-03-24",
+   "2027-03-27",
+   "Men's swimming and diving",
+   "Austin"
+  ],
+  [
+   "2027-03-25",
+   "2027-03-28",
+   "Fencing",
+   "Durham, N.C."
+  ],
+  [
+   "2027-03-25",
+   "2027-04-10",
+   "Men's hockey tournament",
+   "Frozen Four Washington"
+  ],
+  [
+   "2027-04-02",
+   "2027-04-04",
+   "Women's Final Four",
+   "Columbus"
+  ],
+  [
+   "2027-04-03",
+   "2027-04-05",
+   "Men's Final Four",
+   "Detroit"
+  ],
+  [
+   "2027-04-09",
+   "2027-04-10",
+   "Bowling",
+   ""
+  ],
+  [
+   "2027-04-15",
+   "2027-04-17",
+   "Women's gymnastics",
+   "Fort Worth"
+  ],
+  [
+   "2027-04-16",
+   "2027-04-17",
+   "Men's gymnastics",
+   "Norman, Okla."
+  ],
+  [
+   "2027-04-22",
+   "2027-04-25",
+   "Acrobatics and tumbling (first NCAA title)",
+   ""
+  ],
+  [
+   "2027-05-07",
+   "2027-05-09",
+   "Beach volleyball",
+   "Gulf Shores, Ala."
+  ],
+  [
+   "2027-05-07",
+   "2027-05-09",
+   "Women's water polo",
+   ""
+  ],
+  [
+   "2027-05-15",
+   "2027-05-17",
+   "Men's volleyball",
+   "Las Vegas"
+  ],
+  [
+   "2027-05-20",
+   "",
+   "Softball regionals begin",
+   ""
+  ],
+  [
+   "2027-05-20",
+   "2027-05-23",
+   "Tennis",
+   "Athens, Ga."
+  ],
+  [
+   "2027-05-21",
+   "2027-05-26",
+   "Women's golf",
+   "Carlsbad, Calif."
+  ],
+  [
+   "2027-05-26",
+   "2027-05-29",
+   "Outdoor track first rounds",
+   ""
+  ],
+  [
+   "2027-05-28",
+   "2027-06-02",
+   "Men's golf",
+   "Carlsbad, Calif."
+  ],
+  [
+   "2027-05-28",
+   "2027-05-30",
+   "Rowing",
+   ""
+  ],
+  [
+   "2027-05-28",
+   "2027-05-30",
+   "Women's lacrosse",
+   "Towson, Md."
+  ],
+  [
+   "2027-05-29",
+   "2027-05-31",
+   "Men's lacrosse semifinals and final",
+   "Philadelphia"
+  ],
+  [
+   "2027-06-03",
+   "2027-06-11",
+   "Women's College World Series",
+   "Oklahoma City"
+  ],
+  [
+   "2027-06-04",
+   "",
+   "Baseball regionals begin",
+   ""
+  ],
+  [
+   "2027-06-09",
+   "2027-06-12",
+   "Outdoor track and field",
+   "Eugene, Ore."
+  ],
+  [
+   "2027-06-18",
+   "2027-06-28",
+   "Men's College World Series",
+   "Omaha"
+  ]
+ ],
+ "sources": [
+  "NCAA.com championship pages and news (fall schedule, College Cups, water polo, field hockey), Dec. 14, 2026",
+  "NCAA.org list of current champions, cross-checked with Wikipedia's list of current Division I champions",
+  "Duke, UCLA and ACC releases for the women's soccer and men's water polo finals",
+  "Stats Perform (FCS key dates); ESPN public data for polls, rankings and live games",
+  "NCAA.com rankings pages (USCHO, NWCA and other polls), fetched each build and checked Dec. 14, 2026",
+  "CSCAA swimming poll (Dec. 10), College Gym News preseason poll, NCAA future championship dates and sites, school and conference schedules"
+ ],
+ "sports": [
+  [
+   "Winter sports",
+   [
+    {
+     "name": "Ice hockey (M)",
+     "champ": "Denver (2026), 2-1 over Wisconsin",
+     "rank": "icehockey-men/d1",
+     "label": "USCHO poll",
+     "snap": {
+      "through": "2026-12-06",
+      "cols": [
+       "#",
+       "Team",
+       "Rec"
+      ],
+      "rows": [
+       [
+        "1",
+        "Wisconsin (49)",
+        "14-1-1"
+       ],
+       [
+        "2",
+        "Providence (1)",
+        "13-2-0"
+       ],
+       [
+        "3",
+        "Michigan",
+        "13-4-0"
+       ],
+       [
+        "4",
+        "Minnesota Duluth",
+        "12-4-2"
+       ],
+       [
+        "5",
+        "Dartmouth",
+        "8-1-1"
+       ],
+       [
+        "6",
+        "Augustana",
+        "12-1-3"
+       ],
+       [
+        "7",
+        "Denver",
+        "11-5-2"
+       ],
+       [
+        "8",
+        "North Dakota",
+        "11-5-1"
+       ],
+       [
+        "9",
+        "Michigan State",
+        "9-4-1"
+       ],
+       [
+        "10",
+        "Western Michigan",
+        "10-4-1"
+       ],
+       [
+        "11",
+        "Quinnipiac",
+        "11-4-1"
+       ],
+       [
+        "12",
+        "Michigan Tech",
+        "10-3-3"
+       ],
+       [
+        "13",
+        "Miami",
+        "12-6-0"
+       ],
+       [
+        "14",
+        "Omaha",
+        "10-5-1"
+       ],
+       [
+        "15",
+        "Merrimack",
+        "10-4-2"
+       ],
+       [
+        "16",
+        "Army",
+        "11-3-0"
+       ],
+       [
+        "17",
+        "Boston College",
+        "9-6-2"
+       ],
+       [
+        "18",
+        "Colorado College",
+        "10-7-1"
+       ],
+       [
+        "19",
+        "Northeastern",
+        "8-5-1"
+       ],
+       [
+        "20",
+        "Boston University",
+        "9-8-1"
+       ]
+      ]
+     },
+     "events": [
+      [
+       "2026-12-29",
+       "2026-12-30",
+       "Great Lakes Invitational: Michigan Tech vs. Western Michigan, 2:30 p.m.; Michigan State vs. Lindenwood, 6 p.m.; final Dec. 30",
+       "Grand Rapids, Mich."
+      ],
+      [
+       "2027-02-01",
+       "",
+       "Beanpot: Northeastern vs. Harvard, 4 p.m.; Boston University vs. Boston College, 7 p.m.; final Feb. 8",
+       "TD Garden, Boston"
+      ],
+      [
+       "2027-03-25",
+       "2027-03-28",
+       "NCAA regionals",
+       ""
+      ],
+      [
+       "2027-04-08",
+       "2027-04-10",
+       "Frozen Four",
+       "Washington"
+      ]
+     ],
+     "top": 20
+    },
+    {
+     "name": "Ice hockey (W)",
+     "champ": "Wisconsin (2026), 3-2 over Ohio State",
+     "rank": "icehockey-women/nc",
+     "label": "USCHO poll",
+     "events": [
+      [
+       "2027-03-19",
+       "2027-03-21",
+       "Frozen Four",
+       "Duluth, Minn."
+      ]
+     ],
+     "top": 15
+    },
+    {
+     "name": "Wrestling (M)",
+     "champ": "Penn State (2026)",
+     "rank": "wrestling-men/d1",
+     "label": "NWCA coaches poll",
+     "snap": {
+      "through": "2026-12-06",
+      "cols": [
+       "#",
+       "Team",
+       "Rec"
+      ],
+      "rows": [
+       [
+        "1",
+        "Penn State (16)",
+        "3-0"
+       ],
+       [
+        "2",
+        "Oklahoma State",
+        "4-0"
+       ],
+       [
+        "3",
+        "Nebraska",
+        "2-1"
+       ],
+       [
+        "4",
+        "Iowa",
+        "3-0"
+       ],
+       [
+        "5",
+        "Virginia Tech",
+        "3-0"
+       ],
+       [
+        "6",
+        "Stanford",
+        "2-1"
+       ],
+       [
+        "7",
+        "Minnesota",
+        "3-0"
+       ],
+       [
+        "8",
+        "Missouri",
+        "3-0"
+       ],
+       [
+        "9",
+        "NC State",
+        "2-0"
+       ],
+       [
+        "10",
+        "Michigan",
+        "4-0"
+       ],
+       [
+        "11",
+        "Iowa State",
+        "4-1"
+       ],
+       [
+        "12",
+        "Ohio State",
+        "2-1"
+       ],
+       [
+        "13",
+        "Cornell",
+        "0-0"
+       ],
+       [
+        "14",
+        "Rutgers",
+        "4-0"
+       ],
+       [
+        "15",
+        "Arizona State",
+        "3-1"
+       ],
+       [
+        "16",
+        "Pittsburgh",
+        "3-1"
+       ],
+       [
+        "17",
+        "Northern Iowa",
+        "2-0"
+       ],
+       [
+        "18",
+        "Oklahoma",
+        "3-1"
+       ],
+       [
+        "19",
+        "Illinois",
+        "2-0"
+       ],
+       [
+        "20",
+        "Lehigh",
+        "1-4"
+       ],
+       [
+        "21",
+        "North Carolina",
+        "0-1"
+       ],
+       [
+        "22",
+        "Wyoming",
+        "2-2"
+       ],
+       [
+        "23",
+        "Army West Point",
+        "2-0"
+       ],
+       [
+        "24",
+        "Utah Valley",
+        "1-1"
+       ],
+       [
+        "25",
+        "West Virginia",
+        "4-1"
+       ]
+      ]
+     },
+     "events": [
+      [
+       "2026-12-20",
+       "",
+       "Collegiate Duals: Penn State, Oregon State, Duke, Binghamton",
+       "Vestal, N.Y."
+      ],
+      [
+       "2026-12-29",
+       "2026-12-30",
+       "Midlands Championships",
+       ""
+      ],
+      [
+       "2027-01-02",
+       "2027-01-03",
+       "Southern Scuffle; Soldier Salute",
+       ""
+      ],
+      [
+       "2027-01-15",
+       "",
+       "Michigan at Penn State",
+       "Bryce Jordan Center"
+      ],
+      [
+       "2027-01-29",
+       "",
+       "Penn State at Minnesota",
+       "Minneapolis"
+      ],
+      [
+       "2027-02-05",
+       "",
+       "Iowa at Penn State",
+       "Bryce Jordan Center"
+      ],
+      [
+       "2027-02-12",
+       "",
+       "Penn State at Ohio State",
+       "Columbus"
+      ],
+      [
+       "2027-03-06",
+       "2027-03-07",
+       "Big Ten Championships",
+       "Nationwide Arena, Columbus"
+      ],
+      [
+       "2027-03-18",
+       "2027-03-20",
+       "NCAA Championships",
+       "Enterprise Center, St. Louis"
+      ]
+     ],
+     "recent": [
+      "National Duals Invitational, Dec. 13, Tulsa: Oklahoma State 32, Virginia Tech 4 in the final. Iowa State third, Ohio State fifth."
+     ],
+     "top": 25
+    },
+    {
+     "name": "Wrestling (W)",
+     "champ": "McKendree (2026)",
+     "rank": "wrestling-women/nc",
+     "label": "NWCA coaches poll",
+     "events": [
+      [
+       "2027-03-05",
+       "2027-03-06",
+       "NCAA Championships",
+       "Xtream Arena, Coralville, Iowa"
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Swimming (M)",
+     "champ": "Texas (2026)",
+     "rank": "swimming-men/d1",
+     "label": "CSCAA dual meet poll",
+     "snap": {
+      "through": "2026-12-10",
+      "label": "released",
+      "cols": [
+       "#",
+       "Team"
+      ],
+      "rows": [
+       [
+        "1",
+        "Texas"
+       ],
+       [
+        "2",
+        "Indiana"
+       ],
+       [
+        "3",
+        "California"
+       ],
+       [
+        "4",
+        "Arizona State"
+       ],
+       [
+        "5",
+        "Tennessee"
+       ],
+       [
+        "6",
+        "Florida"
+       ],
+       [
+        "7",
+        "NC State"
+       ],
+       [
+        "8",
+        "Virginia"
+       ],
+       [
+        "9",
+        "Michigan"
+       ],
+       [
+        "10",
+        "North Carolina"
+       ],
+       [
+        "11",
+        "Auburn"
+       ],
+       [
+        "12",
+        "Louisville"
+       ],
+       [
+        "13",
+        "Georgia"
+       ],
+       [
+        "14",
+        "Stanford"
+       ],
+       [
+        "15",
+        "Northwestern"
+       ],
+       [
+        "16",
+        "Alabama"
+       ],
+       [
+        "17",
+        "LSU"
+       ],
+       [
+        "18",
+        "Kentucky"
+       ],
+       [
+        "19",
+        "Florida State"
+       ],
+       [
+        "20",
+        "USC"
+       ],
+       [
+        "21",
+        "Ohio State"
+       ],
+       [
+        "22",
+        "Navy"
+       ],
+       [
+        "23",
+        "Virginia Tech"
+       ],
+       [
+        "24",
+        "Wisconsin"
+       ],
+       [
+        "25",
+        "Arizona"
+       ]
+      ]
+     },
+     "events": [
+      [
+       "2027-02-14",
+       "2027-02-20",
+       "SEC Championships",
+       "Austin"
+      ],
+      [
+       "2027-03-24",
+       "2027-03-27",
+       "NCAA Championships",
+       "Austin"
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Swimming (W)",
+     "champ": "Virginia (2026)",
+     "rank": "swimming-women/d1",
+     "label": "CSCAA dual meet poll",
+     "snap": {
+      "through": "2026-12-10",
+      "label": "released",
+      "cols": [
+       "#",
+       "Team"
+      ],
+      "rows": [
+       [
+        "1",
+        "Virginia"
+       ],
+       [
+        "2",
+        "Texas"
+       ],
+       [
+        "3",
+        "Tennessee"
+       ],
+       [
+        "4",
+        "Indiana"
+       ],
+       [
+        "T5",
+        "Louisville"
+       ],
+       [
+        "T5",
+        "Michigan"
+       ],
+       [
+        "7",
+        "California"
+       ],
+       [
+        "8",
+        "NC State"
+       ],
+       [
+        "T9",
+        "Ohio State"
+       ],
+       [
+        "T9",
+        "Stanford"
+       ],
+       [
+        "11",
+        "Wisconsin"
+       ],
+       [
+        "12",
+        "Georgia"
+       ],
+       [
+        "13",
+        "Florida"
+       ],
+       [
+        "14",
+        "Arizona State"
+       ],
+       [
+        "15",
+        "Alabama"
+       ],
+       [
+        "16",
+        "LSU"
+       ],
+       [
+        "17",
+        "Auburn"
+       ],
+       [
+        "18",
+        "North Carolina"
+       ],
+       [
+        "19",
+        "USC"
+       ],
+       [
+        "20",
+        "South Carolina"
+       ],
+       [
+        "21",
+        "Arizona"
+       ],
+       [
+        "22",
+        "Duke"
+       ],
+       [
+        "23",
+        "Northwestern"
+       ],
+       [
+        "24",
+        "Kentucky"
+       ],
+       [
+        "25",
+        "Arkansas"
+       ]
+      ]
+     },
+     "events": [
+      [
+       "2027-02-14",
+       "2027-02-20",
+       "SEC Championships",
+       "Austin"
+      ],
+      [
+       "2027-03-17",
+       "2027-03-20",
+       "NCAA Championships",
+       "Austin"
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Gymnastics (W)",
+     "champ": "Oklahoma (2026)",
+     "rank": "gymnastics-women/nc",
+     "label": "College Gym News preseason poll",
+     "snap": {
+      "through": "2026-12-01",
+      "label": "preseason",
+      "cols": [
+       "#",
+       "Team"
+      ],
+      "rows": [
+       [
+        "1",
+        "Oklahoma"
+       ],
+       [
+        "2",
+        "LSU"
+       ],
+       [
+        "3",
+        "Florida"
+       ],
+       [
+        "4",
+        "UCLA"
+       ],
+       [
+        "5",
+        "Georgia"
+       ],
+       [
+        "6",
+        "Alabama"
+       ],
+       [
+        "7",
+        "Utah"
+       ],
+       [
+        "8",
+        "Missouri"
+       ],
+       [
+        "9",
+        "Stanford"
+       ],
+       [
+        "10",
+        "Michigan"
+       ],
+       [
+        "11",
+        "Arkansas"
+       ],
+       [
+        "12",
+        "Clemson"
+       ],
+       [
+        "13",
+        "Minnesota"
+       ],
+       [
+        "14",
+        "Auburn"
+       ],
+       [
+        "15",
+        "California"
+       ],
+       [
+        "16",
+        "Michigan State"
+       ],
+       [
+        "17",
+        "Kentucky"
+       ],
+       [
+        "18",
+        "Iowa"
+       ],
+       [
+        "19",
+        "Nebraska"
+       ],
+       [
+        "20",
+        "Denver"
+       ],
+       [
+        "21",
+        "Ohio State"
+       ],
+       [
+        "22",
+        "North Carolina"
+       ],
+       [
+        "23",
+        "NC State"
+       ],
+       [
+        "24",
+        "Penn State"
+       ],
+       [
+        "25",
+        "Oregon State"
+       ]
+      ]
+     },
+     "start": "Season opens Jan. 10",
+     "events": [
+      [
+       "2027-01-10",
+       "",
+       "Season opener: Collegiate Quad, Georgia, Clemson, North Carolina, Utah",
+       "Greenville, S.C."
+      ],
+      [
+       "2027-02-07",
+       "",
+       "Metroplex Challenge",
+       "Fort Worth"
+      ],
+      [
+       "2027-03-20",
+       "",
+       "SEC Championships",
+       "Tampa"
+      ],
+      [
+       "2027-03-31",
+       "2027-04-04",
+       "NCAA regionals",
+       "Athens, Denver, Fayetteville, Raleigh"
+      ],
+      [
+       "2027-04-15",
+       "2027-04-17",
+       "NCAA Championships",
+       "Dickies Arena, Fort Worth"
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Gymnastics (M)",
+     "champ": "Stanford (2026)",
+     "rank": "gymnastics-men/nc",
+     "start": "Season opens in January",
+     "events": [
+      [
+       "2027-04-16",
+       "2027-04-17",
+       "NCAA Championships",
+       "Norman, Okla."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Indoor track (M)",
+     "champ": "Arkansas (2026)",
+     "rank": "trackfield-indoor-men/d1",
+     "start": "Season opens in January",
+     "events": [
+      [
+       "2027-01-15",
+       "2027-01-16",
+       "Jimmy Carnes Invitational",
+       "Gainesville, Fla."
+      ],
+      [
+       "2027-01-29",
+       "2027-01-30",
+       "Razorback Invitational",
+       "Fayetteville, Ark."
+      ],
+      [
+       "2027-02-12",
+       "2027-02-13",
+       "Tyson Invitational",
+       "Fayetteville, Ark."
+      ],
+      [
+       "2027-02-26",
+       "2027-02-27",
+       "SEC Indoor Championships",
+       "Fayetteville, Ark."
+      ],
+      [
+       "2027-03-12",
+       "2027-03-13",
+       "NCAA Indoor Championships",
+       "Fayetteville, Ark."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Indoor track (W)",
+     "champ": "Georgia (2026)",
+     "rank": "trackfield-indoor-women/d1",
+     "start": "Season opens in January",
+     "events": [
+      [
+       "2027-01-15",
+       "2027-01-16",
+       "Jimmy Carnes Invitational",
+       "Gainesville, Fla."
+      ],
+      [
+       "2027-01-29",
+       "2027-01-30",
+       "Razorback Invitational",
+       "Fayetteville, Ark."
+      ],
+      [
+       "2027-02-12",
+       "2027-02-13",
+       "Tyson Invitational",
+       "Fayetteville, Ark."
+      ],
+      [
+       "2027-02-26",
+       "2027-02-27",
+       "SEC Indoor Championships",
+       "Fayetteville, Ark."
+      ],
+      [
+       "2027-03-12",
+       "2027-03-13",
+       "NCAA Indoor Championships",
+       "Fayetteville, Ark."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Rifle",
+     "champ": "West Virginia (2026)",
+     "events": [
+      [
+       "2027-03-12",
+       "2027-03-13",
+       "NCAA Championships",
+       "Georgia Southern, Statesboro"
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Fencing",
+     "champ": "Notre Dame (2026)",
+     "events": [
+      [
+       "2027-03-25",
+       "2027-03-28",
+       "NCAA Championships",
+       "Cameron Indoor Stadium, Durham, N.C."
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Skiing",
+     "champ": "Utah (2026)",
+     "events": [
+      [
+       "2027-03-10",
+       "2027-03-13",
+       "NCAA Championships",
+       ""
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Bowling (W)",
+     "champ": "Jacksonville State (2026)",
+     "rank": "bowling/nc",
+     "label": "NTCA coaches poll",
+     "events": [
+      [
+       "2027-01-15",
+       "2027-01-17",
+       "Northeast Classic",
+       "New Castle, Del."
+      ],
+      [
+       "2027-04-09",
+       "2027-04-10",
+       "NCAA Championships",
+       ""
+      ]
+     ],
+     "top": 10
+    }
+   ]
+  ],
+  [
+   "Spring sports",
+   [
+    {
+     "name": "Baseball",
+     "champ": "Oklahoma (2026), 2-1 over North Carolina",
+     "rank": "baseball/d1",
+     "start": "Opening day Feb. 19",
+     "events": [
+      [
+       "2027-02-19",
+       "",
+       "Opening day",
+       ""
+      ],
+      [
+       "2027-06-04",
+       "",
+       "Regionals begin",
+       ""
+      ],
+      [
+       "2027-06-18",
+       "2027-06-28",
+       "College World Series",
+       "Omaha"
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Softball",
+     "champ": "Texas (2026), 2-0 over Texas Tech",
+     "rank": "softball/d1",
+     "start": "Opening weekend Feb. 12-14",
+     "events": [
+      [
+       "2027-02-12",
+       "2027-02-14",
+       "Opening weekend",
+       ""
+      ],
+      [
+       "2027-05-20",
+       "",
+       "Regionals begin",
+       ""
+      ],
+      [
+       "2027-06-03",
+       "2027-06-11",
+       "Women's College World Series",
+       "Oklahoma City"
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Lacrosse (M)",
+     "champ": "Princeton (2026), 16-9 over Notre Dame",
+     "rank": "lacrosse-men/d1",
+     "start": "Season opens in early February",
+     "events": [
+      [
+       "2027-05-22",
+       "2027-05-23",
+       "NCAA quarterfinals",
+       "Annapolis and Providence"
+      ],
+      [
+       "2027-05-29",
+       "2027-05-31",
+       "NCAA semifinals May 29, final May 31",
+       "Lincoln Financial Field, Philadelphia"
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Lacrosse (W)",
+     "champ": "Northwestern (2026)",
+     "rank": "lacrosse-women/d1",
+     "start": "Season opens in February",
+     "events": [
+      [
+       "2027-05-28",
+       "2027-05-30",
+       "NCAA Championships",
+       "Towson, Md."
+      ]
+     ],
+     "top": 25
+    },
+    {
+     "name": "Golf (M)",
+     "champ": "Auburn (2026)",
+     "rank": "golf-men/d1",
+     "start": "Spring season opens in late January",
+     "events": [
+      [
+       "2027-05-28",
+       "2027-06-02",
+       "NCAA Championships",
+       "Omni La Costa, Carlsbad, Calif."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Golf (W)",
+     "champ": "Stanford (2026)",
+     "rank": "golf-women/d1",
+     "start": "Spring season opens in late January",
+     "events": [
+      [
+       "2027-05-21",
+       "2027-05-26",
+       "NCAA Championships",
+       "Omni La Costa, Carlsbad, Calif."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Tennis (M)",
+     "champ": "Virginia (2026)",
+     "rank": "tennis-men/d1",
+     "start": "ITA Kickoff Weekend Jan. 22-24",
+     "events": [
+      [
+       "2027-01-22",
+       "2027-01-24",
+       "ITA Kickoff Weekend",
+       "28 campus sites"
+      ],
+      [
+       "2027-02-12",
+       "2027-02-16",
+       "ITA National Team Indoor",
+       "South Carolina and Clemson"
+      ],
+      [
+       "2027-05-20",
+       "",
+       "NCAA Championships begin",
+       "Athens, Ga."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Tennis (W)",
+     "champ": "Texas A&M (2026)",
+     "rank": "tennis-women/d1",
+     "start": "ITA Kickoff Weekend Jan. 22-24",
+     "events": [
+      [
+       "2027-01-22",
+       "2027-01-24",
+       "ITA Kickoff Weekend",
+       "28 campus sites"
+      ],
+      [
+       "2027-02-05",
+       "2027-02-09",
+       "ITA National Team Indoor",
+       "Michigan and Ohio State"
+      ],
+      [
+       "2027-05-20",
+       "",
+       "NCAA Championships begin",
+       "Athens, Ga."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Outdoor track (M)",
+     "champ": "Arkansas (2026)",
+     "rank": "trackfield-outdoor-men/d1",
+     "start": "Season opens in March",
+     "events": [
+      [
+       "2027-05-26",
+       "2027-05-29",
+       "NCAA first rounds",
+       ""
+      ],
+      [
+       "2027-06-09",
+       "2027-06-12",
+       "NCAA Championships",
+       "Eugene, Ore."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Outdoor track (W)",
+     "champ": "Georgia (2026)",
+     "rank": "trackfield-outdoor-women/d1",
+     "start": "Season opens in March",
+     "events": [
+      [
+       "2027-05-26",
+       "2027-05-29",
+       "NCAA first rounds",
+       ""
+      ],
+      [
+       "2027-06-09",
+       "2027-06-12",
+       "NCAA Championships",
+       "Eugene, Ore."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Volleyball (M)",
+     "champ": "Hawai'i (2026)",
+     "rank": "volleyball-men/nc",
+     "start": "Season opens in early January",
+     "events": [
+      [
+       "2027-05-15",
+       "2027-05-17",
+       "NCAA Championships",
+       "Orleans Arena, Las Vegas"
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Beach volleyball",
+     "champ": "UCLA (2026)",
+     "rank": "beach-volleyball/nc",
+     "events": [
+      [
+       "2027-05-07",
+       "2027-05-09",
+       "NCAA Championships",
+       "Gulf Shores, Ala."
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Acrobatics and tumbling",
+     "champ": "First NCAA championship comes this spring",
+     "rank": "acrobatics-tumbling/nc",
+     "events": [
+      [
+       "2027-04-22",
+       "2027-04-25",
+       "First NCAA Championships",
+       "Site to be named"
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Rowing (W)",
+     "champ": "Texas (2026)",
+     "rank": "rowing/d1",
+     "events": [
+      [
+       "2027-05-28",
+       "2027-05-30",
+       "NCAA Championships",
+       ""
+      ]
+     ],
+     "top": 10
+    },
+    {
+     "name": "Water polo (W)",
+     "champ": "USC (2026)",
+     "rank": "waterpolo-women/nc",
+     "events": [
+      [
+       "2027-05-07",
+       "2027-05-09",
+       "NCAA Championships",
+       ""
+      ]
+     ],
+     "top": 10
+    }
+   ]
+  ]
+ ]
 }
