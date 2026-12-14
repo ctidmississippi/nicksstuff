@@ -56,7 +56,9 @@ button{cursor:pointer}
 .tabs::-webkit-scrollbar{display:none}
 .tab{border:0;background:none;padding:11px 14px 9px;font:700 13px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);border-bottom:3px solid transparent;white-space:nowrap}
 .tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
-.filters{display:flex;gap:6px;align-items:center;padding:8px 0;overflow-x:auto;scrollbar-width:thin}
+.filters{display:flex;gap:6px;align-items:center;padding:8px 0;overflow-x:auto;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+@media(min-width:900px){.filters{flex-wrap:wrap}}
 .filters:empty{display:none}
 .chip{border:1px solid var(--rule);background:var(--card);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
 .chip i{width:8px;height:8px;border-radius:50%;background:var(--k,var(--ink3))}
@@ -330,6 +332,7 @@ const nat=g=>(g.tv||[]).some(n=>NAT.has(n));
 const start=g=>zt(g.t);
 const gday=g=>dayCT(start(g));
 const gend=g=>g.e?dayCT(zt(g.e)):gday(g);
+const over=g=>g.s==="post"&&!(isEv(g)&&gend(g)>=todayK());
 function chipGroups(){const c=FCH.find(x=>x[0]===st.chip);return c&&c[2].length?new Set(c[2]):null}
 function gameText(g){return isEv(g)?`${g.nm} ${(LG[g.l]||{}).n} ${SHORT[g.l]} ${(g.tv||[]).join(" ")} ${g.v||""}`:`${g.a[0]} ${g.h[0]} ${g.a[1]} ${g.h[1]} ${(LG[g.l]||{}).n} ${SHORT[g.l]} ${(g.tv||[]).join(" ")} ${g.n||""} ${g.v||""}`}
 function qm(text){const q=st.q.trim().toLowerCase();if(!q)return true;const t=text.toLowerCase();return q.split(/\s+/).every(w=>t.includes(w))}
@@ -347,9 +350,9 @@ const LOGO=p=>p?`<img alt="" loading="lazy" src="https://a.espncdn.com/combiner/
 function tvHTML(g){return (g.tv||[]).slice(0,3).map(n=>`<span class="tvb${NAT.has(n)?" nat":""}">${esc(n)}</span>`).join("")}
 function rt(g){
  if(g.s==="in")return `<span class="lv">${esc(g.d||"Live")}</span>`;
- if(g.s==="post")return `<span class="t">${esc(g.d||"Final")}</span>`;
+ if(over(g))return `<span class="t">${esc(g.d||"Final")}</span>`;
  if(g.d==="TBD")return `<span class="t">TBA</span>`;
- if(isEv(g)&&g.e&&gday(g)<todayK())return `<span class="t">thru ${esc(md(gend(g)))}</span>`;
+ if(isEv(g)&&g.e&&gday(g)<=todayK()&&gend(g)>gday(g))return `<span class="t">thru ${esc(md(gend(g)))}</span>`;
  return `<span class="t">${tstr(start(g))}</span>`;
 }
 function teamLine(t,g,other){
@@ -361,7 +364,7 @@ function rowHTML(g,{day=false,open=false}={}){
  const k=grpOf(g);const fav=isFav(g);
  const lab=`<div class="lg" style="--k:var(--g-${k})">${esc(SHORT[g.l]||g.l)}${day?`<br><span style="color:var(--ink3)">${esc(wmd(gday(g)))}</span>`:""}</div>`;
  let mid;
- if(isEv(g)){mid=`<div class="m"><div class="ev">${esc(g.nm)}</div><div class="meta">${esc(g.v||"")}${g.e&&gend(g)!==gday(g)?` · ${esc(rng(gday(g),gend(g)))}`:""}</div></div>`}
+ if(isEv(g)){mid=`<div class="m"><div class="ev">${esc(g.nm)}</div><div class="meta">${esc([g.v,g.e&&gend(g)!==gday(g)?rng(gday(g),gend(g)):""].filter(Boolean).join(" · "))}</div></div>`}
  else{const meta=[g.n,g.v].filter(Boolean).join(" · ");
   mid=`<div class="m">${teamLine(g.a,g,g.h)}${teamLine(g.h,g,g.a)}${meta?`<div class="meta">${esc(meta)}</div>`:""}</div>`}
  const fb=t=>`<button data-fav="${esc(tk(g,t))}">${FAV.has(tk(g,t))?"★ Unfollow":"☆ Follow"} ${esc(t[0])}</button>`;
@@ -434,8 +437,8 @@ function vToday(){
  const day=G.games.filter(g=>onDay(g)&&passG(g));
  const live=day.filter(g=>g.s==="in");
  const later=day.filter(g=>g.s==="pre"&&!isEv(g)).sort((a,b)=>a.t<b.t?-1:1);
- const ev=day.filter(g=>isEv(g)&&g.s!=="post");
- const done=day.filter(g=>g.s==="post");
+ const ev=day.filter(g=>isEv(g)&&!over(g));
+ const done=day.filter(g=>over(g));
  const hidden=G.games.filter(g=>onDay(g)&&!passG(g)&&passG(g,{ignoreNat:true})).length;
  let h=pinHTML()+`<div class="cols"><div>`;
  if(live.filter(g=>!isEv(g)).length)h+=`<section class="sec"><h2>Live now <small>scores update every minute</small></h2>${live.filter(g=>!isEv(g)).map(g=>rowHTML(g)).join("")}</section>`;
