@@ -14,6 +14,34 @@ rng = f"{ymd(TODAY - dt.timedelta(days=21))}-{ymd(TODAY + dt.timedelta(days=60))
 RES = fetch_all({"ufc": f"{SITE}mma/ufc/scoreboard", "ufcr": f"{SITE}mma/ufc/scoreboard?dates={rng}"})
 DATA = load_json(os.path.join(HERE, "data.json"))
 
+STAR = '<span class="wt" title="World title fight">\u2605</span> '
+_BODY = re.compile(r"\b(WBA|WBC|IBF|WBO|undisputed|unification|unified)\b", re.I)
+_LESSER = re.compile(r"\b(interim|regular|silver|eliminator|BMF|symbolic)\b", re.I)
+
+
+def world_box(titles):
+    """A boxing fight for a full world title (WBA, WBC, IBF or WBO, or undisputed); interim, regular and silver belts don't count."""
+    return bool(titles and _BODY.search(titles) and not _LESSER.search(titles))
+
+
+def world_ufc(text):
+    """A UFC fight for an undisputed division title; interim and BMF belts don't count."""
+    return bool(text and " vs. " in text and re.search(r"\btitle\b", text, re.I) and not _LESSER.search(text))
+
+
+CHAMP_DIV = {(c.get("champion") or "").lower(): (c.get("division") or "").lower() for c in DATA.get("ufc_champions") or []
+             if not _LESSER.search(c.get("division") or "")}
+TITLE_NAMES = {n.strip().lower() for it in DATA.get("ufc_upcoming") or [] for k in ("main", "co_main")
+               if world_ufc(it.get(k)) for n in re.sub(r"\(.*?\)", "", it.get(k) or "").split(" vs. ")}
+
+
+def ufc_bout_is_title(names, wc):
+    """An ESPN bout is for a UFC title when it was announced as one, or the division's champion fights in that division."""
+    low = [n.lower() for n in names]
+    if all(n in TITLE_NAMES for n in low):
+        return True
+    return any(CHAMP_DIV.get(n) and CHAMP_DIV[n] == (wc or "").lower() for n in low)
+
 
 def cards():
     """ESPN UFC events -> [(date, name, state, [bout lines])]."""
@@ -37,13 +65,14 @@ def cards():
                 st = (c.get("status") or {}).get("type") or {}
                 wc = (c.get("type") or {}).get("abbreviation") or ""
                 w = next((i for i, x in enumerate(cs) if x.get("winner")), None)
+                star = STAR if ufc_bout_is_title(names, wc) else ""
                 if st.get("state") == "post" and w is not None:
                     det = st.get("detail") or st.get("shortDetail") or ""
                     det = "" if det in ("Final", "FT") else det
-                    bouts.append(f'<div class="fact g" data-t="{e_(" ".join(names))}"><b>{e_(names[w])}</b> def. {e_(names[1 - w])}'
+                    bouts.append(f'<div class="fact g" data-t="{e_(" ".join(names))}">{star}<b>{e_(names[w])}</b> def. {e_(names[1 - w])}'
                                  f'{", " + e_(det) if det else ""}{" <span class=note>" + e_(wc) + "</span>" if wc else ""}</div>')
                 else:
-                    bouts.append(f'<div class="fact g" data-t="{e_(" ".join(names))}">{e_(names[0])} vs. {e_(names[1])}'
+                    bouts.append(f'<div class="fact g" data-t="{e_(" ".join(names))}">{star}{e_(names[0])} vs. {e_(names[1])}'
                                  f'{" <span class=note>" + e_(wc) + "</span>" if wc else ""}</div>')
             if bouts:
                 out.append((d, ev.get("name") or ev.get("shortName") or "UFC", state, bouts))
@@ -71,16 +100,16 @@ def ufc_sched():
         co = it.get("co_main") or ""
         line = f'<b>{e_(md(d))}</b> ' + ", ".join(b for b in bits if b) + "."
         if main and main != "TBA":
-            line += f" {e_(main)}."
+            line += f" {STAR if world_ufc(main) else ''}{e_(main)}."
         if co and co not in ("TBA", "not announced"):
-            line += f' <span class="note">Co-main: {e_(co)}.</span>'
+            line += f' <span class="note">Co-main: {STAR if world_ufc(co) else ""}{e_(co)}.</span>'
         out.append(f'<div class="fact g" data-t="{e_(it.get("event", "") + " " + main + " " + co)}">{line}</div>')
     return "".join(out)
 
 
 def ufc_recent():
     return "".join(f'<div class="fact g" data-t="{e_(it.get("result", ""))}"><b>{e_(md(dparse(it.get("date"))))}</b> '
-                   f'<span class="note">{e_(it.get("event", ""))}:</span> {e_(it.get("result", ""))}</div>'
+                   f'<span class="note">{e_(it.get("event", ""))}:</span> {STAR if world_ufc(it.get("result")) else ""}{e_(it.get("result", ""))}</div>'
                    for it in DATA.get("ufc_recent") or [] if dparse(it.get("date")))
 
 
@@ -114,23 +143,30 @@ def box_sched():
             continue
         ti = re.sub(r"^none\b\s*", "Non-title ", it.get("titles") or "").strip()
         extra = ", ".join(x for x in (ti, it.get("place"), it.get("tv")) if x)
-        out.append(f'<div class="fact g" data-t="{e_(it.get("fight", "") + " " + extra)}"><b>{e_(md(d))}</b> <b>{e_(it.get("fight", ""))}</b>'
+        out.append(f'<div class="fact g" data-t="{e_(it.get("fight", "") + " " + extra)}"><b>{e_(md(d))}</b> {STAR if world_box(it.get("titles")) else ""}<b>{e_(it.get("fight", ""))}</b>'
                    f'{tent(it)}. <span class="note">{e_(extra)}</span></div>')
     return "".join(out)
 
 
-SECTIONS = []
-ufc = "".join(live_blocks) + (blk("UFC schedule", ufc_sched()) if ufc_sched() else "") + blk("Recent main events", ufc_recent())
-SECTIONS.append(("ufc", "UFC", ufc))
-SECTIONS.append(("ufcchamps", "UFC Champions", blk("Title holders", ufc_champs())))
-SECTIONS.append(("boxing", "Boxing", (blk("Fights through February", box_sched()) if box_sched() else "")
-                 + blk("Recent results", "".join(f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>' for x in DATA.get("boxing_recent") or []))))
-asof = DATA.get("boxing_champions_as_of") or ""
-SECTIONS.append(("belts", "Boxing Champions", blk("The four sanctioning bodies", box_champs())
-                 + note("As of", "Belt holders as listed by ESPN, checked through Dec. 13; a fight on any card can change them.")))
+_FIGHT = re.compile(r"\b(def\.|dec\.|TKO|KO|stops|wins|keeps|regains|retains)\b")
 
-page(HERE, "The Fight Agate", "The Agate Page · UFC and boxing", SECTIONS,
+
+def box_recent():
+    return "".join(f'<div class="fact g" data-t="{e_(x)}">{STAR if world_box(x) and _FIGHT.search(x) else ""}{e_(x)}</div>'
+                   for x in DATA.get("boxing_recent") or [])
+
+
+KEY = note("\u2605", "A world title fight: a WBA, WBC, IBF or WBO belt, or an undisputed UFC title. Interim, regular and BMF belts are not marked.")
+SECTIONS = [
+    ("boxing", "Boxing", (blk("Fights through February", box_sched()) if box_sched() else "") + blk("Recent results", box_recent()) + KEY),
+    ("belts", "Boxing Champions", blk("The four sanctioning bodies", box_champs())
+     + note("As of", "Belt holders as listed by ESPN, checked through Dec. 13; a fight on any card can change them.")),
+    ("ufc", "UFC", "".join(live_blocks) + (blk("UFC schedule", ufc_sched()) if ufc_sched() else "") + blk("Recent main events", ufc_recent())),
+    ("ufcchamps", "UFC Champions", blk("Title holders", ufc_champs())),
+]
+
+page(HERE, "The Fight Agate", "The Agate Page · Boxing and UFC", SECTIONS,
      "<b>Sources.</b> UFC cards and results: ESPN public data, rebuilt every hour. Schedules, champions and boxing results: "
      f"UFC.com, ESPN and fight-news reports as of {DATA.get('as_of', '')}. Dates are U.S. dates of the main card.",
-     lede="The latest UFC card and the next one, every UFC and big boxing date into 2027, and who holds every belt.",
+     lede="Every big boxing and UFC date into 2027, the latest UFC results and who holds every belt. \u2605 marks a world title fight.",
      filter_hint="Find a fighter or division…", pdf="fight-agate")

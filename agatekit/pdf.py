@@ -41,6 +41,8 @@ table.st th{{font-weight:700;text-align:right;font-size:{fs - 0.8:.1f}pt;border-
 table.st td{{text-align:right;padding:0;border-bottom:0.4pt dotted #b9b5ab}}
 table.st th:first-child,table.st td:first-child,table.st td:nth-child(2),table.st th:nth-child(2){{text-align:left}}
 .fact{{padding:0.4pt 0 0.4pt 6pt;text-indent:-6pt;border-bottom:0.4pt dotted #b9b5ab}}
+.fact.one{{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.wt{{font-family:"DejaVu Sans",sans-serif;font-size:{fs - 1:.1f}pt}}
 .pro table.st td,.pro table.st th{{padding-left:2.2pt;white-space:nowrap}}
 .pro table.st td:first-child,.pro table.st th:first-child{{padding-left:0}}
 .pro table.st td:nth-child(2),.pro table.st th:nth-child(2){{text-align:right}}

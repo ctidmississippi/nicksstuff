@@ -2,7 +2,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--paper);color:var(--ink)}
 body{font-family:"Roboto Condensed","Arial Narrow",Arial,sans-serif;font-size:12.5px;line-height:1.32}
-.wrap{max-width:1280px;margin:0 auto;padding:18px 18px 60px}
+.wrap{max-width:none;margin:0 auto;padding:18px 24px 60px}
 header.mast{text-align:center;border-bottom:4px double var(--rule);padding-bottom:8px}
 .mast .kick{font-family:Oswald,sans-serif;letter-spacing:.25em;font-size:11px;text-transform:uppercase}
 .mast h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(34px,6vw,64px);margin:2px 0;line-height:1}
@@ -14,7 +14,7 @@ nav a:hover{text-decoration:underline}
 .filter input{font:inherit;font-size:13px;padding:5px 8px;width:min(340px,90%);border:1px solid var(--rule);background:#fff}
 section.sport{margin-top:22px}
 section.sport>h2{font-family:Oswald,sans-serif;font-weight:600;font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 6px;padding:3px 8px;background:var(--ink);color:var(--paper)}
-.cols{column-width:232px;column-gap:20px;column-rule:1px solid #c9c2b0}
+.cols{column-width:220px;column-gap:18px;column-rule:1px solid #c9c2b0}
 .blk{break-inside:avoid;margin:0 0 12px}
 .blk h3{font-family:Roboto Condensed,sans-serif;font-weight:700;font-size:12.5px;text-transform:uppercase;margin:0 0 2px;border-bottom:1px solid var(--rule);padding-bottom:1px}
 .ln{display:flex;justify-content:space-between;gap:6px}
@@ -45,3 +45,8 @@ mark{background:#ffe58a;padding:0}
 /* pro-league agates (NFL, NBA, NHL, Dec. 14) */
 .pro table.st td,.pro table.st th{padding-left:5px}
 .pro table.st td:first-child,.pro table.st th:first-child{padding-left:0}
+/* full-width layout (Dec. 14): long lists run on across columns; a heading stays with its first lines */
+.blk.flow{break-inside:auto}
+.blk.flow h3{break-after:avoid}
+.blk.flow .fact,.blk.flow .ln{break-inside:avoid}
+.cols.wide{column-width:330px}

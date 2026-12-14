@@ -4,7 +4,7 @@ and the hockey calendar (World Juniors, Winter Classic, PWHL) (nicholasncarr.com
 ESPN public JSON -> nhl/index.html and nhl-agate.pdf; rebuilt hourly by site.yml.
 Run: python3 nhl/build.py   (AGATE_OFFLINE=1 builds the shell without fetching)
 """
-import datetime as dt, os, sys
+import datetime as dt, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "agatekit"))
 from pro import *  # noqa
 
@@ -51,7 +51,7 @@ def key(r):
 
 def row(r, seed=""):
     s = f'<span class="seed">{seed}</span>' if seed else ""
-    return [s + e_(r["t"]["name"]), r["gp"], r["w"], r["l"], r["ot"], f"<b>{r['pts']}</b>", r["gf"], r["ga"], r["l10"], e_(r["strk"])]
+    return [s + e_(r["t"]["name"]), r["gp"], r["w"], r["l"], r["ot"], f"<b>{r['pts']}</b>", r["gf"], r["ga"], re.sub(r",.*", "", str(r["l10"] or "")), e_(r["strk"])]
 
 
 COLS = ["Team", "GP", "W", "L", "OT", "Pts", "GF", "GA", "L10", "Strk"]

@@ -6,6 +6,17 @@ Every parser is defensive: a missing field drops that line, never the page.
 """
 import datetime as dt, json, os, re
 from kit import *  # noqa
+import kit as _kit
+
+PRO_CSS = """
+.wt{color:#b3261e;font-size:11px;margin-right:1px}
+"""
+
+
+def page(*a, **k):
+    k["extra_css"] = PRO_CSS + k.get("extra_css", "")
+    return _kit.page(*a, **k)
+
 
 V3 = "https://site.web.api.espn.com/apis/site/v3/sports/"
 

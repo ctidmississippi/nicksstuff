@@ -180,6 +180,10 @@ def game_line(g, seeds=True, show_date=True, show_tv=True, extra=""):
 
 
 def blk(h, body, cls=""):
+    # A long list may run on into the next column (class "flow"), so a section fills the screen's width
+    # instead of stacking down one column while the others sit empty.
+    if body.count('class="fact') + body.count('class="ln') + body.count('<tr') > 12 and "<table" not in body:
+        cls = (cls + " flow").strip()
     return f'<div class="blk {cls}"><h3>{e_(h)}</h3>{body}</div>'
 
 
@@ -216,7 +220,10 @@ def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a tea
     """sections: list of (id, title, html). Writes path/index.html, and path/<pdf>.pdf (one landscape page) if pdf is given."""
     css = open(os.path.join(HERE, "style.css")).read() + extra_css
     nav = "".join(f'<a href="#{sid}">{e_(t)}</a>' for sid, t, _ in sections)
-    body = "".join(f'<section class="sport" id="{sid}"><h2>{e_(t)}</h2><div class="cols">{h}</div></section>' for sid, t, h in sections)
+    def _cc(h):
+        # A section holding a table of eight or more columns gets wider columns, so the table isn't crushed.
+        return "cols wide" if any(m.count("<th") >= 8 for m in re.findall(r"<tr>.*?</tr>", h, re.S)) else "cols"
+    body = "".join(f'<section class="sport" id="{sid}"><h2>{e_(t)}</h2><div class="{_cc(h)}">{h}</div></section>' for sid, t, h in sections)
     stamp = NOW.strftime("%-I:%M %p CT, %b. %-d")
     flt = (f'<div class="filter"><input id="q" type="search" placeholder="{e_(filter_hint)}" aria-label="Filter"></div>'
            if filter_hint else "")

@@ -3,7 +3,7 @@ s=open('index.html').read()
 head=s[:s.index('</head>')]
 head=re.sub(r'<title>.*?</title>','<title>The Winter Agate</title>',head,flags=re.S)
 head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Sunday, December 13, 2026')
-head+='<style>.agblock.watch{border:1px solid currentColor;padding:4px 6px 2px;background:rgba(127,127,127,.07)}.agblock.watch h5{margin-top:0}@media print{.seasonpage{break-before:page;margin-top:0}}</style>'
+head+='<style>.agblock.watch{border:1px solid currentColor;padding:4px 6px 2px;background:rgba(127,127,127,.07)}.agblock.watch h5{margin-top:0}@media print{.seasonpage{break-before:page;margin-top:0}}</style>'+'<style id="fullwidth">/* Full screen width (Dec. 14): sport groups and long lists run on across every column instead of stacking down a few. */\n@media screen and (min-width:1100px){.wrap{max-width:none!important}html:not(.compact) .agate{column-count:auto!important;column-width:265px!important}.agate .sportgrp{break-inside:auto!important}.agate h3.sport,.agate .agblock h5,.agate .agblock div.sub,.agate table.ag caption{break-after:avoid}.agate .agblock{break-inside:auto!important}.agate .agblock>div,.agate .agblock>h5{break-inside:avoid}}</style>'
 scripts=s[s.index('<script>', s.index('<div class="colophon">')):]
 exec(open('winter_more.py').read())
 exec(open('season.py').read())

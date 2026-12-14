@@ -132,6 +132,27 @@ def ev_lines(items, show_winner=True, future_only=False, n=40):
     return "".join(out)
 
 
+def sched_lines(items):
+    """The 2027 schedule, one event to a line: dates, event, place; the course and any note show on hover."""
+    out = []
+    for it in sorted(items or [], key=lambda x: x.get("start", "")):
+        b = dparse(it.get("end")) or dparse(it.get("start"))
+        if b and b < TODAY:
+            continue
+        tip = " · ".join(x for x in (it.get("course"), it.get("place"), it.get("note")) if x)
+        note = f' <span class="note">({e_(it["note"])})</span>' if it.get("note") else ""
+        out.append(f'<div class="fact g one" title="{e_(tip)}" data-t="{e_(it.get("event", "") + " " + tip)}">'
+                   f'<b>{e_(span(it.get("start"), it.get("end")))}</b> <b>{e_(it.get("event", ""))}</b>, '
+                   f'<span class="tv">{e_((it.get("place") or "").rstrip("."))}</span>{note}</div>')
+    return "".join(out)
+
+
+ONE_CSS = """
+.fact.one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sched .cols{column-width:340px}
+"""
+
+
 def majors():
     out = []
     for it in sorted(DATA.get("majors_2027") or [], key=lambda x: x.get("start", "")):
@@ -161,8 +182,8 @@ if dec:
     SECTIONS.append(("dec", "December", blk("The rest of 2026", dec)))
 SECTIONS.append(("rank", "World Rankings", ranking("owgr_top20", "Official World Golf Ranking") + ranking("rolex_top10", "Rolex Women's World Ranking")))
 SECTIONS.append(("majors", "The 2027 Majors", blk("Majors and team events", majors())))
-SECTIONS.append(("sched", "2027 Schedules", blk("PGA Tour, January to the Masters", ev_lines(DATA.get("pga_2027_early"), future_only=True))
-                 + blk("LPGA, to the Chevron", ev_lines(DATA.get("lpga_2027_early"), future_only=True))))
+SECTIONS.append(("sched", "2027 Schedules", blk("PGA Tour, January to the Masters", sched_lines(DATA.get("pga_2027_early")))
+                 + blk("LPGA, to the Chevron", sched_lines(DATA.get("lpga_2027_early")))))
 rev = DATA.get("season_2026") or []
 if rev:
     SECTIONS.append(("review", "2026 in Review", blk("Champions", "".join(f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>' for x in rev))))
@@ -172,4 +193,4 @@ page(HERE, "The Golf Agate", "The Agate Page · Golf, every tour", SECTIONS,
      f"PGA Tour, LPGA, DP World Tour, OWGR and Rolex Rankings sites, checked as of {DATA.get('as_of', '')}. "
      "Bold events are still to come. Times Central.",
      lede="The latest leaderboard on every major tour, the rest of December, the world rankings, the 2027 majors with countdowns and the early-season schedules.",
-     filter_hint="Find a player, event or course…", pdf="golf-agate")
+     filter_hint="Find a player, event or course…", pdf="golf-agate", extra_css=ONE_CSS)

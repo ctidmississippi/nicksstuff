@@ -394,7 +394,8 @@ html.compact .agate .agnote,html.compact .agate .agblock div.nt{font-size:8.5px!
 h3.sport{font-size:12pt!important;margin:1pt 0 2pt!important}
 .agblock div{padding:0!important}
 }
-</style></head>
+</style><style id="fullwidth">/* Full screen width (Dec. 14): sport groups and long lists run on across every column instead of stacking down a few. */
+@media screen and (min-width:1100px){.wrap{max-width:none!important}html:not(.compact) .agate{column-count:auto!important;column-width:265px!important}.agate .sportgrp{break-inside:auto!important}.agate h3.sport,.agate .agblock h5,.agate .agblock div.sub,.agate table.ag caption{break-after:avoid}.agate .agblock{break-inside:auto!important}.agate .agblock>div,.agate .agblock>h5{break-inside:avoid}}</style></head>
 <body>
 <div class="wrap">
 <header class="amast">
