@@ -465,10 +465,10 @@ function sesList({all=false}={}){
  }
  return out.sort((a,b)=>a.t-b.t||(a.v.n<b.v.n?-1:1));
 }
-function ssHTML(r,{day=false}={}){
+function ssHTML(r,{day=false,inEv=false}={}){
  const st=r.state==="on"?`<span class="st on">Now</span>`:r.state==="done"?`<span class="st">${r.ms&&r.ms.length&&r.pend?"Results pending":"Done"}</span>`:"";
  const it=r.items.length?`<div class="it">${r.items.map(i=>`<span>${esc(i)}</span>`).join(" ")}</div>`:r.x?`<div class="it">${esc(r.x)}</div>`:"";
- return `<div class="ss${r.state==="done"?" done":""}${r.big?" big":""}" ${r.idx!=null?`data-ev="${r.idx}"`:""} style="--k:var(--g-${esc(r.v.grp)})" tabindex="0"><span class="w">${day?esc(wmd(r.day))+"<br>":""}${esc(r.tod)}<small>${esc(r.v.short||r.v.sp)}</small></span><div><b>${esc(r.l)}</b> <span class="ev2">${esc(r.v.n)}</span>${it}</div>${st}</div>`;
+ return `<div class="ss${r.state==="done"?" done":""}${r.big?" big":""}" ${r.idx!=null?`data-ev="${r.idx}"`:""} style="--k:var(--g-${esc(r.v.grp)})" tabindex="0"><span class="w">${day?esc(wmd(r.day))+"<br>":""}${esc(r.tod)}<small>${esc(r.v.short||r.v.sp)}</small></span><div><b>${esc(r.l)}</b>${inEv?"":` <span class="ev2">${esc(r.v.n)}</span>`}${it}</div>${st}</div>`;
 }
 function vToday(){
  const t=todayK();
@@ -672,7 +672,7 @@ function sesTab(v){
  const L=sesList({all:true}).filter(r=>r.v===v);
  const days={};for(const r of L)(days[r.day]=days[r.day]||[]).push(r);
  let b=(v.fmt?`<div class="fmt"><span>Format</span>${esc(v.fmt)}</div>`:"")+(v.watch?`<p><b>Watch:</b> ${esc(v.watch)}</p>`:"");
- b+=Object.keys(days).sort().map(k=>`<div class="gh2">${esc(lmd(k))}${k===todayK()?" · today":""}</div>`+days[k].map(r=>ssHTML(r)).join("")).join("");
+ b+=Object.keys(days).sort().map(k=>`<div class="gh2">${esc(lmd(k))}${k===todayK()?" · today":""}</div>`+days[k].map(r=>ssHTML(r,{inEv:true})).join("")).join("");
  return b;
 }
 function drawM(){const e=mi,K0=e.e+"|"+e.d,d=(DET&&DET[K0])||{},v=SESI[K0];const box=$("evd");if(!box)return;
