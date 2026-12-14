@@ -243,6 +243,20 @@ def main():
     for key, path in OM:
         reqs[f"om|{key}"] = f"{kit.SITE}{path}/teams/{kit.OLE_MISS_ID}/schedule"
     res = fetch(reqs)
+    # a league whose one-request date range fails gets fetched a day at a time instead
+    retry = {}
+    for key, path, label, sport, group, mode, extra, ahead in LEAGUES:
+        if mode == "range" and res.get(f"{key}|range") is None:
+            b = TODAY + dt.timedelta(days=min(ahead, 14))
+            for d in kit.days(a, b):
+                retry[f"{key}|{ymd(d)}"] = f"{kit.SITE}{path}/scoreboard?limit=500{extra}&dates={ymd(d)}"
+    if retry:
+        print(f"Calendar: range fetch failed for {len({k.split('|')[0] for k in retry})} leagues; "
+              f"first errors: {kit.ERRORS[:2]}")
+        res.update(fetch(retry))
+        for k in list(res):
+            if k.endswith("|range") and res[k] is None:
+                del res[k]
 
     games, seen, counts, failed = [], set(), {}, []
     for rk, data in res.items():
@@ -295,7 +309,10 @@ def main():
     with open(os.path.join(HERE, "games.json"), "w") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     print(f"Calendar: {total} games/events; " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
-    print(f"Calendar: Ole Miss schedule {len(om)} games; failed fetches: {len(failed)} {failed[:8]}")
+    fl = {}
+    for k in failed:
+        fl[k.split("|")[0]] = fl.get(k.split("|")[0], 0) + 1
+    print(f"Calendar: Ole Miss schedule {len(om)} games; failed fetches: {len(failed)} " + ", ".join(f"{k} {v}" for k, v in sorted(fl.items())))
     write_ics(om)
     try:
         import calagate
