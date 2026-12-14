@@ -7,6 +7,7 @@ Run: python3 fights/build.py   (AGATE_OFFLINE=1 builds the shell without fetchin
 import datetime as dt, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "agatekit"))
 from pro import *  # noqa
+import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 rng = f"{ymd(TODAY - dt.timedelta(days=21))}-{ymd(TODAY + dt.timedelta(days=60))}"
@@ -111,7 +112,8 @@ def box_sched():
         d = dparse(it.get("date"))
         if not d or d < TODAY:
             continue
-        extra = ", ".join(x for x in (it.get("titles"), it.get("place"), it.get("tv")) if x)
+        ti = re.sub(r"^none\b\s*", "Non-title ", it.get("titles") or "").strip()
+        extra = ", ".join(x for x in (ti, it.get("place"), it.get("tv")) if x)
         out.append(f'<div class="fact g" data-t="{e_(it.get("fight", "") + " " + extra)}"><b>{e_(md(d))}</b> <b>{e_(it.get("fight", ""))}</b>'
                    f'{tent(it)}. <span class="note">{e_(extra)}</span></div>')
     return "".join(out)

@@ -32,8 +32,9 @@ def final_points(key, title, n=10):
             print(f"  {key} standings stats:", sorted(statmap(ents[0]).keys())[:30])
         rows.sort(key=lambda r: (r[0], -(num(r[2]) or 0)))
         lab = gname or "Standings"
-        out.append(table(f"{title}: {lab}", ["#", "Driver" if "onstructor" not in lab and "anufactur" not in lab and "Owner" not in lab else "Team", "Pts", "Wins"],
-                         [[r[0] if r[0] != 999 else i + 1, e_(r[1]), r[2], r[3]] for i, r in enumerate(rows[:n])], cls="rank"))
+        wins = any(str(r[3]).strip() not in ("", "0") for r in rows[:n])  # ESPN gives no wins for some tables
+        out.append(table(f"{title}: {lab}", ["#", "Driver" if "onstructor" not in lab and "anufactur" not in lab and "Owner" not in lab else "Team", "Pts"] + (["Wins"] if wins else []),
+                         [[r[0] if r[0] != 999 else i + 1, e_(r[1]), r[2]] + ([r[3]] if wins else []) for i, r in enumerate(rows[:n])], cls="rank"))
     return out
 
 

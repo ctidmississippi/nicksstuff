@@ -89,6 +89,7 @@ GAMES = []
 for k, ev in EVS.values():
     try:
         g = parse_game(ev, nfl=True)
+        g["tv"] = short_tv(g["tv"], 2, 30)
     except Exception:
         continue
     if len(g["teams"]) == 2:

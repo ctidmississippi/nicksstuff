@@ -101,7 +101,13 @@ def medals(key, title, n=15):
     return table(title, ["Nation", "G", "S", "B", "Tot"], body, cls="pro", om_rows=om)
 
 
-road = key_dates(DATA.get("key_dates"), 30)
+road = []
+for _k in sorted(DATA.get("key_dates") or [], key=lambda k: k.get("date", "")):
+    _d = dparse(_k.get("date"))
+    if _d and _d >= TODAY:
+        road.append((md(_d) + (f", {_d.year}" if _d.year > TODAY.year + (1 if TODAY.month == 12 else 0) else ""),
+                     e_(_k.get("what", "")) + tent(_k)))
+road = road[:30]
 SECTIONS = [
     ("now", "Now and Next", countdown + (blk("The next 90 days", "".join(soon)) if soon else "")),
     ("winter", "2027 Winter Worlds", blk("Winter world championships", worlds("winter"))),

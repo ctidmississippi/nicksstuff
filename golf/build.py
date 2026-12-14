@@ -86,8 +86,13 @@ def leaderboard(key, tour):
                 r["pos"] = "T" + r["pos"]
     status = ((ev.get("status") or {}).get("type") or {}).get("detail") or ""
     head = f"{tour}: {name}"
+    end = dparse((ev.get("endDate") or ev.get("date") or "")[:10])
+    if end and (TODAY - end).days > 30:
+        return None, None  # the tour is between seasons; its schedule is below
     if state == "pre" or not rows or all(not r["score"] for r in rows):
-        return head, note(head, f"{e_(when)}. {e_(status)}" + (" Tee times and the field post here once the event starts." if state == "pre" else ""))
+        if state != "pre":
+            return None, None  # nothing to show yet from a finished event
+        return head, note(head, e_(when) + (f". {e_(status)}" if status else "") + ". Tee times and the field post here once the event starts.")
     n = 12 if state == "post" else 20
     lines = []
     for r in rows[:n]:
@@ -95,7 +100,7 @@ def leaderboard(key, tour):
         thru = f' <span class="note">thru {r["thru"]}</span>' if state == "in" and r["thru"] not in (None, "", 18, "18", "F") else ""
         lines.append(f'<div class="ln g" data-t="{e_(r["who"] + " " + r["ctry"])}"><span><span class="seed">{e_(r["pos"])}</span>{e_(r["who"])}{thru}</span>'
                      f'<span>{e_(rd)}{" " if rd else ""}<b>{e_(r["score"])}</b></span></div>')
-    sub = f'<div class="note">{e_(when)} · {e_(status)}</div>'
+    sub = f'<div class="note">{e_(when)}{" · " + e_(status) if status else ""}</div>'
     return head, blk(head, sub + "".join(lines))
 
 

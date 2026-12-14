@@ -202,3 +202,16 @@ def dated_line(start, end, main, rest="", key=""):
     done = b is not None and b < TODAY
     m = main if done else f"<b>{main}</b>"
     return f'<div class="fact g{" done" if done else ""}" data-t="{e_(key)}"><b>{e_(span(start, end))}</b> {m}{rest}</div>'
+
+
+def short_tv(s, n=2, cap=28):
+    """National TV first, then at most n names, so a game line never runs past its column."""
+    names = [x.strip() for x in (s or "").split(",") if x.strip()]
+    nat = [x for x in names if x.upper() in ("ESPN", "ABC", "TNT", "NBC", "PEACOCK", "PRIME VIDEO", "NBA TV", "TRUTV", "ESPN2", "NHL NETWORK", "CBS", "FOX", "NFL NETWORK", "NETFLIX")]
+    out, size = [], 0
+    for x in nat + [x for x in names if x not in nat]:
+        if len(out) >= n or size + len(x) > cap:
+            break
+        out.append(x)
+        size += len(x) + 2
+    return ", ".join(out) or (names[0][:cap] if names else "")

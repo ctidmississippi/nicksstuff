@@ -83,6 +83,8 @@ for conf in ("East", "West"):
         wc_blocks.append(table(f"{conf}ern wild card", ["Team", "GP", "Pts", "Back"], wrows, cls="pro"))
 
 GAMES = [parse_game(ev, nfl=True) for ev in events(v for k, v in RES.items() if k.startswith("sb|"))]
+for _g in GAMES:
+    _g["tv"] = short_tv(_g["tv"])
 GAMES = [g for g in GAMES if len(g["teams"]) == 2]
 
 

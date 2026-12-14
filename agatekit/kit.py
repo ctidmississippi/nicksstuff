@@ -112,7 +112,7 @@ def seed_of(c, max_seed=16):
 def team_label(t, nfl=False):
     """t is an ESPN team dict."""
     loc = t.get("location") or t.get("shortDisplayName") or t.get("displayName") or "TBD"
-    if nfl and loc in ("New York", "Los Angeles"):
+    if nfl and loc in ("New York", "Los Angeles", "LA"):
         return ("N.Y. " if loc == "New York" else "L.A. ") + (t.get("name") or t.get("shortDisplayName") or "")
     return loc
 
