@@ -723,7 +723,7 @@ section{break-inside:auto;margin:0 0 10px;padding-top:0;border-top:0}
 .grid h4{font:700 10.5px/1.2 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin:7px 0 1px;break-after:avoid}
 .grid table{font-size:11.5px;line-height:1.22}
 .grid tr{break-inside:avoid}
-.grid td.st{white-space:normal;font-size:10.5px;line-height:1.15}
+.grid td.st{white-space:normal;min-width:66px;font-size:10.5px;line-height:1.15}.grid tr.g td.t{width:auto}
 .grid td,.grid th{padding:1.5px 2px;border-bottom:1px dotted var(--rule)}
 .grid th{font-size:10px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);text-transform:uppercase}
 .grid .wx{margin:2px 0;font:11.5px/1.25 system-ui,sans-serif}
