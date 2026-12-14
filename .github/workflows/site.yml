@@ -120,6 +120,18 @@ jobs:
               echo "$a build failed; keeping the committed page"
             fi
           done
+          # The Sports Calendar (Dec. 14): games, TV and scores from ESPN, the Ole Miss calendar feed and a one-page
+          # agate PDF, rebuilt every run. If the build fails, the copies already live on the site are kept.
+          if (cd hub && python3 calendar/build.py) && test -s hub/calendar/games.json; then
+            cp hub/calendar/games.json hub/calendar/olemiss.ics site/calendar/
+            cp hub/calendar/sports-calendar-agate.pdf site/calendar/ || echo "Calendar PDF missing"
+          else
+            echo "Calendar build failed; keeping the live data"
+            for f in games.json olemiss.ics sports-calendar-agate.pdf; do
+              curl -fsSL --max-time 30 "https://nicholasncarr.com/calendar/$f" -o "site/calendar/$f" || rm -f "site/calendar/$f"
+            done
+          fi
+          rm -rf site/calendar/__pycache__ site/calendar/build.py site/calendar/calagate.py
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
