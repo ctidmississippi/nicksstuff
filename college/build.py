@@ -104,7 +104,7 @@ def poll_table(k, title):
             mv = "new"
         rows.append([str(r["rk"]), e_(r["name"]) + (f' <span class="note">({r["fpv"]})</span>' if r["fpv"] else ""), e_(r["rec"]), mv])
         if r["id"] == OLE_MISS_ID: om.add(i)
-    return table(title, ["#", "Team", "Rec", "Mv"], rows, om_rows=om)
+    return table(title, ["#", "Team", "Rec", "Mv"], rows, cls="rank", om_rows=om)
 
 
 def final_result(sport):
