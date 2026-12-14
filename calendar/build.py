@@ -233,8 +233,9 @@ def main():
     reqs, meta = {}, {}
     for key, path, label, sport, group, mode, extra, ahead in LEAGUES:
         b = TODAY + dt.timedelta(days=ahead)
-        base = f"{kit.SITE}{path}/scoreboard?limit=1000{extra}"
-        if mode == "daily":
+        base = f"{kit.SITE}{path}/scoreboard?limit=500{extra}"
+        # ESPN answers 400 to a date range on team scoreboards (Dec. 2026), so those go a day at a time
+        if mode in ("daily", "range"):
             for d in kit.days(a, b):
                 reqs[f"{key}|{ymd(d)}"] = f"{base}&dates={ymd(d)}"
         else:
