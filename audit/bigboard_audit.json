@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:26:53.047471+00:00",
+ "generated": "2026-12-14T07:31:51.327383+00:00",
  "raw_items": 13883,
  "raw_women": 429,
  "after_filters": 9912,
@@ -16,28 +16,28 @@
    "sport": "other",
    "outlets": 31,
    "rank_in_sport": 1,
-   "score": 37.8
+   "score": 37.7
   },
   {
    "title": "Spirit hire Jepson as coach after three straight losses in NWSL title game",
    "sport": "soccer",
    "outlets": 13,
    "rank_in_sport": 1,
-   "score": 33.3
+   "score": 33.2
   },
   {
    "title": "Duke women's soccer beats short-handed Vanderbilt for first NCAA title on Avery Oder's golden goal in double OT",
    "sport": "soccer",
    "outlets": 9,
    "rank_in_sport": 1,
-   "score": 19.0
+   "score": 18.9
   },
   {
    "title": "NCAA volleyball bracket 2026: Full list of selections, schedule and seeds for college tournament",
    "sport": "other",
    "outlets": 8,
    "rank_in_sport": 1,
-   "score": 17.1
+   "score": 17.0
   },
   {
    "title": "Three Takeaways From Virginia Tech Women's Basketball's 98-54 Rout of Campbell",
@@ -48,7 +48,7 @@
   },
   {
    "title": "Chawinga voted BBC Women's Footballer of the Year",
-   "sport": "soccer",
+   "sport": "other",
    "outlets": 6,
    "rank_in_sport": 1,
    "score": 10.1
@@ -72,7 +72,7 @@
    "sport": "other",
    "outlets": 5,
    "rank_in_sport": 1,
-   "score": 9.7
+   "score": 9.6
   },
   {
    "title": "What\u2019s Next for TCU Volleyball After Jason Williams Leaves for Minnesota",
@@ -86,7 +86,7 @@
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.0
+   "score": 6.9
   },
   {
    "title": "3 things that stood out in Wisconsin volleyball's 4-set Elite Eight win over top-seeded Kentucky",
@@ -107,7 +107,7 @@
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "title": "World Cup Glasgow: Sara Casasola powers flawlessly through mud to secure back-to-back wins in elite women's race",
@@ -350,7 +350,7 @@
   },
   {
    "title": "Chawinga voted BBC Women's Footballer of the Year",
-   "sport": "soccer",
+   "sport": "other",
    "n": 6,
    "sources": [
     "BBC",
@@ -460,7 +460,7 @@
    "title": "49ers clinch NFC West with victory over Rams",
    "sport": "nfl",
    "n": 28,
-   "score": 42.4,
+   "score": 42.3,
    "sources": [
     "AP News",
     "Athlon Sports",
@@ -493,7 +493,7 @@
    "title": "Judge Again Rebuffs Trump Plan to Remake D.C. Golf Course",
    "sport": "other",
    "n": 31,
-   "score": 41.4,
+   "score": 41.3,
    "sources": [
     "AP News",
     "Al Jazeera",
@@ -526,7 +526,7 @@
    "title": "NFL playoff picture, Week 14: 49ers conquer NFC West; Bills keep AFC lead with dramatic win",
    "sport": "nfl",
    "n": 36,
-   "score": 41.2,
+   "score": 41.1,
    "sources": [
     "Athlon Sports",
     "Bengals Wire",
@@ -559,7 +559,7 @@
    "title": "Lopes knocks out Oliveira in 58 seconds to win BMF title",
    "sport": "other",
    "n": 26,
-   "score": 39.4,
+   "score": 39.3,
    "sources": [
     "AP News",
     "Al Jazeera",
@@ -592,7 +592,7 @@
    "title": "Penn State women\u2019s volleyball stuns top-ranked Nebraska",
    "sport": "other",
    "n": 31,
-   "score": 37.8,
+   "score": 37.7,
    "sources": [
     "Altoona Mirror",
     "Big Ten Conference",
@@ -625,7 +625,7 @@
    "title": "Maryland makes history with 57-0 first-half shutout of Mount St. Mary\u2019s",
    "sport": "cfb",
    "n": 22,
-   "score": 35.8,
+   "score": 35.7,
    "sources": [
     "247Sports",
     "AP News",
@@ -658,7 +658,7 @@
    "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
    "sport": "soccer",
    "n": 22,
-   "score": 35.3,
+   "score": 35.2,
    "sources": [
     "BBC",
     "BBC Football",
@@ -689,7 +689,7 @@
    "title": "England captain Harry Kane named 2026 BBC Sports Personality of the Year",
    "sport": "other",
    "n": 23,
-   "score": 34.8,
+   "score": 34.7,
    "sources": [
     "AP News",
     "BBC",
@@ -722,7 +722,7 @@
    "title": "Julian Sayin announces he'll return to Ohio State in 2027",
    "sport": "other",
    "n": 23,
-   "score": 34.4,
+   "score": 34.3,
    "sources": [
     "247Sports",
     "AL.com",
@@ -755,7 +755,7 @@
    "title": "LeBron James records his first hole-in-one with Grant Hill and Usher watching at Isleworth",
    "sport": "other",
    "n": 20,
-   "score": 34.0,
+   "score": 33.9,
    "sources": [
     "247Sports",
     "Chicago Tribune",
@@ -788,7 +788,7 @@
    "title": "Ohio State\u2019s Jeremiah Smith awarded Heisman Trophy",
    "sport": "cfb",
    "n": 24,
-   "score": 33.7,
+   "score": 33.6,
    "sources": [
     "247Sports",
     "AL.com",
@@ -821,7 +821,7 @@
    "title": "Spirit hire Jepson as coach after three straight losses in NWSL title game",
    "sport": "soccer",
    "n": 13,
-   "score": 33.3,
+   "score": 33.2,
    "sources": [
     "Demokratis.co.id",
     "ESPN",
@@ -842,7 +842,7 @@
    "title": "Lions\u2019 Chuck Clark apologizes for reaction to ejection for throwing punch vs. Titans",
    "sport": "nfl",
    "n": 22,
-   "score": 32.9,
+   "score": 32.7,
    "sources": [
     "AL.com",
     "Athlon Sports",
@@ -875,7 +875,7 @@
    "title": "Lindsey Vonn says she underwent surgery to remove cancerous cells from eyelid",
    "sport": "other",
    "n": 23,
-   "score": 32.2,
+   "score": 32.1,
    "sources": [
     "AP News",
     "BBC Sport",
@@ -907,7 +907,7 @@
    "title": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
    "sport": "other",
    "n": 17,
-   "score": 30.4,
+   "score": 30.3,
    "sources": [
     "BBC Sport",
     "ESPN",
@@ -932,7 +932,7 @@
    "title": "Lions\u2019 Jahmyr Gibbs misses game against Titans with ankle sprain",
    "sport": "nfl",
    "n": 18,
-   "score": 29.5,
+   "score": 29.4,
    "sources": [
     "AL.com",
     "Bleacher Report",
@@ -965,7 +965,7 @@
    "title": "Pinheiro Braathen wins World Cup slalom after Olympic champion Meillard crashes while leading",
    "sport": "other",
    "n": 13,
-   "score": 28.3,
+   "score": 28.2,
    "sources": [
     "10TV",
     "AP News",
@@ -987,7 +987,7 @@
    "title": "Falcons abandon run game, flop in Kevin Stefanski's return to Cleveland to face Browns",
    "sport": "nfl",
    "n": 18,
-   "score": 28.2,
+   "score": 28.1,
    "sources": [
     "247Sports",
     "AP News",
@@ -1016,7 +1016,7 @@
    "title": "Franz Wagner Out At Least One Week With Left Ankle Sprain",
    "sport": "nba",
    "n": 17,
-   "score": 28.1,
+   "score": 28.0,
    "sources": [
     "AP News",
     "Eurohoops",
@@ -1044,7 +1044,7 @@
    "title": "How Arsenal beat Bournemouth 4-1 to extend their Premier League lead to six points",
    "sport": "soccer",
    "n": 18,
-   "score": 28.1,
+   "score": 28.0,
    "sources": [
     "BBC",
     "BBC Football",
@@ -1070,7 +1070,7 @@
    "title": "Colorado State names Montana State's Brent Vigen next football coach",
    "sport": "other",
    "n": 11,
-   "score": 27.9,
+   "score": 27.8,
    "sources": [
     "Charlotte Observer",
     "ESPN",
@@ -1113,7 +1113,7 @@
    "title": "Canadian cross-country skier Antoine Cyr wins first World Cup event",
    "sport": "other",
    "n": 16,
-   "score": 26.5,
+   "score": 26.4,
    "sources": [
     "Audacy",
     "CBC",
@@ -1139,7 +1139,7 @@
    "title": "Packers\u2019 Kraft, Cisse carted off in first quarter of game with Bills",
    "sport": "nfl",
    "n": 13,
-   "score": 26.0,
+   "score": 25.9,
    "sources": [
     "AP News",
     "Charlotte Observer",
@@ -1167,7 +1167,7 @@
    "title": "Sam Darnold throws 5 TD passes in rout of Giants; are Seahawks rounding into Super Bowl form?",
    "sport": "nfl",
    "n": 15,
-   "score": 25.7,
+   "score": 25.6,
    "sources": [
     "AP News",
     "ClutchPoints",
@@ -1192,7 +1192,7 @@
    "title": "Spurs' De'Aaron Fox (hamstring strain) expected to miss at least a few weeks",
    "sport": "nba",
    "n": 13,
-   "score": 25.2,
+   "score": 25.1,
    "sources": [
     "Charlotte Observer",
     "College Football Network",
@@ -1216,7 +1216,7 @@
    "title": "Colts, Anthony Richardson dominate to hand Eagles their worst loss of Nick Sirianni era",
    "sport": "nfl",
    "n": 17,
-   "score": 24.8,
+   "score": 24.7,
    "sources": [
     "Athlon Sports",
     "Charlotte Observer",
@@ -1243,7 +1243,7 @@
    "title": "No. 2 Illinois cruises past visiting Penn State",
    "sport": "cfb",
    "n": 14,
-   "score": 24.3,
+   "score": 24.2,
    "sources": [
     "AP News",
     "Charlotte Observer",
@@ -1267,7 +1267,7 @@
    "title": "Tarasenko scores go-ahead goal on 35th birthday in Rangers' win over Blue Jackets",
    "sport": "nhl",
    "n": 13,
-   "score": 24.3,
+   "score": 24.2,
    "sources": [
     "CBS Sports",
     "Cleveland.com Sports",
@@ -1288,7 +1288,7 @@
    "title": "Lee Majors, star of \u2018The Six Million Dollar Man\u2019 and \u2018The Fall Guy,\u2019 dies at 87",
    "sport": "other",
    "n": 16,
-   "score": 24.0,
+   "score": 23.9,
    "sources": [
     "AP News",
     "Baltimore Sun",
@@ -1315,7 +1315,7 @@
    "title": "Leo Carlsson scores twice to help the Ducks beat the Maple Leafs 4-3",
    "sport": "nhl",
    "n": 12,
-   "score": 23.8,
+   "score": 23.7,
    "sources": [
     "CBS News",
     "CBS Sports",
@@ -1336,7 +1336,7 @@
    "title": "Drew Mestemaker declares for 2027 NFL Draft. Will he be the No. 1 pick?",
    "sport": "nfl",
    "n": 13,
-   "score": 23.7,
+   "score": 23.6,
    "sources": [
     "247Sports",
     "AP News",
@@ -1362,7 +1362,7 @@
    "title": "Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT",
    "sport": "nba",
    "n": 12,
-   "score": 23.7,
+   "score": 23.6,
    "sources": [
     "CBS News",
     "Eurohoops",
@@ -1428,7 +1428,7 @@
    "title": "Oklahoma State Steamrolls Virginia Tech to Win National Duals Championship",
    "sport": "other",
    "n": 14,
-   "score": 22.8,
+   "score": 22.7,
    "sources": [
     "247Sports",
     "Altoona Mirror",
@@ -1450,7 +1450,7 @@
    "title": "USC Trojans Men's Basketball Topples No. 8 Texas Tech",
    "sport": "cfb",
    "n": 12,
-   "score": 22.6,
+   "score": 22.5,
    "sources": [
     "CBS News",
     "Dallas News",
@@ -1473,7 +1473,7 @@
    "title": "Patriots QB Tommy DeVito Suffers Rib Injury; Week 15 Status Uncertain",
    "sport": "nfl",
    "n": 14,
-   "score": 22.4,
+   "score": 22.3,
    "sources": [
     "Boston Globe Sports",
     "Boston Herald",
@@ -1544,14 +1544,14 @@
   }
  ],
  "by_sport_women": {
+  "media": 2,
   "nhl": 4,
-  "nba": 6,
-  "cbb": 6,
-  "nfl": 1,
-  "cfb": 8,
-  "soccer": 11,
+  "cfb": 7,
   "mlb": 2,
-  "other": 62,
-  "media": 2
+  "nfl": 1,
+  "other": 65,
+  "soccer": 9,
+  "cbb": 6,
+  "nba": 6
  }
 }
