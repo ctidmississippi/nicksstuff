@@ -401,6 +401,7 @@ function sStatus(s){
  const t=todayK();const ph=s.phases||[];
  const cur=ph.filter(p=>p.start<=t&&p.end>=t);
  const nk=(s.keys||[]).find(k=>(k.e||k.d)>=t);
+ if(cur.length&&/break/i.test(cur[cur.length-1].label)){const p=cur[cur.length-1];const bk=(ph.find(q=>q.start>p.end&&diffD(p.end,q.start)<=10)||{}).start||addD(p.end,1);return {on:false,soon:diffD(t,bk),label:p.label,txt:`${p.label}, back ${md(bk)}`,start:bk,nk}}
  if(cur.length){const p=cur[cur.length-1];const span=Math.max(1,diffD(p.start,p.end));return {on:true,label:p.label,txt:`${p.label} thru ${md(p.end)}`,pct:Math.min(100,diffD(p.start,t)/span*100),end:p.end,nk}}
  const nxt=ph.find(p=>p.start>t);
  if(nxt)return {on:false,soon:diffD(t,nxt.start),label:nxt.label,txt:`${nxt.label} starts ${md(nxt.start)}`,start:nxt.start,nk};
@@ -475,15 +476,15 @@ function gantt(list,{from,to}){
  const a=P(from),b=P(to);const span=(b-a)/864e5;const x=k=>Math.max(0,Math.min(100,(P(k)-a)/864e5/span*100));
  let months="",lines="";let d=new Date(Date.UTC(a.getUTCFullYear(),a.getUTCMonth(),1));
  while(d<b){const k=K(d);const l=x(k);const nx=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,1));const w=x(K(nx))-l;
-  months+=`<span style="left:${l}%;width:${w}%">${MO[d.getUTCMonth()].replace(".","").slice(0,4)}${d.getUTCMonth()===0?" ’"+String(d.getUTCFullYear()).slice(2):""}</span>`;lines+=`<i class="mline" style="left:${l}%"></i>`;d=nx}
+  months+=`<span style="left:${l}%;width:${w}%">${"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[d.getUTCMonth()]}${d.getUTCMonth()===0?" ’"+String(d.getUTCFullYear()).slice(2):""}</span>`;lines+=`<i class="mline" style="left:${l}%"></i>`;d=nx}
  const tx=x(todayK());
  let h=`<div class="gwrap"><div class="gant" style="--gw:${Math.max(900,span*2.6)|0}px"><div class="gh"><div class="gl">Season</div><div class="months">${months}</div></div>`;
  let lastG="";
  for(const s of list){
   if(s.group!==lastG){h+=`<div class="gg" style="--k:var(--g-${s.group})"><div class="gl">${esc((S.groups.find(g=>g.id===s.group)||{}).label||s.group)}</div><div class="lane">${lines}</div></div>`;lastG=s.group}
   const bars=(s.phases||[]).map((p,i)=>{if(p.end<from||p.start>to)return "";const l=x(p.start),w=Math.max(.35,x(p.end)-l);return `<i class="ph p${Math.min(i,2)}${s.status==="projected"||/est\./.test(p.label)?" proj":""}" style="left:${l}%;width:${w}%" title="${esc(p.label)}: ${esc(rng(p.start,p.end))}"></i>`}).join("");
-  const ks=(s.keys||[]).filter(k=>k.d>=from&&k.d<=to).map(k=>`<i class="kp${/final\b|world championships|super bowl|championship game|world series|stanley cup|^the masters|kentucky derby|grand final/i.test(k.label)?" big":""}" style="left:${x(k.d)}%" title="${esc(k.label)}: ${esc(rng(k.d,k.e))}"></i>`).join("");
-  h+=`<div class="gr" data-s="${esc(s.id)}" style="--k:var(--g-${s.group})"><div class="gl" title="${esc(s.name)}">${esc(s.name)}${s.season?` <small>${esc(s.season)}</small>`:""}</div><div class="lane">${lines}${bars}${ks}</div></div>`;
+  const ks=(s.keys||[]).filter(k=>k.d>=from&&k.d<=to).map(k=>`<i class="kp${/final\b|world championships|super bowl|championship game|world series|stanley cup|^the masters|kentucky derby|grand final/i.test(k.label)&&!/rematch|leg\b|qf\b/i.test(k.label)?" big":""}" style="left:${x(k.d)}%" title="${esc(k.label)}: ${esc(rng(k.d,k.e))}"></i>`).join("");
+  h+=`<div class="gr" data-s="${esc(s.id)}" style="--k:var(--g-${s.group})"><div class="gl" title="${esc(s.name)}">${esc(s.name)}${s.season&&!s.name.includes(s.season)?` <small>${esc(s.season)}</small>`:""}</div><div class="lane">${lines}${bars}${ks}</div></div>`;
  }
  h+=`<div class="today" style="left:calc(var(--lw) + (100% - var(--lw)) * ${(tx/100).toFixed(4)})"><b>Today</b></div></div></div>`;
  h+=`<div class="legend"><span><i class="ph" style="position:static;display:inline-block;width:22px;--k:var(--ink3)"></i> Season or phase</span><span><i class="kp" style="position:static;margin:0 2px"></i> Key date</span><span><i class="kp big" style="position:static;margin:0 2px"></i> Final or world championship</span><span><i class="ph proj" style="position:static;display:inline-block;width:22px;--k:var(--ink3)"></i> Not yet official</span><span>Tap a row for every date.</span></div>`;
