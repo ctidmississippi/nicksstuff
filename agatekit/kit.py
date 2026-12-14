@@ -182,7 +182,7 @@ def game_line(g, seeds=True, show_date=True, show_tv=True, extra=""):
 def blk(h, body, cls=""):
     # A long list may run on into the next column (class "flow"), so a section fills the screen's width
     # instead of stacking down one column while the others sit empty.
-    if body.count('class="fact') + body.count('class="ln') + body.count('<tr') > 12 and "<table" not in body:
+    if body.count('class="fact') + body.count('class="ln') + body.count("<tr") > 8 and "<table" not in body:
         cls = (cls + " flow").strip()
     return f'<div class="blk {cls}"><h3>{e_(h)}</h3>{body}</div>'
 
@@ -201,6 +201,14 @@ def table(h, cols, rows, cls="", om_rows=()):
     for i, r in enumerate(rows):
         oc = ' class="g om"' if i in om_rows else ' class="g"'
         tr += f'<tr{oc} data-t="{e_(str(r[1] if len(r) > 1 else r[0]))}">' + "".join(f"<td>{c}</td>" for c in r) + "</tr>"
+    # A long, narrow table (a top-32 list) is cut into pieces of about 16 rows that run on into the
+    # next columns, each with its own header row, so it fills the width instead of one long column.
+    n = len(rows)
+    if n > 18 and len(cols) < 8:
+        k = -(-n // 16); size = -(-n // k)
+        trs = re.findall(r"<tr.*?</tr>", tr, re.S)
+        parts = "".join(f'<table class="st"><tr>{th}</tr>{"".join(trs[i:i + size])}</table>' for i in range(0, n, size))
+        return f'<div class="blk flow {cls}"><h3>{e_(h)}</h3>{parts}</div>'
     return f'<div class="blk {cls}"><h3>{e_(h)}</h3><table class="st"><tr>{th}</tr>{tr}</table></div>'
 
 

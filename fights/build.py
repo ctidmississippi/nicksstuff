@@ -72,7 +72,12 @@ def cards():
                     bouts.append(f'<div class="fact g" data-t="{e_(" ".join(names))}">{star}<b>{e_(names[w])}</b> def. {e_(names[1 - w])}'
                                  f'{", " + e_(det) if det else ""}{" <span class=note>" + e_(wc) + "</span>" if wc else ""}</div>')
                 else:
-                    bouts.append(f'<div class="fact g" data-t="{e_(" ".join(names))}">{star}{e_(names[0])} vs. {e_(names[1])}'
+                    # a finished bout with no winner is a no contest or a draw; say so rather than leave it blank
+                    nc = ""
+                    if st.get("state") == "post":
+                        det = st.get("detail") or st.get("shortDetail") or ""
+                        nc = ", " + (e_(det) if det and det not in ("Final", "FT") else "no contest or draw")
+                    bouts.append(f'<div class="fact g" data-t="{e_(" ".join(names))}">{star}{e_(names[0])} vs. {e_(names[1])}{nc}'
                                  f'{" <span class=note>" + e_(wc) + "</span>" if wc else ""}</div>')
             if bouts:
                 out.append((d, ev.get("name") or ev.get("shortName") or "UFC", state, bouts))

@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 e_ = html.escape
-FITS = [(8.0, 6), (7.6, 6), (7.6, 7), (7.2, 7), (6.9, 7), (6.5, 7), (6.5, 8)]
+FITS = [(10.4, 5), (9.8, 5), (9.2, 5), (8.6, 6), (8.0, 6), (7.6, 6), (7.6, 7), (7.2, 7), (6.9, 7), (6.5, 7), (6.5, 8)]
 
 
 def css(fs, nc, foot):

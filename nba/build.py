@@ -65,7 +65,7 @@ def line(g):
 
 past = [g for g in GAMES if g["state"] == "post" or g["state"] == "in"]
 past = [g for g in past if (TODAY - g["when"].date()).days <= 2]
-ahead = [g for g in GAMES if g["state"] == "pre" and 0 <= (g["when"].date() - TODAY).days <= 3]
+ahead = [g for g in GAMES if g["state"] == "pre" and 0 <= (g["when"].date() - TODAY).days <= 2]
 
 # best games of the last two nights
 best = []
@@ -79,7 +79,7 @@ for g in past:
                 v = num(p.get("value") if p.get("value") is not None else p.get("displayValue"))
                 a = p.get("athlete") or {}
                 if v:
-                    best.append((v, a.get("shortName") or a.get("displayName") or "", t["name"], g["when"].date()))
+                    best.append((v, a.get("displayName") or a.get("shortName") or "", t["name"], g["when"].date()))
 best.sort(key=lambda x: -x[0])
 
 LEAD = [("pointsPerGame", "Points per game"), ("avgPoints", "Points per game"), ("reboundsPerGame", "Rebounds per game"),
@@ -120,9 +120,9 @@ SECTIONS.append(("dates", "The Calendar", "".join(cal)))
 
 # print: same data, standings first, slimmer tables, two days each way
 PRINT = [("standings", "Standings", "".join([stand_table(n, r, wide=False) for n, r in CONF] or st_blocks)),
-         ("results", "Results", "".join(by_day([g for g in past if (TODAY - g["when"].date()).days <= 1], line=line) or res_blocks[:1]) + (res_blocks[-1] if best else "")),
-         ("schedule", "Schedule", "".join(by_day([g for g in ahead if (g["when"].date() - TODAY).days <= 1], line=line) or sched[:1])),
-         ("leaders", "Season Leaders", "".join(lead_blocks[:6])),
+         ("results", "Results", "".join(by_day([g for g in past if (TODAY - g["when"].date()).days <= 2], line=line) or res_blocks[:1]) + (res_blocks[-1] if best else "")),
+         ("schedule", "Schedule", "".join(by_day([g for g in ahead if (g["when"].date() - TODAY).days <= 2], line=line) or sched[:1])),
+         ("leaders", "Season Leaders", "".join(lead_blocks)),
          ("dates", "The Calendar", "".join(cal))]
 
 page(HERE, "The NBA Agate", "The Agate Page · Pro basketball, every night", SECTIONS,

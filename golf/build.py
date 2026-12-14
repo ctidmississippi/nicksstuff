@@ -183,7 +183,9 @@ if dec:
 SECTIONS.append(("rank", "World Rankings", ranking("owgr_top20", "Official World Golf Ranking") + ranking("rolex_top10", "Rolex Women's World Ranking")))
 SECTIONS.append(("majors", "The 2027 Majors", blk("Majors and team events", majors())))
 SECTIONS.append(("sched", "2027 Schedules", blk("PGA Tour, January to the Masters", sched_lines(DATA.get("pga_2027_early")))
-                 + blk("LPGA, to the Chevron", sched_lines(DATA.get("lpga_2027_early")))))
+                 + blk("LPGA, to the Chevron", sched_lines(DATA.get("lpga_2027_early")))
+                 + note("No Hawaii swing", "The PGA Tour dropped its two Hawaii events for 2027, so the season starts at La Quinta; "
+                        "the Sony Open at Waialae is now a PGA Tour Champions stop and the Sentry moved to Torrey Pines.")))
 rev = DATA.get("season_2026") or []
 if rev:
     SECTIONS.append(("review", "2026 in Review", blk("Champions", "".join(f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>' for x in rev))))

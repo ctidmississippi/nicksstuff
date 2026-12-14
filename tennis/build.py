@@ -137,6 +137,7 @@ SECTIONS.append(("glance", "At a Glance", "".join([
          "In the U.S., the tournament is on ESPN's channels and ESPN+."),
 ])))
 
+SEEDS = []  # before the draw both seed lists share one section, side by side
 for draw, tour in (("Men's singles", "atp"), ("Women's singles", "wta")):
     rounds = sorted(k[1] for k in MATCHES if k[0] == draw)
     parts = []
@@ -154,12 +155,15 @@ for draw, tour in (("Men's singles", "atp"), ("Women's singles", "wta")):
                          e_(flag_of(a)),
                          e_(pts(r.get("points")))])
         if rows:
-            parts.append(table(f"{'ATP' if tour == 'atp' else 'WTA'} top 32: the likely seeds", ["", "Player", "", "Pts"], rows, "rank"))
-            parts.append(note("Seeds", "The 32 seeds follow the rankings on the Monday before the tournament, minus withdrawals; "
-                              "this list moves with the rankings until then."))
-        parts.append(note("Draw", "The draw is made the week before play begins; every first-round match appears here then, "
-                          "with results by round as they come in."))
+            SEEDS.append(table(f"{'ATP' if tour == 'atp' else 'WTA'} top 32: the likely seeds", ["", "Player", "", "Pts"], rows, "rank"))
+        continue
     SECTIONS.append(("men" if tour == "atp" else "women", draw.replace("singles", "Singles"), "".join(parts)))
+if SEEDS or len(SECTIONS) < 3:
+    SEEDS.append(note("Seeds", "The 32 seeds follow the rankings on the Monday before the tournament, minus withdrawals; "
+                      "these lists move with the rankings until then."))
+    SEEDS.append(note("Draw", "The draw is made the week before play begins; every first-round match appears here then, "
+                      "with results by round as they come in."))
+    SECTIONS.insert(1, ("seeds", "The Likely Seeds", "".join(SEEDS)))
 
 page(HERE, "The Tennis Agate", "The Agate Page · Australian Open, Melbourne", SECTIONS,
      "<b>Sources.</b> Rankings, draws, results and times: ESPN public tennis data, rebuilt every hour. "

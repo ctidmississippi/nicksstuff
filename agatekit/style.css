@@ -50,3 +50,5 @@ mark{background:#ffe58a;padding:0}
 .blk.flow h3{break-after:avoid}
 .blk.flow .fact,.blk.flow .ln{break-inside:avoid}
 .cols.wide{column-width:330px}
+.blk.flow table.st{break-inside:avoid;margin-bottom:6px}
+table.st td+td,table.st th+th{padding-left:4px}
