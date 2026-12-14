@@ -208,11 +208,10 @@ def span(a, b=None):
 
 
 def dated_line(start, end, main, rest="", key=""):
-    """A fact line: bold date span, then the item; past items lose their bold."""
+    """A fact line in plain type: the date span, then the item. Past items are set in gray (class "done")."""
     b = dparse(end) or dparse(start)
     done = b is not None and b < TODAY
-    m = main if done else f"<b>{main}</b>"
-    return f'<div class="fact g{" done" if done else ""}" data-t="{e_(key)}"><b>{e_(span(start, end))}</b> {m}{rest}</div>'
+    return f'<div class="fact g{" done" if done else ""}" data-t="{e_(key)}"><span class="dt">{e_(span(start, end))}</span> {main}{rest}</div>'
 
 
 def short_tv(s, n=2, cap=28):

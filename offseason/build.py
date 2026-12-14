@@ -31,7 +31,7 @@ def kv(items):
         if not clean(x):
             continue
         k, _, v = x.partition(":")
-        out.append(f'<div class="fact g" data-t="{e_(x)}"><b>{e_(k)}</b> {e_(v.strip())}</div>' if v else f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>')
+        out.append(f'<div class="fact g" data-t="{e_(x)}">{e_(k)}{"" if k.rstrip()[-1:] in ".:?!" else ":"} {e_(v.strip())}</div>' if v else f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>')
     return "".join(out)
 
 
@@ -39,7 +39,7 @@ def dates(items, h, n=14, note_txt=""):
     rows = key_dates(items, n)
     if not rows:
         return ""
-    return blk(h, "".join(f'<div class="fact g" data-t="{e_(w)}"><b>{d}</b> {w}</div>' for d, w in rows)
+    return blk(h, "".join(f'<div class="fact g" data-t="{e_(w)}"><span class="dt">{d}</span> {w}</div>' for d, w in rows)
                + (f'<div class="note">{note_txt}</div>' if note_txt else ""))
 
 
@@ -53,7 +53,7 @@ def headlines(league, n=6):
         when_ = ""
         try:
             p = dt.datetime.fromisoformat(a["published"].replace("Z", "+00:00")).astimezone(CT).date()
-            when_ = f'<b>{md(p)}</b> '
+            when_ = f'<span class="dt">{md(p)}</span> '
         except Exception:
             pass
         out.append(f'<div class="fact g" data-t="{e_(h)}">{when_}{e_(h)}</div>')

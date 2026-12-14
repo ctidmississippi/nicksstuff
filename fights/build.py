@@ -103,7 +103,7 @@ def ufc_sched():
         bits = [f'<b>{e_(it.get("event", ""))}</b>', f'<span class="tv">{e_(it.get("place", ""))}</span>' if it.get("place") else ""]
         main = it.get("main") or ""
         co = it.get("co_main") or ""
-        line = f'<b>{e_(md(d))}</b> ' + ", ".join(b for b in bits if b) + "."
+        line = f'<span class="dt">{e_(md(d))}</span> ' + ", ".join(b for b in bits if b) + "."
         if main and main != "TBA":
             line += f" {STAR if world_ufc(main) else ''}{e_(main)}."
         if co and co not in ("TBA", "not announced"):
@@ -113,7 +113,7 @@ def ufc_sched():
 
 
 def ufc_recent():
-    return "".join(f'<div class="fact g" data-t="{e_(it.get("result", ""))}"><b>{e_(md(dparse(it.get("date"))))}</b> '
+    return "".join(f'<div class="fact g" data-t="{e_(it.get("result", ""))}"><span class="dt">{e_(md(dparse(it.get("date"))))}</span> '
                    f'<span class="note">{e_(it.get("event", ""))}:</span> {STAR if world_ufc(it.get("result")) else ""}{e_(it.get("result", ""))}</div>'
                    for it in DATA.get("ufc_recent") or [] if dparse(it.get("date")))
 
@@ -136,7 +136,7 @@ def box_champs():
             v = c.get(k)
             if v:
                 parts.append(f"<b>{k.upper()}</b> {e_(v)}")
-        rows.append(f'<div class="fact g" data-t="{e_(json.dumps(c))}"><b>{e_(c.get("division", "").upper())}</b> ' + "; ".join(parts) + "</div>")
+        rows.append(f'<div class="fact g" data-t="{e_(json.dumps(c))}">{e_(c.get("division", "").upper())}: ' + "; ".join(parts) + "</div>")
     return "".join(rows)
 
 
@@ -148,7 +148,7 @@ def box_sched():
             continue
         ti = re.sub(r"^none\b\s*", "Non-title ", it.get("titles") or "").strip()
         extra = ", ".join(x for x in (ti, it.get("place"), it.get("tv")) if x)
-        out.append(f'<div class="fact g" data-t="{e_(it.get("fight", "") + " " + extra)}"><b>{e_(md(d))}</b> {STAR if world_box(it.get("titles")) else ""}<b>{e_(it.get("fight", ""))}</b>'
+        out.append(f'<div class="fact g" data-t="{e_(it.get("fight", "") + " " + extra)}"><span class="dt">{e_(md(d))}</span> {STAR if world_box(it.get("titles")) else ""}<b>{e_(it.get("fight", ""))}</b>'
                    f'{tent(it)}. <span class="note">{e_(extra)}</span></div>')
     return "".join(out)
 

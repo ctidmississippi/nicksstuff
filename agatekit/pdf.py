@@ -46,6 +46,9 @@ table.st th:first-child,table.st td:first-child,table.st td:nth-child(2),table.s
 .pro table.st td,.pro table.st th{{padding-left:2.2pt;white-space:nowrap}}
 .pro table.st td:first-child,.pro table.st th:first-child{{padding-left:0}}
 .pro table.st td:nth-child(2),.pro table.st th:nth-child(2){{text-align:right}}
+.blk b,.blk strong{{font-weight:inherit}}
+.done{{color:#6e6c67}}
+.dt{{display:inline-block;min-width:4.4em;margin-right:2pt;text-indent:0}}
 """
 
 

@@ -173,7 +173,7 @@ def champ_line(r, with_next=True):
     won = final_result(r[0])
     nxt = "Season complete" if won and len(r) > 3 else r[2]
     tail = f' <span class="note">· {e_(nxt)}</span>' if with_next and nxt else ""
-    return f'<div class="fact g" data-t="{e_(r[0] + " " + r[1])}"><b>{e_(r[0])}</b> {won or e_(r[1])}{tail}</div>'
+    return f'<div class="fact g" data-t="{e_(r[0] + " " + r[1])}">{e_(r[0])}: {won or e_(r[1])}{tail}</div>'
 SECTIONS.append(("champs", "Champions, Every Sport", "".join(blk(season, "".join(champ_line(r) for r in rows)) for season, rows in D["seasons"])))
 PRINT.append(("champs", "Champions, Every Sport", "".join(blk(season, "".join(champ_line(r, False) for r in rows)) for season, rows in D["seasons"])))
 

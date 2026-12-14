@@ -170,7 +170,7 @@ def game_line(g, seeds=True, show_date=True, show_tv=True, extra=""):
         w, l = (a, h) if (a.get("win") or (not h.get("win") and (a.get("score") or 0) > (h.get("score") or 0))) else (h, a)
         det = g["detail"] if g["detail"] not in ("Final", "FT") else ""
         det = f' <span class="note">({e_(det)})</span>' if det else ""
-        return f'<div class="{cls}" data-t="{data}"><b>{tn(w, seeds)} {w.get("score")}</b>, {tn(l, seeds)} {l.get("score")}{det}{ex}</div>'
+        return f'<div class="{cls}" data-t="{data}">{tn(w, seeds)} {w.get("score")}, {tn(l, seeds)} {l.get("score")}{det}{ex}</div>'
     if g["state"] == "in":
         return (f'<div class="ln {cls}" data-t="{data}"><span>{tn(a, seeds)} {a.get("score")}, {sep} {tn(h, seeds)} {h.get("score")}{ex}</span>'
                 f'<span class="live">{e_(g["detail"])}</span></div>')
@@ -191,8 +191,14 @@ def note(h, text, cls=""):
     return blk(h, f'<div class="note">{text}</div>', cls)
 
 
+def run_in(k):
+    """A label run in ahead of its item, newspaper style: plain type and a colon, no bold."""
+    k = e_(k)
+    return k if not k or k[-1] in ".:?!" else k + ":"
+
+
 def facts(h, pairs):
-    return blk(h, "".join(f'<div class="fact"><b>{e_(k)}</b> {v}</div>' for k, v in pairs))
+    return blk(h, "".join(f'<div class="fact">{run_in(k)} {v}</div>' for k, v in pairs))
 
 
 def table(h, cols, rows, cls="", om_rows=()):

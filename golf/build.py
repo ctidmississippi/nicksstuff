@@ -125,8 +125,8 @@ def ev_lines(items, show_winner=True, future_only=False, n=40):
         where = ", ".join(x for x in (it.get("course"), it.get("place")) if x)
         w = it.get("winner") if show_winner else ""
         extra = f" <b>Won:</b> {e_(w)}" if w else (f' <span class="note">{e_(it.get("note"))}</span>' if it.get("note") else "")
-        out.append(f'<div class="fact g" data-t="{e_(it.get("event", "") + " " + where)}"><b>{e_(span(it.get("start"), it.get("end")))}</b> '
-                   f'{ev if done else "<b>" + ev + "</b>"}{", <span class=tv>" + e_(where.rstrip(".")) + "</span>" if where else ""}.{extra}</div>')
+        out.append(f'<div class="fact g" data-t="{e_(it.get("event", "") + " " + where)}"><span class="dt">{e_(span(it.get("start"), it.get("end")))}</span> '
+                   f'{ev}{", <span class=tv>" + e_(where.rstrip(".")) + "</span>" if where else ""}.{extra}</div>')
         if len(out) >= n:
             break
     return "".join(out)
@@ -142,7 +142,7 @@ def sched_lines(items):
         tip = " · ".join(x for x in (it.get("course"), it.get("place"), it.get("note")) if x)
         note = f' <span class="note">({e_(it["note"])})</span>' if it.get("note") else ""
         out.append(f'<div class="fact g one" title="{e_(tip)}" data-t="{e_(it.get("event", "") + " " + tip)}">'
-                   f'<b>{e_(span(it.get("start"), it.get("end")))}</b> <b>{e_(it.get("event", ""))}</b>, '
+                   f'<span class="dt">{e_(span(it.get("start"), it.get("end")))}</span> {e_(it.get("event", ""))}, '
                    f'<span class="tv">{e_((it.get("place") or "").rstrip("."))}</span>{note}</div>')
     return "".join(out)
 
@@ -160,8 +160,8 @@ def majors():
         cd = f' <span class="note">({(a - TODAY).days} days)</span>' if a and a >= TODAY else ""
         where = ", ".join(x for x in (it.get("course"), it.get("place")) if x)
         tour = it.get("tour", "")
-        out.append(f'<div class="fact g" data-t="{e_(it.get("event", "") + " " + where + " " + tour)}"><b>{e_(span(it.get("start"), it.get("end")))}</b> '
-                   f'<b>{e_(it.get("event", ""))}</b>{" (" + e_(tour) + ")" if tour and tour != "Men" else ""}, <span class="tv">{e_(where)}</span>{cd}</div>')
+        out.append(f'<div class="fact g" data-t="{e_(it.get("event", "") + " " + where + " " + tour)}"><span class="dt">{e_(span(it.get("start"), it.get("end")))}</span> '
+                   f'{e_(it.get("event", ""))}{" (" + e_(tour) + ")" if tour and tour != "Men" else ""}, <span class="tv">{e_(where)}</span>{cd}</div>')
     return "".join(out)
 
 
