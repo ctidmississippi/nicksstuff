@@ -135,7 +135,7 @@ main{padding:14px 0 60px}
 .ss .w small{display:block;font:600 10.5px var(--ui);letter-spacing:.05em;text-transform:uppercase;color:var(--k)}
 .ss b{font-weight:700}.ss .ev2{font-size:12.5px;color:var(--ink3)}
 .ss .it{font-size:12.5px;color:var(--ink2);margin-top:1px}
-.ss .it span{white-space:nowrap}.ss .it span+span:before{content:" · ";color:var(--ink3)}
+.ss>div{min-width:0}.ss .it span{white-space:nowrap}.ss .it span+span:before{content:"· ";color:var(--ink3)}
 .ss .st{font:700 11px var(--ui);letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);white-space:nowrap}
 .ss .st.on{color:var(--live)}.ss.done{opacity:.6}.ss.big b{color:var(--k)}
 .lb{width:100%;border-collapse:collapse;font-size:12.5px;margin:4px 0}.lb td{padding:2px 4px;border-bottom:1px solid var(--rule2)}.lb td:first-child{width:34px;color:var(--ink3)}.lb td:last-child{text-align:right;font-weight:700}
@@ -467,7 +467,7 @@ function sesList({all=false}={}){
 }
 function ssHTML(r,{day=false}={}){
  const st=r.state==="on"?`<span class="st on">Now</span>`:r.state==="done"?`<span class="st">${r.ms&&r.ms.length&&r.pend?"Results pending":"Done"}</span>`:"";
- const it=r.items.length?`<div class="it">${r.items.map(i=>`<span>${esc(i)}</span>`).join("")}</div>`:r.x?`<div class="it">${esc(r.x)}</div>`:"";
+ const it=r.items.length?`<div class="it">${r.items.map(i=>`<span>${esc(i)}</span>`).join(" ")}</div>`:r.x?`<div class="it">${esc(r.x)}</div>`:"";
  return `<div class="ss${r.state==="done"?" done":""}${r.big?" big":""}" ${r.idx!=null?`data-ev="${r.idx}"`:""} style="--k:var(--g-${esc(r.v.grp)})" tabindex="0"><span class="w">${day?esc(wmd(r.day))+"<br>":""}${esc(r.tod)}<small>${esc(r.v.short||r.v.sp)}</small></span><div><b>${esc(r.l)}</b> <span class="ev2">${esc(r.v.n)}</span>${it}</div>${st}</div>`;
 }
 function vToday(){
