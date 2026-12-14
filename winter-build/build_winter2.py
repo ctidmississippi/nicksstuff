@@ -2,7 +2,7 @@ import re, os
 s=open('index.html').read()
 head=s[:s.index('</head>')]
 head=re.sub(r'<title>.*?</title>','<title>The Winter Agate</title>',head,flags=re.S)
-head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Sunday, December 13, 2026')
+head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Monday, December 14, 2026')
 head+='<style>.agblock.watch{border:1px solid currentColor;padding:4px 6px 2px;background:rgba(127,127,127,.07)}.agblock.watch h5{margin-top:0}@media print{.seasonpage{break-before:page;margin-top:0}}</style>'+'<style id="fullwidth">/* Full screen width (Dec. 14): sport groups and long lists run on across every column instead of stacking down a few. */\n@media screen and (min-width:1100px){.wrap{max-width:none!important}html:not(.compact) .agate{column-count:auto!important;column-width:265px!important}.agate .sportgrp{break-inside:auto!important}.agate h3.sport,.agate .agblock h5,.agate .agblock div.sub,.agate table.ag caption{break-after:avoid}.agate .agblock{break-inside:auto!important}.agate .agblock>div,.agate .agblock>h5{break-inside:avoid}}</style>'
 scripts=s[s.index('<script>', s.index('<div class="colophon">')):]
 exec(open('winter_more.py').read())
@@ -35,18 +35,19 @@ def _pwhl_card():
         return [card('PWHL',f"{pwhl._nm(w)} {max(sa,sh)}, {pwhl._nm(l)} {min(sa,sh)}",'Final',g['when'].strftime('%a.'))]
     except Exception:
         return []
-strip='<section class="strip"><div class="hd">Latest Winners<span>Through Sunday morning, Dec. 13</span></div>'+''.join([
+strip='<section class="strip"><div class="hd">Latest Winners<span>Through Sunday night, Dec. 13</span></div>'+''.join([
+ card('Alpine · W super-G','Sofia Goggia, ITA','1:17.32','Beaver Creek · Sun.'),
  card('Alpine · M slalom','Lucas Pinheiro Braathen, BRA','1:35.95','Val d’Isère · Sun.'),
- card('Alpine · W downhill','Cornelia Hütter, AUT','by 0.22','Beaver Creek · Sat.'),
+ card('Speed · M 500','Jordan Stolz, USA','34.53','Stavanger · Sun.'),
+ card('Speed · W 500','Femke Kok, NED','37.43','Stavanger · Sun.'),
+ card('Snowboard · M slopestyle','Øyvind Kirkhus, NOR','83.93','Breckenridge · Sun.'),
+ card('Snowboard · W slopestyle','Kokomo Murase, JPN','76.90','Breckenridge · Sun.'),
  card('Biathlon · M mass start','Martin Uldal, NOR','34:46.1','Le Grand-Bornand · Sun.'),
  card('Biathlon · W mass start','Lou Jeanmonnot, FRA','32:15.3','Le Grand-Bornand · Sun.'),
  card('Ski jumping · men','Ryoyu Kobayashi, JPN','294.0','Titisee-Neustadt · Sun.'),
  card('Ski jumping · women','Nika Prevc, SLO','262.0','Titisee-Neustadt · Sun.'),
  card('Cross-country · M 5K','Antoine Cyr, CAN','11:12.1','Davos · Sun.'),
  card('Cross-country · W 5K','Victoria Carl, GER','by 8.2','Davos · Sun.'),
- card('Luge · men','Max Langenhan, GER','Win','PyeongChang · Sun.'),
- card('Speed · W mass start','Marijke Groenewoud, NED','8:19.00','Stavanger · Sun.'),
- card('Slopestyle · M freeski','Mac Forehand, USA','80.25','Breckenridge · Sat.'),
  *_pwhl_card(),
 ])+'</section>'
 names=['This Week &amp; Calendar','2026-27 Season Calendar','Alpine Skiing','Nordic','Speedskating','Figure Skating','Short Track','Sliding','Snowboard','Freestyle','Curling','Hockey']
@@ -60,13 +61,13 @@ body=f'''</head>
 <h1>The Winter Agate</h1>
 <div class="motto">“Every slalom, every jump, every split. The Olympic winter sports, in small type.”</div>
 </header>
-<div class="dl"><span><b>Sunday Edition</b> · December 13, 2026</span><span>Oxford, Miss. — Results through Sunday morning, Dec. 13 · checked Sunday</span><span><b>Braathen sweeps Val d’Isère</b> · U.S. luge wins four golds · Women’s super-G at noon · Beaver Creek</span></div>
+<div class="dl"><span><b>Monday Edition</b> · December 14, 2026</span><span>Oxford, Miss. — Results through Sunday night, Dec. 13 · checked Monday</span><span><b>Goggia wins Beaver Creek super-G</b> · Stolz takes both Stavanger 500s · Downhill training Tuesday · Val Gardena</span></div>
 {nav}
 {strip}
 <div class="agate">
 {grp(names[0],cal)}{grp(names[2],alpine_m,alpine_w,alpine_sched)}{grp(names[3],nordic,xc,biath)}{grp(names[4],speed)}{grp(names[5],figure)}{grp(names[6],shorttrack)}{grp(names[7],sliding)}{grp(names[8],snow)}{grp(names[9],free)}{grp(names[10],curling)}{grp(names[11],hockey,wjc_block)}</div>
 <div class="agate seasonpage">{grp(names[1],season_blocks)}</div>
-<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing and FasterSkier reports, checked Sunday, Dec. 13. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
+<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing, FasterSkier, Ski Racing and NHL.com reports, checked Monday, Dec. 14. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
 </div>
 '''
 os.makedirs('out',exist_ok=True)

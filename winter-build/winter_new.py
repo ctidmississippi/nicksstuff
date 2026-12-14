@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 13, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 14, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -33,7 +33,16 @@ alpine_m = block('Alpine World Cup · Men · 2026-27', [
 ])
 
 alpine_w = block('Alpine World Cup · Women · 2026-27', [
-  sub('Downhill · Beaver Creek, Colo. · Sat., Dec. 12'),
+  sub('Super-G · Beaver Creek, Colo. · Sun., Dec. 13'),
+  row('1. Sofia Goggia, Italy', '1:17.32', H),
+  row('2. Marta Bassino, Italy', '+0.15'),
+  row('3. Ariane Rädler, Austria', '+0.19'),
+  row('4. AJ Hurt, USA', '+0.44'),
+  row('5. Kajsa Vickhoff Lie, Norway', '+0.59'),
+  row('6. (tie) Jacqueline Wiles, USA, and Corinne Suter, Switzerland', '+0.70'),
+  row('10. (tie) Mikaela Shiffrin, USA, and Asja Zenere, Italy', '+0.94'),
+  nt('Goggia’s 30th World Cup win. Shiffrin was making her super-G season debut. Cornelia Hütter and Emma Aicher missed a gate and did not finish; Romane Miradoli of France crashed and was taken off on a sled.'),
+  sub('Downhill · Beaver Creek · Sat., Dec. 12'),
   row('1. Cornelia Hütter, Austria', 'winner', H),
   row('2. Ester Ledecká, Czechia', '+0.22'),
   row('3. Sofia Goggia, Italy', '+0.37'),
@@ -63,12 +72,11 @@ alpine_w = block('Alpine World Cup · Women · 2026-27', [
 ])
 
 alpine_sched = block('Alpine World Cup · Next two weeks', [
-  sub('Women · Beaver Creek, Colo.'),
-  row('Super-G (Mikaela Shiffrin set to race)', 'today, Sun., Dec. 13 · noon CT', H),
   sub('Men'),
-  row('Val Gardena, Italy · downhill (rescheduled from Beaver Creek)', 'Thu., Dec. 17'),
-  row('Val Gardena, Italy · super-G', 'Fri., Dec. 18'),
-  row('Val Gardena, Italy · downhill', 'Sat., Dec. 19'),
+  row('Val Gardena, Italy · downhill training', 'Tue.-Wed., Dec. 15-16 · 5 a.m. CT'),
+  row('Val Gardena · downhill (rescheduled from Beaver Creek)', 'Thu., Dec. 17 · 5 a.m. CT', H),
+  row('Val Gardena · super-G', 'Fri., Dec. 18 · 5 a.m. CT'),
+  row('Val Gardena · downhill', 'Sat., Dec. 19 · 5 a.m. CT'),
   row('Alta Badia, Italy · giant slalom', 'Sun., Dec. 20'),
   row('Alta Badia, Italy · slalom', 'Mon., Dec. 21'),
   row('Madonna di Campiglio, Italy · slalom', 'Wed., Dec. 23'),
@@ -194,6 +202,10 @@ biath = block('Biathlon · IBU World Cup · 2026-27', [
 
 speed = block('Speedskating · World Cup · 2026-27', [
   sub('World Cup 4 · Stavanger, Norway · Dec. 11-13'),
+  row('Men’s 500, second race (Sun.): 1. Jordan Stolz, USA; 2. Gao Tingyu, China 34.83; 3. Lian Ziwen, China 34.86', '34.53', H),
+  row('Women’s 500, second race (Sun.): 1. Femke Kok, Neth.; 2. Serena Pergher, Italy 37.86; 3. Kurumi Inagawa, Japan 38.01', '37.43', H),
+  row('Men’s mass start (Sun.): 1. Jorian ten Cate, Neth.; 2. Metoděj Jílek, Czechia 7:33.09; 3. Riccardo Lorello, Italy 7:34.05', '7:33.07', H),
+  row('Women’s team sprint (Sun.): 1. Netherlands; 2. Poland 1:28.10; 3. Canada 1:28.85', '1:27.45'),
   row('Women’s mass start (Sun.): 1. Marijke Groenewoud, Neth.; 2. Valérie Maltais, Canada 8:19.25; 3. Merel Conijn, Neth. 8:19.72', '8:19.00', H),
   row('Men’s 5,000 (Sat.): 1. Sander Eitrem, Norway (track record); 2. Riccardo Lorello, Italy; 3. Metoděj Jílek, Czechia', '6:09.97', H),
   row('Men’s 1,000 (Sat.): 1. Ning Zhongyan, China (track record); 2. Jordan Stolz, USA 1:08.40; 3. Kjeld Nuis, Neth. 1:08.76', '1:07.92', H),
@@ -203,7 +215,7 @@ speed = block('Speedskating · World Cup · 2026-27', [
   row('Men’s 1,500 (Fri.): 1. Ning Zhongyan; 2. Stolz 1:44.92; 3. Peder Kongshaug, Norway 1:45.35', '1:44.66'),
   row('Women’s 1,500 (Fri.): 1. Wiklund; 2. Joy Beune, Neth. 1:55.80; 3. Valérie Maltais, Canada 1:56.45', '1:54.44'),
   row('Women’s 500 (Fri.): 1. Kok; 2. Daleman 37.81; 3. Suzanne Schulting, Neth. 37.97', '37.58'),
-  nt('Sunday’s second 500s, men’s mass start and team sprints were not in the reports available at press time.'),
+  nt('Stolz left Stavanger with two 500 wins and seconds in the 1,000 and 1,500. The men’s team sprint result was not in the reports available.'),
   sub('World Cup 3 · Heerenveen · Dec. 4-6 · Men'),
   row('500 (Sun.): Jordan Stolz, USA', '34.21', H),
   row('1,000 (Sat.): 1. Jordan Stolz, USA; 2. Joep Wennemars, Neth.; 3. Ning Zhongyan, China', '1:07.150', H),
@@ -292,6 +304,10 @@ sliding = block('Sliding · Luge, Bobsled, Skeleton', [
 ])
 
 snow = block('Snowboard', [
+  sub('Slopestyle · Breckenridge, Colo. · Sun., Dec. 13'),
+  row('Men: 1. Øyvind Kirkhus, Norway; 2. Ian Matteoli, Italy 73.76; 3. Jonas Hasler, Switzerland 70.23', '83.93', H),
+  row('Women: 1. Kokomo Murase, Japan; 2. Mari Fukada, Japan 69.68; 3. Ariane Burri, Switzerland 69.36', '76.90', H),
+  nt('Kirkhus’s first World Cup win; Murase’s third straight.'),
   sub('Snowboard cross · Cervinia, Italy · Sun., Dec. 13'),
   row('Men: 1. Martin Nörl, Germany; 2. Éliot Grondin, Canada; 3. Adam Lambert, Australia', '', H),
   row('Women: 1. Julia Nirani-Pereira, France; 2. Eva Adamczyková, Czechia; 3. Michela Moioli, Italy', '', H),
@@ -306,7 +322,6 @@ snow = block('Snowboard', [
   row('Women: 1. Kokomo Murase, Japan; 2. Momo Suzuki, Japan; 3. Marilu Poluzzi, Italy', '175.75', H),
   nt('Murase, the Olympic and world champion, has won both big air events this season. Kira Kimura, the Olympic big air champion, was fourth in the men’s final.'),
   sub('Next'),
-  row('Slopestyle final · Breckenridge, Colo.', 'today · 1 p.m. CT', H),
   row('Halfpipe · Copper Mountain, Colo. (U.S. Grand Prix)', 'Dec. 17-19'),
   row('Big air · Kreischberg, Austria', 'January'),
   row('World Championships · Montafon, Austria', 'March'),
@@ -346,6 +361,7 @@ free = block('Freestyle Skiing', [
 curling = block('Curling', [
   sub('Next'),
   row('Grand Slam · Players’ Cup · Kingston, Ont.', 'Dec. 15-20', H),
+  row('12 men’s and 12 women’s teams; the field includes Homan, Einarson and Pätz (women), Jacobs, Dunstone and Mouat (men)', 'opens Tue.'),
   sub('Grand Slam · Goldline Open · Thunder Bay, Ont. · Dec. 6'),
   row('Men’s final: Matt Dunstone, Canada 9, Grant Hardie, Scotland 4', 'second Slam this season', H),
   row('Women’s final: Ikue Kitazawa, Japan 8, Rachel Homan, Canada 6 (extra end)', 'first Slam title', H),
@@ -377,6 +393,10 @@ hockey = block('Hockey', [
   sub('PWHL · coming up (CT)'),
   *_sch,
   nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
+  sub('World Juniors · rosters'),
+  row('USA: 29 players in camp at Plymouth, Mich.; final 25 expected by Dec. 24', 'Dec. 15-17'),
+  row('USA forward Will Horcoff will miss the tournament', 'out'),
+  row('Canada: defenseman Landon DuPont, projected No. 1 pick in the 2027 NHL Draft, is on the roster', ''),
   sub('Women’s World Championship · Herning, Denmark · Nov. 16'),
   row('<b>United States 6, Canada 2</b> (gold) · Knight 2, Pannek 2', 'Final', H),
   sub('Milano Cortina Olympics · gold medal games'),
