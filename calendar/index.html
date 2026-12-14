@@ -31,7 +31,8 @@
  --g-combat:#b197fc;--g-racing-horse:#d0a070;--g-other:#a9aeb7;--g-olympic-winter:#4cc3df;--g-olympic-summer:#f06595;--g-multi:#e0b040;color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.4 var(--ui)}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.4 var(--ui);overflow-x:clip}
+@media(max-width:600px){.search{flex:1 1 100%}.search input{width:100%}}
 a{color:inherit}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
@@ -145,13 +146,13 @@ main{padding:14px 0 60px}
 .dk{display:flex;flex-wrap:wrap;gap:6px;padding:6px 0}
 .kc{font-size:12.5px;border:1px solid var(--rule);border-left:4px solid var(--k);background:var(--card);border-radius:6px;padding:3px 8px;cursor:pointer;text-align:left}
 /* cards row */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-bottom:20px}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
 .card .big{font:700 34px/1 var(--mast)}
 .card .lbl{font:800 11px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
 .card ul{margin:6px 0 0;padding:0;list-style:none;font-size:13.5px}
 .card li{padding:3px 0;border-bottom:1px solid var(--rule2);display:flex;justify-content:space-between;gap:8px;cursor:pointer}
-.card li span{color:var(--ink3);white-space:nowrap}
+.card li span{color:var(--ink3);text-align:right}
 .card.oly{background:linear-gradient(135deg,#0b3d91,#14213d);color:#fff;border:0}
 .card.oly .lbl{color:#cfe0ff}
 .card.oly small{opacity:.85}
@@ -465,7 +466,7 @@ function vWeek(){
  for(let i=0;i<8;i++){const d=addD(t,i);
   const gs=G.games.filter(g=>gday(g)===d&&passG(g)).sort((a,b)=>(isEv(a)-isEv(b))||(a.t<b.t?-1:1));
   const ks=keysIn(d,d).filter(k=>k.d===d);
-  h+=`<section class="day"><div class="dh"><h3>${i===0?"Today":i===1?"Tomorrow":WDL[P(d).getUTCDay()]}, ${esc(md(d))}</h3><small>${gs.length} games${ks.length?` · ${ks.length} key dates`:""}</small></div>`;
+  h+=`<section class="day"><div class="dh"><h3>${i===0?"Today":i===1?"Tomorrow":WDL[P(d).getUTCDay()]}, ${esc(md(d))}</h3><small>${gs.length} game${gs.length===1?"":"s"}${ks.length?` · ${ks.length} key date${ks.length===1?"":"s"}`:""}</small></div>`;
   if(ks.length)h+=`<div class="dk">${ks.map(k=>`<button class="kc" style="--k:var(--g-${k.group})" ${k.sid?`data-s="${esc(k.sid)}"`:`data-ev="${k.ev}"`}><b>${esc(k.label)}</b> · ${esc(k.name)}</button>`).join("")}</div>`;
   h+=gs.length?gs.map(g=>rowHTML(g)).join(""):`<p class="empty">No games on the board${st.nat?" on national TV":""}.</p>`;
   h+=`</section>`}
