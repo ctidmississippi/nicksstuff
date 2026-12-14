@@ -18,7 +18,7 @@ NATIONAL = {"ESPN", "ESPN2", "ESPNU", "ESPNEWS", "ABC", "CBS", "CBSSN", "CBS Spo
             "Fox Sports 1", "NBC", "USA Net", "USA Network", "USA", "Peacock", "TNT", "TBS", "truTV", "tru TV", "Max", "HBO Max",
             "Prime Video", "Amazon Prime Video", "Apple TV", "Apple TV+", "Netflix", "NFL Net", "NFL Network", "NBA TV",
             "NHL Network", "NHL Net", "MLB Network", "MLB Net", "SEC Network", "SECN", "ACC Network", "ACCN", "BTN",
-            "Big Ten Network", "Golf Channel", "GOLF", "Tennis Channel", "The CW", "CW", "ION", "Paramount+", "CBS Sports",
+            "Big Ten Network", "Golf Channel", "GOLF", "Tennis Channel", "The CW", "CW", "ION", "CBS Sports",
             "Universo", "Telemundo", "UNIVISION", "Univision", "TUDN", "Fox Deportes", "ESPN Deportes", "NBCSN", "FOX Sports 1"}
 SHORT = {"cfb": "CFB", "fcs": "FCS", "mcbb": "MBB", "wcbb": "WBB", "chm": "CHKY", "cbase": "BSB", "csoft": "SB",
          "wvb": "WVB", "epl": "EPL", "laliga": "LIGA", "seriea": "SA", "bund": "BUN", "ligue1": "L1", "ucl": "UCL",
