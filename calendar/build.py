@@ -247,7 +247,7 @@ def main():
     # a league whose one-request date range fails gets fetched a day at a time instead
     retry = {}
     for key, path, label, sport, group, mode, extra, ahead in LEAGUES:
-        if mode == "range" and res.get(f"{key}|range") is None:
+        if f"{key}|range" in reqs and res.get(f"{key}|range") is None:
             b = TODAY + dt.timedelta(days=min(ahead, 14))
             for d in kit.days(a, b):
                 retry[f"{key}|{ymd(d)}"] = f"{kit.SITE}{path}/scoreboard?limit=500{extra}&dates={ymd(d)}"
