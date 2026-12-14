@@ -1,64 +1,71 @@
 {
- "generated": "2026-12-14T16:47:34.059996+00:00",
- "raw_items": 14239,
- "raw_women": 417,
- "after_filters": 8016,
- "women_after_filters": 290,
- "clusters": 3386,
+ "generated": "2026-12-14T16:53:34.665029+00:00",
+ "raw_items": 14335,
+ "raw_women": 416,
+ "after_filters": 7642,
+ "women_after_filters": 285,
+ "clusters": 3277,
  "women_clusters": 104,
- "women_n2": 28,
- "all_n2": 626,
- "women_n5": 4,
- "all_n5": 131,
+ "women_n2": 26,
+ "all_n2": 612,
+ "women_n5": 5,
+ "all_n5": 139,
  "top_women_clusters": [
   {
    "title": "Penn State ends Nebraska's unbeaten run, advances to NCAA volleyball Final Four",
    "sport": "cbb",
-   "outlets": 31,
+   "outlets": 30,
    "rank_in_sport": 1,
-   "score": 39.2
+   "score": 39.5
   },
   {
    "title": "Spirit Hires U-20 USWNT Coach Vicky Jepson to Replace Adrian Gonz\u00e1lez",
    "sport": "soccer",
    "outlets": 12,
    "rank_in_sport": 1,
-   "score": 31.8
+   "score": 31.7
+  },
+  {
+   "title": "Duke women's soccer win first-ever national title",
+   "sport": "soccer",
+   "outlets": 5,
+   "rank_in_sport": 1,
+   "score": 15.5
   },
   {
    "title": "Women's Wrestling Battles at North Central Open",
    "sport": "other",
-   "outlets": 5,
+   "outlets": 7,
    "rank_in_sport": 1,
-   "score": 12.4
+   "score": 15.2
   },
   {
    "title": "Women's college basketball: MiLaysia Fulwiley's career-high 36 powers No. 7 LSU",
    "sport": "cbb",
    "outlets": 9,
    "rank_in_sport": 1,
-   "score": 11.8
-  },
-  {
-   "title": "And the winners of the 2026 WTA Tour player awards are...",
-   "sport": "other",
-   "outlets": 4,
-   "rank_in_sport": 1,
-   "score": 10.9
+   "score": 11.7
   },
   {
    "title": "The English coaches set to battle the Lionesses in Brazil",
    "sport": "soccer",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 9.7
+   "score": 9.6
   },
   {
    "title": "Volleyball Signs Kirra Musgrove as Transfer",
-   "sport": "cfb",
+   "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 9.3
+   "score": 9.2
+  },
+  {
+   "title": "And the winners of the 2026 WTA Tour player awards are...",
+   "sport": "other",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 9.1
   },
   {
    "title": "How the Women\u2019s World Cup 2027 draw unfolded as USWNT drew Sweden, Ireland, Philippines in Group H",
@@ -68,32 +75,18 @@
    "score": 8.7
   },
   {
-   "title": "Duke beats Vandy in OT to win school's first women's College Cup",
-   "sport": "soccer",
-   "outlets": 4,
-   "rank_in_sport": 1,
-   "score": 8.4
-  },
-  {
-   "title": "Here\u2019s the prize money payout for each golfer at the 2026 Grant Thornton Invitational",
+   "title": "Kansas City Current win first NWSL Championship with 2-1 win over Spirit I NWSL Championship LIVE Reaction",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.2
-  },
-  {
-   "title": "Meet The Daily Telegram 2026 All-Lenawee County Volleyball Team | Who made the cut?",
-   "sport": "other",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 7.0
+   "score": 7.4
   },
   {
    "title": "\u2018They Better Get It Right,\u2019 \u2018Protect the Product\u2019 \u2014 ESPN Legend Linda Cohn Warns WNBA, Fever Against Running Caitlin Cla",
-   "sport": "nfl",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.8
+   "score": 6.7
   },
   {
    "title": "Pitt volleyball sweeps Florida to advance to 6th straight Final Four",
@@ -101,20 +94,6 @@
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.7
-  },
-  {
-   "title": "A closer look at Nebraska volleyball's shocking loss to Penn State",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.5
-  },
-  {
-   "title": "Duke wins 2026 NCAA DI women's soccer championship",
-   "sport": "soccer",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 6.4
   },
   {
    "title": "Missouri volleyball lands All-SEC transfer Parker Duncan",
@@ -132,17 +111,24 @@
   },
   {
    "title": "Ipswich rue 'harsh' red card after Women's FA Cup exit",
-   "sport": "soccer",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.1
-  },
-  {
-   "title": "Panini releases cards celebrating Kansas City Current\u2019s first NWSL title",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.4
+   "score": 6.0
+  },
+  {
+   "title": "Duke wins 2026 NCAA DI women's soccer championship",
+   "sport": "soccer",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 5.8
+  },
+  {
+   "title": "Meet The Daily Telegram 2026 All-Lenawee County Volleyball Team | Who made the cut?",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.3
   },
   {
    "title": "Penn State eliminates No. 1 seed Nebraska in women's volleyball regional finals",
@@ -160,7 +146,7 @@
   },
   {
    "title": "Chawinga voted BBC Women's Footballer of the Year",
-   "sport": "soccer",
+   "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
    "score": 4.6
@@ -173,11 +159,25 @@
    "score": 4.6
   },
   {
+   "title": "Why Caitlin Clark could more than double her WNBA salary in 2027",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.5
+  },
+  {
+   "title": "Eight Bear Lake volleyball players earn postseason honors",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.5
+  },
+  {
    "title": "Louisville volleyball hosts SMU in Elite Eight at Freedom Hall",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.5
+   "score": 4.4
   },
   {
    "title": "Maja Chwali\u0144ska wins WTA Newcomer of the Year in 2026",
@@ -187,14 +187,14 @@
    "score": 4.4
   },
   {
-   "title": "King's Academy volleyball's Ava Maldonado wins 'Play of the Month'",
+   "title": "Clara Strack Should Be the Fever's Top Priority in the 2027 WNBA Draft",
    "sport": "other",
-   "outlets": 1,
+   "outlets": 3,
    "rank_in_sport": 1,
-   "score": 4.3
+   "score": 4.4
   },
   {
-   "title": "Buy tickets to the NCAA Volleyball Championship 2026: Shop prices, seats, dates for matches in San Antonio",
+   "title": "King's Academy volleyball's Ava Maldonado wins 'Play of the Month'",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
@@ -225,6 +225,7 @@
  "women_dropped_by_filters": [
   "Tennis Stats | Latest Player & Match Statistics - WTA Tennis",
   "Naomi Osaka | Grand Slams | Activity & More \u2013 WTA Official",
+  "Mirra Andreeva | Grand Slams | Activity & More \u2013 WTA Official",
   "Leylah Fernandez | Player Stats & More \u2013 WTA Official",
   "Maria Sharapova | Player Stats & More \u2013 WTA Official",
   "Billie Jean King | Player Stats & More \u2013 WTA Official",
@@ -233,7 +234,6 @@
   "Iva Jovic | Grand Slams | Activity & More \u2013 WTA Official",
   "Leolia Jeanjean | Player Stats & More \u2013 WTA Official",
   "Noemi Basiletti | Player Stats & More \u2013 WTA Official",
-  "Karolina Muchova | Grand Slams | Activity & More \u2013 WTA Official",
   "WTA announces four-year broadcast agreement with Sky New Zealand",
   "WTT W50 2026 Order of Play | WTA Official",
   "WTT W50 2026 Scores | Latest Scores & Live Updates \u2013 WTA Official",
@@ -265,19 +265,20 @@
   "Get to Know the NWSL"
  ],
  "tone_dropped": [
-  "The Athletic Pissed Off A Whole Lot Of Winnipeggers"
+  "The Athletic Pissed Off A Whole Lot Of Winnipeggers",
+  "Perverted NJ gymnastics coach cites Boyz II Men hit while trying to get off child sex conviction"
  ],
  "women_page": [
   {
    "title": "Penn State ends Nebraska's unbeaten run, advances to NCAA volleyball Final Four",
    "sport": "cbb",
-   "n": 31,
+   "n": 30,
    "sources": [
     "Big Ten Conference",
     "Black Shoe Diaries",
     "Bucky's 5th Quarter",
     "Charlotte Observer",
-    "Corn Nation",
+    "College Football Network",
     "Fort Worth Star-Telegram",
     "Hurrdat Sports",
     "Just Women's Sports",
@@ -307,15 +308,29 @@
    ]
   },
   {
+   "title": "Duke women's soccer win first-ever national title",
+   "sport": "soccer",
+   "n": 5,
+   "sources": [
+    "ESPN",
+    "NCAA.com",
+    "Raleigh News & Observer",
+    "The Tennessean",
+    "Yahoo Sports"
+   ]
+  },
+  {
    "title": "Women's Wrestling Battles at North Central Open",
    "sport": "other",
-   "n": 5,
+   "n": 7,
    "sources": [
     "Buffalo News",
     "KQRadio",
     "Mizzou Athletics",
+    "Newsbug.info",
     "Northern Michigan University Athletics",
     "Rutgers University Athletics",
+    "Soonersports.com",
     "The Virginian-Pilot",
     "adrianbulldogs.com"
    ]
@@ -340,17 +355,6 @@
    ]
   },
   {
-   "title": "And the winners of the 2026 WTA Tour player awards are...",
-   "sport": "other",
-   "n": 4,
-   "sources": [
-    "Tennishead",
-    "WTA Tennis",
-    "Yahoo Sports",
-    "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
-   ]
-  },
-  {
    "title": "The English coaches set to battle the Lionesses in Brazil",
    "sport": "soccer",
    "n": 3,
@@ -362,7 +366,7 @@
   },
   {
    "title": "Volleyball Signs Kirra Musgrove as Transfer",
-   "sport": "cfb",
+   "sport": "other",
    "n": 3,
    "sources": [
     "LibertyFlames.com",
@@ -371,24 +375,22 @@
    ]
   },
   {
-   "title": "Duke beats Vandy in OT to win school's first women's College Cup",
-   "sport": "soccer",
-   "n": 4,
-   "sources": [
-    "ESPN",
-    "NCAA.com",
-    "Raleigh News & Observer",
-    "The Tennessean"
-   ]
-  },
-  {
-   "title": "Meet The Daily Telegram 2026 All-Lenawee County Volleyball Team | Who made the cut?",
+   "title": "And the winners of the 2026 WTA Tour player awards are...",
    "sport": "other",
    "n": 3,
    "sources": [
-    "Omaha World-Herald",
-    "The Daily Telegram",
-    "The Detroit News"
+    "Tennishead",
+    "WTA Tennis",
+    "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
+   ]
+  },
+  {
+   "title": "Kansas City Current win first NWSL Championship with 2-1 win over Spirit I NWSL Championship LIVE Reaction",
+   "sport": "other",
+   "n": 2,
+   "sources": [
+    "247Sports",
+    "Kansas City Current"
    ]
   },
   {
@@ -398,16 +400,6 @@
    "sources": [
     "Mon Valley Independent",
     "PittsburghPanthers.com"
-   ]
-  },
-  {
-   "title": "Duke wins 2026 NCAA DI women's soccer championship",
-   "sport": "soccer",
-   "n": 3,
-   "sources": [
-    "Atlantic Coast Conference",
-    "NCAA.com",
-    "Raleigh News & Observer"
    ]
   },
   {
@@ -422,12 +414,13 @@
    ]
   },
   {
-   "title": "Panini releases cards celebrating Kansas City Current\u2019s first NWSL title",
-   "sport": "other",
-   "n": 2,
+   "title": "Duke wins 2026 NCAA DI women's soccer championship",
+   "sport": "soccer",
+   "n": 3,
    "sources": [
-    "247Sports",
-    "KCTV"
+    "Atlantic Coast Conference",
+    "NCAA.com",
+    "Raleigh News & Observer"
    ]
   },
   {
@@ -451,12 +444,22 @@
   },
   {
    "title": "Chawinga voted BBC Women's Footballer of the Year",
-   "sport": "soccer",
+   "sport": "other",
    "n": 3,
    "sources": [
     "BBC",
     "BBC Football",
     "FourFourTwo"
+   ]
+  },
+  {
+   "title": "Clara Strack Should Be the Fever's Top Priority in the 2027 WNBA Draft",
+   "sport": "other",
+   "n": 3,
+   "sources": [
+    "Yahoo Sports",
+    "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+    "\u61c2\u7403\u5e1d"
    ]
   }
  ],
@@ -464,8 +467,8 @@
   {
    "title": "NFL scores and recaps for every Week 14 game",
    "sport": "nfl",
-   "n": 50,
-   "score": 64.9,
+   "n": 53,
+   "score": 67.4,
    "sources": [
     "247Sports",
     "AP News",
@@ -483,6 +486,7 @@
     "Cincinnati Enquirer",
     "Cleveland.com Sports",
     "ClutchPoints",
+    "College Football Network",
     "DAZN",
     "Diario AS",
     "ESPN",
@@ -490,26 +494,24 @@
     "Fort Worth Star-Telegram",
     "Fox News",
     "Fox Sports",
-    "Globe and Mail",
-    "Houston Chronicle"
+    "Globe and Mail"
    ]
   },
   {
    "title": "Vasseur resigns as Ferrari team boss after difficult season",
    "sport": "other",
    "n": 38,
-   "score": 55.5,
+   "score": 55.7,
    "sources": [
     "AP News",
-    "Athlon Sports",
     "Autosport",
     "Autoweek",
     "BBC",
     "BBC Sport",
     "Bloomberg",
     "Crash.net",
-    "Diario AS",
     "ESPN",
+    "FanBuzz",
     "Formula 1",
     "Formula1.com",
     "Fort Worth Star-Telegram",
@@ -524,20 +526,21 @@
     "Reuters",
     "Road & Track",
     "SB Nation",
-    "San Francisco Chronicle"
+    "San Francisco Chronicle",
+    "Sky Sports"
    ]
   },
   {
    "title": "Penn State ends Nebraska's unbeaten run, advances to NCAA volleyball Final Four",
    "sport": "cbb",
-   "n": 31,
-   "score": 39.2,
+   "n": 30,
+   "score": 39.5,
    "sources": [
     "Big Ten Conference",
     "Black Shoe Diaries",
     "Bucky's 5th Quarter",
     "Charlotte Observer",
-    "Corn Nation",
+    "College Football Network",
     "Fort Worth Star-Telegram",
     "Hurrdat Sports",
     "Just Women's Sports",
@@ -561,43 +564,43 @@
    ]
   },
   {
-   "title": "Julian Sayin announces he'll return to Ohio State in 2027",
-   "sport": "cfb",
-   "n": 27,
-   "score": 36.8,
+   "title": "Bears LB Devin Bush out for season with torn ACL",
+   "sport": "nfl",
+   "n": 23,
+   "score": 38.4,
    "sources": [
-    "247Sports",
-    "AL.com",
     "AP News",
     "Athlon Sports",
     "Bleacher Report",
-    "CBS College Football",
-    "Charlotte Observer",
-    "Chicago Tribune",
-    "Cleveland.com Sports",
+    "Chicago Sun-Times",
+    "ClutchPoints",
     "College Football Network",
-    "Detroit Free Press",
-    "Fort Worth Star-Telegram",
+    "ESPN",
     "Houston Chronicle",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "NJ.com",
+    "NBC Sports",
     "Newsday",
-    "Omaha World-Herald",
-    "On3",
-    "Orange County Register",
-    "Pro Football Network",
+    "Pro Football Rumors",
+    "Pro Football Talk",
     "Raleigh News & Observer",
-    "Reuters",
-    "STLtoday.com"
+    "San Francisco Chronicle",
+    "Sporting News",
+    "Sports Illustrated",
+    "Sportsnet",
+    "TSN",
+    "The State",
+    "The Washington Post",
+    "Toronto Star",
+    "Yahoo NFL",
+    "Yahoo Sports",
+    "Yardbarker",
+    "theScore"
    ]
   },
   {
    "title": "Judge Again Rebuffs Trump Plan to Remake D.C. Golf Course",
    "sport": "other",
-   "n": 19,
-   "score": 32.7,
+   "n": 22,
+   "score": 36.5,
    "sources": [
     "AP News",
     "CBS News",
@@ -614,72 +617,61 @@
     "Sacramento Bee",
     "Sportico",
     "TSN",
+    "Talking Points Memo",
+    "The Arkansas Democrat-Gazette",
     "The Hill",
     "The State",
+    "The Washington Post",
+    "Town & Country Magazine",
     "USA Today",
     "Virginia Lawyers Weekly",
     "WSJ",
-    "WUSA9",
     "Yahoo"
    ]
   },
   {
-   "title": "Bears LB Devin Bush Suffers ACL Tear",
-   "sport": "nfl",
-   "n": 18,
-   "score": 32.3,
+   "title": "Julian Sayin announces he'll return to Ohio State in 2027",
+   "sport": "cfb",
+   "n": 25,
+   "score": 33.3,
    "sources": [
+    "AL.com",
     "AP News",
-    "Athlon Sports",
-    "Chicago Sun-Times",
-    "ClutchPoints",
-    "ESPN",
-    "Houston Chronicle",
+    "Bleacher Report",
+    "CBS College Football",
+    "Charlotte Observer",
+    "Chicago Tribune",
+    "Cleveland.com Sports",
+    "College Football Network",
+    "Detroit Free Press",
+    "Fort Worth Star-Telegram",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "NJ.com",
     "Newsday",
-    "Pro Football Rumors",
-    "Raleigh News & Observer",
-    "San Francisco Chronicle",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The State",
-    "The Washington Post",
-    "Toronto Star",
-    "Yahoo NFL",
-    "Yardbarker",
-    "theScore"
-   ]
-  },
-  {
-   "title": "Spirit Hires U-20 USWNT Coach Vicky Jepson to Replace Adrian Gonz\u00e1lez",
-   "sport": "soccer",
-   "n": 12,
-   "score": 31.8,
-   "sources": [
-    "ESPN",
-    "Herald Bulletin",
-    "Houston Chronicle",
-    "Just Women's Sports",
-    "Newsday",
-    "Orlando Sentinel",
+    "Omaha World-Herald",
+    "On3",
+    "Orange County Register",
+    "Pro Football Network",
     "Raleigh News & Observer",
     "Reuters",
+    "STLtoday.com",
+    "Sacramento Bee",
     "San Francisco Chronicle",
-    "TSN",
-    "The Killeen Daily Herald",
-    "The Washington Post",
-    "Toronto Star"
+    "Saturday Down South"
    ]
   },
   {
    "title": "Shedeur Sanders, Browns steamroll Falcons to improve playoff chances",
    "sport": "nfl",
-   "n": 19,
-   "score": 31.6,
+   "n": 20,
+   "score": 32.4,
    "sources": [
     "AP News",
     "Bleacher Report",
     "Cleveland.com Sports",
+    "College Football Network",
     "Kansas City Star",
     "Lexington Herald Leader",
     "Miami Herald",
@@ -701,6 +693,54 @@
     "Yahoo Sports",
     "Yardbarker",
     "theScore"
+   ]
+  },
+  {
+   "title": "Spirit Hires U-20 USWNT Coach Vicky Jepson to Replace Adrian Gonz\u00e1lez",
+   "sport": "soccer",
+   "n": 12,
+   "score": 31.7,
+   "sources": [
+    "ESPN",
+    "Herald Bulletin",
+    "Houston Chronicle",
+    "Just Women's Sports",
+    "Newsday",
+    "Orlando Sentinel",
+    "Raleigh News & Observer",
+    "Reuters",
+    "San Francisco Chronicle",
+    "TSN",
+    "The Killeen Daily Herald",
+    "The Washington Post",
+    "Toronto Star"
+   ]
+  },
+  {
+   "title": "What's Next for Diego Lopes and Alex Pereira After UFC 335?",
+   "sport": "other",
+   "n": 19,
+   "score": 31.7,
+   "sources": [
+    "AP News",
+    "Al Jazeera",
+    "Baltimore Sun",
+    "Bleacher Report",
+    "Bloody Elbow",
+    "College Football Network",
+    "Dallas News",
+    "Deadspin",
+    "ESPN",
+    "MMA Fighting",
+    "MMA Junkie",
+    "MMA Sucka",
+    "Nacionale",
+    "Sherdog",
+    "Sports Illustrated",
+    "UFC.com",
+    "Yahoo Sports",
+    "sports.betmgm.com",
+    "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
    ]
   },
   {
@@ -731,62 +771,60 @@
    ]
   },
   {
-   "title": "What's Next for Diego Lopes and Alex Pereira After UFC 335?",
+   "title": "Colorado State names Montana State's Brent Vigen next football coach",
    "sport": "other",
-   "n": 18,
-   "score": 30.9,
+   "n": 12,
+   "score": 31.0,
    "sources": [
     "AP News",
-    "Al Jazeera",
-    "Baltimore Sun",
-    "Bleacher Report",
-    "Bloody Elbow",
-    "College Football Network",
-    "Dallas News",
-    "Deadspin",
+    "CBS News",
+    "Charlotte Observer",
     "ESPN",
-    "MMA Fighting",
-    "MMA Junkie",
-    "MMA Sucka",
-    "Sherdog",
-    "Sports Illustrated",
-    "UFC.com",
-    "Yahoo Sports",
-    "sports.betmgm.com",
+    "Houston Chronicle",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "Newsday",
+    "Reuters",
+    "Sacramento Bee",
+    "San Francisco Chronicle",
+    "The Athletic",
+    "The New York Times",
+    "The State",
+    "The Washington Post",
+    "Toronto Star",
     "theScore"
    ]
   },
   {
-   "title": "Olympic figure skating champion Alysa Liu is voted AP Female Athlete of the Year",
+   "title": "Olympic figure skating champion Liu voted AP Female Athlete of the Year",
    "sport": "other",
-   "n": 16,
-   "score": 29.4,
+   "n": 14,
+   "score": 27.8,
    "sources": [
     "AP News",
     "Bleacher Report",
-    "CHAT News Today",
     "Houston Chronicle",
     "Marietta Daily Journal",
-    "NanaimoNewsNOW",
-    "Oskaloosa Herald",
     "Ottumwa Courier",
     "San Antonio Express-News",
     "San Francisco Chronicle",
-    "Temple Daily Telegram",
+    "TSN",
     "The Batesville Daily Guard",
     "The Herald Journal",
     "Toronto Star",
-    "WSYR",
+    "Traverse City Record-Eagle",
     "WTOP News",
     "Yahoo Sports",
-    "chronicleonline.com"
+    "chronicleonline.com",
+    "seMissourian"
    ]
   },
   {
    "title": "England's Fitzpatrick & Woad win mixed event",
    "sport": "other",
-   "n": 17,
-   "score": 28.4,
+   "n": 16,
+   "score": 27.3,
    "sources": [
     "BBC",
     "BBC Sport",
@@ -799,7 +837,6 @@
     "Orlando Sentinel",
     "PGA Tour",
     "San Francisco Chronicle",
-    "TSN",
     "The Washington Post",
     "Toronto Star",
     "Wake Forest University Athletics",
@@ -811,7 +848,7 @@
    "title": "England captain Harry Kane named 2026 BBC Sports Personality of the Year",
    "sport": "other",
    "n": 16,
-   "score": 27.1,
+   "score": 26.8,
    "sources": [
     "AP News",
     "BBC",
@@ -833,35 +870,10 @@
    ]
   },
   {
-   "title": "Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT",
-   "sport": "nba",
-   "n": 15,
-   "score": 26.8,
-   "sources": [
-    "CBS News",
-    "ClutchPoints",
-    "Eurohoops",
-    "HoopsHype",
-    "Houston Chronicle",
-    "NBA.com",
-    "Newsday",
-    "Orange County Register",
-    "Pro Football Network",
-    "San Antonio Express-News",
-    "Sportsnet.ca",
-    "TSN",
-    "The Washington Post",
-    "Toronto Star",
-    "Yahoo NBA",
-    "Yahoo Sports",
-    "theScore"
-   ]
-  },
-  {
    "title": "Sam Darnold throws 5 TD passes in rout of Giants; are Seahawks rounding into Super Bowl form?",
    "sport": "nfl",
    "n": 15,
-   "score": 26.7,
+   "score": 26.6,
    "sources": [
     "AP News",
     "Dallas News",
@@ -883,34 +895,12 @@
    ]
   },
   {
-   "title": "Bills overcome 17-point deficit to beat Packers 40-37",
-   "sport": "nfl",
-   "n": 14,
-   "score": 26.1,
-   "sources": [
-    "AP News",
-    "Boston Globe Sports",
-    "ClutchPoints",
-    "Dallas News",
-    "ESPN",
-    "Globe and Mail",
-    "Houston Chronicle",
-    "Newsday",
-    "Reuters",
-    "San Francisco Chronicle",
-    "TSN",
-    "The Mercury News",
-    "The Washington Post",
-    "Toronto Star",
-    "theScore"
-   ]
-  },
-  {
    "title": "LeBron James records his first hole-in-one with Grant Hill and Usher watching at Isleworth",
    "sport": "other",
-   "n": 16,
-   "score": 25.8,
+   "n": 17,
+   "score": 26.6,
    "sources": [
+    "College Football Network",
     "LA Times Sports",
     "MARCA",
     "NBA.com",
@@ -934,86 +924,123 @@
    ]
   },
   {
-   "title": "Patriots QB Tommy DeVito Suffers Rib Injury; Week 15 Status Uncertain",
+   "title": "Bills overcome 17-point deficit to beat Packers 40-37",
    "sport": "nfl",
-   "n": 13,
-   "score": 25.2,
+   "n": 14,
+   "score": 26.0,
    "sources": [
+    "AP News",
     "Boston Globe Sports",
-    "Boston Herald",
-    "Boston.com",
-    "Charlotte Observer",
+    "ClutchPoints",
+    "Dallas News",
     "ESPN",
-    "Hartford Courant",
-    "Miami Herald",
-    "NBC Sports",
-    "Pro Football Rumors",
-    "PuckGM | PuckPedia",
-    "Raleigh News & Observer",
+    "Globe and Mail",
+    "Houston Chronicle",
+    "Newsday",
     "Reuters",
-    "Sacramento Bee",
-    "The State",
-    "Yardbarker",
+    "San Francisco Chronicle",
+    "TSN",
+    "The Mercury News",
+    "The Washington Post",
+    "Toronto Star",
     "theScore"
    ]
   },
   {
-   "title": "Colorado State names Montana State's Brent Vigen next football coach",
-   "sport": "cfb",
-   "n": 13,
-   "score": 25.0,
+   "title": "Mayfield\u2019s TD pass to Otton on final play gives Bucs win, hands Ravens eighth straight loss",
+   "sport": "nfl",
+   "n": 11,
+   "score": 24.8,
+   "sources": [
+    "AP News",
+    "Athlon Sports",
+    "Baltimore Sun",
+    "CBS News",
+    "ESPN",
+    "Houston Chronicle",
+    "Orlando Sentinel",
+    "Reuters",
+    "TSN",
+    "Tampa Bay Times",
+    "The Washington Post",
+    "theScore"
+   ]
+  },
+  {
+   "title": "Man City lawyer Pannick 'confident' as appeal begins",
+   "sport": "soccer",
+   "n": 11,
+   "score": 24.7,
+   "sources": [
+    "BBC Football",
+    "BBC Sport",
+    "ESPN",
+    "Football365",
+    "Houston Chronicle",
+    "Newsday",
+    "RealGM",
+    "San Francisco Chronicle",
+    "Sky Sports",
+    "Sky Sports Football",
+    "Sports Business Journal",
+    "Toronto Star"
+   ]
+  },
+  {
+   "title": "Herbert accounts for four TDs as Chargers beat Raiders in first game since McDaniel\u2019s firing",
+   "sport": "nfl",
+   "n": 14,
+   "score": 24.1,
    "sources": [
     "AP News",
     "CBS News",
     "Charlotte Observer",
-    "ESPN",
     "Houston Chronicle",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "Newsday",
+    "Las Vegas Review-Journal",
+    "NBC Sports",
+    "Orange County Register",
+    "Raleigh News & Observer",
     "Reuters",
     "Sacramento Bee",
+    "San Diego Union-Tribune",
+    "San Francisco Chronicle",
     "Sun Herald",
-    "The Athletic",
-    "The New York Times",
+    "TSN",
     "The State",
     "The Washington Post",
     "Toronto Star",
-    "USA Today",
     "theScore"
    ]
   },
   {
-   "title": "Bristol Bears sign New Zealand great Beauden Barrett: Is this English rugby's biggest transfer?",
-   "sport": "other",
-   "n": 15,
-   "score": 24.8,
+   "title": "Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT",
+   "sport": "nba",
+   "n": 13,
+   "score": 24.0,
    "sources": [
-    "BBC",
-    "BBC Sport",
-    "Bristol Bears Rugby",
-    "France 24",
+    "CBS News",
+    "Eurohoops",
     "Houston Chronicle",
-    "Medicine Hat News",
-    "Planet Rugby",
-    "Quinze Ovalie",
+    "NBA.com",
+    "Newsday",
+    "Orange County Register",
+    "Pro Football Network",
+    "San Antonio Express-News",
     "San Francisco Chronicle",
-    "Sky Sports",
-    "The Athletic",
-    "The Independent",
-    "The New York Times",
-    "The Spec",
-    "The Times",
+    "Sportsnet.ca",
+    "TSN",
+    "The Washington Post",
     "Toronto Star",
-    "WV News"
+    "Yahoo NBA",
+    "Yahoo Sports",
+    "theScore"
    ]
   },
   {
    "title": "Porter scores 28 points in his debut as Pelicans down Kings to end three-game skid",
    "sport": "nba",
    "n": 12,
-   "score": 23.9,
+   "score": 23.8,
    "sources": [
     "CBS News",
     "ClutchPoints",
@@ -1034,7 +1061,7 @@
    "title": "How Manchester United were beaten away to Premier League's bottom club Crystal Palace",
    "sport": "soccer",
    "n": 13,
-   "score": 23.6,
+   "score": 23.5,
    "sources": [
     "BBC",
     "BBC Football",
@@ -1052,10 +1079,57 @@
    ]
   },
   {
+   "title": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
+   "sport": "other",
+   "n": 15,
+   "score": 23.2,
+   "sources": [
+    "Bluefield Daily Telegraph",
+    "France 24",
+    "Gwinnett Daily Post",
+    "Henry Herald",
+    "Houston Chronicle",
+    "Marietta Daily Journal",
+    "Newsday",
+    "Ottumwa Courier",
+    "Rockdale Citizen",
+    "San Francisco Chronicle",
+    "The Spec",
+    "Toronto Star",
+    "Traverse City Record-Eagle",
+    "WV News",
+    "Yahoo Sports",
+    "iNFOnews.ca"
+   ]
+  },
+  {
+   "title": "Why Packers coach Matt LaFleur should be on the hot seat after another collapse",
+   "sport": "nfl",
+   "n": 9,
+   "score": 23.2,
+   "sources": [
+    "Charlotte Observer",
+    "ClutchPoints",
+    "College Football Network",
+    "Fort Worth Star-Telegram",
+    "Lexington Herald Leader",
+    "Pro Football Network",
+    "Raleigh News & Observer",
+    "SB Nation",
+    "Sacramento Bee",
+    "Sports Illustrated",
+    "The Athletic",
+    "The New York Times",
+    "Yahoo NFL",
+    "Yahoo Sports",
+    "Yardbarker"
+   ]
+  },
+  {
    "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
    "sport": "soccer",
    "n": 11,
-   "score": 23.0,
+   "score": 22.9,
    "sources": [
     "BBC",
     "DAZN",
@@ -1071,12 +1145,32 @@
    ]
   },
   {
+   "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+   "sport": "nfl",
+   "n": 11,
+   "score": 22.8,
+   "sources": [
+    "CBS NFL",
+    "CBS Sports",
+    "Fort Worth Star-Telegram",
+    "Houston Chronicle",
+    "Pro Football Focus",
+    "Pro Football Network",
+    "Pro Football Rumors",
+    "SB Nation",
+    "Sports Illustrated",
+    "Sun Herald",
+    "The Tennessean",
+    "Toronto Star",
+    "Yahoo College Football"
+   ]
+  },
+  {
    "title": "Bo Nix, Broncos keep bid for AFC\u2019s No. 1 playoff seed alive with walk-off win over Jets",
    "sport": "nfl",
    "n": 13,
    "score": 22.7,
    "sources": [
-    "ClutchPoints",
     "Houston Chronicle",
     "Newsday",
     "Pro Football Network",
@@ -1084,6 +1178,7 @@
     "Reuters",
     "Sacramento Bee",
     "San Francisco Chronicle",
+    "Sports Illustrated",
     "Sun Herald",
     "TSN",
     "The Athletic",
@@ -1097,69 +1192,10 @@
    ]
   },
   {
-   "title": "Eagles players express support for Nick Sirianni",
-   "sport": "nfl",
-   "n": 10,
-   "score": 22.3,
-   "sources": [
-    "Athlon Sports",
-    "Charlotte Observer",
-    "ClutchPoints",
-    "ESPN",
-    "NBC Sports",
-    "NFL.com",
-    "NJ.com",
-    "PennLive",
-    "Pro Football Rumors",
-    "Pro Football Talk",
-    "Raleigh News & Observer",
-    "RealGM"
-   ]
-  },
-  {
-   "title": "Maryland makes history with 57-0 first-half shutout of Mount St. Mary\u2019s",
-   "sport": "cbb",
-   "n": 11,
-   "score": 22.3,
-   "sources": [
-    "AP News",
-    "NBC Sports",
-    "Newsday",
-    "Saturday Down South",
-    "Sports Illustrated",
-    "Sportsnet",
-    "The Arkansas Democrat-Gazette",
-    "The Athletic",
-    "The New York Times",
-    "The Washington Post",
-    "Toronto Star",
-    "Yahoo College Basketball"
-   ]
-  },
-  {
-   "title": "Mayfield\u2019s TD pass to Otton on final play gives Bucs win, hands Ravens eighth straight loss",
-   "sport": "nfl",
-   "n": 10,
-   "score": 22.3,
-   "sources": [
-    "AP News",
-    "Athlon Sports",
-    "Baltimore Sun",
-    "ESPN",
-    "Houston Chronicle",
-    "Orlando Sentinel",
-    "Reuters",
-    "TSN",
-    "Tampa Bay Times",
-    "The Washington Post",
-    "theScore"
-   ]
-  },
-  {
    "title": "Lions star Clark apologises for punching Titans lineman Latham",
    "sport": "nfl",
    "n": 12,
-   "score": 22.2,
+   "score": 22.1,
    "sources": [
     "AP News",
     "Chicago Tribune",
@@ -1178,10 +1214,31 @@
    ]
   },
   {
+   "title": "Patriots QB Tommy DeVito Suffers Rib Injury; Week 15 Status Uncertain",
+   "sport": "nfl",
+   "n": 10,
+   "score": 22.0,
+   "sources": [
+    "Boston Globe Sports",
+    "Boston Herald",
+    "Boston.com",
+    "Charlotte Observer",
+    "ESPN",
+    "Hartford Courant",
+    "Miami Herald",
+    "NBC Sports",
+    "Pro Football Rumors",
+    "Raleigh News & Observer",
+    "Reuters",
+    "Sacramento Bee",
+    "The State"
+   ]
+  },
+  {
    "title": "Lions\u2019 Chuck Clark apologizes for reaction to ejection for throwing punch vs. Titans",
    "sport": "nfl",
    "n": 13,
-   "score": 22.0,
+   "score": 21.9,
    "sources": [
     "AL.com",
     "Bleacher Report",
@@ -1205,112 +1262,10 @@
    ]
   },
   {
-   "title": "Packers TE Tucker Kraft doesn't appear to have torn ACL, return timeline unclear, per Matt LaFleur",
-   "sport": "nfl",
-   "n": 12,
-   "score": 21.0,
-   "sources": [
-    "Bleacher Report",
-    "Charlotte Observer",
-    "ClutchPoints",
-    "Fort Worth Star-Telegram",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "Milwaukee Journal Sentinel",
-    "NBC Sports",
-    "NY Post Sports",
-    "Pro Football Rumors",
-    "Raleigh News & Observer",
-    "Reuters",
-    "Sacramento Bee",
-    "The Athletic",
-    "The New York Times",
-    "The State",
-    "Yahoo",
-    "Yardbarker"
-   ]
-  },
-  {
-   "title": "Man City lawyer Pannick 'confident' as appeal begins",
-   "sport": "soccer",
-   "n": 9,
-   "score": 20.5,
-   "sources": [
-    "BBC Football",
-    "BBC Sport",
-    "ESPN",
-    "Houston Chronicle",
-    "Newsday",
-    "San Francisco Chronicle",
-    "Sky Sports",
-    "Sky Sports Football",
-    "Sports Business Journal",
-    "Toronto Star"
-   ]
-  },
-  {
-   "title": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
-   "sport": "other",
-   "n": 12,
-   "score": 20.3,
-   "sources": [
-    "France 24",
-    "Gwinnett Daily Post",
-    "Houston Chronicle",
-    "Marietta Daily Journal",
-    "Newsday",
-    "Oskaloosa Herald",
-    "Ottumwa Courier",
-    "Rockdale Citizen",
-    "San Francisco Chronicle",
-    "The Spec",
-    "Toronto Star",
-    "WV News",
-    "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
-   "sport": "nfl",
-   "n": 9,
-   "score": 20.0,
-   "sources": [
-    "CBS NFL",
-    "CBS Sports",
-    "Fort Worth Star-Telegram",
-    "Pro Football Focus",
-    "Pro Football Network",
-    "Pro Football Rumors",
-    "SB Nation",
-    "Sports Illustrated",
-    "Sun Herald",
-    "The Tennessean",
-    "Toronto Star"
-   ]
-  },
-  {
-   "title": "These 5 pros just earned their PGA Tour cards at Q School",
-   "sport": "other",
-   "n": 10,
-   "score": 19.4,
-   "sources": [
-    "Fox News",
-    "Golf Channel",
-    "Golf.com",
-    "Houston Chronicle",
-    "Newsday",
-    "PGA Tour",
-    "The Florida Times-Union",
-    "The Washington Post",
-    "Today's Golfer",
-    "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "No. 14 LSU leans on its big men and takes down Houston for first win over a No. 1 in 20 years",
+   "title": "LSU shares locker room clip of fiery Will Wade after Tigers\u2019 win over No. 1 Houston",
    "sport": "cbb",
-   "n": 9,
-   "score": 19.2,
+   "n": 10,
+   "score": 21.6,
    "sources": [
     "AP News",
     "Charlotte Observer",
@@ -1320,6 +1275,7 @@
     "Newsday",
     "Reuters",
     "San Antonio Express-News",
+    "Saturday Down South",
     "Sun Herald",
     "The Washington Post",
     "Toronto Star",
@@ -1327,123 +1283,167 @@
    ]
   },
   {
-   "title": "Franz Wagner Out At Least One Week With Left Ankle Sprain",
-   "sport": "nba",
-   "n": 11,
-   "score": 19.1,
-   "sources": [
-    "AP News",
-    "Hoops Rumors",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "NBA.com",
-    "Orlando Sentinel",
-    "Raleigh News & Observer",
-    "Reuters",
-    "SLAM Online",
-    "Sports Illustrated",
-    "Sun Herald",
-    "TSN",
-    "The State",
-    "theScore"
-   ]
-  },
-  {
-   "title": "Burrow, Bengals hold off Mahomes, Chiefs 30-20",
-   "sport": "nfl",
-   "n": 12,
-   "score": 19.0,
-   "sources": [
-    "AP News",
-    "Cincinnati Enquirer",
-    "Houston Chronicle",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "NBC Sports",
-    "Newsday",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "San Francisco Chronicle",
-    "Sports Illustrated",
-    "The Denver Post",
-    "The Washington Post",
-    "Toronto Star",
-    "Yardbarker",
-    "theScore"
-   ]
-  },
-  {
-   "title": "College Football Playoff National Championship heads back to Miami in 2030",
+   "title": "College Football Playoff Makes Announcement Regarding 2030 National Championship Game",
    "sport": "cfb",
-   "n": 8,
-   "score": 18.9,
+   "n": 9,
+   "score": 21.2,
    "sources": [
     "247Sports",
+    "AL.com",
     "Austin American-Statesman",
-    "CBS College Football",
-    "Formula1.com",
+    "ESPN",
+    "Lexington Herald Leader",
     "On3",
     "Sports Illustrated",
     "Yahoo College Football",
-    "Yahoo Sports",
     "Yardbarker"
    ]
   },
   {
-   "title": "Leo Carlsson scores twice to help the Ducks beat the Maple Leafs 4-3",
-   "sport": "nhl",
-   "n": 14,
-   "score": 18.9,
-   "sources": [
-    "CBS News",
-    "CBS Sports",
-    "Globe and Mail",
-    "Houston Chronicle",
-    "NHL.com",
-    "Newsday",
-    "Orange County Register",
-    "Raleigh News & Observer",
-    "Reuters",
-    "Sportsnet",
-    "TSN",
-    "The Washington Post",
-    "Toronto Star",
-    "Yahoo NHL",
-    "theScore"
-   ]
-  },
-  {
-   "title": "Chuba Hubbard\u2019s 3 TDs help Panthers beat Saints and hold onto NFC South lead",
-   "sport": "nfl",
+   "title": "Maryland makes history with 57-0 first-half shutout of Mount St. Mary\u2019s",
+   "sport": "cbb",
    "n": 10,
-   "score": 18.8,
+   "score": 21.1,
    "sources": [
-    "Athlon Sports",
-    "Charlotte Observer",
-    "Fort Worth Star-Telegram",
-    "Houston Chronicle",
+    "AP News",
     "NBC Sports",
     "Newsday",
-    "San Francisco Chronicle",
-    "Sun Herald",
-    "TSN",
-    "The Arkansas Democrat-Gazette",
+    "Saturday Down South",
+    "Sportsnet",
+    "Sportsnet.ca",
     "The Athletic",
     "The New York Times",
     "The Washington Post",
-    "theScore"
+    "Toronto Star",
+    "Yahoo College Basketball"
+   ]
+  },
+  {
+   "title": "Manchester United live Q&A: Andy Mitten on Palace defeat, relegation fears and what next",
+   "sport": "soccer",
+   "n": 10,
+   "score": 19.6,
+   "sources": [
+    "CBS Sports",
+    "Knoxville News Sentinel",
+    "Milwaukee Journal Sentinel",
+    "The Clarion-Ledger",
+    "The Columbus Dispatch",
+    "The Commercial Appeal",
+    "The Courier-Journal",
+    "The Des Moines Register",
+    "The Detroit News",
+    "The Florida Times-Union",
+    "The New York Times",
+    "The Oklahoman",
+    "The Providence Journal",
+    "The Tennessean",
+    "azcentral.com and The Arizona Republic"
+   ]
+  },
+  {
+   "title": "Bristol Bears sign New Zealand great Beauden Barrett: Is this English rugby's biggest transfer?",
+   "sport": "other",
+   "n": 10,
+   "score": 19.5,
+   "sources": [
+    "BBC",
+    "BBC Sport",
+    "Bristol Bears Rugby",
+    "France 24",
+    "Planet Rugby",
+    "Quinze Ovalie",
+    "Sky Sports",
+    "The Athletic",
+    "The Independent",
+    "The New York Times",
+    "The Times"
+   ]
+  },
+  {
+   "title": "Eagles HC Nick Sirianni On Hot Seat? Sean McDermott Seen As Possible Sirianni Replacement",
+   "sport": "nfl",
+   "n": 8,
+   "score": 19.4,
+   "sources": [
+    "Athlon Sports",
+    "Charlotte Observer",
+    "ESPN",
+    "NBC Sports",
+    "NFL.com",
+    "NJ.com",
+    "PennLive",
+    "Pro Football Rumors",
+    "Raleigh News & Observer",
+    "RealGM"
+   ]
+  },
+  {
+   "title": "Packers TE Tucker Kraft doesn't appear to have torn ACL, return timeline unclear, per Matt LaFleur",
+   "sport": "nfl",
+   "n": 10,
+   "score": 19.1,
+   "sources": [
+    "Bleacher Report",
+    "Charlotte Observer",
+    "Fort Worth Star-Telegram",
+    "Miami Herald",
+    "Milwaukee Journal Sentinel",
+    "NBC Sports",
+    "NY Post Sports",
+    "Pro Football Rumors",
+    "Raleigh News & Observer",
+    "Reuters",
+    "Sacramento Bee",
+    "Sun Herald",
+    "The Athletic",
+    "The New York Times",
+    "The State",
+    "Yahoo"
+   ]
+  },
+  {
+   "title": "All Black Beauden Barrett to join Bristol in 2027 on reported \u00a31m-a-year deal",
+   "sport": "soccer",
+   "n": 8,
+   "score": 19.0,
+   "sources": [
+    "Houston Chronicle",
+    "KarloBag.eu",
+    "Reuters",
+    "San Francisco Chronicle",
+    "The Guardian Sport",
+    "The Guardian US Sport",
+    "The Spec",
+    "Toronto Star",
+    "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+   "sport": "soccer",
+   "n": 6,
+   "score": 18.9,
+   "sources": [
+    "BBC Football",
+    "BBC Sport",
+    "Houston Chronicle",
+    "Newsday",
+    "San Francisco Chronicle",
+    "Sky Sports Football",
+    "Toronto Star"
    ]
   }
  ],
  "by_sport_women": {
+  "soccer": 11,
   "mlb": 1,
-  "soccer": 13,
-  "other": 66,
+  "nhl": 3,
   "cbb": 10,
-  "nfl": 2,
-  "nba": 5,
   "media": 1,
+  "nfl": 1,
   "cfb": 2,
-  "nhl": 4
+  "other": 69,
+  "nba": 6
  }
 }
