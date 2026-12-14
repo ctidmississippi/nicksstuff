@@ -116,12 +116,12 @@ for key, sport, reg, ffi in (("m", "Men's", MEN_REG, "Detroit, April 3 & 5"), ("
     b = bracket(key, sport, reg, ffi)
     if b:
         SECTIONS.append((key + "br", f"{sport} Bracket", b))
-for key, sport in (("m", "Men"), ("w", "Women")):
-    p = poll(key, sport)
-    if p and TODAY < D(2027, 3, 15):
-        SECTIONS.append((key + "poll", f"{sport}'s Poll", p + note("Seeding", "The committee seeds from its own S-curve, not the poll; "
-                                                                      "the poll is a guide to who is on the top lines.")))
-if not any(s[0].endswith("poll") or s[0].endswith("br") for s in SECTIONS):
+# Both polls share one section so they sit side by side across the width.
+polls = "".join(poll(key, sport) for key, sport in (("m", "Men"), ("w", "Women")))
+if polls and TODAY < D(2027, 3, 15):
+    SECTIONS.append(("poll", "The Polls", polls + note("Seeding", "The committee seeds from its own S-curve, not the poll; "
+                                                         "the poll is a guide to who is on the top lines.")))
+if not any(s[0] == "poll" or s[0].endswith("br") for s in SECTIONS):
     SECTIONS.append(("poll", "The Polls", note("Polls pending", "The AP polls fill in from ESPN on the next hourly build.")))
 
 page(HERE, "The Bracket Agate", "The Agate Page · NCAA basketball tournaments, men's and women's", SECTIONS,
