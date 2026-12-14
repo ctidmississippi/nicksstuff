@@ -243,7 +243,7 @@ if cal_next:
 om_lines = []
 for k in ("mbb", "wbb", "fbs"):
     for g in games(k):
-        if is_om(g): om_lines.append(game_line(g, extra=LIVE[k][0]))
+        if is_om(g) and (g["when"].date() - TODAY).days <= 7: om_lines.append(game_line(g, extra=LIVE[k][0]))
 for k, lab in (("mbb", "Men's basketball"), ("wbb", "Women's basketball"), ("fb", "Football")):
     r = RANKS.get(k, {}).get(OLE_MISS_ID)
     if r: om_lines.insert(0, f'<div class="g om" data-t="Ole Miss">{lab}: No. {r} ({"CFP" if k == "fb" else "AP"})</div>')
@@ -252,7 +252,7 @@ if om_lines:
     wk_print.insert(0, wk[0])
 for k in ("fbs", "fcs", "vb", "msoc", "mhk", "whk"):
     wk += day_blocks(LIVE[k][0], games(k))
-    wk_print += day_blocks(LIVE[k][0], games(k), max_ahead=2 if k in ("mhk", "whk") else 7)
+    wk_print += day_blocks(LIVE[k][0], games(k), max_ahead=2 if k in ("mhk", "whk") else 4)
 if not wk:
     wk.append(note("This week", "Live games fill in from ESPN on the next hourly build."))
 SECTIONS.append(("week", "This Week", "".join(wk)))
