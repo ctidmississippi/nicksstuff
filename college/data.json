@@ -1,0 +1,93 @@
+{
+  "as_of": "Dec. 14, 2026",
+  "heisman": "Jeremiah Smith, Ohio State (2026)",
+  "notes": [
+    ["Men's tournament", "Grows to 76 teams in 2027. Selection Sunday is March 14."],
+    ["Football playoff", "First round Dec. 18-19 on campus, quarterfinals Dec. 30-Jan. 1, semifinals Jan. 14-15, title game Jan. 25 in Las Vegas."],
+    ["Heisman", "Jeremiah Smith, Ohio State (2026)."]
+  ],
+  "seasons": [
+    ["Fall 2026", [
+      ["Football (FBS)", "Indiana (2025), 27-21 over Miami", "Playoff first round Dec. 18-19; title game Jan. 25, Las Vegas", {"path": "football/college-football", "groups": 80, "date": "2027-01-25", "label": "2026"}],
+      ["Football (FCS)", "Montana State (2025), 35-34 OT over Illinois State", "Semifinals Dec. 19; final Jan. 11, Nashville", {"path": "football/college-football", "groups": 81, "date": "2027-01-11", "label": "2026"}],
+      ["Volleyball (W)", "Texas A&M (2025), 3-0 over Kentucky", "Semifinals Dec. 17, final Dec. 20, San Antonio", {"path": "volleyball/womens-college-volleyball", "date": "2026-12-20", "label": "2026"}],
+      ["Soccer (M)", "Washington (2025)", "Final Dec. 14: Oregon State vs. Marshall, Cary, N.C.", {"path": "soccer/usa.ncaa.m.1", "date": "2026-12-14", "label": "2026"}],
+      ["Soccer (W)", "Duke (2026), 2-1 in double OT over Vanderbilt", "Duke's first title"],
+      ["Field hockey", "Northwestern (2026), 3-1 over Maryland", "Final played in Louisville"],
+      ["Water polo (M)", "UCLA (2026), over California", "Third title in a row"],
+      ["Cross country (M)", "New Mexico (2026)", ""],
+      ["Cross country (W)", "Alabama (2026)", ""]
+    ]],
+    ["Winter 2025-26", [
+      ["Basketball (M)", "Michigan, 69-63 over UConn", "Final Four Detroit, Apr. 3 and 5"],
+      ["Basketball (W)", "UCLA, 79-51 over South Carolina", "Final Four Columbus, Apr. 2 and 4"],
+      ["Ice hockey (M)", "Denver, 2-1 over Wisconsin", "Frozen Four Washington, Apr. 8 and 10"],
+      ["Ice hockey (W)", "Wisconsin, 3-2 over Ohio State", "Frozen Four Duluth, final Mar. 21"],
+      ["Wrestling (M)", "Penn State", "Championships Mar. 18-20, St. Louis"],
+      ["Wrestling (W)", "McKendree", "First NCAA season was 2025-26"],
+      ["Swimming (M)", "Texas", "Championships Mar. 24-27, Austin"],
+      ["Swimming (W)", "Virginia", "Championships Mar. 17-20, Austin"],
+      ["Indoor track (M)", "Arkansas", "Championships Mar. 12-13, Fayetteville"],
+      ["Indoor track (W)", "Georgia", "Championships Mar. 12-13, Fayetteville"],
+      ["Gymnastics (M)", "Stanford", "Season opens in January"],
+      ["Gymnastics (W)", "Oklahoma", "Season opens in January"],
+      ["Fencing", "Notre Dame", ""],
+      ["Rifle", "West Virginia", ""],
+      ["Skiing", "Utah", ""],
+      ["Bowling (W)", "Jacksonville State", ""]
+    ]],
+    ["Spring 2026", [
+      ["Baseball", "Oklahoma, 2-1 over North Carolina", "Regionals Jun. 4; College World Series Jun. 18-28, Omaha"],
+      ["Softball", "Texas, 2-0 over Texas Tech", "Regionals May 20; College World Series Jun. 3-11, Oklahoma City"],
+      ["Outdoor track (M)", "Arkansas", "Championships Jun. 9-12, Eugene"],
+      ["Outdoor track (W)", "Georgia", "Championships Jun. 9-12, Eugene"],
+      ["Lacrosse (M)", "Princeton, 16-9 over Notre Dame", ""],
+      ["Lacrosse (W)", "Northwestern", ""],
+      ["Golf (M)", "Auburn", ""],
+      ["Golf (W)", "Stanford", ""],
+      ["Tennis (M)", "Virginia", "Championships May 20-23, Athens, Ga."],
+      ["Tennis (W)", "Texas A&M", "Championships May 20-23, Athens, Ga."],
+      ["Beach volleyball (W)", "UCLA", "Championship May 7-9, Gulf Shores"],
+      ["Volleyball (M)", "Hawai'i", ""],
+      ["Rowing (W)", "Texas", ""],
+      ["Water polo (W)", "USC", ""]
+    ]]
+  ],
+  "calendar": [
+    ["2026-12-14", "", "Men's soccer final: Oregon State vs. Marshall", "Cary, N.C."],
+    ["2026-12-17", "", "Volleyball semifinals: Louisville vs. Penn State, Pitt vs. Wisconsin", "San Antonio"],
+    ["2026-12-18", "2026-12-19", "Football playoff first round", "Campus sites"],
+    ["2026-12-19", "", "DII football final", "McKinney, Texas"],
+    ["2026-12-19", "", "FCS and DIII football semifinals", "Campus sites"],
+    ["2026-12-20", "", "Volleyball final", "Alamodome, San Antonio"],
+    ["2026-12-30", "2027-01-01", "Football playoff quarterfinals", "Fiesta Bowl and three others"],
+    ["2027-01-03", "", "DIII football final (Stagg Bowl)", "Salem, Va."],
+    ["2027-01-11", "", "FCS football final", "Nashville"],
+    ["2027-01-14", "2027-01-15", "Football playoff semifinals", ""],
+    ["2027-01-25", "", "Football playoff title game", "Las Vegas"],
+    ["2027-03-12", "2027-03-13", "Indoor track and field", "Fayetteville, Ark."],
+    ["2027-03-14", "", "Selection Sunday (basketball)", ""],
+    ["2027-03-16", "2027-04-05", "Men's basketball tournament (76 teams)", "Final Four Detroit"],
+    ["2027-03-17", "2027-03-20", "Women's swimming and diving", "Austin"],
+    ["2027-03-18", "2027-03-20", "Wrestling", "St. Louis"],
+    ["2027-03-21", "", "Women's hockey final", "Duluth"],
+    ["2027-03-24", "2027-03-27", "Men's swimming and diving", "Austin"],
+    ["2027-03-25", "2027-04-10", "Men's hockey tournament", "Frozen Four Washington"],
+    ["2027-04-02", "2027-04-04", "Women's Final Four", "Columbus"],
+    ["2027-04-03", "2027-04-05", "Men's Final Four", "Detroit"],
+    ["2027-05-07", "2027-05-09", "Beach volleyball", "Gulf Shores, Ala."],
+    ["2027-05-20", "2027-05-23", "Tennis", "Athens, Ga."],
+    ["2027-05-20", "", "Softball regionals begin", ""],
+    ["2027-05-26", "2027-05-29", "Outdoor track first rounds", ""],
+    ["2027-06-03", "2027-06-11", "Women's College World Series", "Oklahoma City"],
+    ["2027-06-04", "", "Baseball regionals begin", ""],
+    ["2027-06-09", "2027-06-12", "Outdoor track and field", "Eugene, Ore."],
+    ["2027-06-18", "2027-06-28", "Men's College World Series", "Omaha"]
+  ],
+  "sources": [
+    "NCAA.com championship pages and news (fall schedule, College Cups, water polo, field hockey), Dec. 14, 2026",
+    "NCAA.org list of current champions, cross-checked with Wikipedia's list of current Division I champions",
+    "Duke, UCLA and ACC releases for the women's soccer and men's water polo finals",
+    "Stats Perform (FCS key dates); ESPN public data for polls, rankings and live games"
+  ]
+}

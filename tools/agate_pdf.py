@@ -28,7 +28,7 @@ NAMES = {
     "conference-week": "conference-championship-week", "playoffs": "playoff-agate", "sec": "sec-agate",
     "tennis": "tennis-agate", "madness": "bracket-agate", "worldcup": "world-cup-agate",
     "nfl": "nfl-agate", "nba": "nba-agate", "nhl": "nhl-agate", "golf": "golf-agate", "racing": "racing-agate",
-    "fights": "fight-agate", "olympics": "olympic-agate", "offseason": "offseason-agate",
+    "fights": "fight-agate", "olympics": "olympic-agate", "offseason": "offseason-agate", "college": "college-agate",
 }
 # Pages whose printable version lives at another address. The Bowl Agate's own page is drawn by
 # script in tabs; its ledger is the full table of every game, with live scores.
@@ -36,7 +36,7 @@ SOURCE = {"bowl": "bowl/ledger/"}
 QUERY = {}
 # Agates that build their own one-page PDF (agatekit/pdf.py, 8 pt landscape). Keep that file; just link it.
 OWN_PDF = ("playoffs", "sec", "tennis", "madness", "worldcup",
-           "nfl", "nba", "nhl", "golf", "racing", "fights", "olympics", "offseason")
+           "nfl", "nba", "nhl", "golf", "racing", "fights", "olympics", "offseason", "college")
 
 PRINT_CSS = """<style id="agate-pdf-css">
 @media print{
