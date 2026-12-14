@@ -1,0 +1,773 @@
+{
+ "as_of": "2026-12-14",
+ "champions_2026": [
+  {
+   "series": "F1 drivers",
+   "champion": "Kimi Antonelli (Mercedes)",
+   "note": "Clinched Nov. 1 in Mexico City; youngest champion at 20"
+  },
+  {
+   "series": "F1 constructors",
+   "champion": "Mercedes (736 pts)"
+  },
+  {
+   "series": "IndyCar",
+   "champion": "Alex Palou (Chip Ganassi Racing)",
+   "note": "4th straight, 5th overall; clinched Aug. 30 Milwaukee"
+  },
+  {
+   "series": "Indianapolis 500",
+   "champion": "Felix Rosenqvist (Meyer Shank Racing)",
+   "note": "May 24; beat David Malukas by 0.0233 sec, closest ever"
+  },
+  {
+   "series": "NASCAR Cup",
+   "champion": "Kyle Larson (Hendrick Motorsports)",
+   "note": "3rd title; Ryan Blaney won Homestead finale Nov. 8"
+  },
+  {
+   "series": "Daytona 500",
+   "champion": "Tyler Reddick (23XI Racing)",
+   "note": "Feb. 15, 2026"
+  },
+  {
+   "series": "NASCAR O'Reilly Auto Parts Series",
+   "champion": "Justin Allgaier (JR Motorsports)",
+   "note": "2nd title; by 14 pts over Jesse Love"
+  },
+  {
+   "series": "NASCAR Craftsman Truck",
+   "champion": "Kaden Honeycutt (Tricon Garage)",
+   "note": "Won Homestead finale too"
+  },
+  {
+   "series": "MotoGP",
+   "champion": "Marc Marquez (Ducati Lenovo)",
+   "note": "Clinched in Portugal; 8th premier-class title"
+  },
+  {
+   "series": "WEC Hypercar drivers",
+   "champion": "S. Buemi/B. Hartley/R. Hirakawa (Toyota No. 8)",
+   "note": "Toyota also won manufacturers' title"
+  },
+  {
+   "series": "IMSA GTP",
+   "champion": "Jack Aitken (Cadillac Whelen/Action Express)",
+   "note": "Cadillac won the manufacturers' title"
+  },
+  {
+   "series": "Supercross 450",
+   "champion": "Ken Roczen (Progressive Cycle Gear Suzuki)",
+   "note": "By 3 pts over Hunter Lawrence"
+  },
+  {
+   "series": "Pro Motocross 450",
+   "champion": "Hunter Lawrence (Honda HRC)"
+  },
+  {
+   "series": "Formula E 2025-26",
+   "champion": "Pascal Wehrlein (Porsche)",
+   "note": "2nd title; Jaguar won teams' title"
+  }
+ ],
+ "f1_2027": [
+  {
+   "round": 1,
+   "name": "Bahrain Grand Prix (sprint)",
+   "place": "Sakhir",
+   "start": "2027-03-12",
+   "end": "2027-03-14"
+  },
+  {
+   "round": 2,
+   "name": "Saudi Arabian Grand Prix",
+   "place": "Jeddah",
+   "start": "2027-03-19",
+   "end": "2027-03-21"
+  },
+  {
+   "round": 3,
+   "name": "Australian Grand Prix (sprint)",
+   "place": "Melbourne",
+   "start": "2027-04-02",
+   "end": "2027-04-04"
+  },
+  {
+   "round": 4,
+   "name": "Japanese Grand Prix (sprint)",
+   "place": "Suzuka",
+   "start": "2027-04-09",
+   "end": "2027-04-11"
+  },
+  {
+   "round": 5,
+   "name": "Chinese Grand Prix",
+   "place": "Shanghai",
+   "start": "2027-04-16",
+   "end": "2027-04-18"
+  },
+  {
+   "round": 6,
+   "name": "Miami Grand Prix",
+   "place": "Miami",
+   "start": "2027-04-30",
+   "end": "2027-05-02"
+  },
+  {
+   "round": 7,
+   "name": "Canadian Grand Prix (sprint)",
+   "place": "Montreal",
+   "start": "2027-05-21",
+   "end": "2027-05-23"
+  },
+  {
+   "round": 8,
+   "name": "Monaco Grand Prix (sprint)",
+   "place": "Monaco",
+   "start": "2027-06-04",
+   "end": "2027-06-06"
+  },
+  {
+   "round": 9,
+   "name": "Portuguese Grand Prix",
+   "place": "Portimao",
+   "start": "2027-06-18",
+   "end": "2027-06-20"
+  },
+  {
+   "round": 10,
+   "name": "British Grand Prix (sprint)",
+   "place": "Silverstone",
+   "start": "2027-07-02",
+   "end": "2027-07-04"
+  },
+  {
+   "round": 11,
+   "name": "Austrian Grand Prix",
+   "place": "Spielberg",
+   "start": "2027-07-09",
+   "end": "2027-07-11"
+  },
+  {
+   "round": 12,
+   "name": "Belgian Grand Prix",
+   "place": "Spa-Francorchamps",
+   "start": "2027-07-23",
+   "end": "2027-07-25"
+  },
+  {
+   "round": 13,
+   "name": "Hungarian Grand Prix",
+   "place": "Budapest",
+   "start": "2027-07-30",
+   "end": "2027-08-01"
+  },
+  {
+   "round": 14,
+   "name": "Italian Grand Prix (sprint)",
+   "place": "Monza",
+   "start": "2027-09-03",
+   "end": "2027-09-05"
+  },
+  {
+   "round": 15,
+   "name": "Spanish Grand Prix",
+   "place": "Madrid",
+   "start": "2027-09-10",
+   "end": "2027-09-12"
+  },
+  {
+   "round": 16,
+   "name": "Azerbaijan Grand Prix",
+   "place": "Baku",
+   "start": "2027-09-24",
+   "end": "2027-09-26"
+  },
+  {
+   "round": 17,
+   "name": "Turkish Grand Prix",
+   "place": "Istanbul",
+   "start": "2027-10-01",
+   "end": "2027-10-03",
+   "note": "subject to FIA homologation"
+  },
+  {
+   "round": 18,
+   "name": "Singapore Grand Prix",
+   "place": "Singapore",
+   "start": "2027-10-08",
+   "end": "2027-10-10"
+  },
+  {
+   "round": 19,
+   "name": "United States Grand Prix",
+   "place": "Austin",
+   "start": "2027-10-22",
+   "end": "2027-10-24"
+  },
+  {
+   "round": 20,
+   "name": "Mexico City Grand Prix",
+   "place": "Mexico City",
+   "start": "2027-10-29",
+   "end": "2027-10-31"
+  },
+  {
+   "round": 21,
+   "name": "Sao Paulo Grand Prix (sprint)",
+   "place": "Sao Paulo",
+   "start": "2027-11-05",
+   "end": "2027-11-07"
+  },
+  {
+   "round": 22,
+   "name": "Las Vegas Grand Prix",
+   "place": "Las Vegas",
+   "start": "2027-11-18",
+   "end": "2027-11-20"
+  },
+  {
+   "round": 23,
+   "name": "Qatar Grand Prix (sprint)",
+   "place": "Lusail",
+   "start": "2027-12-03",
+   "end": "2027-12-05"
+  },
+  {
+   "round": 24,
+   "name": "Abu Dhabi Grand Prix (sprint)",
+   "place": "Yas Marina",
+   "start": "2027-12-10",
+   "end": "2027-12-12"
+  }
+ ],
+ "indycar_2027": [
+  {
+   "round": 1,
+   "name": "Grand Prix of St. Petersburg",
+   "place": "St. Petersburg, Fla.",
+   "start": "2027-03-07",
+   "end": "2027-03-07"
+  },
+  {
+   "round": 2,
+   "name": "Phoenix Raceway",
+   "place": "Avondale, Ariz.",
+   "start": "2027-03-13",
+   "end": "2027-03-13"
+  },
+  {
+   "round": 3,
+   "name": "Streets of Arlington",
+   "place": "Arlington, Texas",
+   "start": "2027-03-21",
+   "end": "2027-03-21"
+  },
+  {
+   "round": 4,
+   "name": "Barber Motorsports Park",
+   "place": "Birmingham, Ala.",
+   "start": "2027-04-04",
+   "end": "2027-04-04"
+  },
+  {
+   "round": 5,
+   "name": "Grand Prix of Long Beach",
+   "place": "Long Beach, Calif.",
+   "start": "2027-04-18",
+   "end": "2027-04-18"
+  },
+  {
+   "round": 6,
+   "name": "Kansas Speedway",
+   "place": "Kansas City, Kan.",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "note": "added Nov. 24, 2026"
+  },
+  {
+   "round": 7,
+   "name": "IMS road course",
+   "place": "Indianapolis",
+   "start": "2027-05-15",
+   "end": "2027-05-15"
+  },
+  {
+   "round": 8,
+   "name": "111th Indianapolis 500",
+   "place": "Indianapolis",
+   "start": "2027-05-30",
+   "end": "2027-05-30"
+  },
+  {
+   "round": 9,
+   "name": "Detroit Grand Prix",
+   "place": "Detroit",
+   "start": "2027-06-06",
+   "end": "2027-06-06"
+  },
+  {
+   "round": 10,
+   "name": "World Wide Technology Raceway",
+   "place": "Madison, Ill.",
+   "start": "2027-06-13",
+   "end": "2027-06-13"
+  },
+  {
+   "round": 11,
+   "name": "Road America",
+   "place": "Elkhart Lake, Wis.",
+   "start": "2027-06-27",
+   "end": "2027-06-27"
+  },
+  {
+   "round": 12,
+   "name": "Mid-Ohio",
+   "place": "Lexington, Ohio",
+   "start": "2027-07-04",
+   "end": "2027-07-04"
+  },
+  {
+   "round": 13,
+   "name": "Circuit de Barcelona-Catalunya",
+   "place": "Barcelona, Spain",
+   "start": "2027-07-18",
+   "end": "2027-07-18"
+  },
+  {
+   "round": 14,
+   "name": "Portland International Raceway",
+   "place": "Portland, Ore.",
+   "start": "2027-08-01",
+   "end": "2027-08-01"
+  },
+  {
+   "round": 15,
+   "name": "Streets of Markham",
+   "place": "Markham, Ontario",
+   "start": "2027-08-15",
+   "end": "2027-08-15"
+  },
+  {
+   "round": 16,
+   "name": "Milwaukee Mile race 1",
+   "place": "West Allis, Wis.",
+   "start": "2027-08-28",
+   "end": "2027-08-28"
+  },
+  {
+   "round": 17,
+   "name": "Milwaukee Mile race 2",
+   "place": "West Allis, Wis.",
+   "start": "2027-08-29",
+   "end": "2027-08-29"
+  },
+  {
+   "round": 18,
+   "name": "WeatherTech Raceway Laguna Seca",
+   "place": "Monterey, Calif.",
+   "start": "2027-09-05",
+   "end": "2027-09-05"
+  }
+ ],
+ "nascar_cup_2027": [
+  {
+   "name": "Clash at Daytona (exhibition)",
+   "place": "Daytona Beach, Fla.",
+   "start": "2027-02-13",
+   "end": "2027-02-13"
+  },
+  {
+   "name": "Daytona 500 qualifying / Duels",
+   "place": "Daytona Beach, Fla.",
+   "start": "2027-02-17",
+   "end": "2027-02-18"
+  },
+  {
+   "name": "Daytona 500",
+   "place": "Daytona Beach, Fla.",
+   "start": "2027-02-21",
+   "end": "2027-02-21"
+  },
+  {
+   "name": "EchoPark Speedway",
+   "place": "Hampton, Ga.",
+   "start": "2027-02-28",
+   "end": "2027-02-28"
+  },
+  {
+   "name": "Circuit of the Americas",
+   "place": "Austin, Texas",
+   "start": "2027-03-07",
+   "end": "2027-03-07"
+  },
+  {
+   "name": "Phoenix Raceway",
+   "place": "Avondale, Ariz.",
+   "start": "2027-03-14",
+   "end": "2027-03-14"
+  },
+  {
+   "name": "Las Vegas Motor Speedway",
+   "place": "Las Vegas",
+   "start": "2027-03-21",
+   "end": "2027-03-21"
+  },
+  {
+   "name": "Darlington Raceway",
+   "place": "Darlington, S.C.",
+   "start": "2027-04-04",
+   "end": "2027-04-04"
+  },
+  {
+   "name": "Bristol Motor Speedway",
+   "place": "Bristol, Tenn.",
+   "start": "2027-04-11",
+   "end": "2027-04-11"
+  },
+  {
+   "name": "Martinsville Speedway",
+   "place": "Martinsville, Va.",
+   "start": "2027-04-18",
+   "end": "2027-04-18"
+  },
+  {
+   "name": "Talladega Superspeedway",
+   "place": "Talladega, Ala.",
+   "start": "2027-04-25",
+   "end": "2027-04-25"
+  },
+  {
+   "name": "Texas Motor Speedway",
+   "place": "Fort Worth, Texas",
+   "start": "2027-05-02",
+   "end": "2027-05-02"
+  },
+  {
+   "name": "Kansas Speedway",
+   "place": "Kansas City, Kan.",
+   "start": "2027-05-09",
+   "end": "2027-05-09"
+  },
+  {
+   "name": "Dover Motor Speedway",
+   "place": "Dover, Del.",
+   "start": "2027-05-16",
+   "end": "2027-05-16"
+  },
+  {
+   "name": "All-Star Race (exhibition)",
+   "place": "North Wilkesboro, N.C.",
+   "start": "2027-05-23",
+   "end": "2027-05-23"
+  },
+  {
+   "name": "Charlotte Motor Speedway",
+   "place": "Concord, N.C.",
+   "start": "2027-05-30",
+   "end": "2027-05-30"
+  },
+  {
+   "name": "Nashville Superspeedway",
+   "place": "Lebanon, Tenn.",
+   "start": "2027-06-06",
+   "end": "2027-06-06"
+  },
+  {
+   "name": "Pocono Raceway",
+   "place": "Long Pond, Pa.",
+   "start": "2027-06-13",
+   "end": "2027-06-13"
+  },
+  {
+   "name": "Michigan International Speedway",
+   "place": "Brooklyn, Mich.",
+   "start": "2027-06-20",
+   "end": "2027-06-20"
+  },
+  {
+   "name": "Chicagoland Speedway",
+   "place": "Joliet, Ill.",
+   "start": "2027-06-27",
+   "end": "2027-06-27"
+  },
+  {
+   "name": "Iowa Speedway",
+   "place": "Newton, Iowa",
+   "start": "2027-07-04",
+   "end": "2027-07-04"
+  },
+  {
+   "name": "Sonoma Raceway",
+   "place": "Sonoma, Calif.",
+   "start": "2027-07-11",
+   "end": "2027-07-11"
+  },
+  {
+   "name": "EchoPark Speedway",
+   "place": "Hampton, Ga.",
+   "start": "2027-07-18",
+   "end": "2027-07-18"
+  },
+  {
+   "name": "Indianapolis Motor Speedway",
+   "place": "Indianapolis",
+   "start": "2027-07-25",
+   "end": "2027-07-25"
+  },
+  {
+   "name": "San Diego (Naval Base Coronado)",
+   "place": "Coronado, Calif.",
+   "start": "2027-08-01",
+   "end": "2027-08-01"
+  },
+  {
+   "name": "Bristol Motor Speedway (night)",
+   "place": "Bristol, Tenn.",
+   "start": "2027-08-14",
+   "end": "2027-08-14"
+  },
+  {
+   "name": "World Wide Technology Raceway",
+   "place": "Madison, Ill.",
+   "start": "2027-08-22",
+   "end": "2027-08-22"
+  },
+  {
+   "name": "Daytona International Speedway",
+   "place": "Daytona Beach, Fla.",
+   "start": "2027-08-28",
+   "end": "2027-08-28"
+  },
+  {
+   "name": "Darlington Raceway (regular-season finale)",
+   "place": "Darlington, S.C.",
+   "start": "2027-09-05",
+   "end": "2027-09-05"
+  },
+  {
+   "name": "Richmond Raceway (Chase opener)",
+   "place": "Richmond, Va.",
+   "start": "2027-09-11",
+   "end": "2027-09-11"
+  },
+  {
+   "name": "Watkins Glen International (Chase)",
+   "place": "Watkins Glen, N.Y.",
+   "start": "2027-09-19",
+   "end": "2027-09-19"
+  },
+  {
+   "name": "New Hampshire Motor Speedway (Chase)",
+   "place": "Loudon, N.H.",
+   "start": "2027-09-26",
+   "end": "2027-09-26"
+  },
+  {
+   "name": "Kansas Speedway (Chase)",
+   "place": "Kansas City, Kan.",
+   "start": "2027-10-03",
+   "end": "2027-10-03"
+  },
+  {
+   "name": "Las Vegas Motor Speedway (Chase)",
+   "place": "Las Vegas",
+   "start": "2027-10-10",
+   "end": "2027-10-10"
+  },
+  {
+   "name": "Charlotte Motor Speedway (Chase)",
+   "place": "Concord, N.C.",
+   "start": "2027-10-17",
+   "end": "2027-10-17"
+  },
+  {
+   "name": "Phoenix Raceway (Chase)",
+   "place": "Avondale, Ariz.",
+   "start": "2027-10-24",
+   "end": "2027-10-24"
+  },
+  {
+   "name": "Talladega Superspeedway (Chase)",
+   "place": "Talladega, Ala.",
+   "start": "2027-10-31",
+   "end": "2027-10-31"
+  },
+  {
+   "name": "Martinsville Speedway (Chase)",
+   "place": "Martinsville, Va.",
+   "start": "2027-11-07",
+   "end": "2027-11-07"
+  },
+  {
+   "name": "Championship Race",
+   "place": "Homestead, Fla.",
+   "start": "2027-11-14",
+   "end": "2027-11-14"
+  }
+ ],
+ "other_2027": [
+  {
+   "series": "Formula E",
+   "name": "Mexico City E-Prix (season opener)",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "note": "Jeddah Dec. 18-19 opener postponed to Apr. 16-17"
+  },
+  {
+   "series": "Formula E",
+   "name": "Austin E-Prix (COTA)",
+   "start": "2027-02-06",
+   "end": "2027-02-06"
+  },
+  {
+   "series": "Formula E",
+   "name": "Miami E-Prix",
+   "start": "2027-02-20",
+   "end": "2027-02-20"
+  },
+  {
+   "series": "Formula E",
+   "name": "Sao Paulo E-Prix",
+   "start": "2027-03-13",
+   "end": "2027-03-13"
+  },
+  {
+   "series": "Formula E",
+   "name": "Sanya E-Prix",
+   "start": "2027-04-03",
+   "end": "2027-04-03"
+  },
+  {
+   "series": "Formula E",
+   "name": "Jeddah E-Prix (doubleheader)",
+   "start": "2027-04-16",
+   "end": "2027-04-17"
+  },
+  {
+   "series": "Dakar",
+   "name": "Dakar Rally (Loule-Faro, Portugal to Marrakech, Morocco)",
+   "start": "2027-01-09",
+   "end": "2027-01-23",
+   "note": "Moved from Saudi Arabia"
+  },
+  {
+   "series": "Supercross",
+   "name": "Anaheim 1 opener (Angel Stadium)",
+   "start": "2027-01-09",
+   "end": "2027-01-09"
+  },
+  {
+   "series": "IMSA",
+   "name": "Roar Before the Rolex 24",
+   "start": "2027-01-22",
+   "end": "2027-01-24"
+  },
+  {
+   "series": "IMSA",
+   "name": "Rolex 24 at Daytona",
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "note": "race weekend; 65th running"
+  },
+  {
+   "series": "IGTC",
+   "name": "Bathurst 12 Hour",
+   "start": "2027-02-11",
+   "end": "2027-02-14"
+  },
+  {
+   "series": "F1",
+   "name": "Preseason testing, Bahrain",
+   "start": "2027-02-24",
+   "end": "2027-02-27"
+  },
+  {
+   "series": "MotoGP",
+   "name": "Thailand GP (season opener)",
+   "start": "2027-03-07",
+   "end": "2027-03-07"
+  },
+  {
+   "series": "IMSA",
+   "name": "Twelve Hours of Sebring",
+   "start": "2027-03-17",
+   "end": "2027-03-20"
+  },
+  {
+   "series": "WEC",
+   "name": "Qatar 1812km (season opener)",
+   "start": "2027-03-25",
+   "end": "2027-03-27"
+  },
+  {
+   "series": "IndyCar",
+   "name": "Indianapolis 500",
+   "start": "2027-05-30",
+   "end": "2027-05-30"
+  },
+  {
+   "series": "F1",
+   "name": "Monaco Grand Prix (first Monaco sprint)",
+   "start": "2027-06-04",
+   "end": "2027-06-06"
+  },
+  {
+   "series": "WEC",
+   "name": "24 Hours of Le Mans (95th)",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "note": "race week June 9-13"
+  },
+  {
+   "series": "IMSA",
+   "name": "Petit Le Mans",
+   "start": "2027-10-06",
+   "end": "2027-10-09"
+  },
+  {
+   "series": "MotoGP",
+   "name": "Valencia GP (season finale)",
+   "start": "2027-11-28",
+   "end": "2027-11-28"
+  }
+ ],
+ "news": [
+  "F1: Haas only 2027 lineup change; Rafael Camara replaces Esteban Ocon",
+  "F1: Monaco, Bahrain, Australia, Japan, Abu Dhabi get first sprints",
+  "F1: Portugal, Turkey return; Madrid hosts Spanish GP, no Barcelona",
+  "Dakar 2027 moves to Portugal and Morocco after Saudi hosting ends",
+  "IndyCar adds Kansas (May 8) and Barcelona (July 18) for 18 races",
+  "Formula E Gen4 opener moves to Mexico City after Jeddah postponed"
+ ],
+ "sources": [
+  "https://www.espn.com/story/_/id/49955561",
+  "https://www.planetf1.com/news/f1-2027-calendar-schedule-race-dates",
+  "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+  "https://qazinform.com/news/2026-f1-season-comes-to-a-dramatic-close-in-abu-dhabi-434eda",
+  "https://www.indycar.com/news/2026/10/10-23-2027-schedule-phase-two",
+  "https://www.foxsports.com/stories/motor/2027-indycar-schedule-tracker",
+  "https://racer.com/2026/11/24/indycar-expands-calendar-to-18-races-with-addition-of-kansas-speedway",
+  "https://www.foxsports.com/articles/motor/a-look-at-numbers-that-defined-2026-ntt-indycar-series-season",
+  "https://abc7.com/post/late-pass-sends-felix-rosenqvist-past-david-malukas-closest-indy-500-win-history/19167115",
+  "https://racer.com/2026/11/08/blaney-steals-homestead-win-as-kyle-larson-claims-nascar-cup-series-title",
+  "https://heavy.com/sports/nascar/justin-allgaier-wins-nascar-oreilly-series-championship/",
+  "https://www.nascar.com/news-media/2026/11/06/truck-series-2026-homestead-miami-championship-race-recap-results/amp/",
+  "https://heavy.com/sports/nascar/2027-nascar-cup-series-schedule/",
+  "https://racer.com/2026/08/26/nascar-completes-2027-schedule-reveal",
+  "https://www.crash.net/motogp/news/1110804/1/marc-marquez-wins-2026-motogp-world-title-portuguese-gp",
+  "https://racer.com/2026/11/08/quiet-wec-title-clinches-taste-just-as-sweet-for-toyota-tf-sport",
+  "https://racer.com/2026/10/04/big-night-for-gm-as-cadillac-and-chevy-celebrate-title-honors-at-petit-le-mans",
+  "https://www.roadracingworld.com/news/ama-congratulates-2026-ama-supercross-champions/",
+  "https://www.alpinestars.com/blogs/news/hunter-lawrence-crowned-2026-ama-pro-motocross-450-champion-at-ironman-raceway",
+  "https://www.fiaformulae.com/en/news/1085852",
+  "https://fiaformulae.com/en/news/1081405",
+  "https://www.autosport.com/formula-e/news/mexico-to-host-formula-e-opener-after-jeddah-postponement/10874055/",
+  "https://imsa.com/news/2026/03/19/2027-schedules-revealed-for-imsa-weathertech-sportscar-championship-imsa-michelin-pilot-challenge/",
+  "https://www.cyclenews.com/2026/10/article/dakar-rally-confirms-2027-route/",
+  "https://ultimatemotorcycling.com/2026/10/03/2027-supercross-schedule-17-rounds-dates-venues-tickets/",
+  "https://www.the-race.com/motogp/motogp-2027-calendar-revealed-buenos-aires-adelaide-dates/",
+  "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "https://www.bathurst12hour.com.au/events/2027-bathurst-12-hour"
+ ]
+}

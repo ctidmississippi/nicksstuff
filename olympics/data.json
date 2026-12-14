@@ -1,0 +1,1312 @@
+{
+ "as_of": "2026-12-14",
+ "games": [
+  {
+   "name": "LA28 Olympic Games",
+   "city": "Los Angeles",
+   "start": "2028-07-14",
+   "end": "2028-07-30",
+   "facts": [
+    "Opening ceremony July 14: LA Coliseum and 2028 Stadium, Inglewood",
+    "Prelims start July 12 (soccer, cricket, hoops, rugby, more)",
+    "351 medal events, 22 more than Paris (IOC note also says 353)",
+    "36 sports: 31 core plus 5 LA28 picks",
+    "New/returning: flag football, squash, cricket, lacrosse, baseball/softball",
+    "Flag football and squash make Olympic debuts",
+    "First medal: women's triathlon, Venice Beach, July 15",
+    "Athletics in week 1, swimming in week 2 (reverse of usual)",
+    "Swimming at SoFi Stadium from July 22; first NFL stadium pool",
+    "Softball and canoe slalom in Oklahoma City",
+    "Rowing at Marine Stadium, Long Beach, July 15-22",
+    "Swimming adds 50m back, breast and fly for men and women",
+    "Six new mixed events incl. golf, table tennis, gym team",
+    "Women get 50.5% of athlete quota places",
+    "Coliseum hosts closing ceremony July 30 (also 1932, 1984)",
+    "Over 6 million tickets sold; next public sale in 2027, date TBA"
+   ],
+   "source": "https://la28.org/en/newsroom/la28-reveals-comprehensive-olympic-competition-schedule.html"
+  },
+  {
+   "name": "LA28 Paralympic Games",
+   "city": "Los Angeles",
+   "start": "2028-08-15",
+   "end": "2028-08-27",
+   "facts": [
+    "Record 23 sports and 560 medal events, most since Seoul 1988",
+    "Wheelchair rugby (Aug 13) and boccia start before opening",
+    "Para climbing debuts with 8 medal events",
+    "Nearly 20 venues, all within a 35-mile radius",
+    "Paralympic tickets go on sale in 2027, date TBA"
+   ],
+   "source": "https://la28.org/en/newsroom/la28-reveals-comprehensive-paralympic-competition-schedule.html"
+  },
+  {
+   "name": "French Alps 2030 Olympic Winter Games",
+   "city": "French Alps / Lyon",
+   "start": "2030-02-01",
+   "end": "2030-02-17",
+   "facts": [
+    "Paralympic Winter Games March 1-10, 2030",
+    "Ice events moved from Nice to Lyon (IOC EB, June 2026)",
+    "Hockey: Decines-Charpieu arena and Halle Tony Garnier, Lyon",
+    "Curling, figure skating, short track at Eurexpo, Lyon",
+    "Speed skating at Thialf, Heerenveen, Netherlands",
+    "Alpine: speed events Courchevel, tech events Val d'Isere",
+    "126 events planned; first Winter Games with gender parity",
+    "France's first Winter Games since Albertville 1992"
+   ],
+   "source": "https://www.olympics.com/ioc/news/alpes-2030-completes-sports-venue-masterplan-as-ioc-coordination-commission-meeting-ends"
+  },
+  {
+   "name": "Brisbane 2032 Olympic Games",
+   "city": "Brisbane",
+   "start": "2032-07-23",
+   "end": "2032-08-08",
+   "facts": [
+    "Paralympic Games Aug. 24 - Sept. 5, 2032",
+    "New 63,000-seat Brisbane Stadium at Victoria Park",
+    "Stadium hosts ceremonies; athletics proposed there",
+    "National Aquatic Centre also at Victoria Park",
+    "Sport program to be confirmed in 2026",
+    "First Australian Games since Sydney 2000"
+   ],
+   "source": "https://qld.gov.au/about/brisbane2032/about-the-games"
+  },
+  {
+   "name": "Salt Lake City-Utah 2034 Olympic Winter Games",
+   "city": "Salt Lake City",
+   "start": "2034-02-10",
+   "end": "2034-02-26",
+   "facts": [
+    "Paralympic Winter Games March 10-19, 2034 (proposed)",
+    "Elected July 24, 2024 at 142nd IOC Session",
+    "All venues existing or temporary; 10 used in 2002",
+    "Olympic Village at the University of Utah",
+    "Fifth Winter Games in the U.S."
+   ],
+   "source": "https://www.olympics.com/ioc/news/olympic-winter-games-salt-lake-city-utah-2034-top-facts-you-need-to-know-about-the-host"
+  },
+  {
+   "name": "Dakar 2026 Youth Olympic Games (completed)",
+   "city": "Dakar",
+   "start": "2026-10-31",
+   "end": "2026-11-13",
+   "facts": [
+    "First Olympic event held in Africa",
+    "About 2,650 athletes in 25 sports",
+    "China topped table: 18 gold, 8 silver, 7 bronze",
+    "Host Senegal sixth with 5 golds"
+   ],
+   "source": "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html"
+  },
+  {
+   "name": "Dolomiti Valtellina 2028 Winter Youth Olympic Games",
+   "city": "Dolomiti Valtellina, Italy",
+   "start": "2028-01-21",
+   "end": "2028-01-29",
+   "facts": [
+    "Opening Jan 21; competition Jan 22-29",
+    "About 1,600 athletes, 20% fewer than Gangwon 2024",
+    "About 70% of venues used at Milano Cortina 2026",
+    "New: synchro skating, mixed singles luge, rail events",
+    "Martin Fourcade chairs IOC Coordination Commission"
+   ],
+   "source": "https://www.olympics.com/ioc/news/dolomiti-valtellina-2028-winter-youth-olympic-games-dates-confirmed-21-to-29-january-2028"
+  }
+ ],
+ "key_dates": [
+  {
+   "date": "2027-01-13",
+   "what": "Men's handball worlds open in Germany (through Jan 31)"
+  },
+  {
+   "date": "2027-01-15",
+   "what": "Sailing worlds part 1 (one-person boats), Fortaleza"
+  },
+  {
+   "date": "2027-02-01",
+   "what": "Alpine skiing worlds open, Crans-Montana"
+  },
+  {
+   "date": "2027-05-22",
+   "what": "ISA World Surfing Games open, first LA28 surf qualifier"
+  },
+  {
+   "date": "2027-06-07",
+   "what": "Judo worlds open, Astana; key LA28 ranking event"
+  },
+  {
+   "date": "2027-06-26",
+   "what": "World Aquatics Championships open, Budapest"
+  },
+  {
+   "date": "2027-07-10",
+   "what": "Pool swimming begins at Budapest worlds"
+  },
+  {
+   "date": "2027-08-13",
+   "what": "Climbing worlds open, Brno; LA28 qualifier",
+   "confirmed": false
+  },
+  {
+   "date": "2027-08-23",
+   "what": "Rowing worlds open, Lucerne; key LA28 qualifier"
+  },
+  {
+   "date": "2027-09-10",
+   "what": "Athletics worlds open, Beijing (through Sept 19)"
+  },
+  {
+   "date": "2027-09-11",
+   "what": "Wrestling worlds open, Las Vegas; LA28 qualifier"
+  },
+  {
+   "date": "2027-09-23",
+   "what": "Shotgun worlds open, Cairo; LA28 quota event"
+  },
+  {
+   "date": "2027-10-28",
+   "what": "Rifle/pistol worlds open, Daegu; LA28 quota event"
+  },
+  {
+   "date": "2027-11-08",
+   "what": "Premier12 opens in Taiwan; LA28 baseball qualifier"
+  },
+  {
+   "date": "2027-11-21",
+   "what": "Premier12 final, Tokyo Dome"
+  },
+  {
+   "date": "2028-01-21",
+   "what": "Dolomiti Valtellina Winter Youth Olympics open"
+  },
+  {
+   "date": "2028-05-01",
+   "what": "LA28 shooting qualification window closes"
+  },
+  {
+   "date": "2028-07-12",
+   "what": "LA28 competition starts with team-sport prelims"
+  },
+  {
+   "date": "2028-07-14",
+   "what": "LA28 Opening Ceremony"
+  },
+  {
+   "date": "2028-07-15",
+   "what": "First LA28 medal: women's triathlon, Venice Beach"
+  },
+  {
+   "date": "2028-07-22",
+   "what": "LA28 swimming begins at SoFi Stadium"
+  },
+  {
+   "date": "2028-07-30",
+   "what": "LA28 Closing Ceremony, LA Coliseum"
+  },
+  {
+   "date": "2028-08-13",
+   "what": "LA28 Paralympic wheelchair rugby starts (Day -2)"
+  },
+  {
+   "date": "2028-08-15",
+   "what": "LA28 Paralympic Opening Ceremony"
+  },
+  {
+   "date": "2028-08-27",
+   "what": "LA28 Paralympic Closing Ceremony"
+  }
+ ],
+ "medals_2026": [
+  {
+   "noc": "Norway",
+   "g": 18,
+   "s": 12,
+   "b": 11
+  },
+  {
+   "noc": "United States",
+   "g": 12,
+   "s": 12,
+   "b": 9
+  },
+  {
+   "noc": "Netherlands",
+   "g": 10,
+   "s": 7,
+   "b": 3
+  },
+  {
+   "noc": "Italy",
+   "g": 10,
+   "s": 6,
+   "b": 14
+  },
+  {
+   "noc": "Germany",
+   "g": 8,
+   "s": 10,
+   "b": 8
+  },
+  {
+   "noc": "France",
+   "g": 8,
+   "s": 9,
+   "b": 6
+  },
+  {
+   "noc": "Sweden",
+   "g": 8,
+   "s": 6,
+   "b": 4
+  },
+  {
+   "noc": "Switzerland",
+   "g": 6,
+   "s": 9,
+   "b": 8
+  },
+  {
+   "noc": "Austria",
+   "g": 5,
+   "s": 8,
+   "b": 5
+  },
+  {
+   "noc": "Japan",
+   "g": 5,
+   "s": 7,
+   "b": 12
+  },
+  {
+   "noc": "Canada",
+   "g": 5,
+   "s": 7,
+   "b": 9
+  },
+  {
+   "noc": "China",
+   "g": 5,
+   "s": 4,
+   "b": 6
+  },
+  {
+   "noc": "South Korea",
+   "g": 3,
+   "s": 4,
+   "b": 3
+  },
+  {
+   "noc": "Australia",
+   "g": 3,
+   "s": 2,
+   "b": 1
+  },
+  {
+   "noc": "Great Britain",
+   "g": 3,
+   "s": 1,
+   "b": 1
+  }
+ ],
+ "medals_2024": [
+  {
+   "noc": "United States",
+   "g": 40,
+   "s": 44,
+   "b": 42
+  },
+  {
+   "noc": "China",
+   "g": 40,
+   "s": 27,
+   "b": 24
+  },
+  {
+   "noc": "Japan",
+   "g": 20,
+   "s": 12,
+   "b": 13
+  },
+  {
+   "noc": "Australia",
+   "g": 18,
+   "s": 19,
+   "b": 16
+  },
+  {
+   "noc": "France",
+   "g": 16,
+   "s": 26,
+   "b": 22
+  },
+  {
+   "noc": "Netherlands",
+   "g": 15,
+   "s": 7,
+   "b": 12
+  },
+  {
+   "noc": "Great Britain",
+   "g": 14,
+   "s": 22,
+   "b": 29
+  },
+  {
+   "noc": "South Korea",
+   "g": 13,
+   "s": 9,
+   "b": 10
+  },
+  {
+   "noc": "Italy",
+   "g": 12,
+   "s": 13,
+   "b": 15
+  },
+  {
+   "noc": "Germany",
+   "g": 12,
+   "s": 13,
+   "b": 8
+  },
+  {
+   "noc": "New Zealand",
+   "g": 10,
+   "s": 7,
+   "b": 3
+  },
+  {
+   "noc": "Canada",
+   "g": 9,
+   "s": 7,
+   "b": 11
+  },
+  {
+   "noc": "Uzbekistan",
+   "g": 8,
+   "s": 2,
+   "b": 3
+  },
+  {
+   "noc": "Hungary",
+   "g": 6,
+   "s": 7,
+   "b": 6
+  },
+  {
+   "noc": "Spain",
+   "g": 5,
+   "s": 4,
+   "b": 9
+  }
+ ],
+ "usa_2026": "Team USA won 33 medals, 12 gold, at Milano Cortina; 2nd to Norway",
+ "worlds_2027": [
+  {
+   "sport": "Swimming/Diving/Water polo",
+   "event": "World Aquatics Championships",
+   "start": "2027-06-26",
+   "end": "2027-07-18",
+   "city": "Budapest",
+   "country": "Hungary",
+   "season": "summer",
+   "la28_qualifier": true,
+   "note": "Swim Jul 10-18; diving Jun 26-Jul 4; polo Jun 26-Jul 9",
+   "source": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+  },
+  {
+   "sport": "Athletics",
+   "event": "World Athletics Championships",
+   "start": "2027-09-10",
+   "end": "2027-09-19",
+   "city": "Beijing",
+   "country": "China",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "Start moved up a day from Sept 11",
+   "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+  },
+  {
+   "sport": "Archery",
+   "event": "World Archery Championships",
+   "start": "2027-09-20",
+   "end": "2027-09-27",
+   "city": "Medellin",
+   "country": "Colombia",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "First worlds in South America",
+   "source": "https://www.worldarchery.sport/fr/node/202517"
+  },
+  {
+   "sport": "Badminton",
+   "event": "BWF World Championships",
+   "start": "2027-07-14",
+   "end": "2027-07-25",
+   "city": "Mississauga",
+   "country": "Canada",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://www.cantechletter.com/newswires/building-canada-strong-through-sport-member-of-parliament-michael-ma-announces-1-5-million-to-help-badminton-canada-host-the-2027-bwf-world-championships/"
+  },
+  {
+   "sport": "Basketball",
+   "event": "FIBA Basketball World Cup (men)",
+   "start": "2027-08-27",
+   "end": "2027-09-12",
+   "city": "Doha",
+   "country": "Qatar",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "32 teams",
+   "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027/event-guide"
+  },
+  {
+   "sport": "Basketball 3x3",
+   "event": "FIBA 3x3 World Cup",
+   "start": null,
+   "end": null,
+   "city": "Singapore",
+   "country": "Singapore",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Host confirmed; dates not announced",
+   "source": "https://www.fiba.basketball/en/news/new-and-returning-3x3-basketball-events-signal-stronger-partnership-between-fiba-and-singapore"
+  },
+  {
+   "sport": "Boxing",
+   "event": "World Boxing Championships",
+   "start": null,
+   "end": null,
+   "city": "Astana",
+   "country": "Kazakhstan",
+   "season": "summer",
+   "la28_qualifier": true,
+   "confirmed": false,
+   "note": "April 2027; first direct LA28 quotas; men and women together",
+   "source": "https://24.kz/en/805319-astana-to-host-2027-world-boxing-championships-with-olympic-quotas-at-stake"
+  },
+  {
+   "sport": "Canoe sprint",
+   "event": "ICF Canoe Sprint World Championships",
+   "start": null,
+   "end": null,
+   "city": "Szeged",
+   "country": "Hungary",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Host confirmed by ICF; dates not found",
+   "source": "https://www.canoeicf.com/node/97509"
+  },
+  {
+   "sport": "Canoe slalom",
+   "event": "ICF Canoe Slalom World Championships",
+   "start": "2027-09-07",
+   "end": "2027-09-12",
+   "city": "La Seu d'Urgell",
+   "country": "Spain",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Host per ICF; dates only from secondary calendars",
+   "source": "https://www.canoeicf.com/node/95621"
+  },
+  {
+   "sport": "Cycling (road, track, MTB, BMX)",
+   "event": "UCI Cycling World Championships",
+   "start": "2027-08-24",
+   "end": "2027-09-05",
+   "city": "Haute-Savoie Mont-Blanc",
+   "country": "France",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "Track at Saint-Quentin-en-Yvelines Aug 26-30; MTB XCO Les Gets",
+   "source": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+  },
+  {
+   "sport": "Fencing",
+   "event": "FIE World Fencing Championships",
+   "start": "2027-07-20",
+   "end": "2027-07-28",
+   "city": "Tashkent",
+   "country": "Uzbekistan",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://fie.org/tournaments/2027/169"
+  },
+  {
+   "sport": "Football (women)",
+   "event": "FIFA Women's World Cup",
+   "start": "2027-06-24",
+   "end": "2027-07-25",
+   "city": "Various",
+   "country": "Brazil",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "32 teams",
+   "source": "https://www.foxsports.com/stories/soccer/2027-womens-world-cup-in-brazil-will-run-from-june-24-to-july-25"
+  },
+  {
+   "sport": "Gymnastics (artistic)",
+   "event": "Artistic Gymnastics World Championships",
+   "start": "2027-09-29",
+   "end": "2027-10-08",
+   "city": "Chengdu",
+   "country": "China",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://www.gymnastics.sport/site/events/detail.php?id=17648"
+  },
+  {
+   "sport": "Handball (men)",
+   "event": "IHF Men's World Championship",
+   "start": "2027-01-13",
+   "end": "2027-01-31",
+   "city": "Six cities; main round Hanover, Cologne",
+   "country": "Germany",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship"
+  },
+  {
+   "sport": "Handball (women)",
+   "event": "IHF Women's World Championship",
+   "start": "2027-11-30",
+   "end": "2027-12-19",
+   "city": "Budapest (finals), Debrecen, Gyor, Tatabanya",
+   "country": "Hungary",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://en.wikipedia.org/wiki/2027_World_Women%27s_Handball_Championship"
+  },
+  {
+   "sport": "Judo",
+   "event": "World Judo Championships",
+   "start": "2027-06-07",
+   "end": "2027-06-14",
+   "city": "Astana",
+   "country": "Kazakhstan",
+   "season": "summer",
+   "la28_qualifier": true,
+   "note": "Ranking points toward LA28",
+   "source": "https://astanatimes.com/2026/10/kazakhstan-receives-ijf-flag-ahead-of-2027-world-judo-championships/"
+  },
+  {
+   "sport": "Modern pentathlon",
+   "event": "UIPM Pentathlon World Championships",
+   "start": null,
+   "end": null,
+   "city": "Budapest",
+   "country": "Hungary",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Host per UIPM; secondary calendars say Aug 17-23",
+   "source": "https://www.uipmworld.org/node/197921"
+  },
+  {
+   "sport": "Rowing",
+   "event": "World Rowing Championships",
+   "start": "2027-08-23",
+   "end": "2027-08-29",
+   "city": "Lucerne",
+   "country": "Switzerland",
+   "season": "summer",
+   "la28_qualifier": true,
+   "note": "Key LA28 qualification event (Rotsee)",
+   "source": "https://www.lucerneregatta.com/en/world-rowing-championships-2027"
+  },
+  {
+   "sport": "Sailing (one-person)",
+   "event": "World Sailing Championships, part 1",
+   "start": "2027-01-15",
+   "end": "2027-01-23",
+   "city": "Fortaleza",
+   "country": "Brazil",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "Windsurf, kite, dinghy",
+   "source": "https://www.sailing.org/2026/04/01/world-sailing-championship-dates-confirmed-to-set-up-a-great-year-of-sailing/"
+  },
+  {
+   "sport": "Sailing (two-person)",
+   "event": "World Sailing Championships, part 2",
+   "start": "2027-07-22",
+   "end": "2027-08-01",
+   "city": "Gdynia",
+   "country": "Poland",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "Skiffs, mixed dinghy, mixed multihull",
+   "source": "https://www.sailing.org/2026/04/01/world-sailing-championship-dates-confirmed-to-set-up-a-great-year-of-sailing/"
+  },
+  {
+   "sport": "Shooting (shotgun)",
+   "event": "ISSF World Championship, shotgun",
+   "start": "2027-09-23",
+   "end": "2027-10-02",
+   "city": "Cairo",
+   "country": "Egypt",
+   "season": "summer",
+   "la28_qualifier": true,
+   "source": "https://issf-sports.org/news/5177"
+  },
+  {
+   "sport": "Shooting (rifle/pistol)",
+   "event": "ISSF World Championship, rifle/pistol",
+   "start": "2027-10-28",
+   "end": "2027-11-09",
+   "city": "Daegu",
+   "country": "South Korea",
+   "season": "summer",
+   "la28_qualifier": true,
+   "source": "https://issf-sports.org/news/5177"
+  },
+  {
+   "sport": "Sport climbing",
+   "event": "World Climbing Championships",
+   "start": "2027-08-13",
+   "end": "2027-08-22",
+   "city": "Brno",
+   "country": "Czechia",
+   "season": "summer",
+   "la28_qualifier": true,
+   "confirmed": false,
+   "note": "End date given as Aug 21 or 22",
+   "source": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+  },
+  {
+   "sport": "Surfing",
+   "event": "ISA World Surfing Games",
+   "start": "2027-05-22",
+   "end": "2027-05-30",
+   "city": "Surf City (La Bocana, El Sunzal)",
+   "country": "El Salvador",
+   "season": "summer",
+   "la28_qualifier": true,
+   "note": "First ISA event to qualify surfers by name for LA28",
+   "source": "https://www.theinertia.com/surf/isa-sets-dates-for-2027-world-surfing-games/"
+  },
+  {
+   "sport": "Table tennis",
+   "event": "ITTF World Championships Finals (individual)",
+   "start": null,
+   "end": null,
+   "city": "Astana",
+   "country": "Kazakhstan",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Host per ITTF; May 2027 per secondary sources",
+   "source": "https://www.ittf.com/2025/05/27/world-championships-future-hosts-astana-2027-fukuoka-kitakyushu-2028-and-rio-2029"
+  },
+  {
+   "sport": "Taekwondo",
+   "event": "World Taekwondo Championships",
+   "start": null,
+   "end": null,
+   "city": "Astana",
+   "country": "Kazakhstan",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Host confirmed; July 7-13 per secondary calendars",
+   "source": "https://www.mastkd.com/2025/10/astana-confirmed-as-host-of-the-2027-world-taekwondo-championships/"
+  },
+  {
+   "sport": "Triathlon",
+   "event": "World Triathlon Championship Finals",
+   "start": "2027-09-08",
+   "end": "2027-09-12",
+   "city": "Hamburg",
+   "country": "Germany",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://triathlon.org/news/save-the-date-2027-hamburg-world-triathlon-championship-finals-scheduled"
+  },
+  {
+   "sport": "Volleyball (women)",
+   "event": "FIVB Women's Volleyball World Cup",
+   "start": "2027-08-20",
+   "end": "2027-09-05",
+   "city": "Anaheim (final), Omaha, Orlando + Canada",
+   "country": "USA/Canada",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "Former World Championship, renamed March 2026; 32 teams",
+   "source": "https://www.fivb.com/the-2027-fivb-womens-volleyball-world-cup-american-host-cities-revealed/"
+  },
+  {
+   "sport": "Volleyball (men)",
+   "event": "FIVB Men's Volleyball World Cup",
+   "start": "2027-09-10",
+   "end": "2027-09-26",
+   "city": "Five cities incl. Krakow",
+   "country": "Poland",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Dates from Wikipedia and one secondary calendar",
+   "source": "https://en.wikipedia.org/wiki/2027_FIVB_Men%27s_Volleyball_World_Championship"
+  },
+  {
+   "sport": "Beach volleyball",
+   "event": "FIVB Beach Volleyball World Championships",
+   "start": "2027-08-13",
+   "end": "2027-08-22",
+   "city": "The Hague (finals), Apeldoorn, Rotterdam",
+   "country": "Netherlands",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Host per FIVB; dates only from secondary calendars",
+   "source": "https://www.fivb.com/its-confirmed-the-netherlands-is-set-to-host-fivb-beach-volleyball-world-championships-2027/"
+  },
+  {
+   "sport": "Weightlifting",
+   "event": "IWF World Championships",
+   "start": null,
+   "end": null,
+   "city": "TBA",
+   "country": "Armenia",
+   "season": "summer",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "IWF awarded to Armenia; Yerevan, Sept/Oct per secondary",
+   "source": "https://torokhtiy.com/blogs/news/the-iwf-allocates-the-world-championships-in-2027-and-2028"
+  },
+  {
+   "sport": "Wrestling",
+   "event": "UWW World Wrestling Championships",
+   "start": "2027-09-11",
+   "end": "2027-09-19",
+   "city": "Las Vegas (Thomas & Mack Center)",
+   "country": "USA",
+   "season": "summer",
+   "la28_qualifier": true,
+   "source": "https://uww.org/article/las-vegas-host-2027-world-championships"
+  },
+  {
+   "sport": "Baseball",
+   "event": "WBSC Premier12",
+   "start": "2027-11-08",
+   "end": "2027-11-21",
+   "city": "Taipei; Super Round/final Tokyo Dome",
+   "country": "Taiwan/Japan",
+   "season": "summer",
+   "la28_qualifier": true,
+   "source": "https://www.worldbaseball.com/news/wbsc-announces-format-for-2027-premier-12-medal-games-returning-to-tokyo-dome-msxarh4i"
+  },
+  {
+   "sport": "Softball",
+   "event": "WBSC Women's Softball World Cup Finals",
+   "start": "2027-04-05",
+   "end": "2027-04-11",
+   "city": "Redcliffe (Brisbane)",
+   "country": "Australia",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://www.softball.org.au/events-/wbsc-womens-softball-world-cup-finals-redcliffe-2027"
+  },
+  {
+   "sport": "Cricket",
+   "event": "ICC Men's Cricket World Cup (ODI)",
+   "start": "2027-10-02",
+   "end": "2027-11-21",
+   "city": "Final in Johannesburg",
+   "country": "South Africa/Zimbabwe/Namibia",
+   "season": "summer",
+   "la28_qualifier": null,
+   "note": "14 teams; LA28 cricket is T20 format",
+   "source": "https://www.icc-cricket.com/media-releases/fixture-schedule-announced-for-icc-men-s-cricket-world-cup-2027"
+  },
+  {
+   "sport": "Lacrosse (sixes)",
+   "event": "World Lacrosse Sixes Championships",
+   "start": null,
+   "end": null,
+   "city": "Colorado Springs (Weidner Field)",
+   "country": "USA",
+   "season": "summer",
+   "la28_qualifier": true,
+   "confirmed": false,
+   "note": "October 2027; primary LA28 qualifier, 4 spots per gender",
+   "source": "https://www.nbcsports.com/olympics/news/world-lacrosse-sixes-championships-2027-colorado-springs"
+  },
+  {
+   "sport": "Lacrosse (field, men)",
+   "event": "World Lacrosse Men's Championship",
+   "start": "2027-06-18",
+   "end": "2027-06-27",
+   "city": "Tokyo",
+   "country": "Japan",
+   "season": "summer",
+   "la28_qualifier": false,
+   "confirmed": false,
+   "note": "Field format; dates from secondary calendars",
+   "source": "https://worldlacrosse.sport/tokyo-announced-as-host-city-for-2027-world-lacrosse-mens-championship/"
+  },
+  {
+   "sport": "Squash",
+   "event": "PSA World Championships",
+   "start": "2027-03-27",
+   "end": "2027-04-04",
+   "city": "London",
+   "country": "England",
+   "season": "summer",
+   "la28_qualifier": null,
+   "source": "https://worldsquashchamps.com/2027-worlds-for-london/"
+  },
+  {
+   "sport": "Alpine skiing",
+   "event": "FIS Alpine World Ski Championships",
+   "start": "2027-02-01",
+   "end": "2027-02-14",
+   "city": "Crans-Montana",
+   "country": "Switzerland",
+   "season": "winter",
+   "la28_qualifier": null,
+   "source": "https://www.fis-ski.com/alpine-skiing/news/2026-27/less-than-160-days-to-go-until-crans-montana-2027"
+  },
+  {
+   "sport": "Nordic skiing (XC, jumping, NC)",
+   "event": "FIS Nordic World Ski Championships",
+   "start": "2027-02-24",
+   "end": "2027-03-07",
+   "city": "Falun",
+   "country": "Sweden",
+   "season": "winter",
+   "la28_qualifier": null,
+   "source": "https://www.visitdalarna.se/en/events/world-ski-championships-2027"
+  },
+  {
+   "sport": "Freestyle/Snowboard/Freeski",
+   "event": "FIS Freestyle Ski & Snowboard World Championships",
+   "start": "2027-03-06",
+   "end": "2027-03-21",
+   "city": "Montafon (halfpipe at Kuehtai)",
+   "country": "Austria",
+   "season": "winter",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "Program preliminary per organizers",
+   "source": "https://www.montafon.at/fis-ski-snowboard-wm-2027/en/program"
+  },
+  {
+   "sport": "Biathlon",
+   "event": "IBU World Championships",
+   "start": "2027-02-10",
+   "end": "2027-02-21",
+   "city": "Otepaa",
+   "country": "Estonia",
+   "season": "winter",
+   "la28_qualifier": null,
+   "note": "Opening ceremony Feb 9",
+   "source": "https://www.biathlonotepaa.com/en/ajakava"
+  },
+  {
+   "sport": "Bobsleigh/Skeleton",
+   "event": "IBSF World Championships",
+   "start": "2027-02-15",
+   "end": "2027-02-28",
+   "city": "Lillehammer",
+   "country": "Norway",
+   "season": "winter",
+   "la28_qualifier": null,
+   "source": "https://www.olympiaparken.no/en/arrangementer/vm2027"
+  },
+  {
+   "sport": "Luge",
+   "event": "FIL Luge World Championships",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "city": "Innsbruck-Igls",
+   "country": "Austria",
+   "season": "winter",
+   "la28_qualifier": null,
+   "note": "Schedule marked subject to change",
+   "source": "https://www.fil-luge.org/cdn/uploads/detailed-schedule-innsbruck-tirol2027-wchs-status09july.pdf"
+  },
+  {
+   "sport": "Figure skating",
+   "event": "ISU World Figure Skating Championships",
+   "start": "2027-03-17",
+   "end": "2027-03-21",
+   "city": "Tampere",
+   "country": "Finland",
+   "season": "winter",
+   "la28_qualifier": null,
+   "note": "Competition ends Mar 20; gala Mar 21",
+   "source": "https://isu-skating.com/figure-skating/news/isu-figure-skating-world-championships-2027-schedule/"
+  },
+  {
+   "sport": "Speed skating",
+   "event": "ISU Speed Skating World Championships",
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "city": "Beijing",
+   "country": "China",
+   "season": "winter",
+   "la28_qualifier": null,
+   "source": "https://isu-skating.com/news/isu-speed-skating-event-calendar-202627/"
+  },
+  {
+   "sport": "Short track",
+   "event": "ISU Short Track World Championships",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "city": "Seoul",
+   "country": "South Korea",
+   "season": "winter",
+   "la28_qualifier": null,
+   "source": "https://isu-skating.com/short-track/news/isu-short-track-event-calendar-202627/"
+  },
+  {
+   "sport": "Curling (women)",
+   "event": "World Women's Curling Championship",
+   "start": "2027-03-13",
+   "end": "2027-03-21",
+   "city": "TBA",
+   "country": "TBA",
+   "season": "winter",
+   "la28_qualifier": null,
+   "note": "Host unsettled; UAE still possible (Dec 9)",
+   "source": "https://www.tsn.ca/curling/article/curling-in-the-desert-uae-still-a-possible-host-for-playdowns-but-clock-is-ticking/"
+  },
+  {
+   "sport": "Curling (men)",
+   "event": "World Men's Curling Championship",
+   "start": "2027-03-26",
+   "end": "2027-04-04",
+   "city": "Saint John, N.B.",
+   "country": "Canada",
+   "season": "winter",
+   "la28_qualifier": null,
+   "source": "https://www.worldcurling.org/events/worldmens/"
+  },
+  {
+   "sport": "Ice hockey (men)",
+   "event": "IIHF World Championship",
+   "start": "2027-05-14",
+   "end": "2027-05-30",
+   "city": "Dusseldorf, Mannheim",
+   "country": "Germany",
+   "season": "winter",
+   "la28_qualifier": null,
+   "note": "Opener May 13 at Gelsenkirchen; final in Dusseldorf",
+   "source": "https://www.iihf.com/en/events/2027/wm/news/75647/schedule_ticket_sales_and_anticipation_the_iihf_wo"
+  },
+  {
+   "sport": "Ice hockey (women)",
+   "event": "IIHF Women's World Championship",
+   "start": null,
+   "end": null,
+   "city": "Quebec City",
+   "country": "Canada",
+   "season": "winter",
+   "la28_qualifier": null,
+   "confirmed": false,
+   "note": "November 2027; exact dates not found",
+   "source": "https://en.wikipedia.org/wiki/2027_Women%27s_Ice_Hockey_World_Championships"
+  }
+ ],
+ "winter_worlds_2027_note": "Every core winter sport holds worlds in 2027. Women's hockey worlds now in November (Quebec City). Ski mountaineering 2027 worlds not confirmed.",
+ "in_season": [
+  {
+   "sport": "Cyclocross",
+   "series": "UCI Cyclo-cross World Cup and Worlds",
+   "events": [
+    {
+     "start": "2026-12-19",
+     "end": "2026-12-19",
+     "place": "Antwerp, Belgium",
+     "what": "World Cup"
+    },
+    {
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "place": "Koksijde, Belgium",
+     "what": "World Cup"
+    },
+    {
+     "start": "2026-12-26",
+     "end": "2026-12-26",
+     "place": "Gavere, Belgium",
+     "what": "World Cup"
+    },
+    {
+     "start": "2026-12-27",
+     "end": "2026-12-27",
+     "place": "Namur, Belgium",
+     "what": "World Cup"
+    },
+    {
+     "start": "2026-12-29",
+     "end": "2026-12-29",
+     "place": "Besancon, France",
+     "what": "World Cup"
+    },
+    {
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "place": "Zonhoven, Belgium",
+     "what": "World Cup"
+    },
+    {
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "place": "Benidorm, Spain",
+     "what": "World Cup"
+    },
+    {
+     "start": "2027-01-23",
+     "end": "2027-01-23",
+     "place": "Hamme, Belgium",
+     "what": "World Cup"
+    },
+    {
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "place": "Hoogerheide, Netherlands",
+     "what": "World Cup final round"
+    },
+    {
+     "start": "2027-01-29",
+     "end": "2027-01-31",
+     "place": "Ostend, Belgium",
+     "what": "World Championships"
+    }
+   ],
+   "source": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+  },
+  {
+   "sport": "Athletics",
+   "series": "World Athletics Indoor Tour (Gold)",
+   "events": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-01-27",
+     "place": "Belgrade, Serbia",
+     "what": "Gold meeting"
+    },
+    {
+     "start": "2027-02-02",
+     "end": "2027-02-02",
+     "place": "Ostrava, Czechia",
+     "what": "Czech Indoor Gala"
+    },
+    {
+     "start": "2027-02-04",
+     "end": "2027-02-04",
+     "place": "Madrid, Spain",
+     "what": "Gold meeting"
+    },
+    {
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "place": "Boston, USA",
+     "what": "New Balance Indoor Grand Prix"
+    },
+    {
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "place": "Karlsruhe, Germany",
+     "what": "INIT Indoor Meeting"
+    },
+    {
+     "start": "2027-02-10",
+     "end": "2027-02-10",
+     "place": "Lievin, France",
+     "what": "Meeting Hauts-de-France"
+    },
+    {
+     "start": "2027-02-13",
+     "end": "2027-02-13",
+     "place": "New York, USA",
+     "what": "Millrose Games"
+    },
+    {
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "place": "Torun, Poland",
+     "what": "Copernicus Cup"
+    }
+   ],
+   "source": "https://worldathletics.org/competitions/world-athletics-indoor-tour/news/2027-world-indoor-tour-calendar-announced"
+  },
+  {
+   "sport": "Badminton",
+   "series": "BWF World Tour",
+   "events": [
+    {
+     "start": "2027-01-21",
+     "end": "2027-01-31",
+     "place": "Kuala Lumpur, Malaysia",
+     "what": "Malaysia Open, Super 1000"
+    },
+    {
+     "start": "2027-02-02",
+     "end": "2027-02-07",
+     "place": "New Delhi, India",
+     "what": "India Open, Super 750"
+    },
+    {
+     "start": "2027-02-09",
+     "end": "2027-02-14",
+     "place": "Jakarta, Indonesia",
+     "what": "Indonesia Masters, Super 500"
+    },
+    {
+     "start": "2027-02-16",
+     "end": "2027-02-21",
+     "place": "Bangkok, Thailand",
+     "what": "Thailand Masters, Super 300"
+    },
+    {
+     "start": "2027-02-23",
+     "end": "2027-02-28",
+     "place": "Muelheim, Germany",
+     "what": "German Open, Super 500"
+    },
+    {
+     "start": "2027-03-04",
+     "end": "2027-03-14",
+     "place": "Birmingham, England",
+     "what": "All England Open, Super 1000"
+    },
+    {
+     "start": "2027-03-16",
+     "end": "2027-03-21",
+     "place": "Basel, Switzerland",
+     "what": "Swiss Open, Super 300"
+    },
+    {
+     "start": "2027-03-23",
+     "end": "2027-03-28",
+     "place": "Orleans, France",
+     "what": "Orleans Masters, Super 300"
+    }
+   ],
+   "source": "https://www.mykhel.com/badminton/bwf-confirms-2027-2028-world-tour-calendar-full-schedule-host-cities-and-tournament-dates-014-444377.html",
+   "note": "Malaysia Open dates confirmed by The Star; others from one report of BWF calendar"
+  },
+  {
+   "sport": "Judo",
+   "series": "IJF World Judo Tour",
+   "events": [
+    {
+     "start": "2027-02-05",
+     "end": "2027-02-07",
+     "place": "Paris, France (Accor Arena)",
+     "what": "Paris Grand Slam, first 3-day edition"
+    }
+   ],
+   "source": "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/84597-paris-grand-slam-2027-international-judo-stars-return-to-the-accor-arena-in-paris"
+  },
+  {
+   "sport": "Sailing",
+   "series": "World Sailing Championships",
+   "events": [
+    {
+     "start": "2027-01-15",
+     "end": "2027-01-23",
+     "place": "Fortaleza, Brazil",
+     "what": "Worlds part 1: windsurf, kite, dinghy"
+    }
+   ],
+   "source": "https://www.sailing.org/2026/04/01/world-sailing-championship-dates-confirmed-to-set-up-a-great-year-of-sailing/"
+  },
+  {
+   "sport": "Handball",
+   "series": "IHF Men's World Championship",
+   "events": [
+    {
+     "start": "2027-01-13",
+     "end": "2027-01-31",
+     "place": "Germany (6 cities)",
+     "what": "Men's worlds; QFs in Cologne"
+    }
+   ],
+   "source": "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship"
+  },
+  {
+   "sport": "Squash",
+   "series": "PSA World Tour",
+   "events": [
+    {
+     "start": "2027-03-27",
+     "end": "2027-04-04",
+     "place": "London, England",
+     "what": "PSA World Championships"
+    }
+   ],
+   "source": "https://worldsquashchamps.com/2027-worlds-for-london/"
+  },
+  {
+   "sport": "Artistic gymnastics",
+   "series": "FIG Apparatus World Cup",
+   "confirmed": false,
+   "events": [
+    {
+     "start": "2027-02-25",
+     "end": "2027-02-28",
+     "place": "Cottbus, Germany",
+     "what": "Apparatus World Cup"
+    },
+    {
+     "start": "2027-03-11",
+     "end": "2027-03-14",
+     "place": "Baku, Azerbaijan",
+     "what": "Apparatus World Cup"
+    },
+    {
+     "start": "2027-03-25",
+     "end": "2027-03-28",
+     "place": "Antalya, Turkey",
+     "what": "Apparatus World Cup"
+    }
+   ],
+   "source": "https://allsportdb.com/Competitions/Artistic-Gymnastics-World-Cup-513?year=2027",
+   "note": "Secondary database only; not checked against FIG"
+  },
+  {
+   "sport": "Water polo",
+   "series": "World Aquatics Water Polo World Cup",
+   "confirmed": false,
+   "events": [
+    {
+     "start": "2027-02-24",
+     "end": "2027-02-28",
+     "place": "Athens, Greece",
+     "what": "World Cup Final, men and women"
+    }
+   ],
+   "source": "https://www.topendsports.com/events/calendar-2027.htm",
+   "note": "Single secondary calendar; not checked against World Aquatics"
+  }
+ ],
+ "notes": [
+  "LA28 medal events: IOC body text says 353, IOC headline data and LA28/NBC say 351; used 351.",
+  "LA28 next Olympic ticket sale (first-come) and first Paralympic drop: 2027, dates TBA (LA28, Aug. 21, 2026).",
+  "World Athletics moved Beijing 2027 start from Sept 11 to Sept 10 (opening ceremony shares first day).",
+  "Biathlon worlds: opening ceremony Feb 9, first race Feb 10; some calendars list Feb 9-21.",
+  "IIHF worlds: IIHF lists May 14-30 but opener is May 13 in Gelsenkirchen.",
+  "FIVB renamed indoor World Championships to World Cup (March 2026) per Wikipedia; FIVB calls women's 2027 the first World Cup.",
+  "Women's curling worlds Mar 13-21 have no host yet; UAE in doubt due to U.S.-Iran conflict travel warnings (TSN/CP, Dec 9).",
+  "French Alps 2030: ice events moved Nice to Lyon after Nice mayor opposed; ceremony venues not yet chosen.",
+  "ISU lists one combined Speed Skating World Championships, Beijing Feb 25-28; format split (allround/sprint/distances) not confirmed.",
+  "Freestyle/snowboard worlds: organizer program is preliminary; Kuehtai used for halfpipe; disciplines elsewhere not confirmed.",
+  "Dates unconfirmed (host known): boxing (Astana, April), canoe sprint (Szeged), pentathlon (Budapest), table tennis (Astana), taekwondo (Astana), weightlifting (Armenia), 3x3 (Singapore), women's hockey (Quebec City, Nov), lacrosse sixes (Colorado Springs, Oct).",
+  "Secondary-only dates: canoe slalom Sept 7-12, beach volleyball Aug 13-22, men's volleyball Sept 10-26, climbing end Aug 21 vs 22.",
+  "No 2027 world championship found for skateboarding, ski mountaineering, flag football (IFAF worlds held 2026, Dusseldorf).",
+  "No 2027 worlds exist for golf or tennis (no world championship), equestrian (FEI worlds 2026), field hockey (FIH World Cup 2026); rugby sevens 2027 world event not checked.",
+  "LA28 qualifier flags left null where the federation's LA28 system was not checked; true only where a source says so.",
+  "Search budget ran out before checking fencing, wrestling, table tennis, tennis, beach volleyball and diving circuits for Dec-Mar.",
+  "ISSF: LA28 shooting window opened July 31, 2026; first quotas went at Doha worlds Nov 2026 (SSUSA).",
+  "World Athletics Indoor Championships: none in 2027; next 2028 in Odisha, India (per Indoor Tour report).",
+  "French Alps 2030 bid plan put sliding at La Plagne, biathlon at Le Grand-Bornand; not rechecked against 2026 venue changes."
+ ]
+}

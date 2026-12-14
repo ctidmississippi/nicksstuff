@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The NFL Agate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>:root{--ink:#141414;--paper:#f7f4ec;--rule:#141414;--soft:#6b6559;--hl:#e9e3d3}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:"Roboto Condensed","Arial Narrow",Arial,sans-serif;font-size:12.5px;line-height:1.32}
+.wrap{max-width:1280px;margin:0 auto;padding:18px 18px 60px}
+header.mast{text-align:center;border-bottom:4px double var(--rule);padding-bottom:8px}
+.mast .kick{font-family:Oswald,sans-serif;letter-spacing:.25em;font-size:11px;text-transform:uppercase}
+.mast h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(34px,6vw,64px);margin:2px 0;line-height:1}
+.mast .dateline{display:flex;justify-content:space-between;border-top:1px solid var(--rule);margin-top:6px;padding-top:4px;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--rule);z-index:5;padding:6px 0;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center}
+nav a{font-family:Oswald,sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.filter{display:flex;justify-content:center;margin:10px 0 0}
+.filter input{font:inherit;font-size:13px;padding:5px 8px;width:min(340px,90%);border:1px solid var(--rule);background:#fff}
+section.sport{margin-top:22px}
+section.sport>h2{font-family:Oswald,sans-serif;font-weight:600;font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 6px;padding:3px 8px;background:var(--ink);color:var(--paper)}
+.cols{column-width:232px;column-gap:20px;column-rule:1px solid #c9c2b0}
+.blk{break-inside:avoid;margin:0 0 12px}
+.blk h3{font-family:Roboto Condensed,sans-serif;font-weight:700;font-size:12.5px;text-transform:uppercase;margin:0 0 2px;border-bottom:1px solid var(--rule);padding-bottom:1px}
+.ln{display:flex;justify-content:space-between;gap:6px}
+.ln span:last-child{text-align:right;white-space:nowrap}
+.g{padding:0}.g b{font-weight:700}
+.note{color:var(--soft);font-size:11.5px;font-style:italic}
+.live{font-weight:700}
+table.st{width:100%;border-collapse:collapse}
+table.st th{font-weight:700;text-align:right;font-size:11px;border-bottom:1px solid var(--rule)}
+table.st th:first-child,table.st td:first-child{text-align:left}
+table.st td{text-align:right;padding:0}
+table.st tr:nth-child(even) td{background:var(--hl)}
+.hide{display:none!important}
+footer{margin-top:30px;border-top:4px double var(--rule);padding-top:8px;font-size:11.5px}
+mark{background:#ffe58a;padding:0}
+@media print{nav,.filter{display:none}body{background:#fff}.wrap{max-width:none}}
+.blk.rank table.st td:nth-child(2),.blk.rank table.st th:nth-child(2){text-align:left;font-weight:700}
+/* agatekit additions (Playoff, SEC, Tennis, Bracket, World Cup agates) */
+.om,.om td{background:#ffe58a!important}
+.blk .om{font-weight:700}
+.lede{max-width:820px;margin:12px auto 0;text-align:center;font-size:13px;color:var(--soft)}
+.fact{padding:1px 0 1px 8px;text-indent:-8px;border-bottom:1px dotted #c9c2b0}
+.seed{color:var(--soft);font-size:11px;margin-right:2px}
+.pend{color:var(--soft);font-style:italic}
+.tv{color:var(--soft);font-size:11.5px}
+.sub3{font-family:Oswald,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 4px;column-span:all;border-bottom:2px solid var(--rule)}
+.ln span:first-child{flex:1;min-width:0}
+/* pro-league agates (NFL, NBA, NHL, Dec. 14) */
+.pro table.st td,.pro table.st th{padding-left:5px}
+.pro table.st td:first-child,.pro table.st th:first-child{padding-left:0}
+</style></head><body><div class="wrap">
+<header class="mast"><div class="kick">The Agate Page · Pro football, every week</div><h1>The NFL Agate</h1>
+<div class="dateline"><span>Monday, December 14, 2026</span><span>All times Central</span><span>Updated 1:18 AM CT, Dec. 14</span></div></header>
+<p class="lede">This week's scores with the passing and rushing leaders, next week with TV, all eight divisions, today's seeds, the league leaders and the road to the Super Bowl.</p>
+<nav><a href="/#agates" style="font-weight:700">← Agates</a><a href="#week">This week</a><a href="#next">Next week</a><a href="#standings">Standings</a><a href="#leaders">Season Leaders</a><a href="#dates">The Calendar</a></nav>
+<div class="filter"><input id="q" type="search" placeholder="Find a team or player…" aria-label="Filter"></div>
+<main><section class="sport" id="week"><h2>This week</h2><div class="cols"><div class="blk "><h3>This week</h3><div class="note">Games fill in from ESPN on the next hourly build.</div></div></div></section><section class="sport" id="next"><h2>Next week</h2><div class="cols"><div class="blk "><h3>Next week</h3><div class="note">Games fill in from ESPN on the next hourly build.</div></div></div></section><section class="sport" id="standings"><h2>Standings</h2><div class="cols"><div class="blk "><h3>Standings</h3><div class="note">Standings fill in from ESPN on the next hourly build.</div></div></div></section><section class="sport" id="leaders"><h2>Season Leaders</h2><div class="cols"><div class="blk "><h3>Leaders</h3><div class="note">Season leaders fill in from ESPN on the next hourly build.</div></div></div></section><section class="sport" id="dates"><h2>The Calendar</h2><div class="cols"><div class="blk "><h3>Road to Super Bowl LXI and beyond</h3><div class="fact"><b>Jan. 9</b> Week 18 (Jan. 9-10)</div><div class="fact"><b>Jan. 16</b> Wild Card Weekend (Jan. 16-18)</div><div class="fact"><b>Jan. 23</b> Divisional playoffs (Jan. 23-24)</div><div class="fact"><b>Jan. 31</b> AFC, NFC Championship Games</div><div class="fact"><b>Feb. 14</b> Super Bowl LXI, SoFi Stadium, Inglewood, Calif. (ESPN/ABC)</div><div class="fact"><b>Feb. 17</b> Franchise/transition tag window opens (to Mar. 3)</div><div class="fact"><b>March 1</b> Scouting Combine, Indianapolis (Mar. 1-8)</div><div class="fact"><b>March 9</b> Free-agent negotiating window opens, noon ET</div><div class="fact"><b>March 11</b> New league year, free agency, 4 p.m. ET</div><div class="fact"><b>March 21</b> Annual League Meeting, Phoenix (Mar. 21-24)</div><div class="fact"><b>April 29</b> NFL Draft, National Mall, Washington (Apr. 29-May 1)</div></div><div class="note">No AFC-NFC Pro Bowl game; 2027 Pro Bowl class honored in Los Angeles</div><div class="note">Pro Bowl roster reveal set for late December</div><div class="note">2026 intl.: Melbourne, Rio, London (3), Paris, Madrid, Munich, Mexico City</div><div class="note">Super Bowl LXI is first on Valentine&#x27;s Day, first on ESPN</div><div class="blk "><h3>Playoff picture</h3><div class="note">Every clinching scenario and the full seed race are on <a href="/playoffs/">the Playoff Agate</a>.</div></div></div></section></main>
+<footer><p><b>Sources.</b> Standings, seeds, scores, schedules, TV, game and season leaders: ESPN public data, rebuilt every hour. Key dates checked against NFL.com and news reports as of 2026-12-14. Small letters after a team are ESPN's clinch marks. Times Central.</p></footer>
+</div>
+<script>
+const q=document.getElementById("q");
+if(q)q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();
+document.querySelectorAll(".g").forEach(el=>el.classList.toggle("hide",!!v&&!(el.dataset.t||"").toLowerCase().includes(v)));
+document.querySelectorAll(".blk").forEach(b=>{const a=b.querySelectorAll(".g").length,s=b.querySelectorAll(".g:not(.hide)").length;b.classList.toggle("hide",!!v&&(a===0||s===0));});
+document.querySelectorAll("section.sport").forEach(s=>s.classList.toggle("hide",!!v&&!s.querySelector(".blk:not(.hide)")));});
+</script></body></html>

@@ -1,0 +1,437 @@
+{
+ "as_of": "2026-12-14",
+ "ufc_champions": [
+  {
+   "division": "Heavyweight",
+   "champion": "Ciryl Gane",
+   "record": "14-2",
+   "note": "Defended vs. Josh Hokit, UFC 334, Nov. 14"
+  },
+  {
+   "division": "Light heavyweight",
+   "champion": "Carlos Ulberg",
+   "record": "15-1"
+  },
+  {
+   "division": "Middleweight",
+   "champion": "Sean Strickland",
+   "record": "31-7"
+  },
+  {
+   "division": "Welterweight",
+   "champion": "Islam Makhachev",
+   "record": "29-1",
+   "note": "Interim title at stake Jan. 30 (Prates-Morales)"
+  },
+  {
+   "division": "Lightweight",
+   "champion": "Justin Gaethje",
+   "record": "28-5"
+  },
+  {
+   "division": "Featherweight",
+   "champion": "Alexander Volkanovski",
+   "record": "29-4"
+  },
+  {
+   "division": "Bantamweight",
+   "champion": "Petr Yan",
+   "record": "21-5"
+  },
+  {
+   "division": "Flyweight",
+   "champion": "Joshua Van",
+   "record": "18-2"
+  },
+  {
+   "division": "Women's bantamweight",
+   "champion": "Kayla Harrison",
+   "record": "19-1",
+   "note": "Submitted Amanda Nunes, UFC 334"
+  },
+  {
+   "division": "Women's flyweight",
+   "champion": "Natalia Silva",
+   "record": "21-5-1"
+  },
+  {
+   "division": "Women's strawweight",
+   "champion": "Mackenzie Dern",
+   "record": "17-5"
+  },
+  {
+   "division": "BMF (symbolic)",
+   "champion": "Diego Lopes",
+   "record": "29-8",
+   "note": "KO'd Charles Oliveira, UFC 335, Dec. 12"
+  }
+ ],
+ "ufc_upcoming": [
+  {
+   "date": "2027-01-16",
+   "event": "UFC Fight Night: Rodriguez vs. Garcia",
+   "place": "Dallas (American Airlines Center)",
+   "main": "Yair Rodriguez vs. Steve Garcia (featherweight)",
+   "co_main": "Daniel Rodriguez vs. Roberto Soldic (welterweight)"
+  },
+  {
+   "date": "2027-01-23",
+   "event": "UFC Fight Night: Brady vs. Bonfim",
+   "place": "Las Vegas (Meta Apex)",
+   "main": "Sean Brady vs. Gabriel Bonfim (welterweight)",
+   "co_main": "not announced"
+  },
+  {
+   "date": "2027-01-30",
+   "event": "UFC 336",
+   "place": "Toronto (Scotiabank Arena)",
+   "main": "Joshua Van vs. Manel Kape (flyweight title)",
+   "co_main": "Carlos Prates vs. Michael Morales (interim welterweight title)"
+  },
+  {
+   "date": "2027-02-06",
+   "event": "UFC Fight Night Sydney",
+   "place": "Sydney",
+   "main": "Quillan Salkilld vs. Benoit Saint Denis (lightweight)",
+   "co_main": "Robert Whittaker vs. Bogdan Guskov (light heavyweight)",
+   "note": "Feb. 7 local time"
+  },
+  {
+   "date": "2027-02-13",
+   "event": "UFC Fight Night: Pyfer vs. Nickal",
+   "place": "Cleveland (Rocket Arena)",
+   "main": "Joe Pyfer vs. Bo Nickal (middleweight)",
+   "co_main": "Cody Garbrandt vs. Carlos Vera"
+  },
+  {
+   "date": "2027-02-20",
+   "event": "UFC 337",
+   "place": "Orlando (Kia Center)",
+   "main": "TBA",
+   "co_main": "TBA"
+  },
+  {
+   "date": "2027-03-13",
+   "event": "UFC 338",
+   "place": "Anaheim, Calif.",
+   "main": "Mackenzie Dern vs. Denise Gomes (women's strawweight title)",
+   "co_main": "second title fight TBA",
+   "note": "billing order not announced"
+  }
+ ],
+ "ufc_recent": [
+  {
+   "date": "2026-12-12",
+   "event": "UFC 335, Las Vegas",
+   "result": "Diego Lopes def. Charles Oliveira, KO, R1 0:58 (wins BMF title)"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "UFC 335 co-main",
+   "result": "Alex Pereira def. Sergei Pavlovich, KO, R2 (heavyweight)"
+  },
+  {
+   "date": "2026-12-05",
+   "event": "UFC Fight Night, Riyadh",
+   "result": "Roman Kopylov def. Israel Adesanya, unanimous decision (5 rds)"
+  },
+  {
+   "date": "2026-12-05",
+   "event": "UFC Riyadh co-main",
+   "result": "Ian Machado Garry def. Yaroslav Amosov, TKO, R4 3:48"
+  },
+  {
+   "date": "2026-11-21",
+   "event": "UFC Fight Night, Doha",
+   "result": "Navajo Stirling def. Jiri Prochazka, KO, R2 4:58"
+  },
+  {
+   "date": "2026-11-21",
+   "event": "UFC Doha co-main",
+   "result": "Kevin Vallejos def. Aljamain Sterling, unanimous decision"
+  }
+ ],
+ "boxing_champions_as_of": "ESPN list updated 2026-11-18, adjusted for Benavidez win Dec. 5",
+ "boxing_champions": [
+  {
+   "division": "Heavyweight",
+   "wba": "Vacant (Murat Gassiev regular)",
+   "wbc": "Agit Kabayel",
+   "ibf": "Filip Hrgovic",
+   "wbo": "Daniel Dubois",
+   "ring": null
+  },
+  {
+   "division": "Cruiserweight",
+   "wba": "David Benavidez (Jai Opetaia regular)",
+   "wbc": "David Benavidez",
+   "ibf": "Vacant",
+   "wbo": "David Benavidez",
+   "ring": null
+  },
+  {
+   "division": "Light heavyweight",
+   "wba": "Dmitry Bivol",
+   "wbc": "Willy Hutchinson",
+   "ibf": "Dmitry Bivol",
+   "wbo": "Dmitry Bivol",
+   "ring": null
+  },
+  {
+   "division": "Super middleweight",
+   "wba": "Jaime Munguia",
+   "wbc": "Canelo Alvarez",
+   "ibf": "Osleys Iglesias",
+   "wbo": "Vacant",
+   "ring": null
+  },
+  {
+   "division": "Middleweight",
+   "wba": "Erislandy Lara",
+   "wbc": "Carlos Adames",
+   "ibf": "Aaron McKenna",
+   "wbo": "Vacant",
+   "ring": null
+  },
+  {
+   "division": "Junior middleweight",
+   "wba": "Jaron Ennis",
+   "wbc": "Sebastian Fundora",
+   "ibf": "Josh Kelly",
+   "wbo": "Jaron Ennis",
+   "ring": null
+  },
+  {
+   "division": "Welterweight",
+   "wba": "Teofimo Lopez (Jack Catterall regular)",
+   "wbc": "Ryan Garcia",
+   "ibf": "Liam Paro",
+   "wbo": "Devin Haney",
+   "ring": null
+  },
+  {
+   "division": "Junior welterweight",
+   "wba": "Gary Antuanne Russell",
+   "wbc": "Dalton Smith",
+   "ibf": "Vacant",
+   "wbo": "Shakur Stevenson",
+   "ring": null
+  },
+  {
+   "division": "Lightweight",
+   "wba": "Floyd Schofield",
+   "wbc": "William Zepeda",
+   "ibf": "Vacant",
+   "wbo": "Abdullah Mason",
+   "ring": null
+  },
+  {
+   "division": "Junior lightweight",
+   "wba": "Anthony Cacace",
+   "wbc": "O'Shaquie Foster",
+   "ibf": "O'Shaquie Foster",
+   "wbo": "O'Shaquie Foster",
+   "ring": null
+  },
+  {
+   "division": "Featherweight",
+   "wba": "Vacant",
+   "wbc": "Bruce Carrington",
+   "ibf": "Angelo Leo",
+   "wbo": "Rafael Espinoza",
+   "ring": null
+  },
+  {
+   "division": "Junior featherweight",
+   "wba": "Naoya Inoue",
+   "wbc": "Naoya Inoue",
+   "ibf": "Naoya Inoue",
+   "wbo": "Naoya Inoue",
+   "ring": null
+  },
+  {
+   "division": "Bantamweight",
+   "wba": "Jesse Rodriguez (Riku Masuda regular)",
+   "wbc": "Takuma Inoue",
+   "ibf": "Jose Salas Reyes",
+   "wbo": "Christian Medina",
+   "ring": null
+  },
+  {
+   "division": "Junior bantamweight",
+   "wba": "David Jimenez",
+   "wbc": "Ricardo Malajika",
+   "ibf": "Andrew Moloney",
+   "wbo": "Kenshiro Teraji",
+   "ring": null
+  },
+  {
+   "division": "Flyweight",
+   "wba": "Sergio Mendoza",
+   "wbc": "Sergio Mendoza",
+   "ibf": "Masamichi Yabuki",
+   "wbo": "Anthony Olascuaga",
+   "ring": null
+  },
+  {
+   "division": "Junior flyweight",
+   "wba": "Rene Santiago",
+   "wbc": "Shokichi Iwata",
+   "ibf": "Thanongsak Simsri",
+   "wbo": "Rene Santiago",
+   "ring": null
+  },
+  {
+   "division": "Strawweight",
+   "wba": "Oscar Collazo",
+   "wbc": "Siyakholwa Kuse",
+   "ibf": "Pedro Taduran",
+   "wbo": "Vacant",
+   "ring": null
+  }
+ ],
+ "boxing_upcoming": [
+  {
+   "date": "2026-12-19",
+   "fight": "Devin Haney vs. Liam Paro",
+   "titles": "Haney's WBO, Paro's IBF welterweight",
+   "place": "San Francisco (Chase Center)",
+   "tv": "DAZN PPV"
+  },
+  {
+   "date": "2026-12-19",
+   "fight": "Jesus Ramos Jr. vs. Francis Hogan",
+   "titles": "Ramos' WBC interim middleweight",
+   "place": "San Francisco",
+   "tv": "DAZN"
+  },
+  {
+   "date": "2026-12-19",
+   "fight": "Anthony Cacace vs. Nick Ball",
+   "titles": "Cacace's WBA junior lightweight",
+   "place": "Belfast",
+   "tv": "DAZN"
+  },
+  {
+   "date": "2026-12-20",
+   "fight": "Jarrell Miller vs. Tony Yoka",
+   "titles": "none (heavyweight, 10 rds)",
+   "place": "Accra, Ghana",
+   "tv": "DAZN"
+  },
+  {
+   "date": "2026-12-24",
+   "fight": "Jake Paul vs. Cedric Doumbe",
+   "titles": "none (cruiserweight, 8 rds)",
+   "place": "Dubai",
+   "tv": "Prime Video, DAZN"
+  },
+  {
+   "date": "2026-12-24",
+   "fight": "Chantelle Cameron vs. Mikaela Mayer",
+   "titles": "Cameron's WBA, WBO women's 154 (giving up WBC)",
+   "place": "Dubai",
+   "tv": "Prime Video, DAZN"
+  },
+  {
+   "date": "2027-01-09",
+   "fight": "Amanda Serrano vs. Skye Falzon",
+   "titles": "Serrano's WBA, WBO women's featherweight",
+   "place": "San Juan, P.R.",
+   "tv": "TNT, DAZN"
+  },
+  {
+   "date": "2027-01-09",
+   "fight": "Oscar Collazo vs. Joey Canoy",
+   "titles": "Collazo's WBA strawweight",
+   "place": "San Juan, P.R.",
+   "tv": "TNT, DAZN"
+  },
+  {
+   "date": "2027-01-11",
+   "fight": "Shokichi Iwata vs. Rene Santiago",
+   "titles": "WBC, WBA, WBO junior flyweight",
+   "place": "Tokyo",
+   "tv": "not listed"
+  },
+  {
+   "date": "2027-01-23",
+   "fight": "Jacob Bank vs. Zhanibek Alimkhanuly",
+   "titles": "vacant WBO super middleweight",
+   "place": "Horsens, Denmark",
+   "tv": "not listed"
+  },
+  {
+   "date": "2027-01-23",
+   "fight": "Arnold Barboza Jr. vs. Oscar Duarte",
+   "titles": "none (welterweight, 12 rds)",
+   "place": "Anaheim, Calif.",
+   "tv": "DAZN"
+  },
+  {
+   "date": "2027-01-30",
+   "fight": "Daniel Dubois vs. Joseph Parker",
+   "titles": "Dubois' WBO heavyweight",
+   "place": "Manchester, England",
+   "tv": "DAZN"
+  },
+  {
+   "date": "2027-02-06",
+   "fight": "Ryan Garcia vs. Teofimo Lopez",
+   "titles": "Garcia's WBC welterweight",
+   "place": "Las Vegas (MGM Grand)",
+   "tv": "DAZN"
+  },
+  {
+   "date": "2027-02-14",
+   "fight": "Junto Nakatani vs. Ramon Cardenas",
+   "titles": "vacant WBC interim junior featherweight",
+   "place": "Tokyo",
+   "tv": "not listed"
+  },
+  {
+   "date": "2027-02-20",
+   "fight": "Caroline Dubois vs. Stephanie Han",
+   "titles": "women's lightweight unification",
+   "place": "El Paso, Texas",
+   "tv": "ESPN"
+  },
+  {
+   "date": "2027-02-27",
+   "fight": "Jaron Ennis vs. Josh Kelly",
+   "titles": "Ennis' WBA/WBO, Kelly's IBF 154",
+   "place": "Atlanta",
+   "tv": "TNT, DAZN"
+  }
+ ],
+ "boxing_recent": [
+  "Dec. 5: David Benavidez TKO3 Michal Cieslak, wins WBC cruiser",
+  "Dec. 5: Benavidez now holds WBA, WBC, WBO cruiserweight belts",
+  "Dec. 5: Nikita Tszyu dec. Roberto Valenzuela Jr. (8 rds), Glendale",
+  "Nov. 20: Gabriela Fundora dec. Jasmina Zapotoczna, keeps undisputed 112",
+  "Oct. 31: Canelo Alvarez dec. Christian Mbilli, regains WBC 168"
+ ],
+ "sources": [
+  "https://khelnow.com/ufc/all-current-champions-in-ufc-heading-into-2027",
+  "https://www.espn.com.au/mma/story/_/id/14947566/all-ufc-champions",
+  "https://www.espn.com/mma/schedule/_/league/ufc",
+  "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335",
+  "https://www.thescore.com/mma/news/3672594/ufc-335-oliveira-vs-lopes-results-analysis",
+  "https://www.thescore.com/mma/news/3650006/ufc-334-gane-vs-hokit-results-analysis",
+  "https://www.thescore.com/mma/news/3658960/ufc-qatar-prochazka-vs-stirling-results-analysis",
+  "https://www.ufcalendar.com/blog/ufc-riyadh-results-kopylov-adesanya",
+  "https://cagesidepress.com/2026/10/24/prates-vs-morales-for-interim-gold-van-vs-kape-announced-for-ufc-336/",
+  "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/",
+  "https://cagesidepress.com/2026/11/25/full-lineup-revealed-for-first-apex-ufc-event-of-2027/",
+  "https://cagesidepress.com/2026/11/01/robert-whittaker-meets-bogdan-guskov-in-ufc-sydney-co-headliner/",
+  "https://cagesidepress.com/2026/12/09/garbrandt-retirement-fight-ufc-cleveland/",
+  "https://cagesidepress.com/2026/12/02/ufc-337-adds-billy-quarantillo-adam-livingston/",
+  "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
+  "https://www.espn.com/boxing/story/_/id/12370125/champions-list",
+  "https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule",
+  "https://www.espn.com/boxing/story/_/id/50700194/david-benavidez-adds-third-cruiserweight-belt-calls-jai-opetaia",
+  "https://www.espn.com/boxing/story/_/id/50547252/gabriela-fundora-routs-jasmina-zapotoczna-stay-undisputed",
+  "https://www.espn.com/boxing/story/_/id/50700417/brave-nikita-tszyu-channels-kostya-epic-triumph-us-debut",
+  "https://www.espn.com/boxing/story/_/id/50369181/p4p-rankings-canelo-alvarez-top-10"
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "as_of": "2026-12-14",
+ "majors_2027": [
+  {
+   "tour": "Men",
+   "event": "Masters",
+   "course": "Augusta National GC",
+   "place": "Augusta, Ga.",
+   "start": "2027-04-08",
+   "end": "2027-04-11"
+  },
+  {
+   "tour": "Men",
+   "event": "PGA Championship",
+   "course": "PGA Frisco",
+   "place": "Frisco, Texas",
+   "start": "2027-05-20",
+   "end": "2027-05-23"
+  },
+  {
+   "tour": "Men",
+   "event": "U.S. Open",
+   "course": "Pebble Beach Golf Links",
+   "place": "Pebble Beach, Calif.",
+   "start": "2027-06-17",
+   "end": "2027-06-20"
+  },
+  {
+   "tour": "Men",
+   "event": "The Open Championship",
+   "course": "Old Course, St Andrews",
+   "place": "St Andrews, Scotland",
+   "start": "2027-07-15",
+   "end": "2027-07-18"
+  },
+  {
+   "tour": "Women",
+   "event": "Chevron Championship",
+   "course": "Memorial Park GC",
+   "place": "Houston",
+   "start": "2027-04-22",
+   "end": "2027-04-25"
+  },
+  {
+   "tour": "Women",
+   "event": "U.S. Women's Open",
+   "course": "Inverness Club",
+   "place": "Toledo, Ohio",
+   "start": "2027-06-03",
+   "end": "2027-06-06"
+  },
+  {
+   "tour": "Women",
+   "event": "KPMG Women's PGA Championship",
+   "course": "Congressional CC",
+   "place": "Bethesda, Md.",
+   "start": "2027-06-24",
+   "end": "2027-06-27"
+  },
+  {
+   "tour": "Women",
+   "event": "Amundi Evian Championship",
+   "course": "Evian Resort GC",
+   "place": "Evian-les-Bains, France",
+   "start": "2027-07-08",
+   "end": "2027-07-11"
+  },
+  {
+   "tour": "Women",
+   "event": "AIG Women's Open",
+   "course": "Royal St George's GC",
+   "place": "Sandwich, England",
+   "start": "2027-07-29",
+   "end": "2027-08-01"
+  },
+  {
+   "tour": "Men",
+   "event": "Tour Championship (FedEx Cup finale)",
+   "course": "East Lake GC",
+   "place": "Atlanta",
+   "start": "2027-08-26",
+   "end": "2027-08-29"
+  },
+  {
+   "tour": "Women",
+   "event": "International Crown (team)",
+   "course": "Lake Merced GC",
+   "place": "Daly City, Calif.",
+   "start": "2027-09-09",
+   "end": "2027-09-12"
+  },
+  {
+   "tour": "Men",
+   "event": "Ryder Cup (team)",
+   "course": "Adare Manor",
+   "place": "Co. Limerick, Ireland",
+   "start": "2027-09-17",
+   "end": "2027-09-19"
+  }
+ ],
+ "pga_2027_early": [
+  {
+   "event": "The American Express",
+   "course": "PGA West",
+   "place": "La Quinta, Calif.",
+   "start": "2027-01-21",
+   "end": "2027-01-24"
+  },
+  {
+   "event": "The Sentry",
+   "course": "Torrey Pines GC",
+   "place": "San Diego",
+   "start": "2027-01-27",
+   "end": "2027-01-30",
+   "note": "moved from Kapalua; Wed-Sat"
+  },
+  {
+   "event": "AT&T Pebble Beach Pro-Am",
+   "course": "Pebble Beach GL",
+   "place": "Pebble Beach, Calif.",
+   "start": "2027-02-04",
+   "end": "2027-02-07"
+  },
+  {
+   "event": "WM Phoenix Open",
+   "course": "TPC Scottsdale",
+   "place": "Scottsdale, Ariz.",
+   "start": "2027-02-11",
+   "end": "2027-02-14"
+  },
+  {
+   "event": "Genesis Invitational",
+   "course": "Riviera CC",
+   "place": "Pacific Palisades, Calif.",
+   "start": "2027-02-18",
+   "end": "2027-02-21",
+   "note": "opposite-field event TBD"
+  },
+  {
+   "event": "Cognizant Classic",
+   "course": "PGA National (Champion)",
+   "place": "Palm Beach Gardens, Fla.",
+   "start": "2027-02-25",
+   "end": "2027-02-28"
+  },
+  {
+   "event": "Cadillac Championship",
+   "course": "Trump National Doral",
+   "place": "Miami",
+   "start": "2027-03-04",
+   "end": "2027-03-07"
+  },
+  {
+   "event": "The Players Championship",
+   "course": "TPC Sawgrass",
+   "place": "Ponte Vedra Beach, Fla.",
+   "start": "2027-03-11",
+   "end": "2027-03-14"
+  },
+  {
+   "event": "Arnold Palmer Invitational",
+   "course": "Bay Hill Club",
+   "place": "Orlando, Fla.",
+   "start": "2027-03-18",
+   "end": "2027-03-21"
+  },
+  {
+   "event": "Texas Children's Houston Open",
+   "course": "Memorial Park GC",
+   "place": "Houston",
+   "start": "2027-03-25",
+   "end": "2027-03-28"
+  },
+  {
+   "event": "Valero Texas Open",
+   "course": "TPC San Antonio (Oaks)",
+   "place": "San Antonio",
+   "start": "2027-04-01",
+   "end": "2027-04-04"
+  },
+  {
+   "event": "Masters",
+   "course": "Augusta National GC",
+   "place": "Augusta, Ga.",
+   "start": "2027-04-08",
+   "end": "2027-04-11"
+  }
+ ],
+ "lpga_2027_early": [
+  {
+   "event": "Hilton Grand Vacations Tournament of Champions",
+   "course": "Lake Nona G&CC",
+   "place": "Orlando, Fla.",
+   "start": "2027-02-04",
+   "end": "2027-02-07"
+  },
+  {
+   "event": "Honda LPGA Thailand",
+   "course": "Siam CC (Old)",
+   "place": "Pattaya, Thailand",
+   "start": "2027-02-18",
+   "end": "2027-02-21"
+  },
+  {
+   "event": "HSBC Women's World Championship",
+   "course": "Sentosa GC (Tanjong)",
+   "place": "Singapore",
+   "start": "2027-02-25",
+   "end": "2027-02-28"
+  },
+  {
+   "event": "Futu Ladies World Championship",
+   "course": "Clearwater Bay G&CC",
+   "place": "Hong Kong",
+   "start": "2027-03-04",
+   "end": "2027-03-07",
+   "note": "new event"
+  },
+  {
+   "event": "Nanea Cup",
+   "course": "Nanea GC",
+   "place": "Kailua-Kona, Hawaii",
+   "start": "2027-03-11",
+   "end": "2027-03-14",
+   "note": "new event"
+  },
+  {
+   "event": "Lotte Championship",
+   "course": "Kapalua (Plantation)",
+   "place": "Lahaina, Hawaii",
+   "start": "2027-03-18",
+   "end": "2027-03-21"
+  },
+  {
+   "event": "Ford Championship",
+   "course": "Whirlwind GC (Cattail)",
+   "place": "Chandler, Ariz.",
+   "start": "2027-03-25",
+   "end": "2027-03-28"
+  },
+  {
+   "event": "Fortinet Founders Cup",
+   "course": "Sharon Heights G&CC",
+   "place": "Menlo Park, Calif.",
+   "start": "2027-04-01",
+   "end": "2027-04-04"
+  },
+  {
+   "event": "JM Eagle LA Championship",
+   "course": "Wilshire CC",
+   "place": "Los Angeles",
+   "start": "2027-04-15",
+   "end": "2027-04-18"
+  },
+  {
+   "event": "Chevron Championship (major)",
+   "course": "Memorial Park GC",
+   "place": "Houston",
+   "start": "2027-04-22",
+   "end": "2027-04-25"
+  }
+ ],
+ "dec_2026": [
+  {
+   "event": "PGA Tour Q-School final stage",
+   "course": "TPC Sawgrass (Dye's Valley)/Sawgrass CC",
+   "place": "Ponte Vedra Beach, Fla.",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "winner": "Rico Hoey (-14); cards: Dumont de Chassart, Watkins, Ponder, Sigg"
+  },
+  {
+   "event": "AfrAsia Bank Mauritius Open (DP World)",
+   "course": "Mont Choisy Le Golf",
+   "place": "Mauritius",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "winner": "Julien Sale (-20), by 1 over Austin Bautista"
+  },
+  {
+   "event": "Grant Thornton Invitational (mixed team)",
+   "course": "Tiburon GC",
+   "place": "Naples, Fla.",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "winner": "Lottie Woad/Alex Fitzpatrick (-28), by 2"
+  },
+  {
+   "event": "Optum Golf Channel Games (exhibition)",
+   "course": "Trump National Jupiter",
+   "place": "Jupiter, Fla.",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "note": "Team Scheffler vs. Team McIlroy"
+  },
+  {
+   "event": "PNC Championship (parent-child)",
+   "course": "Ritz-Carlton GC",
+   "place": "Orlando, Fla.",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "note": "Defending: Matt and Cameron Kuchar; Tiger Woods not playing"
+  }
+ ],
+ "owgr_top20": {
+  "as_of": "2026-12-06",
+  "list": [
+   {
+    "rank": 1,
+    "name": "Scottie Scheffler",
+    "country": "USA"
+   },
+   {
+    "rank": 2,
+    "name": "Rory McIlroy",
+    "country": "NIR"
+   },
+   {
+    "rank": 3,
+    "name": "Cameron Young",
+    "country": "USA"
+   },
+   {
+    "rank": 4,
+    "name": "Matt Fitzpatrick",
+    "country": "ENG"
+   },
+   {
+    "rank": 5,
+    "name": "Wyndham Clark",
+    "country": "USA"
+   },
+   {
+    "rank": 6,
+    "name": "Jon Rahm",
+    "country": "ESP"
+   },
+   {
+    "rank": 7,
+    "name": "Xander Schauffele",
+    "country": "USA"
+   },
+   {
+    "rank": 8,
+    "name": "Sam Burns",
+    "country": "USA"
+   },
+   {
+    "rank": 9,
+    "name": "Chris Gotterup",
+    "country": "USA"
+   },
+   {
+    "rank": 10,
+    "name": "Tommy Fleetwood",
+    "country": "ENG"
+   },
+   {
+    "rank": 11,
+    "name": "J.J. Spaun",
+    "country": "USA"
+   },
+   {
+    "rank": 12,
+    "name": "Russell Henley",
+    "country": "USA"
+   },
+   {
+    "rank": 13,
+    "name": "Si Woo Kim",
+    "country": "KOR"
+   },
+   {
+    "rank": 14,
+    "name": "Collin Morikawa",
+    "country": "USA"
+   },
+   {
+    "rank": 15,
+    "name": "Viktor Hovland",
+    "country": "NOR"
+   },
+   {
+    "rank": 16,
+    "name": "Tyrrell Hatton",
+    "country": "ENG"
+   },
+   {
+    "rank": 17,
+    "name": "Jacob Bridgeman",
+    "country": "USA"
+   },
+   {
+    "rank": 18,
+    "name": "Justin Rose",
+    "country": "ENG"
+   },
+   {
+    "rank": 19,
+    "name": "Aaron Rai",
+    "country": "ENG"
+   },
+   {
+    "rank": 20,
+    "name": "Michael Brennan",
+    "country": "USA"
+   }
+  ]
+ },
+ "rolex_top10": {
+  "as_of": "2026-12-07",
+  "list": [
+   {
+    "rank": 1,
+    "name": "Nelly Korda",
+    "country": "USA"
+   },
+   {
+    "rank": 2,
+    "name": "Jeeno Thitikul",
+    "country": "THA"
+   },
+   {
+    "rank": 3,
+    "name": "Haeran Ryu",
+    "country": "KOR"
+   },
+   {
+    "rank": 4,
+    "name": "Miyu Yamashita",
+    "country": "JPN"
+   },
+   {
+    "rank": 5,
+    "name": "Ruoning Yin",
+    "country": "CHN"
+   },
+   {
+    "rank": 6,
+    "name": "Hyo Joo Kim",
+    "country": "KOR"
+   },
+   {
+    "rank": 7,
+    "name": "Lottie Woad",
+    "country": "ENG"
+   },
+   {
+    "rank": 8,
+    "name": "Charley Hull",
+    "country": "ENG"
+   },
+   {
+    "rank": 9,
+    "name": "Sei Young Kim",
+    "country": "KOR"
+   },
+   {
+    "rank": 10,
+    "name": "Shiho Kuwaki",
+    "country": "JPN"
+   }
+  ]
+ },
+ "season_2026": [
+  "Masters: Rory McIlroy (repeat), Augusta National",
+  "PGA Championship: Aaron Rai, Aronimink",
+  "U.S. Open: Wyndham Clark, Shinnecock Hills (2nd U.S. Open)",
+  "British Open: Ryan Fox, Royal Birkdale",
+  "Chevron: Nelly Korda (-18), Memorial Park, by 5",
+  "U.S. Women's Open: Nelly Korda (-8), Riviera",
+  "KPMG Women's PGA: Haeran Ryu",
+  "Evian: Haeran Ryu, playoff over Brooke Henderson",
+  "AIG Women's Open: Shiho Kuwaki, playoff over Esther Henseleit, Lytham",
+  "FedEx Cup: Scottie Scheffler (2nd), won Tour Champ. at -16",
+  "Race to Dubai: Rory McIlroy (8th, ties record); Hatton won finale",
+  "LIV individual: Jon Rahm (3rd straight)",
+  "LPGA Player of Year: Nelly Korda; Rookie: Erika Hara",
+  "CME Tour Champ.: Jeeno Thitikul (3rd straight, $4M)",
+  "LPGA money: Thitikul $6,923,458; Korda $6,863,058",
+  "Hero World Challenge: Scottie Scheffler; Nedbank: David Puig"
+ ],
+ "sources": [
+  "https://www.golfchannel.com/pga-tour/news/pga-tour-2027-schedule-36-events-two-at-pebble-more-signature-spacing",
+  "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship",
+  "https://www.golfchannel.com/lpga/news/lpgas-2027-schedule-features-33-events-upped-prize-money-smarter-routing",
+  "https://www.golfdigest.com/story/lpga-announces-2027-schedule",
+  "https://thegolfnewsnet.com/golfnewsnetteam/2026/10/07/2027-lpga-tour-schedule-tournaments-dates-purses-and-venues-145058/",
+  "https://www.irishtimes.com/sport/golf/2025/05/28/dates-for-the-2027-ryder-cup-in-adare-manor-confirmed",
+  "https://www.golfchannel.com/pga-tour/news/december-2026-features-return-of-tiger-woods-and-scottie-scheffler",
+  "https://www.amateurgolf.com/golf-tournament-news/2026-pga-tour-q-school-second-stage-final-stage-hub",
+  "https://www.skysports.com/golf/news/13623257/dp-world-tour-julien-sale-claims-maiden-title-with-dramatic-eagle-on-final-hole-at-afrasia-bank-mauritius-open",
+  "https://www.lpga.com/news/2026/lottie-woad-alex-fitzpatrick-win-grant-thornton-invitational",
+  "https://golftoday.co.uk/grant-thornton-invitational-2026-woad-fitzpatrick-win/",
+  "https://www.golfmonthly.com/news/pnc-championship-field-2026-which-teams-are-playing-and-who-is-missing-out-this-year",
+  "https://www.espn.com/golf/rankings/_/page",
+  "https://golftoday.co.uk/rolex-womens-world-golf-rankings-50-2026/",
+  "https://www.golfmonthly.com/news/mens-major-season-awards-2026",
+  "https://www.aigwomensopen.com/news/2026/07/nelly-korda-haeran-ryu-major-winners",
+  "https://www.lpga.com/news/2026/shiho-kuwaki-wins-maiden-major-title-with-playoff-victory-at-2026-aig-womens-open",
+  "https://nbcsports.com/golf/news/2026-tour-championship-recap",
+  "https://www.golfdigest.com/story/rory-mcilroy-clinches-a-historic-eighth-race-to-dubai-title-dp-world-tour",
+  "https://www.firstcallgolf.com/industry-news/release/2026-11-18/award-winners-recognized-at-2026-rolex-lpga-awards",
+  "https://www.golfchannel.com/lpga/news/jeeno-thitikul-three-peats-at-cme-denies-nelly-passes-annika",
+  "https://www.golfchannel.com/lpga/news/2026-lpga-season-top-money-earners-list",
+  "https://www.golfmonthly.com/news/pga-tour-lpga-tour-dp-world-tour-liv-golf-money-leaders-2026"
+ ]
+}
