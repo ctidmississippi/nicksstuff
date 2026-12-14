@@ -1,0 +1,992 @@
+{
+ "note": "Hand-kept schedules and results for multi-day events that ESPN does not carry. Times carry their local UTC offset; the page shows them in Central time. Refresh results here (sc on each match in m) and bump asOf.",
+ "events": [
+  {
+   "k": "World Squash Team Championships|2026-12-14",
+   "n": "World Squash Team Championships",
+   "short": "Squash",
+   "sp": "Squash",
+   "grp": "olympic-summer",
+   "v": "Cheongju, South Korea",
+   "dur": 120,
+   "fmt": "Men's and women's team events side by side. Each tie is three matches (best of five games). Top two in each pool reach the round of 16. Finals Saturday, Dec. 19 (Friday night Central).",
+   "watch": "Free on WORLDSQUASH.TV; selected matches on SQUASH.TV",
+   "asOf": "2026-12-14T13:35Z",
+   "note": "Results through the men's 8 p.m. Korea session were still coming in when this was read.",
+   "links": [
+    [
+     "Live scores (official)",
+     "https://wsf.tournamentsoftware.com/sport/matches.aspx?id=1A4BF314-B97B-4731-AE4D-18F71E34FB47"
+    ],
+    [
+     "Pools and schedule (World Squash)",
+     "https://www.worldsquash.sport/pools-and-schedules-announced-ahead-of-the-2026-world-squash-team-championships/"
+    ],
+    [
+     "Watch on SQUASH.TV",
+     "https://www.squash.tv/tournament/wsf-mens-womens-world-team-championships-2026/"
+    ]
+   ],
+   "pools": [
+    {
+     "k": "WA",
+     "g": "Women · Pool A",
+     "t": [
+      "Egypt",
+      "Australia",
+      "Ukraine"
+     ]
+    },
+    {
+     "k": "WB",
+     "g": "Women · Pool B",
+     "t": [
+      "Malaysia",
+      "Scotland",
+      "Brazil"
+     ]
+    },
+    {
+     "k": "WC",
+     "g": "Women · Pool C",
+     "t": [
+      "England",
+      "Germany",
+      "South Africa"
+     ]
+    },
+    {
+     "k": "WD",
+     "g": "Women · Pool D",
+     "t": [
+      "USA",
+      "Switzerland",
+      "Korea"
+     ]
+    },
+    {
+     "k": "WE",
+     "g": "Women · Pool E",
+     "t": [
+      "Belgium",
+      "India",
+      "China"
+     ]
+    },
+    {
+     "k": "WF",
+     "g": "Women · Pool F",
+     "t": [
+      "Hong Kong China",
+      "Spain",
+      "Chinese Taipei"
+     ]
+    },
+    {
+     "k": "WG",
+     "g": "Women · Pool G",
+     "t": [
+      "Canada",
+      "Ireland",
+      "Macau China"
+     ]
+    },
+    {
+     "k": "WH",
+     "g": "Women · Pool H",
+     "t": [
+      "France",
+      "Japan",
+      "Italy"
+     ]
+    },
+    {
+     "k": "MA",
+     "g": "Men · Pool A",
+     "t": [
+      "Egypt",
+      "Canada",
+      "Ireland"
+     ]
+    },
+    {
+     "k": "MB",
+     "g": "Men · Pool B",
+     "t": [
+      "France",
+      "Japan",
+      "Brazil"
+     ]
+    },
+    {
+     "k": "MC",
+     "g": "Men · Pool C",
+     "t": [
+      "England",
+      "Australia",
+      "South Africa"
+     ]
+    },
+    {
+     "k": "MD",
+     "g": "Men · Pool D",
+     "t": [
+      "Switzerland",
+      "Peru",
+      "Korea"
+     ]
+    },
+    {
+     "k": "ME",
+     "g": "Men · Pool E",
+     "t": [
+      "India",
+      "Spain",
+      "Kuwait"
+     ]
+    },
+    {
+     "k": "MF",
+     "g": "Men · Pool F",
+     "t": [
+      "Malaysia",
+      "Germany",
+      "China"
+     ]
+    },
+    {
+     "k": "MG",
+     "g": "Men · Pool G",
+     "t": [
+      "USA",
+      "Hong Kong China",
+      "Italy"
+     ]
+    },
+    {
+     "k": "MH",
+     "g": "Men · Pool H",
+     "t": [
+      "Pakistan",
+      "New Zealand",
+      "Scotland",
+      "Chinese Taipei"
+     ]
+    }
+   ],
+   "ptcols": [
+    "Team",
+    "Ties",
+    "Won",
+    "Lost",
+    "Matches won-lost"
+   ],
+   "m": [
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WA",
+     "h": "Australia",
+     "a": "Ukraine",
+     "sc": "2-1"
+    },
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WB",
+     "h": "Scotland",
+     "a": "Brazil",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WC",
+     "h": "Germany",
+     "a": "South Africa",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WD",
+     "h": "Switzerland",
+     "a": "Korea",
+     "sc": "1-2"
+    },
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WE",
+     "h": "India",
+     "a": "China",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WF",
+     "h": "Spain",
+     "a": "Chinese Taipei",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WG",
+     "h": "Ireland",
+     "a": "Macau China",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T10:00+09:00",
+     "l": "Women's pool round 1",
+     "p": "WH",
+     "h": "Japan",
+     "a": "Italy",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T12:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MA",
+     "h": "Canada",
+     "a": "Ireland",
+     "sc": "2-1"
+    },
+    {
+     "at": "2026-12-14T12:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MB",
+     "h": "Japan",
+     "a": "Brazil",
+     "sc": "1-2"
+    },
+    {
+     "at": "2026-12-14T12:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "ME",
+     "h": "Spain",
+     "a": "Kuwait",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T12:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MF",
+     "h": "Germany",
+     "a": "China",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T12:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MG",
+     "h": "Hong Kong China",
+     "a": "Italy",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T12:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MH",
+     "h": "Pakistan",
+     "a": "Chinese Taipei",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T12:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MH",
+     "h": "New Zealand",
+     "a": "Scotland",
+     "sc": "1-2"
+    },
+    {
+     "at": "2026-12-14T14:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MC",
+     "h": "Australia",
+     "a": "South Africa",
+     "sc": "1-2"
+    },
+    {
+     "at": "2026-12-14T14:00+09:00",
+     "l": "Men's pool round 1",
+     "p": "MD",
+     "h": "Peru",
+     "a": "Korea",
+     "sc": "1-2"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WA",
+     "h": "Egypt",
+     "a": "Ukraine",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WB",
+     "h": "Malaysia",
+     "a": "Brazil",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WC",
+     "h": "England",
+     "a": "South Africa",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WD",
+     "h": "USA",
+     "a": "Korea",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WE",
+     "h": "Belgium",
+     "a": "China",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WF",
+     "h": "Hong Kong China",
+     "a": "Chinese Taipei",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WG",
+     "h": "Canada",
+     "a": "Macau China",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T16:00+09:00",
+     "l": "Women's pool round 2",
+     "p": "WH",
+     "h": "France",
+     "a": "Italy",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T18:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MA",
+     "h": "Egypt",
+     "a": "Ireland"
+    },
+    {
+     "at": "2026-12-14T18:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MB",
+     "h": "France",
+     "a": "Brazil",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T18:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "ME",
+     "h": "India",
+     "a": "Kuwait",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T18:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MF",
+     "h": "Malaysia",
+     "a": "China",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T18:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MG",
+     "h": "USA",
+     "a": "Italy",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T18:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MH",
+     "h": "Pakistan",
+     "a": "Scotland",
+     "sc": "2-1"
+    },
+    {
+     "at": "2026-12-14T18:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MH",
+     "h": "New Zealand",
+     "a": "Chinese Taipei",
+     "sc": "3-0"
+    },
+    {
+     "at": "2026-12-14T20:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MC",
+     "h": "England",
+     "a": "South Africa"
+    },
+    {
+     "at": "2026-12-14T20:00+09:00",
+     "l": "Men's pool round 2",
+     "p": "MD",
+     "h": "Switzerland",
+     "a": "Korea"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WA",
+     "h": "Egypt",
+     "a": "Australia"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WB",
+     "h": "Malaysia",
+     "a": "Scotland"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WC",
+     "h": "England",
+     "a": "Germany"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WD",
+     "h": "USA",
+     "a": "Switzerland"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WE",
+     "h": "Belgium",
+     "a": "India"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WF",
+     "h": "Hong Kong China",
+     "a": "Spain"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WG",
+     "h": "Canada",
+     "a": "Ireland"
+    },
+    {
+     "at": "2026-12-15T11:00+09:00",
+     "l": "Women's pool round 3",
+     "p": "WH",
+     "h": "France",
+     "a": "Japan"
+    },
+    {
+     "at": "2026-12-15T14:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MA",
+     "h": "Egypt",
+     "a": "Canada"
+    },
+    {
+     "at": "2026-12-15T14:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MB",
+     "h": "France",
+     "a": "Japan"
+    },
+    {
+     "at": "2026-12-15T14:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MC",
+     "h": "England",
+     "a": "Australia"
+    },
+    {
+     "at": "2026-12-15T14:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MD",
+     "h": "Switzerland",
+     "a": "Peru"
+    },
+    {
+     "at": "2026-12-15T17:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "ME",
+     "h": "India",
+     "a": "Spain"
+    },
+    {
+     "at": "2026-12-15T17:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MF",
+     "h": "Malaysia",
+     "a": "Germany"
+    },
+    {
+     "at": "2026-12-15T17:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MG",
+     "h": "USA",
+     "a": "Hong Kong China"
+    },
+    {
+     "at": "2026-12-15T17:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MH",
+     "h": "Pakistan",
+     "a": "New Zealand"
+    },
+    {
+     "at": "2026-12-15T17:00+09:00",
+     "l": "Men's pool round 3",
+     "p": "MH",
+     "h": "Scotland",
+     "a": "Chinese Taipei"
+    }
+   ],
+   "s": [
+    {
+     "at": "2026-12-16T11:00+09:00",
+     "l": "Women's round of 16",
+     "x": "First 2 ties; placement matches start today too"
+    },
+    {
+     "at": "2026-12-16T13:30+09:00",
+     "l": "Women's round of 16",
+     "x": "Last 6 ties"
+    },
+    {
+     "at": "2026-12-16T17:00+09:00",
+     "l": "Men's round of 16",
+     "x": "First 4 ties"
+    },
+    {
+     "at": "2026-12-16T19:30+09:00",
+     "l": "Men's round of 16",
+     "x": "Last 4 ties"
+    },
+    {
+     "at": "2026-12-17T11:00+09:00",
+     "l": "Women's quarterfinals",
+     "x": "First 2"
+    },
+    {
+     "at": "2026-12-17T13:30+09:00",
+     "l": "Women's quarterfinals",
+     "x": "Last 2"
+    },
+    {
+     "at": "2026-12-17T17:00+09:00",
+     "l": "Men's quarterfinals",
+     "x": "First 2"
+    },
+    {
+     "at": "2026-12-17T19:30+09:00",
+     "l": "Men's quarterfinals",
+     "x": "Last 2"
+    },
+    {
+     "at": "2026-12-18T11:00+09:00",
+     "l": "Women's semifinal 1",
+     "x": "Show court"
+    },
+    {
+     "at": "2026-12-18T13:30+09:00",
+     "l": "Women's semifinal 2",
+     "x": "Show court"
+    },
+    {
+     "at": "2026-12-18T17:00+09:00",
+     "l": "Men's semifinal 1",
+     "x": "Show court"
+    },
+    {
+     "at": "2026-12-18T19:30+09:00",
+     "l": "Men's semifinal 2",
+     "x": "Show court"
+    },
+    {
+     "at": "2026-12-19T11:00+09:00",
+     "l": "Women's final",
+     "x": "Show court",
+     "big": 1
+    },
+    {
+     "at": "2026-12-19T13:30+09:00",
+     "l": "Men's final",
+     "x": "Show court",
+     "big": 1
+    }
+   ]
+  },
+  {
+   "k": "Women's EHF EURO 2026|2026-12-03",
+   "n": "Women's EHF EURO 2026",
+   "short": "Handball",
+   "sp": "Handball",
+   "grp": "olympic-summer",
+   "v": "Cluj-Napoca and Katowice",
+   "dur": 90,
+   "fmt": "Main round: two groups of six, points from the first round carry over. Top two in each group reach the semifinals in Katowice.",
+   "asOf": "2026-12-14T13:45Z",
+   "note": "Main-round tables carry first-round points, so use the official standings link for the full tables. Norway and Germany were the only teams on 6 points after three matches.",
+   "links": [
+    [
+     "Matches and live scores (EHF)",
+     "https://ehfeuro.eurohandball.com/women/2026/matches/"
+    ],
+    [
+     "Standings and bracket (Wikipedia)",
+     "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship"
+    ]
+   ],
+   "m": [
+    {
+     "at": "2026-12-11T18:00+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Netherlands",
+     "a": "France",
+     "sc": "31-41"
+    },
+    {
+     "at": "2026-12-12T15:00+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Montenegro",
+     "a": "Spain",
+     "sc": "29-25"
+    },
+    {
+     "at": "2026-12-12T17:30+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Hungary",
+     "a": "Romania",
+     "sc": "34-19"
+    },
+    {
+     "at": "2026-12-12T20:00+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Denmark",
+     "a": "Norway",
+     "sc": "28-34"
+    },
+    {
+     "at": "2026-12-13T15:30+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Croatia",
+     "a": "Poland",
+     "sc": "27-27"
+    },
+    {
+     "at": "2026-12-13T18:00+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Germany",
+     "a": "France",
+     "sc": "23-22"
+    },
+    {
+     "at": "2026-12-13T20:30+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Netherlands",
+     "a": "Sweden",
+     "sc": "30-24"
+    },
+    {
+     "at": "2026-12-14T15:00+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Montenegro",
+     "a": "Romania"
+    },
+    {
+     "at": "2026-12-14T17:30+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Norway",
+     "a": "Spain"
+    },
+    {
+     "at": "2026-12-14T20:00+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Hungary",
+     "a": "Denmark"
+    },
+    {
+     "at": "2026-12-15T15:00+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Romania",
+     "a": "Spain"
+    },
+    {
+     "at": "2026-12-15T15:30+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Netherlands",
+     "a": "Poland"
+    },
+    {
+     "at": "2026-12-15T17:30+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Montenegro",
+     "a": "Denmark"
+    },
+    {
+     "at": "2026-12-15T18:00+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "France",
+     "a": "Sweden"
+    },
+    {
+     "at": "2026-12-15T20:00+01:00",
+     "l": "Women's EHF EURO main round · Cluj",
+     "p": "Group I",
+     "h": "Hungary",
+     "a": "Norway"
+    },
+    {
+     "at": "2026-12-15T20:30+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Croatia",
+     "a": "Germany"
+    },
+    {
+     "at": "2026-12-16T15:30+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Croatia",
+     "a": "France"
+    },
+    {
+     "at": "2026-12-16T18:00+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Netherlands",
+     "a": "Germany"
+    },
+    {
+     "at": "2026-12-16T20:30+01:00",
+     "l": "Women's EHF EURO main round · Katowice",
+     "p": "Group II",
+     "h": "Poland",
+     "a": "Sweden"
+    }
+   ],
+   "s": [
+    {
+     "at": "2026-12-18T15:00+01:00",
+     "l": "5th-place match",
+     "x": "Spodek, Katowice"
+    },
+    {
+     "at": "2026-12-18T17:45+01:00",
+     "l": "Semifinal 1",
+     "x": "Spodek, Katowice"
+    },
+    {
+     "at": "2026-12-18T20:30+01:00",
+     "l": "Semifinal 2",
+     "x": "Spodek, Katowice"
+    },
+    {
+     "at": "2026-12-20T15:15+01:00",
+     "l": "Bronze medal match",
+     "x": "Spodek, Katowice"
+    },
+    {
+     "at": "2026-12-20T18:00+01:00",
+     "l": "Final",
+     "x": "Spodek, Katowice",
+     "big": 1
+    }
+   ]
+  },
+  {
+   "k": "Alpine World Cup - Men|2026-12-18",
+   "n": "Men's World Cup · Val Gardena",
+   "short": "Alpine",
+   "sp": "Alpine skiing",
+   "grp": "olympic-winter",
+   "v": "Saslong, Val Gardena, Italy",
+   "dur": 90,
+   "watch": "NBC, Peacock or CNBC (Peacock streams every race)",
+   "asOf": "2026-12-14T13:40Z",
+   "note": "Race juries can move start times for weather.",
+   "links": [
+    [
+     "Race program (Val Gardena)",
+     "https://www.valgardena.it/en/winter-holidays-dolomites/events-highlights/fis-ski-world-cup/"
+    ]
+   ],
+   "s": [
+    {
+     "at": "2026-12-18T12:00+01:00",
+     "l": "Men's super-G"
+    },
+    {
+     "at": "2026-12-19T12:00+01:00",
+     "l": "Men's downhill"
+    }
+   ]
+  },
+  {
+   "k": "Alpine World Cup - Women|2026-12-18",
+   "n": "Women's World Cup · St. Moritz",
+   "short": "Alpine",
+   "sp": "Alpine skiing",
+   "grp": "olympic-winter",
+   "v": "Corviglia, St. Moritz, Switzerland",
+   "dur": 90,
+   "watch": "NBC, Peacock or CNBC (Peacock streams every race)",
+   "asOf": "2026-12-14T13:40Z",
+   "note": "Race juries can move start times for weather.",
+   "links": [
+    [
+     "Race program (Graubünden)",
+     "https://www.graubuenden.ch/en/events/audi-fis-skiworldcup-st-moritz-super-g"
+    ],
+    [
+     "Giant slalom (St. Moritz)",
+     "https://www.stmoritz.com/en/directory/events/audi-fis-ski-world-cup-st-moritz-giant-slalom-on-sunday"
+    ]
+   ],
+   "s": [
+    {
+     "at": "2026-12-18T10:30+01:00",
+     "l": "Women's super-G"
+    },
+    {
+     "at": "2026-12-19T10:30+01:00",
+     "l": "Women's super-G"
+    },
+    {
+     "at": "2026-12-20",
+     "l": "Women's giant slalom",
+     "x": "Start time not posted yet"
+    }
+   ]
+  },
+  {
+   "k": "Alpine World Cup - Men|2026-12-20",
+   "n": "Men's World Cup · Alta Badia",
+   "short": "Alpine",
+   "sp": "Alpine skiing",
+   "grp": "olympic-winter",
+   "v": "Gran Risa, Alta Badia, Italy",
+   "dur": 90,
+   "watch": "NBC, Peacock or CNBC (Peacock streams every race)",
+   "asOf": "2026-12-14T13:40Z",
+   "note": "Race juries can move start times for weather. The night slalom runs under lights.",
+   "links": [
+    [
+     "Race program (Alta Badia)",
+     "https://www.altabadia.org/en/events/audi-fis-ski-world-cup-alta-badia.html"
+    ]
+   ],
+   "s": [
+    {
+     "at": "2026-12-20T10:30+01:00",
+     "l": "Men's giant slalom, run 1"
+    },
+    {
+     "at": "2026-12-20T13:30+01:00",
+     "l": "Men's giant slalom, run 2"
+    },
+    {
+     "at": "2026-12-21T17:45+01:00",
+     "l": "Men's night slalom, run 1"
+    },
+    {
+     "at": "2026-12-21T21:00+01:00",
+     "l": "Men's night slalom, run 2"
+    }
+   ]
+  },
+  {
+   "k": "Ski Jumping World Cup|2026-12-19",
+   "n": "Ski Jumping World Cup · Engelberg",
+   "short": "Ski jump",
+   "sp": "Ski jumping",
+   "grp": "olympic-winter",
+   "v": "Gross-Titlis, Engelberg, Switzerland",
+   "dur": 60,
+   "asOf": "2026-12-14T13:40Z",
+   "note": "Times from the organizers' program, which says they may change.",
+   "links": [
+    [
+     "Program (Engelberg)",
+     "https://www.weltcup-engelberg.ch/en/tickets-event/programme/"
+    ]
+   ],
+   "s": [
+    {
+     "at": "2026-12-18T12:15+01:00",
+     "l": "Women's qualifying"
+    },
+    {
+     "at": "2026-12-18T17:00+01:00",
+     "l": "Men's qualifying"
+    },
+    {
+     "at": "2026-12-19T13:15+01:00",
+     "l": "Women's competition",
+     "x": "Final round about 2:15 p.m. local"
+    },
+    {
+     "at": "2026-12-19T16:00+01:00",
+     "l": "Men's competition",
+     "x": "Final round about 5:10 p.m. local"
+    },
+    {
+     "at": "2026-12-20T12:00+01:00",
+     "l": "Women's qualifying"
+    },
+    {
+     "at": "2026-12-20T13:30+01:00",
+     "l": "Women's competition"
+    },
+    {
+     "at": "2026-12-20T16:00+01:00",
+     "l": "Men's competition"
+    }
+   ]
+  }
+ ]
+}

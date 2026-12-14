@@ -11,6 +11,9 @@ Writes, next to this file:
 
 seasons.json (season spans and key dates, researched Dec. 14, 2026) and events.json / details.json
 (the older event list with detail sheets) are edited by hand and only read here.
+sessions.json holds hand-kept day-by-day schedules and results for multi-day events ESPN does not carry
+(squash, handball, ski World Cups); the page reads it directly and shows each session in Central time.
+Golf, racing and UFC leaderboards (lb) come from ESPN here, every hour.
 
 The page (index.html) reads these files and refreshes today's live scores straight from ESPN in the
 browser. If ESPN fails here, the old games.json stays, and the page says how old it is.
@@ -223,9 +226,60 @@ def parse_event(ev, key):
     lk = link(ev)
     if lk:
         g["u"] = lk
+    if state != "pre":
+        try:
+            lb = board(key, comps, comp)
+        except Exception:  # a leaderboard is a bonus; never sink the event
+            lb = []
+        if lb:
+            g["lb"] = lb
     if not g["t"]:
         return None
     return g
+
+
+def who(c):
+    a = c.get("athlete") or c.get("team") or {}
+    return (a.get("displayName") or a.get("shortName") or a.get("name") or "")[:40]
+
+
+def board(key, comps, comp):
+    """Top of the leaderboard ESPN gives for a tournament under way or just over:
+    golf (position, player, score to par), racing (finishing order), UFC (results, main event first)."""
+    if key in ("pga", "lpga", "liv"):
+        cs = [c for c in comp.get("competitors") or [] if who(c)]
+        cs.sort(key=lambda c: (c.get("sortOrder") or c.get("order") or 999))
+        def val(c):
+            sc = c.get("score")
+            sc = sc.get("displayValue") if isinstance(sc, dict) else sc
+            return str(sc) if sc not in (None, "") else ""
+        scs = [val(c) for c in cs[:11]]
+        out = []
+        for i, c in enumerate(cs[:10]):
+            sc = scs[i]
+            pos = scs.index(sc) + 1 if sc else i + 1
+            tie = bool(sc) and scs.count(sc) > 1
+            out.append([("T" if tie else "") + str(pos), who(c), sc])
+        return out
+    if key in ("f1", "nascar", "indy"):
+        cs = [c for c in comp.get("competitors") or [] if who(c)]
+        cs.sort(key=lambda c: (c.get("order") or 999))
+        return [[str(c.get("order") or i + 1), who(c), ""] for i, c in enumerate(cs[:10])]
+    if key == "ufc":
+        out = []
+        for c in reversed(comps):
+            cs = c.get("competitors") or []
+            if len(cs) < 2:
+                continue
+            st = ((c.get("status") or {}).get("type") or {}).get("state")
+            w = [x for x in cs if x.get("winner")]
+            if st == "post" and w:
+                lo = [x for x in cs if x is not w[0]][0]
+                out.append(["W", f"{who(w[0])} def. {who(lo)}", ""])
+            else:
+                out.append(["", f"{who(cs[0])} vs. {who(cs[1])}", "Live" if st == "in" else ""])
+        return out[:12]
+    return []
 
 
 def main():
