@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:03:54.475178+00:00",
+ "generated": "2026-12-14T16:06:49.169399+00:00",
  "raw_items": 14046,
  "raw_women": 423,
  "after_filters": 10091,
@@ -16,7 +16,7 @@
    "sport": "other",
    "outlets": 32,
    "rank_in_sport": 1,
-   "score": 37.5
+   "score": 37.4
   },
   {
    "title": "Spirit hire Jepson as coach after three straight losses in NWSL title game",
@@ -41,7 +41,7 @@
   },
   {
    "title": "Women's college basketball top 25: Is Maryland able to work into the Big Ten's top tier?",
-   "sport": "other",
+   "sport": "cbb",
    "outlets": 4,
    "rank_in_sport": 1,
    "score": 9.5
@@ -51,14 +51,14 @@
    "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 9.4
+   "score": 9.3
   },
   {
    "title": "How the Women\u2019s World Cup 2027 draw unfolded as USWNT drew Sweden, Ireland, Philippines in Group H",
    "sport": "soccer",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 9.0
+   "score": 8.9
   },
   {
    "title": "Duke beats Vandy in OT to win school's first women's College Cup",
@@ -97,7 +97,7 @@
   },
   {
    "title": "No. 2 Wisconsin volleyball vs. Kentucky: Live NCAA Tournament updates",
-   "sport": "cbb",
+   "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
    "score": 6.1
@@ -163,19 +163,19 @@
    "sport": "cfb",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.1
-  },
-  {
-   "title": "Corn Flakes: Volleyball\u2019s Season is Over and Nebrasketball\u2019s Improbable Win",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
    "score": 4.0
   },
   {
    "title": "Minnesota Gophers Volleyball Hires Jason Williams",
    "sport": "other",
    "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 4.0
+  },
+  {
+   "title": "Corn Flakes: Volleyball\u2019s Season is Over and Nebrasketball\u2019s Improbable Win",
+   "sport": "other",
+   "outlets": 1,
    "rank_in_sport": 1,
    "score": 4.0
   },
@@ -335,7 +335,7 @@
   },
   {
    "title": "Women's college basketball top 25: Is Maryland able to work into the Big Ten's top tier?",
-   "sport": "other",
+   "sport": "cbb",
    "n": 4,
    "sources": [
     "247Sports",
@@ -409,7 +409,7 @@
   },
   {
    "title": "No. 2 Wisconsin volleyball vs. Kentucky: Live NCAA Tournament updates",
-   "sport": "cbb",
+   "sport": "other",
    "n": 4,
    "sources": [
     "Lexington Herald Leader",
@@ -453,7 +453,7 @@
    "title": "NFL playoff picture: How Week 14 shaped the postseason chase",
    "sport": "nfl",
    "n": 49,
-   "score": 56.7,
+   "score": 56.6,
    "sources": [
     "247Sports",
     "AP News",
@@ -486,7 +486,7 @@
    "title": "Vasseur resigns as team boss - what next for Ferrari?",
    "sport": "other",
    "n": 37,
-   "score": 49.7,
+   "score": 49.6,
    "sources": [
     "AutoNext.co",
     "Autosport",
@@ -519,7 +519,7 @@
    "title": "Lindsey Vonn says she underwent surgery to remove cancerous cells from eyelid",
    "sport": "other",
    "n": 25,
-   "score": 37.8,
+   "score": 37.7,
    "sources": [
     "AP News",
     "BBC Sport",
@@ -552,7 +552,7 @@
    "title": "Penn State ends Nebraska's unbeaten run, advances to NCAA volleyball Final Four",
    "sport": "other",
    "n": 32,
-   "score": 37.5,
+   "score": 37.4,
    "sources": [
     "Altoona Mirror",
     "Big Ten Conference",
@@ -585,7 +585,7 @@
    "title": "Judge Again Rebuffs Trump Plan to Remake D.C. Golf Course",
    "sport": "other",
    "n": 26,
-   "score": 36.7,
+   "score": 36.6,
    "sources": [
     "AP News",
     "Al Jazeera",
@@ -651,7 +651,7 @@
    "title": "How Manchester United were beaten away to Premier League's bottom club Crystal Palace",
    "sport": "soccer",
    "n": 22,
-   "score": 33.8,
+   "score": 33.7,
    "sources": [
     "BBC",
     "BBC Football",
@@ -779,7 +779,7 @@
    "title": "UFC 336 main card announced",
    "sport": "other",
    "n": 18,
-   "score": 29.7,
+   "score": 29.6,
    "sources": [
     "AP News",
     "Al Jazeera",
@@ -806,7 +806,7 @@
    "title": "Latest injury updates on Bears LB Devin Bush",
    "sport": "nfl",
    "n": 17,
-   "score": 29.6,
+   "score": 29.5,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -839,7 +839,7 @@
    "title": "Ohio State's Jeremiah Smith wins 2026 Heisman Trophy",
    "sport": "cfb",
    "n": 20,
-   "score": 29.4,
+   "score": 29.3,
    "sources": [
     "247Sports",
     "AL.com",
@@ -872,7 +872,7 @@
    "title": "Manchester City appeal over breaches of financial rules set to begin",
    "sport": "soccer",
    "n": 17,
-   "score": 28.3,
+   "score": 28.2,
    "sources": [
     "BBC",
     "Boston Herald",
@@ -900,7 +900,7 @@
    "title": "Sam Darnold throws 5 TD passes in rout of Giants; are Seahawks rounding into Super Bowl form?",
    "sport": "nfl",
    "n": 19,
-   "score": 28.2,
+   "score": 28.1,
    "sources": [
     "AP News",
     "ClutchPoints",
@@ -929,7 +929,7 @@
    "title": "Colorado State names Montana State's Brent Vigen next football coach",
    "sport": "other",
    "n": 15,
-   "score": 27.8,
+   "score": 27.7,
    "sources": [
     "AP News",
     "CBS News",
@@ -959,7 +959,7 @@
    "title": "England captain Harry Kane named 2026 BBC Sports Personality of the Year",
    "sport": "other",
    "n": 19,
-   "score": 27.5,
+   "score": 27.4,
    "sources": [
     "AP News",
     "BBC",
@@ -987,7 +987,7 @@
    "title": "Lions\u2019 Chuck Clark apologizes for reaction to ejection for throwing punch vs. Titans",
    "sport": "nfl",
    "n": 17,
-   "score": 27.2,
+   "score": 27.1,
    "sources": [
     "AL.com",
     "Bleacher Report",
@@ -1047,7 +1047,7 @@
    "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
    "sport": "soccer",
    "n": 13,
-   "score": 26.4,
+   "score": 26.3,
    "sources": [
     "BBC",
     "DAZN",
@@ -1068,7 +1068,7 @@
    "title": "Bills overcome 17-point deficit to beat Packers 40-37",
    "sport": "nfl",
    "n": 14,
-   "score": 26.0,
+   "score": 25.9,
    "sources": [
     "AP News",
     "Athlon Sports",
@@ -1091,7 +1091,7 @@
    "title": "New Zealand's Barrett signs two-year Bristol deal",
    "sport": "other",
    "n": 12,
-   "score": 25.2,
+   "score": 25.1,
    "sources": [
     "BBC Sport",
     "Bozeman Daily Chronicle",
@@ -1170,7 +1170,7 @@
    "title": "NBA rumors: What's next for Pelicans after Trey Murphy III-Michael Porter Jr. trade, plus Nets eyeing a star?",
    "sport": "nba",
    "n": 15,
-   "score": 24.2,
+   "score": 24.1,
    "sources": [
     "CBS NBA",
     "CBS News",
@@ -1243,7 +1243,7 @@
    "title": "Packers TE Tucker Kraft doesn't appear to have torn ACL, return timeline unclear, per Matt LaFleur",
    "sport": "nfl",
    "n": 11,
-   "score": 23.0,
+   "score": 22.9,
    "sources": [
     "Bleacher Report",
     "Charlotte Observer",
@@ -1328,7 +1328,7 @@
    "title": "Richardson throws three TD passes as Colts hand Eagles their first shutout in nine years",
    "sport": "nfl",
    "n": 16,
-   "score": 21.3,
+   "score": 21.2,
    "sources": [
     "Charlotte Observer",
     "ClutchPoints",
@@ -1374,7 +1374,7 @@
    "title": "NFL Week 14 winners and losers: Bengals find offensive balance in marquee victory, Rams fall apart",
    "sport": "nfl",
    "n": 10,
-   "score": 19.9,
+   "score": 19.8,
    "sources": [
     "CBS NFL",
     "CBS Sports",
@@ -1394,7 +1394,7 @@
    "title": "Mayfield\u2019s TD pass to Otton on final play gives Bucs win, hands Ravens eighth straight loss",
    "sport": "nfl",
    "n": 10,
-   "score": 19.3,
+   "score": 19.2,
    "sources": [
     "AP News",
     "ESPN",
@@ -1489,7 +1489,7 @@
    "title": "Patriots QB Tommy DeVito Suffers Rib Injury; Week 15 Status Uncertain",
    "sport": "nfl",
    "n": 15,
-   "score": 18.1,
+   "score": 18.0,
    "sources": [
     "Boston Globe Sports",
     "Boston Herald",
@@ -1515,7 +1515,7 @@
    "title": "Bo Nix, Broncos keep bid for AFC\u2019s No. 1 playoff seed alive with walk-off win over Jets",
    "sport": "nfl",
    "n": 11,
-   "score": 18.1,
+   "score": 18.0,
    "sources": [
     "Athlon Sports",
     "Houston Chronicle",
@@ -1537,14 +1537,13 @@
   }
  ],
  "by_sport_women": {
-  "nfl": 1,
-  "mlb": 2,
-  "other": 61,
+  "cfb": 7,
   "media": 1,
+  "other": 61,
   "cbb": 9,
   "nhl": 5,
-  "nba": 5,
-  "cfb": 7,
-  "soccer": 14
+  "soccer": 14,
+  "nba": 6,
+  "mlb": 2
  }
 }
