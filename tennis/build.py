@@ -147,9 +147,17 @@ for key, data in RES.items():
                 st = (c.get("status") or {}).get("type") or {}
                 ps = [player(x) for x in sorted(c.get("competitors", []) or [], key=lambda x: x.get("order", 0))]
                 if len(ps) != 2: continue
+                state = st.get("state")
+                tbd = sum(p["name"] == "TBD" for p in ps)
+                # ESPN can list an unplayed bracket slot as final; only a match with both players and a winner is a result.
+                if state == "post" and (tbd or not any(p["win"] for p in ps)): state = "pre"
+                w = when(c["date"]) if c.get("date") else None
+                # A time of midnight Eastern (11 p.m. here) is ESPN's stand-in for a match with no time yet.
+                tba = bool(w and w.hour == 23 and w.minute == 0)
                 e["draws"].setdefault(draw, {})[c.get("id")] = dict(
-                    ps=ps, state=st.get("state"), detail=st.get("shortDetail") or st.get("detail") or "",
-                    when=when(c["date"]) if c.get("date") else None, rk=round_key(rname), rname=rname, tv=tv(c))
+                    ps=ps, state=state, detail=st.get("shortDetail") or st.get("detail") or "", tbd=tbd, tba=tba,
+                    day=(w.date() + DAY if tba else w.date()) if w else None,
+                    when=w, rk=round_key(rname), rname=rname, tv=tv(c))
 
 
 def dates_of(first, last):
@@ -167,7 +175,7 @@ def match_line(m, show_time=True):
         return f'<div class="g" data-t="{data}">{pn(w)} d. {pn(l)}, {e_(score_str(w, l))}{extra}</div>'
     if m["state"] == "in":
         return f'<div class="ln g" data-t="{data}"><span>{pn(a)} vs. {pn(b)} {e_(score_str(a, b))}</span><span class="live">Live</span></div>'
-    t = tstr(m["when"]) if m["when"] and show_time else ""
+    t = ("Time TBA" if m.get("tba") else tstr(m["when"])) if m["when"] and show_time else ""
     tvs = f' <span class="note">{e_(m["tv"])}</span>' if m["tv"] else ""
     return f'<div class="ln g" data-t="{data}"><span>{pn(a)} vs. {pn(b)}{tvs}</span><span>{e_(t)}</span></div>'
 
@@ -217,9 +225,9 @@ def event_section(e, L, printing=False):
     if draws:
         allm = [(d, m) for d, ms in draws.items() for m in ms.values()]
         live = [x for x in allm if x[1]["state"] == "in"]
-        pre = [x for x in allm if x[1]["state"] == "pre" and x[1]["when"] and x[1]["when"].date() >= TODAY]
-        nd = min((m["when"].date() for _, m in pre), default=None)
-        nxt = sorted([x for x in pre if x[1]["when"].date() == nd], key=lambda x: x[1]["when"])
+        pre = [x for x in allm if x[1]["state"] == "pre" and x[1]["day"] and x[1]["day"] >= TODAY and x[1]["tbd"] < 2]
+        nd = min((m["day"] for _, m in pre), default=None)
+        nxt = sorted([x for x in pre if x[1]["day"] == nd], key=lambda x: (x[1]["tba"], x[1]["when"]))
         two = len(draws) > 1
         if live or nxt:
             body = "".join(match_line(m) for _, m in live)
