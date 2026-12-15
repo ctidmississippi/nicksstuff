@@ -1,51 +1,72 @@
 #!/usr/bin/env python3
-"""The Tennis Agate: the Australian Open, Jan. 17-31, 2027, draws and results by round (nicholasncarr.com/tennis/).
+"""The Tennis Agate (nicholasncarr.com/tennis/): the ATP and WTA tours all year, week by week.
 
-Before the draw: dates, how to watch from Central time, defending champions and the top 32 in the rankings
-(the likely seeds). During the event: every singles match by round from ESPN's tennis scoreboard.
-Stdlib only; rebuilt by the hourly site build. AGATE_OFFLINE=1 builds the shell without fetching.
+This week: every tour event in ESPN's tennis scoreboard, each in its own section with the order of play in
+Central time, TV, and singles results by round. Coming up: the next events with dates, holders and announced
+fields (tennis/lead.py for the run to Melbourne; ESPN's next-week scoreboard after that). Before the Australian
+Open: its dates, how to watch from Central time and the likely seeds. The season race to the ATP and WTA Finals
+when ESPN lists it. Stdlib only; rebuilt by the hourly site build. AGATE_OFFLINE=1 builds the shell without fetching.
 """
-import datetime as dt, os, re, sys
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "agatekit"))
-from kit import *  # noqa
-
+import datetime as dt, os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
-D = dt.date
-EVENT = "Australian Open"
-START, END = D(2027, 1, 11), D(2027, 1, 31)     # qualifying from Jan. 11; main draw Sun., Jan. 17
-REQ = {"rk|atp": SITE + "tennis/atp/rankings", "rk|wta": SITE + "tennis/wta/rankings"}
-if START - dt.timedelta(days=10) <= TODAY <= END + dt.timedelta(days=14):
-    for tour in ("atp", "wta"):
-        for d in days(START, min(END, TODAY + dt.timedelta(days=1))):
-            REQ[f"sb|{tour}|{ymd(d)}"] = f"{SITE}tennis/{tour}/scoreboard?dates={ymd(d)}"
-# The road to Melbourne: what is played between now and the Open. ESPN names the tour events, so their results
-# come from its scoreboard; the exhibitions are not in ESPN's data and appear as dates only.
-# Dates: the ATP and WTA 2027 calendars and the events' own announcements.
-LEAD_FIRST, LEAD_LAST = D(2027, 1, 1), D(2027, 1, 16)
-LEADIN = [  # (ESPN name words or None, name, first day, last day, where, what)
-    (None, "World Tennis League", D(2026, 12, 17), D(2026, 12, 20), "Bengaluru, India",
-     "Exhibition, four mixed teams; among them Nick Kyrgios, Alexander Bublik, Elina Svitolina, Belinda Bencic and Paula Badosa"),
-    (None, "Six Kings Slam", D(2026, 12, 27), D(2026, 12, 30), "ANB Arena, Riyadh",
-     "Exhibition, six men; announced: Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz, Alex de Minaur, Learner Tien"),
-    (("united cup",), "United Cup", D(2027, 1, 1), D(2027, 1, 10), "Perth and Sydney",
-     "Mixed teams, 18 nations; final in Sydney, Sun., Jan. 10"),
-    (("brisbane",), "Brisbane International", D(2027, 1, 3), D(2027, 1, 10), "Brisbane", "ATP 250 and WTA 500"),
-    (("hong kong",), "Hong Kong Open", D(2027, 1, 4), D(2027, 1, 10), "Hong Kong", "ATP 250"),
-    (("asb classic", "auckland"), "ASB Classic", D(2027, 1, 4), D(2027, 1, 16), "Auckland, New Zealand",
-     "WTA 250, Jan. 4-10; ATP 250, Jan. 11-16"),
-    (("adelaide",), "Adelaide International", D(2027, 1, 11), D(2027, 1, 16), "Adelaide", "ATP 250 and WTA 500"),
-    (("hobart",), "Hobart International", D(2027, 1, 11), D(2027, 1, 16), "Hobart", "WTA 250"),
-    (None, "Kooyong Classic", D(2027, 1, 12), D(2027, 1, 14), "Kooyong club, Melbourne", "Exhibition"),
-    (None, "Australian Open qualifying", D(2027, 1, 11), D(2027, 1, 16), "Melbourne Park",
-     "Opening Week; 128 players a side play for 16 places in each main draw"),
-]
-if LEAD_FIRST - dt.timedelta(days=1) <= TODAY <= END + dt.timedelta(days=14):
-    for tour in ("atp", "wta"):
-        for d in days(LEAD_FIRST, min(LEAD_LAST, TODAY + dt.timedelta(days=1))):
-            REQ[f"sb|{tour}|{ymd(d)}"] = f"{SITE}tennis/{tour}/scoreboard?dates={ymd(d)}"
-RES = fetch_all(REQ)
+sys.path.insert(0, os.path.join(HERE, "..", "agatekit"))
+sys.path.insert(0, HERE)
+from kit import *  # noqa
+from lead import EVENTS  # noqa
+HERE = os.path.dirname(os.path.abspath(__file__))   # after the kit import, which has its own HERE
 
-ROUND_ORDER = ["Qualifying", "Round 1", "Round 2", "Round 3", "Round 4", "Quarterfinal", "Semifinal", "Final"]
+D, DAY = dt.date, dt.timedelta(days=1)
+AO_FIRST, AO_MAIN, AO_LAST = D(2027, 1, 11), D(2027, 1, 17), D(2027, 1, 31)   # qualifying from Jan. 11
+AO_BEFORE = TODAY < AO_MAIN and TODAY >= AO_FIRST - dt.timedelta(days=60)     # the Open's glance and likely seeds
+LEAD_ON = TODAY <= max(e["last"] for e in EVENTS) + DAY                       # the run to Melbourne
+
+# Scoreboards: the past week and tomorrow (this week's events), next Monday (next week's), every day of the
+# run to Melbourne once it starts, and every day of the Open while it is on.
+want = set(days(TODAY - 6 * DAY, TODAY + DAY))
+want.add(TODAY + (7 - TODAY.weekday()) * DAY)
+lead_espn = [e for e in EVENTS if e["espn"]]
+if lead_espn and min(e["first"] for e in lead_espn) - DAY <= TODAY <= AO_LAST + 14 * DAY:
+    want |= set(days(min(e["first"] for e in lead_espn), min(max(e["last"] for e in lead_espn), TODAY + DAY)))
+if AO_FIRST <= TODAY <= AO_LAST + 3 * DAY:
+    want |= set(days(AO_FIRST, min(AO_LAST, TODAY + DAY)))
+REQ = {"rk|atp": SITE + "tennis/atp/rankings", "rk|wta": SITE + "tennis/wta/rankings"}
+for tour in ("atp", "wta"):
+    for d in sorted(want):
+        REQ[f"sb|{tour}|{ymd(d)}"] = f"{SITE}tennis/{tour}/scoreboard?dates={ymd(d)}"
+RES = fetch_all(REQ)
+NEXT_MON = ymd(TODAY + (7 - TODAY.weekday()) * DAY)
+
+
+def nkey(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return " ".join(sorted(re.findall(r"[a-z]+", s)))
+
+
+def pts(v):
+    try: return f"{int(round(float(v))):,}"
+    except (TypeError, ValueError): return str(v or "")
+
+
+def flag_of(a):
+    f = a.get("flag")
+    if isinstance(f, dict) and f.get("alt"): return f["alt"]
+    cc = a.get("citizenshipCountry") or a.get("citizenship") or ""
+    if isinstance(cc, dict): return cc.get("abbreviation") or cc.get("name") or ""
+    return cc if isinstance(cc, str) else ""
+
+
+# Rankings: the main list per tour, plus a race list if ESPN gives one.
+RANK, RANKS, RACE = {}, {}, {}
+for tour in ("atp", "wta"):
+    lists = (RES.get(f"rk|{tour}") or {}).get("rankings") or []
+    if lists: print(f"  {tour} ranking lists: " + "; ".join(str(l.get("name") or l.get("type") or "?") for l in lists))
+    main = next((l for l in lists if "race" not in str(l.get("name", "")).lower()), lists[0] if lists else {})
+    RANKS[tour] = main.get("ranks") or []
+    for r in RANKS[tour]:
+        a = r.get("athlete") or {}
+        RANK[(tour, nkey(a.get("displayName") or a.get("shortName")))] = (r.get("current"), flag_of(a), r.get("points"))
+    race = next((l for l in lists if "race" in str(l.get("name", "")).lower()), None)
+    if race and race.get("ranks"): RACE[tour] = race["ranks"]
 
 
 def round_key(name):
@@ -63,32 +84,15 @@ def round_key(name):
     return 8
 
 
-ROUND_NAME = {0: "Qualifying", 1: "First round", 2: "Second round", 3: "Third round", 4: "Fourth round",
-              5: "Quarterfinals", 6: "Semifinals", 7: "Final", 8: "Other matches"}
-
-
-def pts(v):
-    try: return f"{int(round(float(v))):,}"
-    except (TypeError, ValueError): return str(v or "")
-
-
-def flag_of(a):
-    f = a.get("flag")
-    if isinstance(f, dict) and f.get("alt"): return f["alt"]
-    cc = a.get("citizenshipCountry") or a.get("citizenship") or ""
-    if isinstance(cc, dict): return cc.get("abbreviation") or cc.get("name") or ""
-    return cc if isinstance(cc, str) else ""
+ROUND_NAME = {1: "First round", 2: "Second round", 3: "Third round", 4: "Fourth round",
+              5: "Quarterfinals", 6: "Semifinals", 7: "Final"}
 
 
 def player(c):
     a = c.get("athlete") or c.get("roster") or {}
     nm = a.get("shortName") or a.get("displayName") or c.get("displayName") or "TBD"
-    flag = flag_of(a)
     sd = c.get("seed") or ""
-    if not sd:
-        r = (c.get("curatedRank") or {}).get("current")
-        sd = str(r) if r and r <= 32 else ""
-    return dict(name=nm, flag=flag, seed=str(sd), win=bool(c.get("winner")),
+    return dict(name=nm, flag=flag_of(a), seed=str(sd), win=bool(c.get("winner")),
                 sets=[(num(ls.get("value")), num(ls.get("tiebreak"))) for ls in c.get("linescores", []) or []])
 
 
@@ -111,117 +115,148 @@ def pn(p):
     return e_(p["name"]) + sd + fl
 
 
-MATCHES = {}  # (draw, round) -> list
+def clean(nm):
+    return re.split(r"\s+(?:presented by|powered by|supported by)\s+", nm, flags=re.I)[0].strip()
+
+
+# Every singles match ESPN lists, by event: key -> dict(name, lead, first, last, draws={draw: {id: match}}, next=bool)
+EVS = {}
 for key, data in RES.items():
     if not key.startswith("sb|") or not data: continue
-    tour = key.split("|")[1]
+    _, tour, day = key.split("|")
     for ev in data.get("events", []) or []:
-        if EVENT.lower() not in (ev.get("name") or ev.get("shortName") or "").lower(): continue
-        groups = ev.get("groupings") or [{"grouping": {"displayName": ""}, "competitions": ev.get("competitions", [])}]
-        for gp in groups:
-            gname = ((gp.get("grouping") or {}).get("displayName") or "")
-            if "doubles" in gname.lower() or "mixed" in gname.lower(): continue
-            draw = "Men's singles" if tour == "atp" else "Women's singles"
-            for c in gp.get("competitions", []) or []:
-                rname = (c.get("round") or {}).get("displayName") or (c.get("type") or {}).get("text") or ""
-                if "qual" in (c.get("type") or {}).get("text", "").lower(): rname = "Qualifying"
-                rk = round_key(rname)
-                if rk == 0: continue
-                st = (c.get("status") or {}).get("type") or {}
-                ps = [player(x) for x in sorted(c.get("competitors", []) or [], key=lambda x: x.get("order", 0))]
-                if len(ps) != 2: continue
-                MATCHES.setdefault((draw, rk), {})[c.get("id")] = dict(ps=ps, state=st.get("state"), detail=st.get("shortDetail") or st.get("detail") or "",
-                                                                       when=when(c["date"]) if c.get("date") else None)
-
-
-def match_line(m):
-    a, b = m["ps"]
-    if m["state"] == "post":
-        w, l = (a, b) if a["win"] or not b["win"] else (b, a)
-        extra = ""
-        if re.search(r"ret|w/o|walkover|default", m["detail"], re.I): extra = f' <span class="note">({e_(m["detail"])})</span>'
-        return f'<div class="g" data-t="{e_(a["name"] + " " + b["name"])}"><b>{pn(w)}</b> d. {pn(l)}, {e_(score_str(w, l))}{extra}</div>'
-    if m["state"] == "in":
-        return f'<div class="ln g" data-t="{e_(a["name"] + " " + b["name"])}"><span>{pn(a)} vs. {pn(b)} {e_(score_str(a, b))}</span><span class="live">Live</span></div>'
-    t = wmd(m["when"].date()) + " " + tstr(m["when"]) if m["when"] else ""
-    return f'<div class="ln g" data-t="{e_(a["name"] + " " + b["name"])}"><span>{pn(a)} vs. {pn(b)}</span><span>{e_(t)}</span></div>'
-
-
-LEAD = {}  # (event name, draw) -> {competition id: match}
-for key, data in RES.items():
-    if not key.startswith("sb|") or not data: continue
-    tour = key.split("|")[1]
-    for ev in data.get("events", []) or []:
-        evn = (ev.get("name") or ev.get("shortName") or "").lower()
-        hit = next((x for x in LEADIN if x[0] and any(w in evn for w in x[0])), None)
-        if not hit: continue
+        nm = ev.get("name") or ev.get("shortName") or ""
+        low = nm.lower()
+        L = next((x for x in EVENTS if x["espn"] and any(w in low for w in x["espn"])), None)
+        k = L["key"] if L else ("ao" if "australian open" in low else re.sub(r"[^a-z0-9]", "", clean(low)))
+        e = EVS.setdefault(k, dict(key=k, name=L["name"] if L else clean(nm), lead=L, first=None, last=None, draws={}, seen=set()))
+        e["seen"].add(day)
+        for f, fn in (("first", min), ("last", max)):
+            v = ev.get("date" if f == "first" else "endDate")
+            if v:
+                d = when(v).date()
+                e[f] = d if e[f] is None else fn(e[f], d)
         groups = ev.get("groupings") or [{"grouping": {"displayName": ""}, "competitions": ev.get("competitions", [])}]
         for gp in groups:
             gname = ((gp.get("grouping") or {}).get("displayName") or "").lower()
             if "doubles" in gname or "mixed" in gname: continue
             draw = "Men" if tour == "atp" else "Women"
             for c in gp.get("competitions", []) or []:
-                if "qual" in ((c.get("type") or {}).get("text") or "").lower(): continue
                 rname = (c.get("round") or {}).get("displayName") or (c.get("type") or {}).get("text") or ""
-                if "qual" in rname.lower(): continue
+                if "qual" in ((c.get("type") or {}).get("text") or "").lower() or round_key(rname) == 0: continue
                 st = (c.get("status") or {}).get("type") or {}
                 ps = [player(x) for x in sorted(c.get("competitors", []) or [], key=lambda x: x.get("order", 0))]
                 if len(ps) != 2: continue
-                LEAD.setdefault((hit[1], draw), {})[c.get("id")] = dict(
+                e["draws"].setdefault(draw, {})[c.get("id")] = dict(
                     ps=ps, state=st.get("state"), detail=st.get("shortDetail") or st.get("detail") or "",
-                    when=when(c["date"]) if c.get("date") else None, rk=round_key(rname), rname=rname)
+                    when=when(c["date"]) if c.get("date") else None, rk=round_key(rname), rname=rname, tv=tv(c))
 
 
-def lead_results(name, cap):
-    """Results for one tour event: the champion once a final is played; otherwise the latest day's matches."""
-    out, champs = [], []
-    for draw in ("Men", "Women"):
-        ms = list((LEAD.get((name, draw)) or {}).values())
-        if not ms: continue
-        fin = [m for m in ms if m["rk"] == 7 and m["state"] == "post" and name != "United Cup"]
+def dates_of(first, last):
+    if not first: return ""
+    if not last or last == first: return wmd(first)
+    return f"{md(first)}-{last.day}" if first.month == last.month else f"{md(first)} - {md(last)}"
+
+
+def match_line(m, show_time=True):
+    a, b = m["ps"]
+    data = e_(a["name"] + " " + b["name"])
+    if m["state"] == "post":
+        w, l = (a, b) if a["win"] or not b["win"] else (b, a)
+        extra = f' <span class="note">({e_(m["detail"])})</span>' if re.search(r"ret|w/o|walkover|default", m["detail"], re.I) else ""
+        return f'<div class="g" data-t="{data}">{pn(w)} d. {pn(l)}, {e_(score_str(w, l))}{extra}</div>'
+    if m["state"] == "in":
+        return f'<div class="ln g" data-t="{data}"><span>{pn(a)} vs. {pn(b)} {e_(score_str(a, b))}</span><span class="live">Live</span></div>'
+    t = tstr(m["when"]) if m["when"] and show_time else ""
+    tvs = f' <span class="note">{e_(m["tv"])}</span>' if m["tv"] else ""
+    return f'<div class="ln g" data-t="{data}"><span>{pn(a)} vs. {pn(b)}{tvs}</span><span>{e_(t)}</span></div>'
+
+
+def champions(e):
+    out = []
+    if e["key"] == "uc": return out
+    for draw, ms in sorted(e["draws"].items()):
+        fin = [m for m in ms.values() if m["rk"] == 7 and m["state"] == "post"]
         if fin:
             a, b = fin[0]["ps"]
             w, l = (a, b) if a["win"] or not b["win"] else (b, a)
-            champs.append(f'<div class="g" data-t="{e_(w["name"] + " " + l["name"])}">{draw}: {pn(w)} d. {pn(l)}, {e_(score_str(w, l))}</div>')
-            continue
-        played = [m for m in ms if m["state"] in ("post", "in") and m["when"]]
-        if played:
-            day = max(m["when"].date() for m in played)
-        else:
-            day = min((m["when"].date() for m in ms if m["when"]), default=None)
-        if day is None: continue
-        sel = [m for m in ms if m["when"] and m["when"].date() == day]
-        sel.sort(key=lambda m: (-m["rk"] if m["rk"] < 8 else 0, m["state"] != "in", m["when"]))
-        rn = sel[0]["rname"] if len({m["rname"] for m in sel}) == 1 and sel[0]["rname"] else ""
-        head = f'{draw}, {wmd(day)}' + (f', {ROUND_NAME[sel[0]["rk"]].lower()}' if rn and sel[0]["rk"] < 8 else "")
-        out.append(f'<div class="note">{e_(head)}</div>' + "".join(match_line(m) for m in sel[:cap]))
-    return champs, out
+            out.append((draw, w, l, score_str(w, l)))
+    return out
 
 
-def road(cap, champions_only=False):
-    """The road to Melbourne, grouped by when; each event in a line, with results under the tour events."""
-    groups = [("December exhibitions", D(2026, 12, 1), D(2026, 12, 31)),
-              ("First week of January", D(2027, 1, 1), D(2027, 1, 10)),
-              ("The week before the Open", D(2027, 1, 11), D(2027, 1, 16))]
-    blocks, won = [], []
-    for title, a, b in groups:
-        lines = []
-        for words, name, first, last, where, what in LEADIN:
-            if not (a <= first <= b): continue
-            champs, res = lead_results(name, cap) if words else ([], [])
-            if champs: won.append(f'<div class="note">{e_(name)}</div>' + "".join(champs))
-            if champions_only or (TODAY > last + dt.timedelta(days=1) and not res): continue
-            dates = f"{md(first)}-{last.day}" if first.month == last.month else f"{md(first)} - {md(last)}"
-            lines.append(f'<div class="fact g" data-t="{e_(name)}">{run_in(name)} {e_(dates)}, {e_(where)}. {e_(what)}.</div>'
-                         + "".join(champs) + ("" if champs else "".join(res)))
-        if lines: blocks.append(blk(title, "".join(lines)))
-    if champions_only:
-        return blk("Champions before Melbourne", "".join(won)) if won else ""
-    return "".join(blocks)
+def field_table(title, names, tour, cap=None):
+    rows = []
+    for nm in names:
+        r = RANK.get((tour, nkey(nm)))
+        rows.append((r[0] if r and r[0] else 9999, nm, r[1] if r else ""))
+    rows.sort(key=lambda x: (x[0], x[1]))
+    shown = rows[:cap] if cap else rows
+    body = [[str(r) if r < 9999 else "", e_(n), e_(f)] for r, n, f in shown]
+    more = len(rows) - len(shown)
+    t = table(f"{title} ({len(rows)} named)" if not cap or not more else f"{title}: top {len(shown)} of {len(rows)}", ["Rk", "Player", ""], body, "rank")
+    return t
 
 
-SECTIONS = []
-SECTIONS.append(("glance", "At a Glance", "".join([
+def event_section(e, L, printing=False):
+    """One event: facts, then (once ESPN has its draws) live and next matches and results by round;
+    before that, the announced field by ranking. printing keeps it short for the one-page PDF."""
+    name = (L or {}).get("name") or e["name"]
+    first = (L or {}).get("first") or (e or {}).get("first")
+    last = (L or {}).get("last") or (e or {}).get("last")
+    pairs = [("Dates", dates_of(first, last))]
+    if L:
+        pairs.append(("Where", e_(L["where"])))
+        pairs.append(("Event", e_(L["what"])))
+        if L.get("holders"): pairs.append(("Holders", e_(L["holders"])))
+        if L.get("tv"): pairs.append(("U.S. TV", e_(L["tv"])))
+        if L.get("tz"): pairs.append(("Local time", f"{L['tz']:g} hours ahead of Central"))
+    for draw, w, l, sc in champions(e or {"draws": {}, "key": ""}):
+        pairs.append((f"{draw}'s champion", f"{pn(w)} d. {pn(l)}, {e_(sc)}"))
+    parts = [facts("The event", pairs)]
+    draws = (e or {}).get("draws") or {}
+    if draws:
+        allm = [(d, m) for d, ms in draws.items() for m in ms.values()]
+        live = [x for x in allm if x[1]["state"] == "in"]
+        pre = [x for x in allm if x[1]["state"] == "pre" and x[1]["when"] and x[1]["when"].date() >= TODAY]
+        nd = min((m["when"].date() for _, m in pre), default=None)
+        nxt = sorted([x for x in pre if x[1]["when"].date() == nd], key=lambda x: x[1]["when"])
+        two = len(draws) > 1
+        if live or nxt:
+            body = "".join(match_line(m) for _, m in live)
+            body += "".join((f'<div class="note">{e_(d)}</div>' if two else "") + match_line(m) for d, m in nxt[: (8 if printing else 40)])
+            title = "Live now" if not nd else ("Live, then the order of play for " if live else "Order of play, ") + wmd(nd)
+            parts.append(blk(title, body))
+        for draw in sorted(draws):
+            ms = [m for m in draws[draw].values() if m["state"] == "post"]
+            rks = sorted({m["rk"] for m in ms}, reverse=True)
+            for i, rk in enumerate(rks):
+                if printing and i > 0: break
+                rm = sorted([m for m in ms if m["rk"] == rk], key=lambda m: m["when"] or NOW)
+                rn = ROUND_NAME.get(rk) or (rm[0]["rname"] if rm and rm[0]["rname"] else "Matches")
+                head = f"{draw}'s singles: {rn}" if e["key"] != "uc" else f"{draw}: {rn}"
+                parts.append(blk(head, "".join(match_line(m) for m in rm[: (6 if printing else 64)])))
+    elif L:
+        if L.get("groups"):
+            rows = []
+            for g, city, teams in L["groups"]:
+                for i, (nat, man, wom) in enumerate(teams):
+                    rows.append([e_(g) if i == 0 else "", e_(nat), e_(man), e_(wom)])
+            parts.append(table("Groups: A, C, E in Perth; B, D, F in Sydney", ["Grp", "Nation", "Man", "Woman"], rows))
+            if not printing: parts.append(note("Format", e_(L["format"])))
+            parts.append(facts("Schedule", [(k, e_(v)) for k, v in L["schedule"]]))
+        if L.get("teams"):
+            parts.append(facts("Teams (men; women)", [(t, e_(p)) for t, p in L["teams"]]))
+        cap = 10 if printing else None
+        if L.get("men"): parts.append(field_table("Men's field" if L["key"] != "six" else "The six", L["men"], "atp", cap))
+        if L.get("women"): parts.append(field_table("Women's field", L["women"], "wta", cap))
+        if L.get("field_note") and not printing: parts.append(note("About the field", e_(L["field_note"]) +
+                                                                   " Listed by current ranking; seeds come from the rankings the week before."))
+    return "".join(parts)
+
+
+# ---- sections -------------------------------------------------------------------------------
+SECTIONS, PRINT = [], []
+glance = "".join([
     facts("Australian Open 2027", [
         ("Where", "Melbourne Park, Melbourne"),
         ("Qualifying", "Opening Week, Jan. 11-16"),
@@ -233,46 +268,114 @@ SECTIONS.append(("glance", "At a Glance", "".join([
     note("Watching from Central time", "Melbourne is 17 hours ahead in January. A night match at 7 p.m. there starts at 2 a.m. here; "
          "the 11 a.m. day session begins at 6 p.m. the evening before. Finals are at 7:30 p.m. Melbourne, 2:30 a.m. here. "
          "In the U.S., the tournament is on ESPN's channels and ESPN+."),
-])))
+])
+if AO_BEFORE:
+    SECTIONS.append(("glance", "The Australian Open", glance)); PRINT.append(SECTIONS[-1])
 
-SEEDS = []  # before the draw both seed lists share one section, side by side
-for draw, tour in (("Men's singles", "atp"), ("Women's singles", "wta")):
-    rounds = sorted(k[1] for k in MATCHES if k[0] == draw)
-    parts = []
-    for rk in sorted(rounds, reverse=True):
-        ms = list(MATCHES[(draw, rk)].values())
-        ms.sort(key=lambda m: (m["state"] != "in", m["when"] or NOW))
-        done = sum(1 for m in ms if m["state"] == "post")
-        parts.append(blk(f"{ROUND_NAME[rk]} ({done} of {len(ms)} played)" if done < len(ms) else ROUND_NAME[rk], "".join(match_line(m) for m in ms)))
-    if not parts:
-        rk = RES.get(f"rk|{tour}") or {}
-        rows = []
-        for r in ((rk.get("rankings") or [{}])[0].get("ranks") or [])[:32]:
-            a = r.get("athlete") or {}
-            rows.append([str(r.get("current", "")), e_(a.get("displayName") or a.get("shortName") or ""),
-                         e_(flag_of(a)),
-                         e_(pts(r.get("points")))])
+# The run to Melbourne: one schedule list, grouped by week.
+if LEAD_ON:
+    groups = [("December exhibitions", D(2026, 12, 1), D(2026, 12, 31)), ("First week of January", D(2027, 1, 1), D(2027, 1, 10)),
+              ("The week before the Open", D(2027, 1, 11), D(2027, 1, 16))]
+    blocks = []
+    for title, a, b in groups:
+        lines = []
+        for L in EVENTS:
+            if not (a <= L["last"] <= b) or TODAY > L["last"] + DAY: continue
+            e = EVS.get(L["key"])
+            won = "; ".join(f"{d}: {w['name']}" for d, w, l, sc in champions(e)) if e else ""
+            hol = f" Holders: {e_(L['holders'])}." if L.get("holders") and L.get("brief") else ""
+            lines.append(f'<div class="fact g" data-t="{e_(L["name"])}">{run_in(L["name"])} {e_(dates_of(L["first"], L["last"]))}, '
+                         f'{e_(L["city"])}. {e_(L["what"])}.{hol}'
+                         + (f" Champions: {e_(won)}." if won else "") + "</div>")
+        if lines: blocks.append(blk(title, "".join(lines)))
+    if blocks:
+        SECTIONS.append(("road", "The Road to Melbourne", "".join(blocks))); PRINT.append(SECTIONS[-1])
+
+# This week's events from ESPN (any tour event with a match in the past week, today or tomorrow, or under way today),
+# then the coming lead-in events that ESPN does not list yet, in date order.
+week_days = {ymd(d) for d in days(TODAY - 6 * DAY, TODAY + DAY)}
+shown = set()
+cards = []  # (sort date, key, title, page html, print html, near)
+for k, e in EVS.items():
+    if k == "ao" and TODAY < AO_MAIN: continue
+    has = any(m["when"] and TODAY - 2 * DAY <= m["when"].date() <= TODAY + DAY for ms in e["draws"].values() for m in ms.values())
+    on = e["first"] and e["last"] and e["first"] <= TODAY <= e["last"]
+    if not (has or on) or not (e["seen"] & week_days): continue
+    L = e["lead"]
+    first = (L or {}).get("first") or e["first"] or TODAY
+    if L and TODAY > L["last"] + DAY and not has: continue
+    shown.add(k)
+    big = sum(len(ms) for ms in e["draws"].values()) > 60
+    if big:   # a major: one section per draw
+        for draw in sorted(e["draws"]):
+            sub = dict(e, draws={draw: e["draws"][draw]})
+            cards.append((first, f"{k}-{draw.lower()}", f"{e['name']}: {draw}'s Singles", event_section(sub, L), event_section(sub, L, True), True))
+    else:
+        cards.append((first, k, e["name"] if not L else L["name"], event_section(e, L), event_section(e, L, True), True))
+for L in EVENTS:
+    if L["key"] in shown or L.get("brief") or TODAY > L["last"] + DAY: continue
+    near = L["first"] - 7 * DAY <= TODAY
+    cards.append((L["first"], L["key"], L["name"], event_section(EVS.get(L["key"]), L), event_section(EVS.get(L["key"]), L, True), near))
+cards.sort(key=lambda c: c[0])
+for first, k, title, html_, phtml, near in cards:
+    SECTIONS.append((f"ev-{k}", title, html_))
+    if near: PRINT.append((f"ev-{k}", title, phtml))
+
+# Next week, from ESPN's scoreboard for next Monday: events not already here.
+nxt = [e for k, e in EVS.items() if NEXT_MON in e["seen"] and k not in shown and not (e["lead"] and e["lead"]["key"] in {c[1] for c in cards})]
+if nxt:
+    lines = "".join(f'<div class="fact g" data-t="{e_(e["name"])}">' + (f'{run_in(e["name"])} {e_(dates_of(e["first"], e["last"]))}' if e["first"] else e_(e["name"])) + "</div>" for e in nxt)
+    SECTIONS.append(("next", "Next Week", blk("On the tours next week", lines))); PRINT.append(SECTIONS[-1])
+
+if not cards and not nxt and not LEAD_ON and not AO_BEFORE:
+    SECTIONS.append(("week", "This Week", note("Off the tours", "ESPN lists no ATP or WTA events this week.")))
+
+# The Australian Open's likely seeds, before its draw.
+if AO_BEFORE:
+    seeds, pseeds = [], []
+    for tour in ("atp", "wta"):
+        rows = [[str(r.get("current", "")), e_((r.get("athlete") or {}).get("displayName") or ""), e_(flag_of(r.get("athlete") or {})),
+                 e_(pts(r.get("points")))] for r in RANKS[tour][:32]]
         if rows:
-            SEEDS.append(table(f"{'ATP' if tour == 'atp' else 'WTA'} top 32: the likely seeds", ["", "Player", "", "Pts"], rows, "rank"))
-        continue
-    SECTIONS.append(("men" if tour == "atp" else "women", draw.replace("singles", "Singles"), "".join(parts)))
-if SEEDS or len(SECTIONS) < 3:
-    SEEDS.append(note("Seeds", "The 32 seeds follow the rankings on the Monday before the tournament, minus withdrawals; "
-                      "these lists move with the rankings until then."))
-    SEEDS.append(note("Draw", "The draw is made the week before play begins; every first-round match appears here then, "
-                      "with results by round as they come in."))
-    SECTIONS.insert(1, ("seeds", "The Likely Seeds", "".join(SEEDS)))
+            lab = f"{'ATP' if tour == 'atp' else 'WTA'} top 32: the likely seeds"
+            seeds.append(table(lab, ["", "Player", "", "Pts"], rows, "rank"))
+            pseeds.append(table(f"{'ATP' if tour == 'atp' else 'WTA'} top 16", ["", "Player", "", "Pts"], rows[:16], "rank"))
+    if seeds:
+        seeds.append(note("Seeds", "The 32 seeds follow the rankings on the Monday before the tournament, minus withdrawals; "
+                          "these lists move with the rankings until then."))
+        seeds.append(note("Draw", "The draw is made the week before play begins; every first-round match appears here then, "
+                          "with results by round as they come in."))
+        SECTIONS.append(("seeds", "Australian Open: The Likely Seeds", "".join(seeds)))
+        PRINT.append(("seeds", "Australian Open: The Likely Seeds", "".join(pseeds)))
 
-MAIN_ON = TODAY >= START + dt.timedelta(days=6)   # main draw under way (Jan. 17)
-ROAD, ROAD_PRINT = road(16, MAIN_ON), road(4, MAIN_ON)
-PRINT = list(SECTIONS)
-if ROAD:
-    at = len(SECTIONS) if MAIN_ON else 1
-    SECTIONS.insert(at, ("road", "Before Melbourne" if MAIN_ON else "The Road to Melbourne", ROAD))
-    PRINT.insert(at, ("road", "Before Melbourne" if MAIN_ON else "The Road to Melbourne", ROAD_PRINT))
+# Before Melbourne: once the Open is on, the lead-in champions in one list.
+if AO_MAIN <= TODAY <= AO_LAST + 3 * DAY:
+    won = []
+    for L in EVENTS:
+        e = EVS.get(L["key"])
+        for d, w, l, sc in champions(e) if e else []:
+            won.append(f'<div class="g" data-t="{e_(w["name"])}">{e_(L["name"])}, {d.lower()}: {pn(w)} d. {pn(l)}, {e_(sc)}</div>')
+    if won:
+        SECTIONS.append(("before", "Before Melbourne", blk("Champions", "".join(won)))); PRINT.append(SECTIONS[-1])
 
-page(HERE, "The Tennis Agate", "The Agate Page · Australian Open and the road to Melbourne", SECTIONS,
-     "<b>Sources.</b> Rankings, draws, results and times: ESPN public tennis data, rebuilt every hour. "
-     "Dates: Tennis Australia, the ATP and WTA calendars and the exhibitions' organizers. Seeds in parentheses. Times Central.",
-     lede="The first major of 2027 and what comes before it: the exhibitions and tour events between now and Melbourne, with results as they are played; then, from Jan. 17, every singles match by round, newest round first.",
-     filter_hint="Find a player…", pdf="tennis-agate", pdf_sections=PRINT)
+# The season race.
+if RACE:
+    parts = []
+    for tour, ranks in RACE.items():
+        rows = [[str(r.get("current", "")), e_((r.get("athlete") or {}).get("displayName") or ""), e_(flag_of(r.get("athlete") or {})),
+                 e_(pts(r.get("points")))] for r in ranks[:16]]
+        parts.append(table(f"Race to the {'ATP' if tour == 'atp' else 'WTA'} Finals", ["", "Player", "", "Pts"], rows, "rank"))
+    parts.append(note("Who goes", "The top eight in each race at the end of the regular season play the Finals in November: "
+                      "the men in Turin, the women at the WTA Finals."))
+    SECTIONS.append(("race", "The Race to the Finals", "".join(parts))); PRINT.append(SECTIONS[-1])
+
+kicker = "The Agate Page · ATP and WTA tours" + (", the road to Melbourne" if LEAD_ON else "")
+lede = ("Every ATP and WTA event as it is played: the order of play in Central time, TV and results by round, "
+        "and the fields and dates of what comes next.")
+if LEAD_ON:
+    lede += " Now: the exhibitions and tour events on the road to the Australian Open, each with its own section, then the Open itself from Jan. 17."
+page(HERE, "The Tennis Agate", kicker, SECTIONS,
+     "<b>Sources.</b> Draws, results, times, TV and rankings: ESPN public tennis data, rebuilt every hour. "
+     "Fields, holders and dates of coming events: the tournaments, the ATP and WTA calendars and the exhibitions' organizers. "
+     "Seeds in parentheses. Times Central.",
+     lede=lede, filter_hint="Find a player…", pdf="tennis-agate", pdf_sections=PRINT)
