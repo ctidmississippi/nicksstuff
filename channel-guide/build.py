@@ -29,6 +29,20 @@ CHANNELS = {
     "9233011830": "TNT", "9233000403": "TBS", "9200009547": "truTV", "9233004106": "USA",
 }
 NETWORKS = {"ABC", "CBS", "NBC"}
+# ESPN's scoreboards give each game's short name ("SA @ CLE") and the channels that carry it.
+ESPN = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?limit=300&dates={day}{extra}"
+LEAGUES = [("football/nfl", ""), ("basketball/nba", ""), ("hockey/nhl", ""), ("football/college-football", "&groups=80"),
+           ("basketball/mens-college-basketball", "&groups=50"), ("basketball/womens-college-basketball", "&groups=50"),
+           ("soccer/eng.1", ""), ("soccer/uefa.champions", ""), ("baseball/mlb", "")]
+# The names ESPN uses for a channel, in lower case.
+ESPN_NAMES = {"abc": "ABC", "cbs": "CBS", "nbc": "NBC", "fox": "FOX", "espn": "ESPN", "espn2": "ESPN2", "espnu": "ESPNU",
+              "espnews": "ESPNews", "espn news": "ESPNews", "sec network": "SEC Net", "secn": "SEC Net", "acc network": "ACC Net",
+              "accn": "ACC Net", "big ten network": "Big Ten", "btn": "Big Ten", "fs1": "FS1", "fox sports 1": "FS1", "fs2": "FS2",
+              "fox sports 2": "FS2", "nfl network": "NFL Net", "nfl net": "NFL Net", "nba tv": "NBA TV", "nbatv": "NBA TV",
+              "mlb network": "MLB Net", "mlb net": "MLB Net", "nhl network": "NHL Net", "nhl net": "NHL Net", "golf channel": "Golf",
+              "golf": "Golf", "tennis channel": "Tennis", "tennis": "Tennis", "cbssn": "CBSSN", "cbs sports network": "CBSSN",
+              "tnt": "TNT", "tbs": "TBS", "trutv": "truTV", "usa network": "USA", "usa net": "USA", "usa": "USA"}
+SPORT = ("Basketball", "Football", "Hockey", "Baseball", "Soccer", "Bowl", "Premier League", "Champions League", "Volleyball")
 EAST = ZoneInfo("America/New_York")
 
 
@@ -48,6 +62,41 @@ def title_of(p):
     if ep and any(w in t for w in ("Basketball", "Football", "Hockey", "Baseball", "Soccer", "Bowl")) and len(ep) <= 40:
         return ep
     return t
+
+
+def name_games(ch, now):
+    """Give each game slot the game's own name from ESPN; a failed scoreboard only leaves the slot as it was."""
+    games = []
+    for k in (-1, 0, 1):
+        day = datetime.datetime.fromtimestamp(now + k * 86400, EAST).strftime("%Y%m%d")
+        for path, extra in LEAGUES:
+            try:
+                data = get(ESPN.format(path=path, day=day, extra=extra))
+            except Exception as e:
+                print("channel-guide: ESPN", path, day, "failed:", e)
+                continue
+            for ev in data.get("events") or []:
+                try:
+                    start = int(datetime.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).timestamp()) // 60
+                except Exception:
+                    continue
+                title = (ev.get("shortName") or ev.get("name") or "").strip()
+                for b in ((ev.get("competitions") or [{}])[0].get("broadcasts") or []):
+                    for n in b.get("names") or []:
+                        name = ESPN_NAMES.get(str(n).strip().lower())
+                        if name and title:
+                            games.append([name, start, title[:40], False])
+    named = 0
+    for name, v in ch.items():
+        for p in v:
+            if not any(w in p[2] for w in SPORT):
+                continue
+            g = next((g for g in games if g[0] == name and not g[3] and abs(g[1] - p[0]) <= 30), None)
+            if g:
+                g[3] = True
+                p[2] = g[2]
+                named += 1
+    print("channel-guide:", len(games), "ESPN games on these channels,", named, "slots named")
 
 
 def main(out):
@@ -84,6 +133,7 @@ def main(out):
                 ch[name].append([int(s) // 60, int(e) // 60, t[:40]])
     for v in ch.values():
         v.sort()
+    name_games(ch, now)
     filled = sum(1 for v in ch.values() if v)
     total = sum(len(v) for v in ch.values())
     print("channel-guide:", filled, "of", len(ch), "channels,", total, "programmes,", misses, "blocks failed")
