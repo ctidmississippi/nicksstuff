@@ -18,6 +18,31 @@ if START - dt.timedelta(days=10) <= TODAY <= END + dt.timedelta(days=14):
     for tour in ("atp", "wta"):
         for d in days(START, min(END, TODAY + dt.timedelta(days=1))):
             REQ[f"sb|{tour}|{ymd(d)}"] = f"{SITE}tennis/{tour}/scoreboard?dates={ymd(d)}"
+# The road to Melbourne: what is played between now and the Open. ESPN names the tour events, so their results
+# come from its scoreboard; the exhibitions are not in ESPN's data and appear as dates only.
+# Dates: the ATP and WTA 2027 calendars and the events' own announcements.
+LEAD_FIRST, LEAD_LAST = D(2027, 1, 1), D(2027, 1, 16)
+LEADIN = [  # (ESPN name words or None, name, first day, last day, where, what)
+    (None, "World Tennis League", D(2026, 12, 17), D(2026, 12, 20), "Bengaluru, India",
+     "Exhibition, four mixed teams; among them Nick Kyrgios, Alexander Bublik, Elina Svitolina, Belinda Bencic and Paula Badosa"),
+    (None, "Six Kings Slam", D(2026, 12, 27), D(2026, 12, 30), "ANB Arena, Riyadh",
+     "Exhibition, six men; announced: Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz, Alex de Minaur, Learner Tien"),
+    (("united cup",), "United Cup", D(2027, 1, 1), D(2027, 1, 10), "Perth and Sydney",
+     "Mixed teams, 18 nations; final in Sydney, Sun., Jan. 10"),
+    (("brisbane",), "Brisbane International", D(2027, 1, 3), D(2027, 1, 10), "Brisbane", "ATP 250 and WTA 500"),
+    (("hong kong",), "Hong Kong Open", D(2027, 1, 4), D(2027, 1, 10), "Hong Kong", "ATP 250"),
+    (("asb classic", "auckland"), "ASB Classic", D(2027, 1, 4), D(2027, 1, 16), "Auckland, New Zealand",
+     "WTA 250, Jan. 4-10; ATP 250, Jan. 11-16"),
+    (("adelaide",), "Adelaide International", D(2027, 1, 11), D(2027, 1, 16), "Adelaide", "ATP 250 and WTA 500"),
+    (("hobart",), "Hobart International", D(2027, 1, 11), D(2027, 1, 16), "Hobart", "WTA 250"),
+    (None, "Kooyong Classic", D(2027, 1, 12), D(2027, 1, 14), "Kooyong club, Melbourne", "Exhibition"),
+    (None, "Australian Open qualifying", D(2027, 1, 11), D(2027, 1, 16), "Melbourne Park",
+     "Opening Week; 128 players a side play for 16 places in each main draw"),
+]
+if LEAD_FIRST - dt.timedelta(days=1) <= TODAY <= END + dt.timedelta(days=14):
+    for tour in ("atp", "wta"):
+        for d in days(LEAD_FIRST, min(LEAD_LAST, TODAY + dt.timedelta(days=1))):
+            REQ[f"sb|{tour}|{ymd(d)}"] = f"{SITE}tennis/{tour}/scoreboard?dates={ymd(d)}"
 RES = fetch_all(REQ)
 
 ROUND_ORDER = ["Qualifying", "Round 1", "Round 2", "Round 3", "Round 4", "Quarterfinal", "Semifinal", "Final"]
@@ -122,6 +147,79 @@ def match_line(m):
     return f'<div class="ln g" data-t="{e_(a["name"] + " " + b["name"])}"><span>{pn(a)} vs. {pn(b)}</span><span>{e_(t)}</span></div>'
 
 
+LEAD = {}  # (event name, draw) -> {competition id: match}
+for key, data in RES.items():
+    if not key.startswith("sb|") or not data: continue
+    tour = key.split("|")[1]
+    for ev in data.get("events", []) or []:
+        evn = (ev.get("name") or ev.get("shortName") or "").lower()
+        hit = next((x for x in LEADIN if x[0] and any(w in evn for w in x[0])), None)
+        if not hit: continue
+        groups = ev.get("groupings") or [{"grouping": {"displayName": ""}, "competitions": ev.get("competitions", [])}]
+        for gp in groups:
+            gname = ((gp.get("grouping") or {}).get("displayName") or "").lower()
+            if "doubles" in gname or "mixed" in gname: continue
+            draw = "Men" if tour == "atp" else "Women"
+            for c in gp.get("competitions", []) or []:
+                if "qual" in ((c.get("type") or {}).get("text") or "").lower(): continue
+                rname = (c.get("round") or {}).get("displayName") or (c.get("type") or {}).get("text") or ""
+                if "qual" in rname.lower(): continue
+                st = (c.get("status") or {}).get("type") or {}
+                ps = [player(x) for x in sorted(c.get("competitors", []) or [], key=lambda x: x.get("order", 0))]
+                if len(ps) != 2: continue
+                LEAD.setdefault((hit[1], draw), {})[c.get("id")] = dict(
+                    ps=ps, state=st.get("state"), detail=st.get("shortDetail") or st.get("detail") or "",
+                    when=when(c["date"]) if c.get("date") else None, rk=round_key(rname), rname=rname)
+
+
+def lead_results(name, cap):
+    """Results for one tour event: the champion once a final is played; otherwise the latest day's matches."""
+    out, champs = [], []
+    for draw in ("Men", "Women"):
+        ms = list((LEAD.get((name, draw)) or {}).values())
+        if not ms: continue
+        fin = [m for m in ms if m["rk"] == 7 and m["state"] == "post" and name != "United Cup"]
+        if fin:
+            a, b = fin[0]["ps"]
+            w, l = (a, b) if a["win"] or not b["win"] else (b, a)
+            champs.append(f'<div class="g" data-t="{e_(w["name"] + " " + l["name"])}">{draw}: {pn(w)} d. {pn(l)}, {e_(score_str(w, l))}</div>')
+            continue
+        played = [m for m in ms if m["state"] in ("post", "in") and m["when"]]
+        if played:
+            day = max(m["when"].date() for m in played)
+        else:
+            day = min((m["when"].date() for m in ms if m["when"]), default=None)
+        if day is None: continue
+        sel = [m for m in ms if m["when"] and m["when"].date() == day]
+        sel.sort(key=lambda m: (-m["rk"] if m["rk"] < 8 else 0, m["state"] != "in", m["when"]))
+        rn = sel[0]["rname"] if len({m["rname"] for m in sel}) == 1 and sel[0]["rname"] else ""
+        head = f'{draw}, {wmd(day)}' + (f', {ROUND_NAME[sel[0]["rk"]].lower()}' if rn and sel[0]["rk"] < 8 else "")
+        out.append(f'<div class="note">{e_(head)}</div>' + "".join(match_line(m) for m in sel[:cap]))
+    return champs, out
+
+
+def road(cap, champions_only=False):
+    """The road to Melbourne, grouped by when; each event in a line, with results under the tour events."""
+    groups = [("December exhibitions", D(2026, 12, 1), D(2026, 12, 31)),
+              ("First week of January", D(2027, 1, 1), D(2027, 1, 10)),
+              ("The week before the Open", D(2027, 1, 11), D(2027, 1, 16))]
+    blocks, won = [], []
+    for title, a, b in groups:
+        lines = []
+        for words, name, first, last, where, what in LEADIN:
+            if not (a <= first <= b): continue
+            champs, res = lead_results(name, cap) if words else ([], [])
+            if champs: won.append(f'<div class="note">{e_(name)}</div>' + "".join(champs))
+            if champions_only or (TODAY > last + dt.timedelta(days=1) and not res): continue
+            dates = f"{md(first)}-{last.day}" if first.month == last.month else f"{md(first)} - {md(last)}"
+            lines.append(f'<div class="fact g" data-t="{e_(name)}">{run_in(name)} {e_(dates)}, {e_(where)}. {e_(what)}.</div>'
+                         + "".join(champs) + ("" if champs else "".join(res)))
+        if lines: blocks.append(blk(title, "".join(lines)))
+    if champions_only:
+        return blk("Champions before Melbourne", "".join(won)) if won else ""
+    return "".join(blocks)
+
+
 SECTIONS = []
 SECTIONS.append(("glance", "At a Glance", "".join([
     facts("Australian Open 2027", [
@@ -165,8 +263,16 @@ if SEEDS or len(SECTIONS) < 3:
                       "with results by round as they come in."))
     SECTIONS.insert(1, ("seeds", "The Likely Seeds", "".join(SEEDS)))
 
-page(HERE, "The Tennis Agate", "The Agate Page · Australian Open, Melbourne", SECTIONS,
+MAIN_ON = TODAY >= START + dt.timedelta(days=6)   # main draw under way (Jan. 17)
+ROAD, ROAD_PRINT = road(16, MAIN_ON), road(4, MAIN_ON)
+PRINT = list(SECTIONS)
+if ROAD:
+    at = len(SECTIONS) if MAIN_ON else 1
+    SECTIONS.insert(at, ("road", "Before Melbourne" if MAIN_ON else "The Road to Melbourne", ROAD))
+    PRINT.insert(at, ("road", "Before Melbourne" if MAIN_ON else "The Road to Melbourne", ROAD_PRINT))
+
+page(HERE, "The Tennis Agate", "The Agate Page · Australian Open and the road to Melbourne", SECTIONS,
      "<b>Sources.</b> Rankings, draws, results and times: ESPN public tennis data, rebuilt every hour. "
-     "Dates: Tennis Australia. Seeds in parentheses. Times Central.",
-     lede="The first major of 2027. Until the draw, the likely seeds; from Jan. 17, every singles match by round, newest round first.",
-     filter_hint="Find a player…", pdf="tennis-agate")
+     "Dates: Tennis Australia, the ATP and WTA calendars and the exhibitions' organizers. Seeds in parentheses. Times Central.",
+     lede="The first major of 2027 and what comes before it: the exhibitions and tour events between now and Melbourne, with results as they are played; then, from Jan. 17, every singles match by round, newest round first.",
+     filter_hint="Find a player…", pdf="tennis-agate", pdf_sections=PRINT)

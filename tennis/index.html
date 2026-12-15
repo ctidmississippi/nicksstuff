@@ -6,7 +6,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--paper);color:var(--ink)}
 body{font-family:"Roboto Condensed","Arial Narrow",Arial,sans-serif;font-size:12.5px;line-height:1.32}
-.wrap{max-width:1280px;margin:0 auto;padding:18px 18px 60px}
+.wrap{max-width:none;margin:0 auto;padding:18px 24px 60px}
 header.mast{text-align:center;border-bottom:4px double var(--rule);padding-bottom:8px}
 .mast .kick{font-family:Oswald,sans-serif;letter-spacing:.25em;font-size:11px;text-transform:uppercase}
 .mast h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(34px,6vw,64px);margin:2px 0;line-height:1}
@@ -18,12 +18,12 @@ nav a:hover{text-decoration:underline}
 .filter input{font:inherit;font-size:13px;padding:5px 8px;width:min(340px,90%);border:1px solid var(--rule);background:#fff}
 section.sport{margin-top:22px}
 section.sport>h2{font-family:Oswald,sans-serif;font-weight:600;font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 6px;padding:3px 8px;background:var(--ink);color:var(--paper)}
-.cols{column-width:232px;column-gap:20px;column-rule:1px solid #c9c2b0}
+.cols{column-width:220px;column-gap:18px;column-rule:1px solid #c9c2b0}
 .blk{break-inside:avoid;margin:0 0 12px}
 .blk h3{font-family:Roboto Condensed,sans-serif;font-weight:700;font-size:12.5px;text-transform:uppercase;margin:0 0 2px;border-bottom:1px solid var(--rule);padding-bottom:1px}
 .ln{display:flex;justify-content:space-between;gap:6px}
 .ln span:last-child{text-align:right;white-space:nowrap}
-.g{padding:0}.g b{font-weight:700}
+.g{padding:0}
 .note{color:var(--soft);font-size:11.5px;font-style:italic}
 .live{font-weight:700}
 table.st{width:100%;border-collapse:collapse}
@@ -35,7 +35,7 @@ table.st tr:nth-child(even) td{background:var(--hl)}
 footer{margin-top:30px;border-top:4px double var(--rule);padding-top:8px;font-size:11.5px}
 mark{background:#ffe58a;padding:0}
 @media print{nav,.filter{display:none}body{background:#fff}.wrap{max-width:none}}
-.blk.rank table.st td:nth-child(2),.blk.rank table.st th:nth-child(2){text-align:left;font-weight:700}
+.blk.rank table.st td:nth-child(2),.blk.rank table.st th:nth-child(2){text-align:left}
 /* agatekit additions (Playoff, SEC, Tennis, Bracket, World Cup agates) */
 .om,.om td{background:#ffe58a!important}
 .blk .om{font-weight:700}
@@ -46,14 +46,29 @@ mark{background:#ffe58a;padding:0}
 .tv{color:var(--soft);font-size:11.5px}
 .sub3{font-family:Oswald,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 4px;column-span:all;border-bottom:2px solid var(--rule)}
 .ln span:first-child{flex:1;min-width:0}
+/* pro-league agates (NFL, NBA, NHL, Dec. 14) */
+.pro table.st td,.pro table.st th{padding-left:5px}
+.pro table.st td:first-child,.pro table.st th:first-child{padding-left:0}
+/* full-width layout (Dec. 14): long lists run on across columns; a heading stays with its first lines */
+.blk.flow{break-inside:auto}
+.blk.flow h3{break-after:avoid}
+.blk.flow .fact,.blk.flow .ln{break-inside:avoid}
+.cols.wide{column-width:330px}
+.blk.flow table.st{break-inside:avoid;margin-bottom:6px}
+table.st td+td,table.st th+th{padding-left:4px}
+/* readability first (Dec. 14): bold only for section heads, column heads, Ole Miss and live games.
+   Results, labels and team names are plain, as on a newspaper agate page. */
+.blk b,.blk strong,.lede b{font-weight:inherit}
+.done{color:var(--soft)}
+.dt{display:inline-block;min-width:4.6em;margin-right:.25em;text-indent:0;font-variant-numeric:tabular-nums}
 </style></head><body><div class="wrap">
-<header class="mast"><div class="kick">The Agate Page · Australian Open, Melbourne</div><h1>The Tennis Agate</h1>
-<div class="dateline"><span>Sunday, December 13, 2026</span><span>All times Central</span><span>Updated 4:20 PM CT, Dec. 13</span></div></header>
-<p class="lede">The first major of 2027. Until the draw, the likely seeds; from Jan. 17, every singles match by round, newest round first.</p>
-<nav><a href="/#agates" style="font-weight:700">← Agates</a><a href="#glance">At a Glance</a><a href="#men">Men&#x27;s Singles</a><a href="#women">Women&#x27;s Singles</a></nav>
+<header class="mast"><div class="kick">The Agate Page · Australian Open and the road to Melbourne</div><h1>The Tennis Agate</h1>
+<div class="dateline"><span>Monday, December 14, 2026</span><span>All times Central</span><span>Updated 11:20 PM CT, Dec. 14</span></div></header>
+<p class="lede">The first major of 2027 and what comes before it: the exhibitions and tour events between now and Melbourne, with results as they are played; then, from Jan. 17, every singles match by round, newest round first.</p>
+<nav><a href="/#agates" style="font-weight:700">← Agates</a><a href="#glance">At a Glance</a><a href="#road">The Road to Melbourne</a><a href="#seeds">The Likely Seeds</a></nav>
 <div class="filter"><input id="q" type="search" placeholder="Find a player…" aria-label="Filter"></div>
-<main><section class="sport" id="glance"><h2>At a Glance</h2><div class="cols"><div class="blk "><h3>Australian Open 2027</h3><div class="fact"><b>Where</b> Melbourne Park, Melbourne</div><div class="fact"><b>Qualifying</b> Opening Week, Jan. 11-16</div><div class="fact"><b>Main draw</b> Sun., Jan. 17 - Sun., Jan. 31</div><div class="fact"><b>Finals</b> Women's Sat., Jan. 30; men's Sun., Jan. 31</div><div class="fact"><b>Draws</b> 128 players a side; 32 seeds</div><div class="fact"><b>Holders</b> Carlos Alcaraz (beat Novak Djokovic in the 2026 final); Elena Rybakina (beat Aryna Sabalenka)</div><div class="fact"><b>Surface</b> Hard court</div></div><div class="blk "><h3>Watching from Central time</h3><div class="note">Melbourne is 17 hours ahead in January. A night match at 7 p.m. there starts at 2 a.m. here; the 11 a.m. day session begins at 6 p.m. the evening before. Finals are at 7:30 p.m. Melbourne, 2:30 a.m. here. In the U.S., the tournament is on ESPN's channels and ESPN+.</div></div></div></section><section class="sport" id="men"><h2>Men&#x27;s Singles</h2><div class="cols"><div class="blk "><h3>Draw</h3><div class="note">The draw is made the week before play begins; every first-round match appears here then, with results by round as they come in.</div></div></div></section><section class="sport" id="women"><h2>Women&#x27;s Singles</h2><div class="cols"><div class="blk "><h3>Draw</h3><div class="note">The draw is made the week before play begins; every first-round match appears here then, with results by round as they come in.</div></div></div></section></main>
-<footer><p><b>Sources.</b> Rankings, draws, results and times: ESPN public tennis data, rebuilt every hour. Dates: Tennis Australia. Seeds in parentheses. Times Central.</p></footer>
+<main><section class="sport" id="glance"><h2>At a Glance</h2><div class="cols"><div class="blk "><h3>Australian Open 2027</h3><div class="fact">Where: Melbourne Park, Melbourne</div><div class="fact">Qualifying: Opening Week, Jan. 11-16</div><div class="fact">Main draw: Sun., Jan. 17 - Sun., Jan. 31</div><div class="fact">Finals: Women's Sat., Jan. 30; men's Sun., Jan. 31</div><div class="fact">Draws: 128 players a side; 32 seeds</div><div class="fact">Holders: Carlos Alcaraz (beat Novak Djokovic in the 2026 final); Elena Rybakina (beat Aryna Sabalenka)</div><div class="fact">Surface: Hard court</div></div><div class="blk "><h3>Watching from Central time</h3><div class="note">Melbourne is 17 hours ahead in January. A night match at 7 p.m. there starts at 2 a.m. here; the 11 a.m. day session begins at 6 p.m. the evening before. Finals are at 7:30 p.m. Melbourne, 2:30 a.m. here. In the U.S., the tournament is on ESPN's channels and ESPN+.</div></div></div></section><section class="sport" id="road"><h2>The Road to Melbourne</h2><div class="cols"><div class="blk "><h3>December exhibitions</h3><div class="fact g" data-t="World Tennis League">World Tennis League: Dec. 17-20, Bengaluru, India. Exhibition, four mixed teams; among them Nick Kyrgios, Alexander Bublik, Elina Svitolina, Belinda Bencic and Paula Badosa.</div><div class="fact g" data-t="Six Kings Slam">Six Kings Slam: Dec. 27-30, ANB Arena, Riyadh. Exhibition, six men; announced: Carlos Alcaraz, Novak Djokovic, Alexander Zverev, Taylor Fritz, Alex de Minaur, Learner Tien.</div></div><div class="blk "><h3>First week of January</h3><div class="fact g" data-t="United Cup">United Cup: Jan. 1-10, Perth and Sydney. Mixed teams, 18 nations; final in Sydney, Sun., Jan. 10.</div><div class="fact g" data-t="Brisbane International">Brisbane International: Jan. 3-10, Brisbane. ATP 250 and WTA 500.</div><div class="fact g" data-t="Hong Kong Open">Hong Kong Open: Jan. 4-10, Hong Kong. ATP 250.</div><div class="fact g" data-t="ASB Classic">ASB Classic: Jan. 4-16, Auckland, New Zealand. WTA 250, Jan. 4-10; ATP 250, Jan. 11-16.</div></div><div class="blk "><h3>The week before the Open</h3><div class="fact g" data-t="Adelaide International">Adelaide International: Jan. 11-16, Adelaide. ATP 250 and WTA 500.</div><div class="fact g" data-t="Hobart International">Hobart International: Jan. 11-16, Hobart. WTA 250.</div><div class="fact g" data-t="Kooyong Classic">Kooyong Classic: Jan. 12-14, Kooyong club, Melbourne. Exhibition.</div><div class="fact g" data-t="Australian Open qualifying">Australian Open qualifying: Jan. 11-16, Melbourne Park. Opening Week; 128 players a side play for 16 places in each main draw.</div></div></div></section><section class="sport" id="seeds"><h2>The Likely Seeds</h2><div class="cols"><div class="blk "><h3>Seeds</h3><div class="note">The 32 seeds follow the rankings on the Monday before the tournament, minus withdrawals; these lists move with the rankings until then.</div></div><div class="blk "><h3>Draw</h3><div class="note">The draw is made the week before play begins; every first-round match appears here then, with results by round as they come in.</div></div></div></section></main>
+<footer><p><b>Sources.</b> Rankings, draws, results and times: ESPN public tennis data, rebuilt every hour. Dates: Tennis Australia, the ATP and WTA calendars and the exhibitions' organizers. Seeds in parentheses. Times Central.</p></footer>
 </div>
 <script>
 const q=document.getElementById("q");
