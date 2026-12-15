@@ -132,6 +132,13 @@ jobs:
             done
           fi
           rm -rf site/calendar/__pycache__ site/calendar/build.py site/calendar/calagate.py
+          # Channel Guide widget (Dec. 15): 24 channels of listings from TV Guide's schedule feed, rebuilt every run, read by
+          # Nick's iPhone widget. If the feed fails, the copy already live is kept, so the file never goes missing.
+          mkdir -p site/channel-guide
+          python3 hub/channel-guide/build.py site/channel-guide/listings.json \
+            || curl -fsSL --max-time 30 https://nicholasncarr.com/channel-guide/listings.json -o site/channel-guide/listings.json \
+            || echo '{"at":0,"ch":{}}' > site/channel-guide/listings.json
+          rm -f site/channel-guide/build.py
           test -f site/index.html
           test -f site/calendar/index.html
           test -f site/bigboard/index.html
