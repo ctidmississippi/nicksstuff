@@ -52,6 +52,9 @@ for lab, key in (("F1", "f1_2027"), ("IndyCar", "indycar_2027"), ("NASCAR", "nas
         nxt.append((it.get("start"), it.get("end"), lab, it.get("name", ""), it.get("place", ""), ""))
 for it in DATA.get("other_2027") or []:
     nxt.append((it.get("start"), it.get("end"), it.get("series", ""), it.get("name", ""), "", clean(it.get("note"))))
+HR = DATA.get("horse_racing") or {}
+for it in HR.get("big_races") or []:
+    nxt.append((it.get("start"), it.get("end"), "Horse racing", it.get("name", ""), it.get("place", ""), clean(it.get("note"))))
 soon = []
 for s_, e2, ser, nm, pl, nt in sorted(nxt, key=lambda x: x[0] or ""):
     a, b = dparse(s_), dparse(e2) or dparse(s_)
@@ -79,13 +82,64 @@ SECTIONS = [
     ("indycar", "IndyCar, 2027", season("indycar_2027", "IndyCar, 2027")),
     ("nascar", "NASCAR Cup, 2027", season("nascar_cup_2027", "NASCAR Cup, 2027", show_round=False)),
 ]
+
+
+def last_name(x):
+    return x.split()[-1] if x else ""
+
+
+def horse_sections(print_=False):
+    """Horse racing: the big races ahead, the Derby trail with its points, the leaderboard and recent results."""
+    out = []
+    big = []
+    for it in HR.get("big_races") or []:
+        if print_ and not it.get("tv") and "(G1)" not in it.get("name", ""):
+            continue
+        tv = f'. <span class="tv">TV: {e_(it["tv"])}</span>' if it.get("tv") else ""
+        nt = f' <span class="note">{e_(clean(it.get("note")))}</span>' if clean(it.get("note")) and not print_ else ""
+        big.append(dated_line(it.get("start"), it.get("end"), f'{e_(it.get("name", ""))}, {e_(it.get("place", ""))}', tv + nt,
+                              f'horse racing {it.get("name", "")} {it.get("place", "")}'))
+    if big:
+        out.append(blk("Big races ahead", "".join(big)))
+    preps = [p for p in HR.get("preps") or [] if (dparse(p[0]) or TODAY) >= TODAY and (not print_ or p[3] >= 100)]
+    if preps:
+        out.append(blk("Road to the Kentucky Derby" + (" (100-point races)" if print_ else ""),
+                       "".join(dated_line(d, None, f"{e_(n)}, {e_(t)}", "" if print_ else f' <span class="seed">{pt} pts</span>', f"kentucky derby prep {n} {t}")
+                               for d, n, t, pt in preps)))
+    dp = HR.get("derby_points") or {}
+    if dp.get("rows"):
+        out.append(table(f"Derby points leaders, as of {dp.get('as_of', '')}", ["#", "Horse", "Pts"], [[r[0], e_(r[1]), r[2]] for r in dp["rows"][:6 if print_ else None]], cls="rank"))
+    rec = []
+    for d, race, win, jk, tr, nt in HR.get("recent") or []:
+        who = f" ({e_(last_name(jk))}, {e_(last_name(tr))})" if jk and tr else ""
+        rec.append(dated_line(d, None, f"{e_(race)}: {e_(win)}{who}", f' <span class="note">{e_(nt)}</span>' if nt and not print_ else "", f"{race} {win} {jk} {tr}"))
+    if rec:
+        out.append(blk("Recent results", "".join(rec)))
+    bc = HR.get("bc_2026") or {}
+    if bc.get("rows"):
+        out.append(blk(f"2026 Breeders' Cup, {bc.get('where', '')}" + (", top races" if print_ else ""),
+                       "".join(f'<div class="fact g" data-t="{e_("breeders cup " + " ".join(r))}">{run_in(r[0])} {e_(r[1])} ({e_(last_name(r[2]))}, {e_(last_name(r[3]))})</div>'
+                               for r in bc["rows"][:6 if print_ else None])))
+    return "".join(out)
+
+
+if HR:
+    SECTIONS.append(("horse", "Horse Racing", horse_sections()))
 news = DATA.get("news") or []
 if news:
     SECTIONS.append(("news", "Offseason Notes", blk("What's changed for 2027", "".join(f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>' for x in news))))
 
-page(HERE, "The Racing Agate", "The Agate Page · Motor sports, every series", SECTIONS,
+# Print: horse races sit in their own section, so the 90-day list leaves them out to keep the page to one sheet.
+soon_p = [x for x in soon if "Horse racing:" not in x]
+PRINT = {"horse": horse_sections(print_=True),
+         "next": blk("Coming up, every series", "".join(soon_p)) if soon_p else SECTIONS[0][2]}
+PDF_SECTIONS = [(sid, t, PRINT.get(sid, h)) for sid, t, h in SECTIONS]
+
+page(HERE, "The Racing Agate", "The Agate Page · Motor sports and horse racing", SECTIONS,
      "<b>Sources.</b> Points tables: ESPN public data, rebuilt every hour. Champions, calendars and offseason notes: "
      f"Formula1.com, IndyCar.com, NASCAR.com, IMSA, Dakar and series sites, checked as of {DATA.get('as_of', '')}. "
-     "Dates are race weekends; small numbers are round numbers. Bold items in the next 90 days are still to come.",
-     lede="Where every major series stands: the 2026 champions, the next 90 days of racing from the Dakar to Daytona, and the full 2027 F1, IndyCar and NASCAR Cup calendars.",
-     filter_hint="Find a race, track or driver…", pdf="racing-agate")
+     "Horse racing: NYRA, Gulfstream Park, Churchill Downs (Road to the Kentucky Derby), the Breeders' Cup, Saudi Cup and Dubai Racing Club, "
+     f"checked as of {HR.get('as_of', '')}; TV shown where the network holds the rights, and 2027 post times are not yet announced. "
+     "Dates are race weekends; small numbers are round numbers, or first-place Derby points on the Derby trail. Past items are in gray.",
+     lede="Where every major series stands: the 2026 champions, the next 90 days of racing from the Dakar to Daytona, the full 2027 F1, IndyCar and NASCAR Cup calendars, and horse racing's road from the Pegasus to the Triple Crown and the Breeders' Cup.",
+     filter_hint="Find a race, track, driver or horse…", pdf="racing-agate", pdf_sections=PDF_SECTIONS)

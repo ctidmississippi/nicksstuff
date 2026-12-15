@@ -768,6 +768,433 @@
   "https://ultimatemotorcycling.com/2026/10/03/2027-supercross-schedule-17-rounds-dates-venues-tickets/",
   "https://www.the-race.com/motogp/motogp-2027-calendar-revealed-buenos-aires-adelaide-dates/",
   "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
-  "https://www.bathurst12hour.com.au/events/2027-bathurst-12-hour"
- ]
+  "https://www.bathurst12hour.com.au/events/2027-bathurst-12-hour",
+  "https://www.nyra.com/belmont/news/nyra-announces-2027-racing-schedule/",
+  "https://www.nyra.com/belmont/news/nyra-announces-stakes-schedule-for-the-2026-27-belmont-park-winter-meet/",
+  "https://www.nyra.com/belmont/news/disco-time-dances-to-popular-g2-cigar-mile-victory/",
+  "https://usracing.com/news/horse-racing-schedule-2027",
+  "https://truenicks.com/articles/294424/road-to-kentucky-derby-153-prep-series-announced",
+  "https://irp.cdn-website.com/c33a1b13/files/uploaded/Kentucky_Derby_Leaderboard_12_5_2026.pdf",
+  "https://www.foxsports.com/stories/presspass/fox-sports-acquires-media-rights-belmont-stakes-2030",
+  "https://www.thoroughbreddailynews.com/nbc-breeders-cup-extend-partnership-through-2030/",
+  "https://www.cbsnews.com/news/2026-belmont-stakes-winner-golden-tempo/"
+ ],
+ "horse_racing": {
+  "as_of": "Dec. 15, 2026",
+  "big_races": [
+   {
+    "start": "2026-12-26",
+    "name": "Pegasus Preview Day",
+    "place": "Gulfstream Park",
+    "note": "Harlan's Holiday (G3), Fort Lauderdale (G3)"
+   },
+   {
+    "start": "2027-01-30",
+    "name": "Pegasus World Cup Invitational (G1)",
+    "place": "Gulfstream Park",
+    "note": "With the Pegasus Turf (G1); 13 races, $4.5 million"
+   },
+   {
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "name": "Saudi Cup (G1)",
+    "place": "Riyadh",
+    "note": "Cup on Sat., Feb. 6; Saudi Derby the same day"
+   },
+   {
+    "start": "2027-03-27",
+    "name": "Dubai World Cup (G1)",
+    "place": "Meydan, Dubai"
+   },
+   {
+    "start": "2027-04-30",
+    "name": "Kentucky Oaks (G1)",
+    "place": "Churchill Downs",
+    "tv": "NBC"
+   },
+   {
+    "start": "2027-05-01",
+    "name": "Kentucky Derby (G1)",
+    "place": "Churchill Downs",
+    "tv": "NBC",
+    "note": "153rd running"
+   },
+   {
+    "start": "2027-05-23",
+    "name": "Preakness Stakes (G1)",
+    "place": "Pimlico",
+    "tv": "NBC",
+    "note": "Sunday, 22 days after the Derby"
+   },
+   {
+    "start": "2027-06-05",
+    "name": "Belmont Stakes (G1)",
+    "place": "Belmont Park",
+    "tv": "FOX",
+    "note": "Belmont Stakes Racing Festival June 3-5"
+   },
+   {
+    "start": "2027-07-09",
+    "end": "2027-09-06",
+    "name": "Saratoga summer meet",
+    "place": "Saratoga"
+   },
+   {
+    "start": "2027-08-07",
+    "name": "Whitney (G1)",
+    "place": "Saratoga",
+    "note": "100th running"
+   },
+   {
+    "start": "2027-08-28",
+    "name": "Travers (G1)",
+    "place": "Saratoga"
+   },
+   {
+    "start": "2027-10-29",
+    "end": "2027-10-30",
+    "name": "Breeders' Cup World Championships",
+    "place": "Belmont Park",
+    "tv": "NBC"
+   }
+  ],
+  "preps": [
+   [
+    "2027-01-02",
+    "Smarty Jones",
+    "Oaklawn",
+    10
+   ],
+   [
+    "2027-01-16",
+    "Lecomte",
+    "Fair Grounds",
+    20
+   ],
+   [
+    "2027-01-16",
+    "Withers",
+    "Belmont Park",
+    20
+   ],
+   [
+    "2027-01-16",
+    "Leonatus",
+    "Turfway",
+    10
+   ],
+   [
+    "2027-01-23",
+    "Holy Bull",
+    "Gulfstream",
+    20
+   ],
+   [
+    "2027-02-06",
+    "Robert B. Lewis",
+    "Santa Anita",
+    20
+   ],
+   [
+    "2027-02-06",
+    "Sam F. Davis",
+    "Tampa Bay",
+    20
+   ],
+   [
+    "2027-02-06",
+    "Southwest",
+    "Oaklawn",
+    20
+   ],
+   [
+    "2027-02-13",
+    "Risen Star",
+    "Fair Grounds",
+    50
+   ],
+   [
+    "2027-02-20",
+    "Gotham",
+    "Belmont Park",
+    50
+   ],
+   [
+    "2027-02-20",
+    "John Battaglia",
+    "Turfway",
+    20
+   ],
+   [
+    "2027-02-21",
+    "Sunland Park Derby",
+    "Sunland Park",
+    20
+   ],
+   [
+    "2027-02-27",
+    "Fountain of Youth",
+    "Gulfstream",
+    50
+   ],
+   [
+    "2027-03-06",
+    "Tampa Bay Derby",
+    "Tampa Bay",
+    50
+   ],
+   [
+    "2027-03-06",
+    "San Felipe",
+    "Santa Anita",
+    50
+   ],
+   [
+    "2027-03-13",
+    "Rebel",
+    "Oaklawn",
+    50
+   ],
+   [
+    "2027-03-13",
+    "Virginia Derby",
+    "Colonial Downs",
+    50
+   ],
+   [
+    "2027-03-20",
+    "Louisiana Derby",
+    "Fair Grounds",
+    100
+   ],
+   [
+    "2027-03-20",
+    "Jeff Ruby Steaks",
+    "Turfway",
+    100
+   ],
+   [
+    "2027-03-27",
+    "Florida Derby",
+    "Gulfstream",
+    100
+   ],
+   [
+    "2027-03-27",
+    "Wood Memorial",
+    "Belmont Park",
+    100
+   ],
+   [
+    "2027-04-03",
+    "Blue Grass",
+    "Keeneland",
+    100
+   ],
+   [
+    "2027-04-03",
+    "Santa Anita Derby",
+    "Santa Anita",
+    100
+   ],
+   [
+    "2027-04-10",
+    "Arkansas Derby",
+    "Oaklawn",
+    100
+   ],
+   [
+    "2027-04-10",
+    "Lexington",
+    "Keeneland",
+    20
+   ]
+  ],
+  "derby_points": {
+   "as_of": "Dec. 5",
+   "rows": [
+    [
+     1,
+     "Hughes",
+     40
+    ],
+    [
+     2,
+     "American History",
+     25
+    ],
+    [
+     3,
+     "Salahudin",
+     19
+    ],
+    [
+     4,
+     "Coach Pope",
+     11
+    ],
+    [
+     5,
+     "U. S. S. Valor",
+     10
+    ],
+    [
+     5,
+     "Jas",
+     10
+    ],
+    [
+     5,
+     "Showa",
+     10
+    ],
+    [
+     5,
+     "Scramjet",
+     10
+    ],
+    [
+     9,
+     "Real Goodbar",
+     5
+    ],
+    [
+     9,
+     "He Is No Lie",
+     5
+    ]
+   ]
+  },
+  "recent": [
+   [
+    "2026-12-05",
+    "Cigar Mile (G2), Belmont Park",
+    "Disco Time",
+    "Manny Franco",
+    "Brad Cox",
+    "by two lengths"
+   ],
+   [
+    "2026-06-06",
+    "Belmont Stakes (G1), Saratoga",
+    "Golden Tempo",
+    "",
+    "",
+    "also won the Derby"
+   ],
+   [
+    "2026-05-16",
+    "Preakness Stakes (G1), Pimlico",
+    "Napoleon Solo",
+    "",
+    "",
+    ""
+   ],
+   [
+    "2026-05-02",
+    "Kentucky Derby (G1), Churchill Downs",
+    "Golden Tempo",
+    "",
+    "",
+    ""
+   ],
+   [
+    "2026-01-24",
+    "Pegasus World Cup (G1), Gulfstream",
+    "Skippylongstocking",
+    "",
+    "",
+    "Test Score won the Pegasus Turf (G1)"
+   ]
+  ],
+  "bc_2026": {
+   "where": "Keeneland, Oct. 30-31",
+   "rows": [
+    [
+     "Classic",
+     "Sovereignty",
+     "Junior Alvarado",
+     "Bill Mott"
+    ],
+    [
+     "Turf",
+     "Benvenuto Cellini",
+     "Ryan Moore",
+     "Aidan O'Brien"
+    ],
+    [
+     "Distaff",
+     "Nitrogen",
+     "Jose Ortiz",
+     "Mark Casse"
+    ],
+    [
+     "Mile",
+     "Deterministic",
+     "Kendrick Carmouche",
+     "Miguel Clement"
+    ],
+    [
+     "Sprint",
+     "T O Elvis",
+     "Ryusei Sakai",
+     "Daisuke Takayanagi"
+    ],
+    [
+     "F&M Turf",
+     "Kathynmarissa",
+     "Jose Ortiz",
+     "Chad Brown"
+    ],
+    [
+     "Dirt Mile",
+     "Further Ado",
+     "Flavien Prat",
+     "Brad Cox"
+    ],
+    [
+     "Turf Sprint",
+     "Bacio",
+     "Juan Hernandez",
+     "Wesley Ward"
+    ],
+    [
+     "F&M Sprint",
+     "Ways and Means",
+     "Flavien Prat",
+     "Chad Brown"
+    ],
+    [
+     "Juvenile",
+     "Hughes",
+     "Flavien Prat",
+     "Bob Baffert"
+    ],
+    [
+     "Juv. Turf",
+     "Haffner",
+     "Ryan Moore",
+     "Aidan O'Brien"
+    ],
+    [
+     "Juv. Fillies",
+     "Emphatic",
+     "Tyler Gaffalione",
+     "Brendan Walsh"
+    ],
+    [
+     "Juv. Fillies Turf",
+     "Sun Goddess",
+     "Ryan Moore",
+     "Aidan O'Brien"
+    ],
+    [
+     "Juv. Turf Sprint",
+     "Libertango",
+     "Billy Loughnane",
+     "George Boughey"
+    ]
+   ]
+  }
+ }
 }
