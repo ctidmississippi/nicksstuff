@@ -112,7 +112,10 @@ def horse_sections(print_=False):
     rec = []
     for d, race, win, jk, tr, nt in HR.get("recent") or []:
         who = f" ({e_(last_name(jk))}, {e_(last_name(tr))})" if jk and tr else ""
-        rec.append(dated_line(d, None, f"{e_(race)}: {e_(win)}{who}", f' <span class="note">{e_(nt)}</span>' if nt and not print_ else "", f"{race} {win} {jk} {tr}"))
+        rest = f' <span class="note">{e_(nt)}</span>' if nt and not print_ else ""
+        dd = dparse(d)  # results carry the year, so a past race never reads as one still to come
+        rec.append(f'<div class="fact g done" data-t="{e_(f"{race} {win} {jk} {tr}")}"><span class="dt">{e_(md(dd) + ", " + str(dd.year)) if dd else ""}</span> '
+                   f'{e_(race)}: {e_(win)}{who}{rest}</div>')
     if rec:
         out.append(blk("Recent results", "".join(rec)))
     bc = HR.get("bc_2026") or {}
