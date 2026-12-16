@@ -1,139 +1,153 @@
 {
- "generated": "2026-12-16T12:57:14.786974+00:00",
- "raw_items": 15001,
- "raw_women": 450,
- "after_filters": 7360,
- "women_after_filters": 285,
- "clusters": 3423,
- "women_clusters": 125,
+ "generated": "2026-12-16T13:59:28.736090+00:00",
+ "raw_items": 15384,
+ "raw_women": 426,
+ "after_filters": 7508,
+ "women_after_filters": 261,
+ "clusters": 3472,
+ "women_clusters": 120,
  "women_n2": 25,
- "all_n2": 503,
- "women_n5": 2,
- "all_n5": 82,
+ "all_n2": 515,
+ "women_n5": 3,
+ "all_n5": 84,
  "top_women_clusters": [
+  {
+   "title": "Rockets Check-in, What to make of the Thunder & Warriors + Fever move on from Stephanie White, WNBA schedule release",
+   "sport": "nba",
+   "outlets": 8,
+   "rank_in_sport": 1,
+   "score": 21.5
+  },
+  {
+   "title": "\u201cIt\u2019s So Annoying\u201d \u2013 Fans Slam WTA After Alex Eala Wins Singles Fan Favorite Award Over Iga Swiatek, Zheng Qinwen and Ot",
+   "sport": "other",
+   "outlets": 4,
+   "rank_in_sport": 1,
+   "score": 11.8
+  },
   {
    "title": "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athletic",
    "sport": "soccer",
    "outlets": 5,
    "rank_in_sport": 1,
-   "score": 12.1
+   "score": 11.7
+  },
+  {
+   "title": "Kazakhstan\u2019s Rybakina named WTA Player of the Year",
+   "sport": "other",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 9.5
+  },
+  {
+   "title": "\u2018She Is a Dreadful Actress,\u2019 \u2018Stop Being Performative\u2019 \u2014 WNBA Fans Question Sincerity of Aliyah Boston\u2019s Emotional React",
+   "sport": "nba",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 9.4
   },
   {
    "title": "Bay FC Announces 2027 NWSL Regular Season Schedule",
    "sport": "soccer",
-   "outlets": 9,
+   "outlets": 7,
    "rank_in_sport": 1,
-   "score": 11.0
+   "score": 9.1
   },
   {
-   "title": "Women's Water Polo World Cup 2027, Division 1",
+   "title": "And the winners of the 2026 WTA Tour tournament awards are...",
    "sport": "other",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 10.9
-  },
-  {
-   "title": "Rockets Check-in, What to make of the Thunder & Warriors + Fever move on from Stephanie White, WNBA schedule release",
-   "sport": "nba",
-   "outlets": 4,
-   "rank_in_sport": 1,
-   "score": 10.0
-  },
-  {
-   "title": "Alex Eala wins WTA 500 Moment of 2026",
-   "sport": "other",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 9.0
-  },
-  {
-   "title": "Social Media Reaction to Illinois Basketball Capturing Top Spot in AP Poll",
-   "sport": "cbb",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 7.0
-  },
-  {
-   "title": "Texas A&M volleyball adds former national player of the year",
-   "sport": "other",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 6.7
-  },
-  {
-   "title": "Inter Milan vs Arsenal: UEFA Women's Champions League stats & head-to-head",
-   "sport": "soccer",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 6.6
-  },
-  {
-   "title": "47 Womens Red Utah Utes Alt City Patch Long Sleeve Crew Sweatshirt - 78526139",
-   "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.5
+   "score": 7.3
   },
   {
-   "title": "2027 NWSL Schedule 03/20/2027 - The Athletic",
+   "title": "3 Duke Football Players Most Likely to Enter the Transfer Portal",
+   "sport": "cfb",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 7.3
+  },
+  {
+   "title": "Angel City-Spirit to kick off NWSL season in LA as part of Super Bowl week",
+   "sport": "soccer",
+   "outlets": 4,
+   "rank_in_sport": 1,
+   "score": 7.2
+  },
+  {
+   "title": "Norway 2027 UEFA Women's Nations League Results",
    "sport": "soccer",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.5
-  },
-  {
-   "title": "Women's Volleyball Local Final Four Media Day",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.4
-  },
-  {
-   "title": "WNBA releases 2027 schedule, including Houston Comets vs. New York Liberty opener",
-   "sport": "nba",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.4
-  },
-  {
-   "title": "Indiana Fever\u2019s Caitlin Clark Receives Award During WNBA Off-Season",
-   "sport": "nba",
-   "outlets": 4,
-   "rank_in_sport": 1,
-   "score": 6.2
-  },
-  {
-   "title": "PWHL: San Jose Sea Lions earn first point but remain winless after shootout loss in Ottawa",
-   "sport": "nfl",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 5.6
-  },
-  {
-   "title": "USD launches first women's beach volleyball team in San Diego County",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 5.5
+   "score": 7.1
   },
   {
    "title": "Saint Vincent Bearcats Women's College Basketball Roster",
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
+   "score": 6.5
+  },
+  {
+   "title": "Texas A&M volleyball adds former national player of the year",
+   "sport": "other",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 6.5
+  },
+  {
+   "title": "47 Womens Red Utah Utes Alt City Patch Long Sleeve Crew Sweatshirt - 78526139",
+   "sport": "cbb",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.3
+  },
+  {
+   "title": "2027 NWSL Schedule 03/20/2027 - The Athletic",
+   "sport": "soccer",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.2
+  },
+  {
+   "title": "Women's Volleyball Local Final Four Media Day",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.2
+  },
+  {
+   "title": "Indiana Fever\u2019s Caitlin Clark Receives Award During WNBA Off-Season",
+   "sport": "nba",
+   "outlets": 4,
+   "rank_in_sport": 1,
+   "score": 6.0
+  },
+  {
+   "title": "PWHL: San Jose Sea Lions earn first point but remain winless after shootout loss in Ottawa",
+   "sport": "nfl",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.4
+  },
+  {
+   "title": "USD launches first women's beach volleyball team in San Diego County",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
    "score": 5.3
+  },
+  {
+   "title": "Social Media Reaction to Illinois Basketball Capturing Top Spot in AP Poll",
+   "sport": "cbb",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.2
   },
   {
    "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
    "sport": "soccer",
    "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 5.2
-  },
-  {
-   "title": "WNBA Fans Not Happy With League's Opening Night Schedule",
-   "sport": "nba",
-   "outlets": 2,
    "rank_in_sport": 1,
    "score": 5.1
   },
@@ -142,84 +156,70 @@
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.9
+   "score": 4.7
   },
   {
    "title": "Menlo Oaks 2026-27 Men's College Basketball Stats",
    "sport": "cbb",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.9
+   "score": 4.7
   },
   {
-   "title": "Becky Bonner expected to follow recent WNBA trend with Fever head coach move",
-   "sport": "nba",
+   "title": "The New Rules of Winning in the WNBA",
+   "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.7
+   "score": 4.5
   },
   {
    "title": "BREAKING: Nebraska volleyball\u2019s Reilly announces departure",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.6
+   "score": 4.4
+  },
+  {
+   "title": "Unrivaled\u2019s move to Santa Monica unanimously approved for 2028",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.4
+  },
+  {
+   "title": "\"Having the Best Athletes\": Napheesa Collier Breaks Silence on Unrivaled's Los Angeles Tour Stop With Olivia Miles",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.3
   },
   {
    "title": "What I'm hearing about WNBA coaching moves: Valkyries assistant to Phoenix, L.A. narrows search",
    "sport": "nba",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.5
+   "score": 4.3
   },
   {
    "title": "Best and worst 2027 WNBA and NWSL schedule videos, from Portland\u2019s hit to San Diego\u2019s flop",
    "sport": "nba",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.4
+   "score": 4.3
+  },
+  {
+   "title": "Becky Bonner expected to follow recent WNBA trend with Fever head coach move",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.3
   },
   {
    "title": "Former USWNT goalkeeper Ashlyn Harris joins Apple TV\u2019s MLS coverage as a studio analyst",
    "sport": "soccer",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.4
-  },
-  {
-   "title": "WNBA Big Trade Idea Sends Jessica Shepard to Houston",
-   "sport": "nba",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.4
-  },
-  {
-   "title": "How to buy NWSL tickets: Dates, ticket prices & more",
-   "sport": "soccer",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.4
-  },
-  {
-   "title": "WNBA: When it comes to firing coaches, are team too trigger happy?",
-   "sport": "nba",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
-  },
-  {
-   "title": "Volleyball Federation of Serbia Appeals for Global Solidarity After Bari\u010d Tragedy",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
-  },
-  {
-   "title": "Prep Spotlight: Getting to know Choctaw softball player Marlee Collier",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
+   "score": 4.2
   }
  ],
  "women_dropped_by_filters": [
@@ -230,39 +230,39 @@
   "How to watch new Scripps Sports Women's Basketball Showcase: TV for UCLA-Duke, USC-Miami",
   "How to Watch UConn vs. Creighton: Channel, Live Stream & Start Time for Women's College Basketball Game",
   "Where to watch UConn vs. Creighton women's basketball: Channel, time, TV schedule, live stream for Wednesday game",
+  "Syracuse.com\u2019s All-Central New York fall OHSL girls volleyball team announced for 2026 season",
+  "Syracuse.com\u2019s All-Central New York fall SCAC girls volleyball team announced for 2026 season",
   "Section III girls winter volleyball  stats leaders (through Dec. 16)",
   "Volleyball Lands Three on CSC Academic All-District Team",
   "Women's Tennis Unveils 2027 Spring Schedule",
   "Chad 2026 Season Women's International Friendly Scoring Stats",
+  "Women's International Friendly Scoring Stats, 2027-28 Season",
   "Hannah Hidalgo of Notre Dame is AP women's college basketball player of the week",
   "Hannah Hidalgo of Notre Dame is AP women's college basketball player of the week",
   "Lady Vols basketball vs Alabama A&M live updates, score, how to watch",
   "What to know about Wisconsin volleyball's Final Four opponent, Pittsburgh",
   "Hannah Hidalgo of Notre Dame is AP women's college basketball player of the week",
   "How to watch Duke women's basketball vs UCLA today, TV, streaming",
-  "Summit Sportswear Womens CRIMSON Kansas Jayhawks Double Plush Long Sleeve Qtr Zip - 935241181",
   "Meijer LPGA Classic for Simply Give | How To Watch | LPGA | Ladies Professional Golf Association",
+  "Candace Futrell 2026 Stats per Game - WNBA",
   "CBS Sports unveils 2027 NWSL broadcast schedule: Championship to air in primetime on CBS, matchups and more",
   "UEFA Women's Champions League Matchday 6: How to watch, schedule, what to know as league phase concludes",
-  "OH Leuven vs Chelsea: UEFA Women's Champions League stats & head-to-head",
-  "HB K\u00f8ge vs Benfica: UEFA Women's Champions League stats & head-to-head",
   "PWHL: Sea Lions 2, Charge 3 (SO)",
   "Merchant Marine Sweeps NJAC Women's Swimming & Diving Weekly Honors; Hu, Beck, LaMotteo Honored",
   "NWSL Announces 2027 Season Schedule and Broadcast Details",
-  "Best and worst 2027 WNBA and NWSL schedule videos, from Portland\u2019s hit to San Diego\u2019s flop",
   "Kansas City Current, NWSL Unveils 2027 Regular Season Schedule",
+  "The New Rules of Winning in the WNBA",
   "2027 WNBA Schedule Release: Key Dates and What to Know",
   "Portland Fire WNBA Roster",
   "NWSL announces 2027 schedule | The IX Soccer",
+  "Best and worst 2027 WNBA and NWSL schedule videos, from Portland\u2019s hit to San Diego\u2019s flop",
+  "\u201cInsulting and Disrespectful to Try to Make Her Michael Jordan\u201d \u2013 WNBA Fans Call Out Feature Suggesting Caitlin Clark Ne",
   "Kansas City Current unveil 2027 schedule as defending NWSL champs",
-  "Winners and losers of the 2027 WNBA schedule: Fever get easy start, Liberty have tough travel",
   "Houston Dash Unveil 2027 NWSL Schedule",
+  "Winners and losers of the 2027 WNBA schedule: Fever get easy start, Liberty have tough travel",
   "NWSL releases 2027 schedule ahead of historic 15th season",
   "\u2018She Is a Dreadful Actress,\u2019 \u2018Stop Being Performative\u2019 \u2014 WNBA Fans Question Sincerity of Aliyah Boston\u2019s Emotional React",
-  "San Diego Wave FC releases 2027 NWSL schedule",
-  "NWSL: 2027 Schedule",
-  "2027 Utah Royals NWSL Schedule Release",
-  "Portland's WNBA team plays with fire with sneaky swipe at Fever in schedule release video"
+  "San Diego Wave FC releases 2027 NWSL schedule"
  ],
  "tone_dropped": [
   "Packers' Matt LaFleur takes blame for 'dumbass decision' to try 59-yard field goal",
@@ -277,6 +277,33 @@
  ],
  "women_page": [
   {
+   "title": "Rockets Check-in, What to make of the Thunder & Warriors + Fever move on from Stephanie White, WNBA schedule release",
+   "sport": "nba",
+   "n": 8,
+   "sources": [
+    "College Football Network",
+    "Defector",
+    "Fox News",
+    "IndyStar",
+    "Just Women's Sports",
+    "MARCA",
+    "NBC News",
+    "Yahoo NBA",
+    "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "\u201cIt\u2019s So Annoying\u201d \u2013 Fans Slam WTA After Alex Eala Wins Singles Fan Favorite Award Over Iga Swiatek, Zheng Qinwen and Ot",
+   "sport": "other",
+   "n": 4,
+   "sources": [
+    "ABS-CBN",
+    "Facebook",
+    "Gulf News",
+    "Yahoo Sports"
+   ]
+  },
+  {
    "title": "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athletic",
    "sport": "soccer",
    "n": 5,
@@ -289,9 +316,29 @@
    ]
   },
   {
+   "title": "Kazakhstan\u2019s Rybakina named WTA Player of the Year",
+   "sport": "other",
+   "n": 3,
+   "sources": [
+    "Facebook",
+    "OCA Asia",
+    "Qazinform"
+   ]
+  },
+  {
+   "title": "\u2018She Is a Dreadful Actress,\u2019 \u2018Stop Being Performative\u2019 \u2014 WNBA Fans Question Sincerity of Aliyah Boston\u2019s Emotional React",
+   "sport": "nba",
+   "n": 3,
+   "sources": [
+    "MARCA",
+    "Pro Football Network",
+    "Sports Illustrated"
+   ]
+  },
+  {
    "title": "Bay FC Announces 2027 NWSL Regular Season Schedule",
    "sport": "soccer",
-   "n": 9,
+   "n": 7,
    "sources": [
     "9News",
     "Bay FC",
@@ -299,51 +346,18 @@
     "NC Courage",
     "Orlando City",
     "Real Salt Lake",
-    "San Diego Wave F\u00fatbol Club",
-    "WUSA9",
-    "Washington Spirit"
+    "San Diego Wave F\u00fatbol Club"
    ]
   },
   {
-   "title": "Women's Water Polo World Cup 2027, Division 1",
-   "sport": "other",
-   "n": 3,
-   "sources": [
-    "SwimSwam",
-    "Swimming World",
-    "World Aquatics"
-   ]
-  },
-  {
-   "title": "Rockets Check-in, What to make of the Thunder & Warriors + Fever move on from Stephanie White, WNBA schedule release",
-   "sport": "nba",
+   "title": "Angel City-Spirit to kick off NWSL season in LA as part of Super Bowl week",
+   "sport": "soccer",
    "n": 4,
    "sources": [
-    "Indiana Fever",
-    "IndyStar",
-    "Just Women's Sports",
-    "Yahoo NBA",
-    "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "Alex Eala wins WTA 500 Moment of 2026",
-   "sport": "other",
-   "n": 3,
-   "sources": [
-    "ABS-CBN",
-    "Facebook",
-    "Gulf News"
-   ]
-  },
-  {
-   "title": "Social Media Reaction to Illinois Basketball Capturing Top Spot in AP Poll",
-   "sport": "cbb",
-   "n": 3,
-   "sources": [
-    "Fort Worth Star-Telegram",
-    "Hartford Courant",
-    "Yahoo College Basketball"
+    "ESPN",
+    "Orange County Register",
+    "WUSA9",
+    "Washington Spirit"
    ]
   },
   {
@@ -357,31 +371,12 @@
    ]
   },
   {
-   "title": "Inter Milan vs Arsenal: UEFA Women's Champions League stats & head-to-head",
-   "sport": "soccer",
-   "n": 3,
-   "sources": [
-    "BBC",
-    "DAZN",
-    "La Gazzetta dello Sport"
-   ]
-  },
-  {
    "title": "Women's Volleyball Local Final Four Media Day",
    "sport": "other",
    "n": 2,
    "sources": [
     "Onward State",
     "gopsusports.com"
-   ]
-  },
-  {
-   "title": "WNBA releases 2027 schedule, including Houston Comets vs. New York Liberty opener",
-   "sport": "nba",
-   "n": 2,
-   "sources": [
-    "New York Liberty (WNBA)",
-    "The New York Times"
    ]
   },
   {
@@ -403,135 +398,17 @@
     "College Football Network",
     "MARCA"
    ]
-  },
-  {
-   "title": "See Wisconsin volleyball depart Madison for 2026 Final Four",
-   "sport": "other",
-   "n": 2,
-   "sources": [
-    "Milwaukee Journal Sentinel",
-    "The Courier-Journal"
-   ]
   }
  ],
  "top_all": [
   {
-   "title": "Thomas Castellanos NCAA Football \u2022 Texas Tech Red Raiders",
-   "sport": "cfb",
-   "n": 20,
-   "score": 35.1,
-   "sources": [
-    "AL.com",
-    "AP News",
-    "Bleacher Report",
-    "CBS College Football",
-    "CBS Sports",
-    "Cleveland.com Sports",
-    "Dallas News",
-    "Deadspin",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "Fox News",
-    "Fox Sports",
-    "Front Office Sports",
-    "Houston Chronicle",
-    "NJ.com",
-    "NY Post Sports",
-    "Orlando Sentinel",
-    "PennLive",
-    "Pro Football Network",
-    "Pro Football Talk",
-    "Saturday Down South",
-    "Sports Business Journal",
-    "Sun Sentinel",
-    "Syracuse.com",
-    "TSN"
-   ],
-   "members": [
-    [
-     "AP News",
-     "cfb",
-     "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Thomas Castellanos NCAA Football \u2022 Texas Tech Red Raiders"
-    ],
-    [
-     "CBS Sports",
-     "cfb",
-     "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami"
-    ],
-    [
-     "CBS Sports",
-     "cfb",
-     "Texas Tech is college football's canary in the coal mine again, but Thomas Castellanos shouldn't pay"
-    ],
-    [
-     "AP News",
-     "other",
-     "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami"
-    ],
-    [
-     "Fox Sports",
-     "cfb",
-     "Texas Tech QB Thomas Castellanos Stripped Of Eligibility Days Before CFP"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Court ruling makes Texas Tech QB Thomas Castellanos ineligible for CFP"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
-    ],
-    [
-     "Front Office Sports",
-     "media",
-     "Court Ruling Leaves Texas Tech QB Thomas Castellanos Ineligible for CFP"
-    ],
-    [
-     "CBS College Football",
-     "cfb",
-     "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami"
-    ],
-    [
-     "CBS College Football",
-     "cfb",
-     "Texas Tech is college football's canary in the coal mine again, but Thomas Castellanos shouldn't pay"
-    ],
-    [
-     "Deadspin",
-     "media",
-     "Texas Tech's Thomas Castellanos Eligibility Mess Is a College Football Disgrace"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "5 players who could decide Miami Hurricanes vs Texas Tech CFP game"
-    ]
-   ]
-  },
-  {
    "title": "Jaguars beat Steelers to take step closer to AFC South title",
    "sport": "nfl",
    "n": 24,
-   "score": 30.7,
+   "score": 37.1,
    "sources": [
     "AP News",
+    "Athlon Sports",
     "Awful Announcing",
     "BBC Sport",
     "Bleacher Report",
@@ -550,7 +427,6 @@
     "TSN",
     "The Athletic NFL",
     "The Courier-Journal",
-    "The Detroit News",
     "The Florida Times-Union",
     "The Guardian US Sport",
     "The New York Times",
@@ -624,14 +500,226 @@
      "Shipley's Dozen: What is Next for Jaguars, Trevor Lawrence After Steamrolling Steelers"
     ],
     [
-     "Sports Illustrated",
-     "nfl",
-     "Texans Could Face Jaguars Without Trevor Lawrence in Week 15"
-    ],
-    [
      "TSN",
      "nfl",
      "Jaguars place QB Lawrence in concussion protocol after win over Steelers"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Trevor Lawrence Injury, Latest Updates As Jaguars QB Enters Concussion Protocol After Steelers Win"
+    ]
+   ]
+  },
+  {
+   "title": "Thomas Castellanos NCAA Football \u2022 Texas Tech Red Raiders",
+   "sport": "cfb",
+   "n": 19,
+   "score": 34.8,
+   "sources": [
+    "AL.com",
+    "AP News",
+    "Bleacher Report",
+    "CBS College Football",
+    "CBS Sports",
+    "Cleveland.com Sports",
+    "Dallas News",
+    "Deadspin",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "Fox News",
+    "Fox Sports",
+    "Front Office Sports",
+    "Houston Chronicle",
+    "NBC Sports",
+    "NJ.com",
+    "NY Post Sports",
+    "Orlando Sentinel",
+    "PennLive",
+    "Saturday Down South",
+    "Sports Business Journal",
+    "Sun Sentinel",
+    "Syracuse.com",
+    "TSN",
+    "The New York Times"
+   ],
+   "members": [
+    [
+     "AP News",
+     "cfb",
+     "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Thomas Castellanos NCAA Football \u2022 Texas Tech Red Raiders"
+    ],
+    [
+     "CBS Sports",
+     "cfb",
+     "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami"
+    ],
+    [
+     "CBS Sports",
+     "cfb",
+     "Texas Tech is college football's canary in the coal mine again, but Thomas Castellanos shouldn't pay"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
+    ],
+    [
+     "AP News",
+     "other",
+     "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami"
+    ],
+    [
+     "Fox Sports",
+     "cfb",
+     "Texas Tech QB Thomas Castellanos Stripped Of Eligibility Days Before CFP"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell"
+    ],
+    [
+     "Front Office Sports",
+     "media",
+     "Court Ruling Leaves Texas Tech QB Thomas Castellanos Ineligible for CFP"
+    ],
+    [
+     "NBC Sports",
+     "cfb",
+     "Court ruling makes Texas Tech QB Thomas Castellanos ineligible for CFP"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "Texas Tech is college football's canary in the coal mine again, but Thomas Castellanos shouldn't pay"
+    ]
+   ]
+  },
+  {
+   "title": "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032",
+   "sport": "other",
+   "n": 14,
+   "score": 32.3,
+   "sources": [
+    "Charlotte Observer",
+    "Golfmagic",
+    "Kansas City Star",
+    "New Zealand Olympic Team",
+    "NewsBreak: Local News & Alerts",
+    "Raleigh News & Observer",
+    "Sportcal",
+    "Sports Business Journal",
+    "SwimSwam",
+    "Swimming World",
+    "The Athletic",
+    "The Independent",
+    "The New York Times",
+    "UkrMedia News",
+    "World Aquatics",
+    "Yahoo Sports",
+    "bunkered.co.uk"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nhl",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "Sports Business Journal",
+     "media",
+     "Golf, field hockey among sports facing IOC review for 2032 Brisbane Games"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "LA28 and Brisbane 2032: Which Olympic sports are in and out?"
+    ],
+    [
+     "SwimSwam",
+     "other",
+     "World Aquatics Continues to Fight For Open Water and Water Polo's Inclusion in 2032 Olympic Program "
+    ],
+    [
+     "World Aquatics",
+     "other",
+     "Women's Water Polo World Cup 2027, Division 1"
+    ],
+    [
+     "Swimming World",
+     "other",
+     "World Aquatics: \u2018We Will Never Stop Fighting\u2019 for Water Polo, Open Water at 2032 Olympics"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "LA28 and Brisbane 2032: Which Olympic sports are in and out?"
+    ],
+    [
+     "New Zealand Olympic Team",
+     "other",
+     "IOC recommendations for Brisbane 2032 Olympic sports programme"
     ]
    ]
   },
@@ -639,12 +727,14 @@
    "title": "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game",
    "sport": "nba",
    "n": 14,
-   "score": 27.9,
+   "score": 28.6,
    "sources": [
     "Charlotte Observer",
     "ClutchPoints",
     "ESPN",
     "Eurohoops",
+    "Lexington Herald Leader",
+    "Miami Herald",
     "NBA.com",
     "NBC Sports",
     "Newsday",
@@ -721,6 +811,11 @@
      "Nuggets at Trail Blazers"
     ],
     [
+     "NBC Sports",
+     "other",
+     "Nikola Joki\u0107 ejected during fourth quarter vs. POR"
+    ],
+    [
      "Yahoo NBA",
      "nba",
      "Nikola Joki\u0107, Ja Morant ejected in heated Nuggets-Trail Blazers game"
@@ -729,114 +824,6 @@
      "Yahoo NBA",
      "nba",
      "Nikola Joki\u0107, Ja Morant ejected for fighting late after errant groin kick in Nuggets' win over Trail"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Winners and Losers From the Blazers Loss vs. Nikola Jokic, Nuggets"
-    ]
-   ]
-  },
-  {
-   "title": "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15",
-   "sport": "nfl",
-   "n": 14,
-   "score": 27.8,
-   "sources": [
-    "Bleacher Report",
-    "Buffalo News",
-    "CBS NFL",
-    "CBS Sports",
-    "Chicago Tribune",
-    "ClutchPoints",
-    "Kansas City Star",
-    "NBC Sports",
-    "NFL.com",
-    "Pro Football Focus",
-    "Pro Football Talk",
-    "Sacramento Bee",
-    "Sports Illustrated",
-    "Sportsnet",
-    "The Athletic",
-    "The Athletic NFL",
-    "The New York Times",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "Yahoo Sports",
-     "nfl",
-     "Bills vs. Bears: Tuesday injury reports for both teams"
-    ],
-    [
-     "CBS Sports",
-     "nfl",
-     "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "2026 NFL Playoff Scenarios: Bills, Jaguars, Panthers can clinch their divisions in Week 15"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
-    ],
-    [
-     "CBS NFL",
-     "nfl",
-     "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Broncos Have 2 Paths to Clinching a Playoff Berth in Week 15"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Bears Playoff Clinching Scenarios Week 15: Chicago Has 2 Ways to Punch Postseason Ticket"
-    ],
-    [
-     "Sportsnet",
-     "nfl",
-     "How Bills, six other teams can clinch playoff spots in Week 15"
     ]
    ]
   },
@@ -844,7 +831,7 @@
    "title": "NBA All-Star Game brings back USA vs World setup; Rookie vs. Sophomore format revived",
    "sport": "nba",
    "n": 14,
-   "score": 27.2,
+   "score": 26.1,
    "sources": [
     "CBS NBA",
     "ESPN",
@@ -942,190 +929,103 @@
    ]
   },
   {
-   "title": "Fever Fires Coach Stephanie White as GM Becky Bonner Reshapes Staff",
-   "sport": "nba",
-   "n": 11,
-   "score": 26.7,
-   "sources": [
-    "AP News",
-    "Athlon Sports",
-    "Bleacher Report",
-    "Chicago Tribune",
-    "College Football Network",
-    "Fox News",
-    "IndyStar",
-    "Just Women's Sports",
-    "LA Times Sports",
-    "MARCA",
-    "NBC News"
-   ],
-   "members": [
-    [
-     "AP News",
-     "other",
-     "Fever will start over with a clean slate after announcing the firing of coach Stephanie White"
-    ],
-    [
-     "NBC News",
-     "nba",
-     "WNBA\u2019s Indiana Fever fires coach Stephanie White"
-    ],
-    [
-     "LA Times Sports",
-     "nba",
-     "Stephanie White departs as Indiana Fever coach. Could the Sparks be her next stop?"
-    ],
-    [
-     "Just Women's Sports",
-     "other",
-     "Fever Fires Coach Stephanie White as GM Becky Bonner Reshapes Staff"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Stephanie White Out as Fever HC amid Liberty Buzz, Top Replacements for Caitlin Clark, Indiana"
-    ],
-    [
-     "NBC News",
-     "nba",
-     "WNBA\u2019s Indiana Fever fires coach Stephanie White"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Stephanie White Out as Fever HC amid Liberty Buzz, Top Replacements for Caitlin Clark, Indiana"
-    ],
-    [
-     "College Football Network",
-     "cfb",
-     "\u201cNow don\u2019t re-sign Kelsey Mitchell/Sophie Cunningham\u201d \u2013 Fever Fans Make Demands Clear To Becky Bonne"
-    ],
-    [
-     "IndyStar",
-     "nba",
-     "Stephanie White won't return as Indiana Fever coach. What we know"
-    ],
-    [
-     "Chicago Tribune",
-     "nba",
-     "Indiana Fever will start over with a clean slate after firing coach Stephanie White"
-    ],
-    [
-     "MARCA",
-     "nba",
-     "Caitlin Clark and the Fever evaluate leading head coach options after dismissing Stephanie White"
-    ],
-    [
-     "Athlon Sports",
-     "nba",
-     "ESPN\u2019s Monica McNutt Facing Backlash After Indiana Fever, Stephanie White Comments"
-    ],
-    [
-     "Fox News",
-     "nba",
-     "Stephanie White had to go, but Caitlin Clark deserves plenty of blame for the Fever's shortcomings"
-    ]
-   ]
-  },
-  {
-   "title": "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense",
+   "title": "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15",
    "sport": "nfl",
-   "n": 16,
-   "score": 24.8,
+   "n": 11,
+   "score": 26.0,
    "sources": [
-    "AL.com",
     "Bleacher Report",
-    "Boston Herald",
     "CBS NFL",
     "CBS Sports",
-    "ClutchPoints",
     "ESPN",
-    "Fort Worth Star-Telegram",
-    "Houston Chronicle",
-    "Pro Football Rumors",
+    "Kansas City Star",
+    "NBC Sports",
+    "NFL.com",
     "Pro Football Talk",
-    "Reuters",
+    "Sacramento Bee",
     "Sports Illustrated",
-    "TSN",
-    "The Providence Journal",
-    "The Washington Post",
-    "Yardbarker"
+    "Sportsnet",
+    "The Athletic",
+    "The Athletic NFL",
+    "The New York Times",
+    "Yahoo NFL",
+    "Yahoo Sports"
    ],
    "members": [
+    [
+     "The Athletic",
+     "nfl",
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
+    ],
     [
      "ESPN",
      "nfl",
-     "Texans claim former Patriots DL Christian Barmore off waivers"
+     "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions"
     ],
     [
      "CBS Sports",
      "nfl",
-     "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense"
+     "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios"
+    ],
+    [
+     "The Athletic NFL",
+     "nfl",
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
     ],
     [
      "ESPN",
      "nfl",
-     "Texans claim former Patriots DL Christian Barmore off waivers"
+     "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions"
     ],
     [
-     "Reuters",
+     "The New York Times",
      "nfl",
-     "Texans claim DL Christian Barmore off waivers from Patriots"
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
     ],
     [
      "Pro Football Talk",
      "nfl",
-     "Texans claim Christian Barmore off of waivers"
+     "2026 NFL Playoff Scenarios: Bills, Jaguars, Panthers can clinch their divisions in Week 15"
     ],
     [
-     "The Washington Post",
+     "The New York Times",
      "nfl",
-     "Texans claim DT Christian Barmore off waivers from Patriots"
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15"
+    ],
+    [
+     "NFL.com",
+     "nfl",
+     "Playoff-clinching scenarios for Week 15 of 2026 NFL season"
+    ],
+    [
+     "NFL.com",
+     "nfl",
+     "NFL postseason probabilities: How Week 15 can impact AFC, NFC playoff pictures"
     ],
     [
      "CBS NFL",
      "nfl",
-     "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense"
-    ],
-    [
-     "Pro Football Rumors",
-     "nfl",
-     "Texans Claim DT Christian Barmore"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Christian Barmore Reportedly Claimed by Texans After Being Waived by Patriots"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Texans' Biggest Winners and Losers From Christian Barmore Addition"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Texans claim former Patriots DL Barmore off waivers"
-    ],
-    [
-     "AL.com",
-     "nfl",
-     "Houston Texans sign former Alabama defensive tackle Christian Barmore"
-    ],
-    [
-     "ClutchPoints",
-     "nfl",
-     "Ian Rapoport reveals why Texans claimed Christian Barmore off waivers"
-    ],
-    [
-     "Houston Chronicle",
-     "nfl",
-     "Texans claim defensive lineman Christian Barmore on waivers to boost run defense"
-    ],
-    [
-     "Boston Herald",
-     "nfl",
-     "Source: Patriots releasing DL Christian Barmore amid disappointing season"
+     "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios"
     ]
    ]
   },
@@ -1133,24 +1033,29 @@
    "title": "Former head of Croatian tennis banned for 18 years for match fixing",
    "sport": "other",
    "n": 11,
-   "score": 24.5,
+   "score": 25.7,
    "sources": [
     "AP News",
+    "Anadolu Ajans\u0131",
     "BBC",
     "BBC Sport",
     "ESPN",
+    "France 24",
     "Insider Sport",
-    "RFI",
     "The Athletic",
     "The Independent",
     "The New York Times",
     "Yahoo Sports",
-    "ubitennis",
-    "www.gamingintelligence.com"
+    "ubitennis"
    ],
    "members": [
     [
      "The Athletic",
+     "other",
+     "Former head of Croatian tennis banned for 18 years for match fixing"
+    ],
+    [
+     "The New York Times",
      "other",
      "Former head of Croatian tennis banned for 18 years for match fixing"
     ],
@@ -1165,6 +1070,21 @@
      "Former tennis chief banned for 18 years for match-fixing"
     ],
     [
+     "The New York Times",
+     "other",
+     "Former head of Croatian tennis banned for 18 years for match fixing"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Former head of Croatian tennis banned for 18 years for match fixing"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Former head of Croatian tennis banned for 18 years for match fixing"
+    ],
+    [
      "ESPN",
      "other",
      "Former Croatian tennis CEO banned 18 years for giving corrupt wild cards"
@@ -1173,6 +1093,16 @@
      "ESPN",
      "other",
      "Former Croatian tennis CEO banned 18 years for giving corrupt wild cards"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Former head of Croatian tennis banned for 18 years for match fixing"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Former head of Croatian tennis banned for 18 years for match fixing"
     ],
     [
      "BBC",
@@ -1193,36 +1123,276 @@
      "Yahoo Sports",
      "other",
      "Ex-Croatian tennis boss given 18-year ban after match-fixing probe"
+    ]
+   ]
+  },
+  {
+   "title": "Charania: Jokic Only Untouchable On Nuggets\u2019 Roster",
+   "sport": "nba",
+   "n": 8,
+   "score": 24.7,
+   "sources": [
+    "Bleacher Report",
+    "ClutchPoints",
+    "ESPN",
+    "Hoops Rumors",
+    "HoopsHype",
+    "Pro Football Network",
+    "TSN",
+    "theScore"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nba",
+     "Sources--Jokic is Nuggets' only untouchable in trade talks"
     ],
     [
-     "RFI",
-     "other",
-     "Former Croatian tennis CEO banned for match-fixing"
+     "ESPN",
+     "nba",
+     "Sources--Jokic is Nuggets' only untouchable in trade talks"
     ],
     [
-     "The Independent",
-     "other",
-     "Former tennis chief banned for 18 years after \u2018wildcard corruption\u2019"
+     "Hoops Rumors",
+     "nba",
+     "Charania: Jokic Only Untouchable On Nuggets\u2019 Roster"
     ],
     [
-     "ubitennis",
-     "other",
-     "Former Croatian Tennis Chief Jovanoski Handed 18-Year Ban For Match-Fixing"
+     "Bleacher Report",
+     "nba",
+     "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline"
     ],
     [
-     "BBC",
-     "other",
-     "Tennis match-fixing: Ex-Croatian chief Jovanoski banned for 18 years"
+     "HoopsHype",
+     "nba",
+     "Nuggets not eager to trade Jamal Murray"
     ],
     [
-     "Insider Sport",
-     "other",
-     "Vladimir Jovanoski banned 18 years for tennis match-fixing"
+     "Pro Football Network",
+     "nba",
+     "\u2018(Nikola) Joki\u0107 Should Be in Trade Talks Instead,\u2019 \u2018Bad Business\u2019 \u2013 NBA Fans React As ESPN\u2019s Shams C"
     ],
     [
-     "The Independent",
+     "TSN",
+     "nba",
+     "Report: Jokic is Nuggets\u2019 only untouchable in trade talks"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Rumor: Nuggets\u2019 Nikola Jokic untouchable, Jamal Murray discussed in trade circles"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Report: Jokic is Nuggets\u2019 only untouchable in trade talks"
+    ],
+    [
+     "theScore",
+     "nba",
+     "Report: Jokic the only Nuggets player off table in trade talks"
+    ]
+   ]
+  },
+  {
+   "title": "Scheffler wins fifth-straight PGA Tour Player of the Year award",
+   "sport": "other",
+   "n": 10,
+   "score": 24.1,
+   "sources": [
+    "Bleacher Report",
+    "CBS Sports",
+    "ESPN",
+    "Golfweek",
+    "Newsday",
+    "PGA Tour",
+    "Reuters",
+    "Sky Sports",
+    "Yahoo Sports",
+    "ziregolf.com"
+   ],
+   "members": [
+    [
+     "Reuters",
      "other",
-     "Croatian tennis rocked by match-fixing scandal as former chief is banned"
+     "Scheffler matches Woods with fifth straight PGA Tour Player of the Year award"
+    ],
+    [
+     "ESPN",
+     "other",
+     "Scheffler matches Woods with 5th straight PGA Tour Player of Year award"
+    ],
+    [
+     "Sky Sports",
+     "other",
+     "Scheffler wins fifth-straight PGA Tour Player of the Year award"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Scottie Scheffler wins fifth straight PGA Tour player of the year award"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Scottie Scheffler ties Tiger Woods with fifth PGA Tour Player of Year award"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Scottie Scheffler ties Tiger Woods' streak of Player of the Year honors; Kristoffer Reitan named ROY"
+    ],
+    [
+     "ESPN",
+     "other",
+     "Scheffler matches Woods with 5th straight PGA Tour Player of Year award"
+    ],
+    [
+     "Reuters",
+     "other",
+     "Scheffler matches Woods with fifth straight PGA Tour Player of the Year award"
+    ],
+    [
+     "Golfweek",
+     "other",
+     "Scottie Scheffler ties Tiger Woods with fifth straight PGA Tour Player of the Year award"
+    ],
+    [
+     "PGA Tour",
+     "other",
+     "Scottie Scheffler named 2026 PGA Tour Player of the Year, Kristoffer Reitan voted Rookie of the Year"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Scottie Scheffler wins fifth straight PGA Tour player of the year award"
+    ],
+    [
+     "Newsday",
+     "other",
+     "Scottie Scheffler joins Tiger as only players to win PGA Tour player of the year 5 straight times"
+    ],
+    [
+     "ziregolf.com",
+     "other",
+     "Scottie Scheffler Wins Fifth Straight PGA Tour Player of the Year, Ties Tiger Woods Record"
+    ],
+    [
+     "CBS Sports",
+     "other",
+     "Scottie Scheffler joins Tiger Woods with fifth straight PGA Tour Player of the Year award"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Scottie Scheffler ties Tiger Woods' streak of Player of the Year honors; Kristoffer Reitan named ROY"
+    ]
+   ]
+  },
+  {
+   "title": "With Packers Coach Matt LaFleur Perhaps on Thin Ice, Bills Show the Way",
+   "sport": "nfl",
+   "n": 12,
+   "score": 23.5,
+   "sources": [
+    "AP News",
+    "Biloxi Sun Herald",
+    "ClutchPoints",
+    "College Football Network",
+    "Globe and Mail",
+    "Milwaukee Journal Sentinel",
+    "Newsday",
+    "SB Nation",
+    "Sports Illustrated",
+    "TSN",
+    "The Washington Post",
+    "Yahoo NFL"
+   ],
+   "members": [
+    [
+     "Sports Illustrated",
+     "nfl",
+     "With Packers Coach Matt LaFleur Perhaps on Thin Ice, Bills Show the Way"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "nfl",
+     "Packers coach Matt LaFleur provides injury updates following loss to Bills"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "nfl",
+     "Loss to Dolphins would be reason for Packers Ed Policy to fire Matt LaFleur | Tom Silverstein"
+    ],
+    [
+     "The Washington Post",
+     "nfl",
+     "Bills place Dee Alford on IR after cornerback breaks forearm and wrist in win over Packers"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Bills Place Dee Alford on IR, Add Cornerback With Ties to Jim Leonhard Among 4 Moves"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Bills place CB Alford on IR with broken forearm, wrist from win over Packers"
+    ],
+    [
+     "Globe and Mail",
+     "nfl",
+     "Josh Allen gets back on track by overseeing the Bills\u2019 remarkable comeback win over Packers"
+    ],
+    [
+     "College Football Network",
+     "nfl",
+     "\u201cShould Not Have An MVP Vote\u201d \u201cPR is Crazy\u201d: NFL World Reacts as Dan Orlovsky Calls Out Josh Allen C"
+    ],
+    [
+     "SB Nation",
+     "nfl",
+     "The Bills need to get out of Josh Allen\u2019s way"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Was the officiating for Bills at Packers really that bad?"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "nfl",
+     "See Tucker Kraft and Brandon Cisse injuries from Packers loss to Bills"
+    ],
+    [
+     "Newsday",
+     "nfl",
+     "Packers' Tucker Kraft and Brandon Cisse get carted off the field in first quarter of game with Bills"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Bills\u2019 Greg Rousseau gets huge injury update from Joe Brady after missing Packers game"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Bills\u2019 Josh Allen huge rebound vs. Packers draws huge take from Rob Gronkowski"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "A 59-yard try, a burned timeout and the swing that fueled Bills\u2019 comeback that could bury Packers"
     ]
    ]
   },
@@ -1230,7 +1400,7 @@
    "title": "Lionel Messi named 2026 MLS MVP, completing historic three-peat",
    "sport": "soccer",
    "n": 17,
-   "score": 24.3,
+   "score": 23.4,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -1291,11 +1461,6 @@
      "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off"
     ],
     [
-     "AP News",
-     "soccer",
-     "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off"
-    ],
-    [
      "The Guardian US Sport",
      "soccer",
      "Lionel Messi becomes MLS\u2019s first-ever three-time MVP, winning his third straight"
@@ -1329,105 +1494,110 @@
      "Bleacher Report",
      "soccer",
      "Lionel Messi Makes History Winning MLS MVP Award, Check Out Full Stats from Record-Setting Season"
+    ],
+    [
+     "CBS Sports",
+     "soccer",
+     "MLS MVP: Inter Miami's Lionel Messi wins again, becomes first player in history to win award three t"
     ]
    ]
   },
   {
-   "title": "With Packers Coach Matt LaFleur Perhaps on Thin Ice, Bills Show the Way",
+   "title": "Buccaneers' Bucky Irving appears to announce retirement in Instagram post",
    "sport": "nfl",
    "n": 13,
-   "score": 24.0,
+   "score": 23.2,
    "sources": [
-    "AP News",
-    "Biloxi Sun Herald",
+    "Bleacher Report",
     "ClutchPoints",
     "College Football Network",
-    "Globe and Mail",
-    "Lexington Herald Leader",
-    "Milwaukee Journal Sentinel",
-    "Newsday",
+    "Diario AS",
+    "Fox News",
+    "LA Times Sports",
+    "NY Post Sports",
+    "Pro Football Network",
+    "Pro Football Rumors",
     "SB Nation",
-    "Sporting News",
     "Sports Illustrated",
-    "TSN",
-    "The Washington Post",
-    "Yardbarker"
+    "The Athletic",
+    "The Athletic NFL",
+    "Yahoo NFL"
    ],
    "members": [
     [
-     "Sports Illustrated",
+     "The Athletic",
      "nfl",
-     "With Packers Coach Matt LaFleur Perhaps on Thin Ice, Bills Show the Way"
+     "Buccaneers' Bucky Irving appears to announce retirement in Instagram post"
+    ],
+    [
+     "The Athletic NFL",
+     "nfl",
+     "Bucs\u2019 Bucky Irving appears to announce retirement in Instagram post"
+    ],
+    [
+     "Pro Football Rumors",
+     "nfl",
+     "Buccaneers RB Bucky Irving To Retire?"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Bucky Irving appears to stunningly announce retirement in middle of breakout season"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Bucky Irving Appears to Announce NFL Retirement in New Cryptic IG Post Amid Bucs Absence"
     ],
     [
      "Sports Illustrated",
      "nfl",
-     "Red Flags From January Resurfaced Again for Matt LaFleur\u2019s Packers vs. Bills"
+     "Buccaneers RB Bucky Irving Hints At Early Retirement in Cryptic Social Media Post"
     ],
     [
-     "Milwaukee Journal Sentinel",
+     "Pro Football Network",
      "nfl",
-     "Packers coach Matt LaFleur provides injury updates following loss to Bills"
+     "\u2018It\u2019s Gonna Be Tough To Get Back\u2019 \u2014 Packers\u2019 Super Bowl Champ Warns Bucky Irving After Bucs RB\u2019s Cry"
     ],
     [
-     "Lexington Herald Leader",
+     "LA Times Sports",
      "nfl",
-     "Loss to Dolphins would be reason for Packers Ed Policy to fire Matt LaFleur | Tom Silverstein"
+     "Buccaneers star Bucky Irving appears to hint at retirement in just his third NFL season"
     ],
     [
-     "The Washington Post",
+     "NY Post Sports",
      "nfl",
-     "Bills place Dee Alford on IR after cornerback breaks forearm and wrist in win over Packers"
+     "Bucky Irving gets even more cryptic on his NFL future as Buccaneers prepare with contingency plan"
     ],
     [
-     "Sports Illustrated",
+     "Bleacher Report",
      "nfl",
-     "Bills Place Dee Alford on IR, Add Cornerback With Ties to Jim Leonhard Among 4 Moves"
+     "Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement"
     ],
     [
-     "TSN",
+     "Bleacher Report",
      "nfl",
-     "Bills place CB Alford on IR with broken forearm, wrist from win over Packers"
-    ],
-    [
-     "Yardbarker",
-     "nfl",
-     "Bills Place CB Dee Alford On IR Among Four Moves"
-    ],
-    [
-     "Globe and Mail",
-     "nfl",
-     "Josh Allen gets back on track by overseeing the Bills\u2019 remarkable comeback win over Packers"
-    ],
-    [
-     "College Football Network",
-     "nfl",
-     "\u201cShould Not Have An MVP Vote\u201d \u201cPR is Crazy\u201d: NFL World Reacts as Dan Orlovsky Calls Out Josh Allen C"
-    ],
-    [
-     "SB Nation",
-     "nfl",
-     "The Bills need to get out of Josh Allen\u2019s way"
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "nfl",
-     "See Tucker Kraft and Brandon Cisse injuries from Packers loss to Bills"
-    ],
-    [
-     "Newsday",
-     "nfl",
-     "Packers' Tucker Kraft and Brandon Cisse get carted off the field in first quarter of game with Bills"
+     "Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement"
     ],
     [
      "ClutchPoints",
      "nfl",
-     "Bills\u2019 Greg Rousseau gets huge injury update from Joe Brady after missing Packers game"
+     "Did Bucky Irving retire? Latest post seems to confirm he\u2019s walking away"
     ],
     [
      "ClutchPoints",
      "nfl",
-     "Bills\u2019 Josh Allen huge rebound vs. Packers draws huge take from Rob Gronkowski"
+     "Emmanuel Acho urges Buccaneers to answer Bucky Irving\u2019s cries for help"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Buccaneers rumors: Tampa Bay preparing to play without Bucky Irving after cryptic posts"
     ]
    ]
   },
@@ -1435,7 +1605,7 @@
    "title": "Zibanejad scores in dying seconds as Rangers end Devils\u2019 10-game winning streak",
    "sport": "nhl",
    "n": 11,
-   "score": 24.0,
+   "score": 23.0,
    "sources": [
     "CBS Sports",
     "Daily Faceoff",
@@ -1528,10 +1698,111 @@
    ]
   },
   {
+   "title": "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense",
+   "sport": "nfl",
+   "n": 15,
+   "score": 22.9,
+   "sources": [
+    "AL.com",
+    "Bleacher Report",
+    "Boston Herald",
+    "CBS NFL",
+    "CBS Sports",
+    "ClutchPoints",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "Houston Chronicle",
+    "NBC Sports",
+    "Pro Football Rumors",
+    "Reuters",
+    "TSN",
+    "The Providence Journal",
+    "The Washington Post",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nfl",
+     "Texans claim former Patriots DL Christian Barmore off waivers"
+    ],
+    [
+     "CBS Sports",
+     "nfl",
+     "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Texans claim former Patriots DL Christian Barmore off waivers"
+    ],
+    [
+     "Reuters",
+     "nfl",
+     "Texans claim DL Christian Barmore off waivers from Patriots"
+    ],
+    [
+     "The Washington Post",
+     "nfl",
+     "Texans claim DT Christian Barmore off waivers from Patriots"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Texans claim Christian Barmore off of waivers"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Texans claim Christian Barmore off of waivers"
+    ],
+    [
+     "CBS NFL",
+     "nfl",
+     "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense"
+    ],
+    [
+     "Pro Football Rumors",
+     "nfl",
+     "Texans Claim DT Christian Barmore"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Christian Barmore Reportedly Claimed by Texans After Being Waived by Patriots"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Texans claim former Patriots DL Barmore off waivers"
+    ],
+    [
+     "AL.com",
+     "nfl",
+     "Houston Texans sign former Alabama defensive tackle Christian Barmore"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Ian Rapoport reveals why Texans claimed Christian Barmore off waivers"
+    ],
+    [
+     "Houston Chronicle",
+     "nfl",
+     "Texans claim defensive lineman Christian Barmore on waivers to boost run defense"
+    ],
+    [
+     "Boston Herald",
+     "nfl",
+     "Source: Patriots releasing DL Christian Barmore amid disappointing season"
+    ]
+   ]
+  },
+  {
    "title": "Erik Karlsson, amid controversy, leads Penguins to rout of Lightning",
    "sport": "nhl",
    "n": 12,
-   "score": 23.6,
+   "score": 22.6,
    "sources": [
     "AP News",
     "CBS Sports",
@@ -1621,100 +1892,97 @@
    ]
   },
   {
-   "title": "Bucs\u2019 Bucky Irving appears to announce retirement in Instagram post",
-   "sport": "nfl",
-   "n": 12,
-   "score": 22.5,
+   "title": "Brunson Wins AP Male Athlete Of Year After Knicks Title",
+   "sport": "nba",
+   "n": 9,
+   "score": 22.6,
    "sources": [
+    "AP News",
     "Bleacher Report",
-    "ClutchPoints",
-    "College Football Network",
-    "Diario AS",
+    "ESPN",
     "Fox News",
-    "LA Times Sports",
-    "Pro Football Network",
-    "Pro Football Talk",
-    "SB Nation",
-    "Sports Illustrated",
-    "The Athletic",
-    "The Athletic NFL",
+    "NBA.com",
+    "Reuters",
+    "Sportsnet.ca",
+    "The Arkansas Democrat-Gazette",
+    "Yahoo NBA",
     "Yahoo Sports"
    ],
    "members": [
     [
-     "The Athletic",
-     "other",
-     "Bucs\u2019 Bucky Irving appears to announce retirement in Instagram post"
+     "AP News",
+     "nba",
+     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73"
     ],
     [
      "Yahoo Sports",
-     "nfl",
-     "Bucs RB Bucky Irving appears to announce retirement: 'Closing a chapter'"
+     "nba",
+     "Brunson Wins AP Male Athlete Of Year After Knicks Title"
     ],
     [
-     "The Athletic NFL",
-     "nfl",
-     "Bucs\u2019 Bucky Irving appears to announce retirement in Instagram post"
+     "Reuters",
+     "nba",
+     "Knicks' Jalen Brunson named AP Male Athlete of Year"
     ],
     [
-     "Pro Football Talk",
-     "nfl",
-     "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement"
+     "AP News",
+     "nba",
+     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement"
+     "AP News",
+     "nba",
+     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "Bucky Irving Appears to Announce NFL Retirement in New Cryptic IG Post Amid Bucs Absence"
+     "ESPN",
+     "nba",
+     "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73"
     ],
     [
-     "Sports Illustrated",
-     "nfl",
-     "Buccaneers RB Bucky Irving Hints At Early Retirement in Cryptic Social Media Post"
+     "AP News",
+     "nba",
+     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
     ],
     [
-     "Pro Football Network",
-     "nfl",
-     "\u2018Holy Cow,\u2019 \u2018Just Hope He\u2019s Alright\u2019 \u2014 NFL World Reacts as Insider Delivers His Read on Bucs RB Buck"
+     "AP News",
+     "nba",
+     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
     ],
     [
-     "Pro Football Network",
-     "nfl",
-     "\u2018Maybe He\u2019s Just Quitting Social Media?\u2019 \u2018I See 3 Possibilities\u2019 \u2014 NFL Reporters Dissect Bucky Irvin"
+     "AP News",
+     "other",
+     "Jalen Brunson named AP Male Athlete of the Year"
     ],
     [
-     "Pro Football Network",
-     "nfl",
-     "\u2018It\u2019s Gonna Be Tough To Get Back\u2019 \u2014 Packers\u2019 Super Bowl Champ Warns Bucky Irving After Bucs RB\u2019s Cry"
+     "NBA.com",
+     "nba",
+     "Knicks' Jalen Brunson named AP Male Athlete of the Year"
     ],
     [
-     "LA Times Sports",
-     "nfl",
-     "Buccaneers star Bucky Irving appears to hint at retirement in just his third NFL season"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement"
+     "Yahoo NBA",
+     "nba",
+     "Jalen Brunson gets prestigious honor after leading Knicks to championship"
     ],
     [
      "Bleacher Report",
-     "nfl",
-     "Bucs Reportedly Preparing to Be Without Bucky Irving After Cryptic Posts Hinting at NFL Retirement"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Bucky Irving Posts Cryptic Messages, Photos on Instagram 2 Days After Bucs' Win vs. Ravens"
-    ],
-    [
-     "ClutchPoints",
-     "nfl",
-     "Buccaneers\u2019 Bucky Irving fans flames on retirement speculation with another cryptic post"
+     "nba",
+     "Jalen Brunson Named AP Male Athlete of the Year After Winning NBA Title with Knicks and Time's Award"
     ]
    ]
   },
@@ -1722,25 +1990,20 @@
    "title": "Mike McCarthy: No negatives to DK Metcalf's sideline exchange with Mason Rudolph",
    "sport": "nfl",
    "n": 10,
-   "score": 22.3,
+   "score": 22.4,
    "sources": [
     "College Football Network",
     "ESPN",
-    "Fox News",
     "NBC Sports",
     "PennLive",
     "Pro Football Network",
     "Pro Football Talk",
     "Saturday Down South",
     "Sports Illustrated",
+    "Yardbarker",
     "theScore"
    ],
    "members": [
-    [
-     "ESPN",
-     "nfl",
-     "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph"
-    ],
     [
      "ESPN",
      "nfl",
@@ -1792,293 +2055,208 @@
      "Steelers\u2019 Mason Rudolph reveals what happened during heated sideline moment with a frustrated DK Met"
     ],
     [
-     "Fox News",
+     "Yardbarker",
      "nfl",
-     "Travis Hunter gets last laugh with DK Metcalf after heated exchange in Jaguars' beatdown of Steelers"
+     "Steelers' Mike McCarthy backs both DK Metcalf, Mason Rudolph after sideline incident in loss to Jagu"
     ]
    ]
   },
   {
-   "title": "Tyson Fury vs. Anthony Joshua viewership number revealed",
-   "sport": "other",
-   "n": 9,
-   "score": 21.3,
+   "title": "Coleman nets OT winner as Wild beat Maple Leafs 3-2",
+   "sport": "nhl",
+   "n": 10,
+   "score": 22.1,
    "sources": [
-    "BBC",
-    "Bloody Elbow",
-    "Boxing Scene",
-    "DAZN",
-    "ESPN",
-    "MMA Fighting",
-    "Sherdog",
-    "The Independent",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "other",
-     "Anthony Joshua visits hometown hospital"
-    ],
-    [
-     "ESPN",
-     "other",
-     "Anthony Joshua visits Watford children's hospital after Tyson Fury win"
-    ],
-    [
-     "BBC",
-     "other",
-     "Boxing: Tyson Fury vs Anthony Joshua watched by 21 million, say Netflix"
-    ],
-    [
-     "BBC",
-     "other",
-     "Boxing: Tyson Fury vs Anthony Joshua watched by 21 million, say Netflix"
-    ],
-    [
-     "BBC",
-     "other",
-     "Boxing: Tyson Fury vs Anthony Joshua watched by 21 million, say Netflix"
-    ],
-    [
-     "DAZN",
-     "other",
-     "Tyson Fury carried injury into Anthony Joshua fight: Your daily boxing news round-up"
-    ],
-    [
-     "MMA Fighting",
-     "other",
-     "Tyson Fury vs. Anthony Joshua viewership number revealed"
-    ],
-    [
-     "The Independent",
-     "other",
-     "Anthony Joshua brings title belt and Christmas cheer to hospital children\u2019s ward"
-    ],
-    [
-     "BBC",
-     "other",
-     "Boxing: Tyson Fury vs Anthony Joshua watched by 21 million, say Netflix"
-    ],
-    [
-     "BBC",
-     "other",
-     "Boxing: Tyson Fury vs Anthony Joshua watched by 21 million, say Netflix"
-    ],
-    [
-     "Sherdog",
-     "other",
-     "Sean O\u2019Malley rips Tyson Fury vs. Anthony Joshua fight over rumored paydays"
-    ],
-    [
-     "Boxing Scene",
-     "other",
-     "Tyson Fury sparring partner Jarrell Miller suspects injury affected Anthony Joshua defeat"
-    ],
-    [
-     "Bloody Elbow",
-     "other",
-     "Turki Alalshikh disputes reported $202 million Tyson Fury vs. Anthony Joshua fighter payroll"
-    ],
-    [
-     "DAZN",
-     "other",
-     "Tyson Fury carried injury into Anthony Joshua fight: Your daily boxing news round-up"
-    ]
-   ]
-  },
-  {
-   "title": "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics \u2013 but futsal may get call",
-   "sport": "other",
-   "n": 12,
-   "score": 20.8,
-   "sources": [
-    "BBC Sport",
+    "CBS Sports",
     "Globe and Mail",
-    "Inside Lacrosse",
-    "Japan Wire by Kyodo News",
-    "Korea JoongAng Daily",
-    "NBC Sports",
+    "NHL.com",
     "Reuters",
+    "Sportsnet",
     "TSN",
-    "The Guardian US Sport",
+    "The Athletic",
+    "The New York Times",
+    "The Washington Post",
     "Toronto Star",
-    "chinadailyhk",
-    "ziregolf.com"
+    "Yahoo NHL"
    ],
    "members": [
     [
      "Reuters",
-     "other",
-     "Disciplines in contention for Brisbane 2032 Olympics"
-    ],
-    [
-     "The Guardian US Sport",
      "nhl",
-     "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics \u2013 but futsal may get call"
+     "Wild rally late, nip Maple Leafs in OT on Blake Coleman's goal"
     ],
     [
-     "BBC Sport",
+     "The Washington Post",
      "nhl",
-     "Hockey and equestrian miss out on automatic 2032 Olympics spots"
+     "Ryan Hartman scores twice and Blake Coleman nets game-winner in OT as Wild beat Maple Leafs 3-2"
     ],
     [
-     "NBC Sports",
-     "other",
-     "IOC board sets 18 sport disciplines to be evaluated for Brisbane 2032 Olympic spots"
+     "NHL.com",
+     "nhl",
+     "Hartman\u2019s second goal ties it late, Wild edge Maple Leafs in OT"
     ],
     [
-     "NBC Sports",
-     "other",
-     "IOC board sets 18 sport disciplines to be evaluated for Brisbane 2032 Olympic spots"
+     "NHL.com",
+     "nhl",
+     "Coleman ends it with OT-winning goal"
     ],
     [
-     "ziregolf.com",
-     "other",
-     "Golf Could Be Cut From the 2032 Olympics After IOC Leaves It Off Brisbane's Guaranteed List"
+     "NHL.com",
+     "nhl",
+     "Maple Leafs at Wild projected lineups"
     ],
     [
-     "Reuters",
-     "other",
-     "Disciplines in contention for Brisbane 2032 Olympics"
+     "CBS Sports",
+     "nhl",
+     "Blake Coleman's OT goal lifts Wild past Maple Leafs 3-2"
     ],
     [
-     "Japan Wire by Kyodo News",
-     "other",
-     "Baseball-softball, karate among 9 candidates for 2032 Brisbane Olympics"
+     "Sportsnet",
+     "nhl",
+     "Maple Leafs fall to Wild in OT as another one-goal game slips away"
     ],
     [
-     "Korea JoongAng Daily",
-     "other",
-     "Tradition holds no guarantees for event inclusion as IOC reshapes Olympics for Brisbane 2032"
+     "Sportsnet",
+     "nhl",
+     "Wild\u2019s Hartman has goal called off vs. Maple Leafs due to unmoored net"
     ],
     [
-     "Inside Lacrosse",
-     "other",
-     "Lacrosse's Path For Brisbane 2032 Olympics Will Go Through Host Committee"
-    ],
-    [
-     "chinadailyhk",
-     "other",
-     "IOC proposes 38 disciplines for Brisbane 2032; Golf, equestrian left waiting"
+     "Sportsnet",
+     "nhl",
+     "Wild\u2019s Coleman scores breakaway OT-winner after Maple Leafs miss 2-on-1 chance"
     ],
     [
      "TSN",
-     "other",
-     "Lacrosse excluded from initial 2032 Brisbane Olympics program after returning for 2028"
+     "nhl",
+     "Hartman scores twice, Coleman nets OT winner as Wild rally past Maple Leafs"
+    ],
+    [
+     "TSN",
+     "nhl",
+     "Coleman\u2019s OT goal caps off come-from-behind victory for Wild over Maple Leafs"
     ],
     [
      "Globe and Mail",
-     "other",
-     "Lacrosse excluded from core Brisbane Olympics program"
+     "nhl",
+     "Coleman nets OT winner as Wild beat Maple Leafs 3-2"
     ],
     [
      "Toronto Star",
+     "nhl",
+     "Maple Leafs vs. Wild: Anthony Stolarz steals a point, then blames himself in Minnesota mismatch"
+    ],
+    [
+     "Toronto Star",
+     "nhl",
+     "Hartman scores twice, Coleman nets OT winner as Wild beat Maple Leafs 3-2"
+    ],
+    [
+     "The Athletic",
      "other",
-     "Lacrosse excluded from initial 2032 Brisbane Olympics program after returning for \u201828"
+     "Ryan Hartman says comment on William Nylander cheating behind defense was 'nothing against him'"
     ]
    ]
   },
   {
-   "title": "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says",
-   "sport": "nba",
-   "n": 8,
-   "score": 20.4,
+   "title": "TPC Twin Cities staying on PGA Tour as 3M Open elevated to Championship Series",
+   "sport": "other",
+   "n": 10,
+   "score": 21.8,
    "sources": [
-    "Athlon Sports",
-    "Bleacher Report",
+    "CBS News",
     "ESPN",
-    "IndyStar",
-    "Pro Football Network",
-    "RealGM",
+    "Golf Channel",
+    "PGA Tour",
+    "Reuters",
+    "Sportcal",
     "TSN",
-    "The Athletic",
-    "The Athletic NBA",
-    "The New York Times"
+    "The Washington Post",
+    "Yahoo Sports",
+    "kaaltv.com"
    ],
    "members": [
     [
-     "The Athletic",
-     "nba",
-     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+     "Reuters",
+     "other",
+     "PGA Tour adds 3M Open to Championship Series in '28"
     ],
     [
-     "The Athletic NBA",
-     "nba",
-     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Pacers assistant Jenny Boucek not a candidate for WNBA's Fever job"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+     "The Washington Post",
+     "other",
+     "3M Open in Minnesota began in 2019 and now has elite status on the PGA Tour"
     ],
     [
      "ESPN",
-     "nba",
-     "Pacers assistant Jenny Boucek not a candidate for WNBA's Fever job"
+     "other",
+     "PGA Tour raises 3M Open to Championship Series tier for '28"
     ],
     [
-     "The New York Times",
-     "nba",
-     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+     "Yahoo Sports",
+     "other",
+     "3M Open to join PGA Tour Championship Series starting in 2028"
     ],
     [
-     "The New York Times",
-     "nba",
-     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+     "Yahoo Sports",
+     "other",
+     "3M Open to join PGA Tour's Championship Series in 2028"
     ],
     [
-     "The New York Times",
-     "nba",
-     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+     "Yahoo Sports",
+     "other",
+     "PGA Tour makes surprise addition to 2028 Championship Series slate"
     ],
     [
-     "The New York Times",
-     "nba",
-     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+     "Yahoo Sports",
+     "other",
+     "Minnesota's 3M Open is about to become a much bigger deal on the PGA Tour"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "Pacers' Jenny Boucek 'Will Not Be a Candidate' for Fever to Replace Stephanie White, Carlisle Says"
+     "PGA Tour",
+     "other",
+     "PGA Tour adds 3M Open to Championship Series schedule beginning in 2028"
     ],
     [
-     "Pro Football Network",
-     "nba",
-     "\u2018Disappointing,\u2019 \u2018His Tone Is Nasty\u2019 \u2014 Linda Cohn, WNBA Fans Sound Off on Pacers HC Rick Carlisle Sh"
+     "ESPN",
+     "other",
+     "PGA Tour raises 3M Open to Championship Series tier for '28"
     ],
     [
-     "Pro Football Network",
-     "nba",
-     "\u2018Terrible PR Person,\u2019 \u2018Bad Answer and Look\u2019 \u2014 Jason Whitlock Sounds Off As Rick Carlisle Bluntly Rul"
+     "Sportcal",
+     "other",
+     "Minnesota\u2019s 3M Open added to PGA Tour Championship Series from 2028"
     ],
     [
-     "Pro Football Network",
-     "nba",
-     "\u2018A Great Candidate for NBA Teams\u2019 \u2014 Pacers HC Rick Carlisle Reveals Assistant Coach Jenny Boucek Wil"
+     "Golf Channel",
+     "other",
+     "3M Open gets PGA Tour Championship Series status for 2028"
+    ],
+    [
+     "kaaltv.com",
+     "other",
+     "Minnesota\u2019s 3M Open gets major PGA Tour upgrade with Championship Series selection"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "3M Open to join PGA Tour Championship Series starting in 2028"
     ],
     [
      "TSN",
-     "nba",
-     "Pacers assistant Boucek not a candidate for WNBA\u2019s Fever job"
+     "other",
+     "TPC Twin Cities staying on PGA Tour as 3M Open elevated to Championship Series"
     ],
     [
-     "IndyStar",
-     "nba",
-     "Pacers coach Rick Carlisle says assistant Jenny Boucek not a candidate for Fever job"
+     "CBS News",
+     "other",
+     "Minnesota's 3M Open selected for PGA Tour Championship Series beginning in 2028"
     ]
    ]
   },
   {
    "title": "QB Dante Moore To Remain At Oregon For 2027 Season",
    "sport": "nfl",
-   "n": 9,
-   "score": 20.2,
+   "n": 10,
+   "score": 21.7,
    "sources": [
     "Bleacher Report",
     "CBS College Football",
@@ -2089,6 +2267,7 @@
     "Pro Football Rumors",
     "Sacramento Bee",
     "Saturday Down South",
+    "Sports Illustrated",
     "Yahoo Sports"
    ],
    "members": [
@@ -2116,6 +2295,11 @@
      "Pro Football Rumors",
      "nfl",
      "QB Dante Moore To Remain At Oregon For 2027 Season"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "2027 NFL Draft: Drew Mestemaker to Dante Moore, 4 Big QB Decisions Reshaping the Class"
     ],
     [
      "LA Times Sports",
@@ -2155,192 +2339,426 @@
    ]
   },
   {
-   "title": "Tage Thompson scores on a breakaway in OT and Sabres beat Flames 4-3 after blowing late lead",
-   "sport": "nhl",
-   "n": 11,
-   "score": 20.1,
+   "title": "Rockets Check-in, What to make of the Thunder & Warriors + Fever move on from Stephanie White, WNBA schedule r",
+   "sport": "nba",
+   "n": 8,
+   "score": 21.5,
    "sources": [
-    "Buffalo News",
-    "CBS Sports",
+    "College Football Network",
+    "Defector",
+    "Fox News",
+    "IndyStar",
+    "Just Women's Sports",
+    "MARCA",
+    "NBC News",
+    "Yahoo NBA",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "Yahoo Sports",
+     "other",
+     "Fever set non-negotiables for Stephanie White's replacement"
+    ],
+    [
+     "Defector",
+     "media",
+     "Stephanie White Is The Latest Fever Employee Out The Door"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Rockets Check-in, What to make of the Thunder & Warriors + Fever move on from Stephanie White, WNBA "
+    ],
+    [
+     "NBC News",
+     "nba",
+     "WNBA\u2019s Indiana Fever fires coach Stephanie White"
+    ],
+    [
+     "Just Women's Sports",
+     "other",
+     "Fever Fires Coach Stephanie White as GM Becky Bonner Reshapes Staff"
+    ],
+    [
+     "NBC News",
+     "nba",
+     "WNBA\u2019s Indiana Fever fires coach Stephanie White"
+    ],
+    [
+     "College Football Network",
+     "cfb",
+     "\u201cNow don\u2019t re-sign Kelsey Mitchell/Sophie Cunningham\u201d \u2013 Fever Fans Make Demands Clear To Becky Bonne"
+    ],
+    [
+     "IndyStar",
+     "nba",
+     "Stephanie White won't return as Indiana Fever coach. What we know"
+    ],
+    [
+     "MARCA",
+     "nba",
+     "Caitlin Clark and the Fever evaluate leading head coach options after dismissing Stephanie White"
+    ],
+    [
+     "Fox News",
+     "nba",
+     "Stephanie White had to go, but Caitlin Clark deserves plenty of blame for the Fever's shortcomings"
+    ]
+   ]
+  },
+  {
+   "title": "Victor Wembanyama goes off late for Spurs to deliver another tough loss to Cavaliers",
+   "sport": "nba",
+   "n": 9,
+   "score": 21.1,
+   "sources": [
+    "AP News",
     "ClutchPoints",
+    "NBA.com",
+    "Reuters",
+    "Sports Illustrated",
+    "Sportsnet",
+    "TSN",
+    "Yahoo NBA",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "AP News",
+     "nba",
+     "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Victor Wembanyama dominates in Spurs' comeback win against Cavaliers"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Diving deeper into Cavs 117-113 loss to Spurs: We\u2019ve never seen a player like Victor Wembanyama"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Victor Wembanyama goes off late for Spurs to deliver another tough loss to Cavaliers"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "4 Keys to the Raptors Containing Victor Wembanyama and Stealing a Win From the Spurs"
+    ],
+    [
+     "Sportsnet",
+     "nba",
+     "Wembanyama takes control in 4th quarter as Spurs rally to beat Cavaliers"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Wembanyama takes control in fourth quarter as Spurs rally for victory over Cavaliers"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Victor Wembanyama silences the haters with clutch performance in Spurs\u2019 win over Cavs"
+    ],
+    [
+     "Yardbarker",
+     "nba",
+     "Victor Wembanyama beats his 29th NBA team in Spurs comeback win"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "San Antonio Spurs vs Cleveland Cavaliers Dec 15, 2026 Box Scores"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Denver Nuggets vs Portland Trail Blazers Dec 15, 2026 Box Scores"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "It\u2019s time for Basketball: San Antonio Spurs at Cleveland Cavaliers"
+    ]
+   ]
+  },
+  {
+   "title": "Baker becomes IPL's most expensive England player & Stokes returns",
+   "sport": "other",
+   "n": 8,
+   "score": 20.9,
+   "sources": [
+    "BBC",
+    "BBC Sport",
+    "Cricinfo",
     "ESPN",
-    "Globe and Mail",
+    "Hindustan Times",
+    "Houston Chronicle",
+    "Open Magazine",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "other",
+     "MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history"
+    ],
+    [
+     "BBC Sport",
+     "other",
+     "Baker becomes IPL's most expensive England player & Stokes returns"
+    ],
+    [
+     "BBC",
+     "other",
+     "IPL auction: Ben Stokes signed & Sonny Baker most expensive England player"
+    ],
+    [
+     "Houston Chronicle",
+     "other",
+     "Fast bowler Matheesha Pathirana becomes most expensive player ever at IPL auction"
+    ],
+    [
+     "Cricinfo",
+     "other",
+     "Siddharth Joon breaks IPL auction record for most expensive uncapped player"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "IPL mini-auction 2027: Top 10 most expensive players listed"
+    ],
+    [
+     "Open Magazine",
+     "other",
+     "Siddharth Joon Becomes IPL's Most Expensive Uncapped Player with \u20b919.75 Crore LSG Bid"
+    ],
+    [
+     "Open Magazine",
+     "other",
+     "IPL 2027 Auction | From being left out to \u20b915 crore: How Nahid Rana became Bangladesh's most expensi"
+    ],
+    [
+     "Hindustan Times",
+     "other",
+     "Matheesha Pathirana scripts history in IPL auction: List of 10 most expensive buys | Cricket"
+    ],
+    [
+     "BBC",
+     "other",
+     "IPL auction: Ben Stokes signed & Sonny Baker most expensive England player"
+    ],
+    [
+     "Houston Chronicle",
+     "other",
+     "Fast bowler Matheesha Pathirana becomes most expensive player ever at IPL auction"
+    ]
+   ]
+  },
+  {
+   "title": "JJ Peterka's goal in closing seconds of OT lifts Bruins past Panthers, 4-3",
+   "sport": "nhl",
+   "n": 9,
+   "score": 20.6,
+   "sources": [
+    "Boston Globe Sports",
+    "Boston Herald",
+    "CBS Sports",
     "NHL.com",
     "Reuters",
     "Sportsnet",
     "TSN",
-    "Yahoo NHL",
-    "theScore"
+    "The Washington Post",
+    "Yahoo NHL"
    ],
    "members": [
     [
      "Reuters",
      "nhl",
-     "Sabres blow 3rd-period lead, edge Flames in OT on Tage Thompson's goal"
+     "JJ Peterka\u2019s late OT goal rallies Bruins past Panthers"
+    ],
+    [
+     "The Washington Post",
+     "nhl",
+     "Beat the clock: Bruins' JJ Peterka charges in for OT winner with 3 seconds left"
     ],
     [
      "NHL.com",
      "nhl",
-     "At the Horn | Sabres 4 - Flames 3 (OT)"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Tage Thompson scores on a breakaway in OT and Sabres beat Flames 4-3 after blowing late lead"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
-     "Tage Thompson scores in OT as Sabres recover to edge Flames 4-3"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Thompson scores on breakaway in overtime as Sabres edge Flames"
-    ],
-    [
-     "Globe and Mail",
-     "nhl",
-     "Thompson scores in OT as Sabres edge Flames 4-3"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Thompson scores on breakaway in overtime as Sabres edge Flames"
-    ],
-    [
-     "Buffalo News",
-     "nhl",
-     "After Sabres' late implosion, Tage Thompson channels the anger into an OT winner"
-    ],
-    [
-     "ESPN",
-     "nhl",
-     "Flames' Jonathan Huberdeau (hip) makes season debut vs. Sabres"
-    ],
-    [
-     "ESPN",
-     "nhl",
-     "Flames' Jonathan Huberdeau (hip) makes season debut vs. Sabres"
-    ],
-    [
-     "ESPN",
-     "nhl",
-     "Flames' Jonathan Huberdeau (hip) to make season debut Tuesday"
+     "Peterka scores with three seconds left in OT, Bruins rally past Panthers"
     ],
     [
      "NHL.com",
      "nhl",
-     "Huberdeau makes season debut for Flames at Sabres"
+     "Peterka Scores Overtime Winner in 4-3 Comeback Against Panthers | Boston Bruins"
     ],
     [
      "Yahoo NHL",
      "nhl",
-     "Jonathan Huberdeau Set to Return to Flames Lineup Against Sabres"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Flames forward Jonathan Huberdeau to make his season debut Tuesday night against the Buffalo Sabres"
+     "JJ Peterka's goal in closing seconds of OT lifts Bruins past Panthers, 4-3"
     ],
     [
      "CBS Sports",
      "nhl",
-     "Jonathan Huberdeau could make season debut as Flames visit Sabres"
+     "Bruins rally past Panthers on JJ Peterka's late overtime winner"
+    ],
+    [
+     "Sportsnet",
+     "nhl",
+     "Peterka wins it for Bruins with three seconds left in overtime vs. Panthers"
+    ],
+    [
+     "Sportsnet",
+     "nhl",
+     "NHL Roundup: Peterka\u2019s OT goal in closing seconds lifts Bruins past Panthers"
+    ],
+    [
+     "TSN",
+     "nhl",
+     "Peterka\u2019s goal in closing seconds of OT lifts Bruins past Panthers"
+    ],
+    [
+     "Boston Globe Sports",
+     "nhl",
+     "JJ Peterka\u2019s dazzling OT goal is the winner, and other observations from the Bruins\u2019 biggest victory"
+    ],
+    [
+     "Boston Globe Sports",
+     "nhl",
+     "JJ Peterka\u2019s dazzling OT goal is the winner, and other observations from the Bruins\u2019 biggest victory"
+    ],
+    [
+     "Boston Globe Sports",
+     "nhl",
+     "JJ Peterka\u2019s dazzling OT goal is the winner, and other observations from the Bruins\u2019 biggest victory"
+    ],
+    [
+     "Boston Globe Sports",
+     "nhl",
+     "Bruins rally for two goals to tie in third period, then beat the Panthers in overtime on a JJ Peterk"
+    ],
+    [
+     "Boston Globe Sports",
+     "nhl",
+     "JJ Peterka\u2019s dazzling OT goal is the winner, and other observations from the Bruins\u2019 biggest victory"
+    ],
+    [
+     "Boston Globe Sports",
+     "nhl",
+     "Bruins rally for two goals to tie in third period, then beat the Panthers in overtime on a JJ Peterk"
     ]
    ]
   },
   {
-   "title": "Arsenal confirm Jurrien Timber's new contract until 2031",
-   "sport": "soccer",
-   "n": 8,
-   "score": 19.8,
+   "title": "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources",
+   "sport": "nba",
+   "n": 7,
+   "score": 19.9,
    "sources": [
+    "AP News",
     "ESPN",
-    "Football London",
-    "Goal.com",
-    "London Evening Standard",
-    "RealGM",
-    "Sky Sports",
+    "Hoops Rumors",
+    "Sports Illustrated",
+    "Sportsnet",
+    "TSN",
     "The Athletic",
-    "The New York Times",
-    "Yahoo Soccer"
+    "The Athletic NBA",
+    "The New York Times"
    ],
    "members": [
     [
      "The Athletic",
-     "soccer",
-     "Arsenal confirm Jurrien Timber's new contract until 2031"
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Damian Lillard says he doesn\u2019t have a blood clot as Blazers await clearance for his return"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Damian Lillard says he doesn\u2019t have a blood clot as Blazers await clearance for his return"
     ],
     [
      "ESPN",
-     "soccer",
-     "Jurri\u00ebn Timber signs new Arsenal contract through to 2031"
+     "nba",
+     "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot"
+    ],
+    [
+     "The Athletic NBA",
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
     ],
     [
      "ESPN",
-     "soccer",
-     "Jurri\u00ebn Timber signs new Arsenal contract through to 2031"
+     "nba",
+     "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+     "nba",
+     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
     ],
     [
-     "Sky Sports",
-     "soccer",
-     "'We're not at our top yet' - Timber signs new Arsenal contract"
+     "Hoops Rumors",
+     "nba",
+     "Damian Lillard Being Assessed By Fitness-To-Play Panel"
     ],
     [
-     "Yahoo Soccer",
-     "soccer",
-     "Jurrien Timber becomes latest star player to sign Arsenal contract extension"
+     "Sports Illustrated",
+     "nba",
+     "Everything We Know About Damian Lillard's Injury, Blazers Return"
     ],
     [
-     "Yahoo Soccer",
-     "soccer",
-     "Arsenal confirm 25yo\u2019s new contract to 2031"
-    ],
-    [
-     "Goal.com",
-     "soccer",
-     "Official: Arsenal extend star's contract"
-    ],
-    [
-     "RealGM",
-     "soccer",
-     "Jurrien Timber, Arsenal Agree To Five-Year Contract Extension"
-    ],
-    [
-     "Football London",
-     "soccer",
-     "Arsenal confirm Jurrien Timber contract extension with two more new deals on agenda"
-    ],
-    [
-     "London Evening Standard",
-     "soccer",
-     "Jurrien Timber signs new Arsenal contract as Gunners continue push to keep core of title-winning squ"
+     "Sportsnet",
+     "nba",
+     "Lillard says he doesn\u2019t have blood clot as Trail Blazers await clearance for his return"
     ]
    ]
   },
@@ -2348,7 +2766,7 @@
    "title": "Blazers star Damian Lillard under NBA medical review for possibility of new blood clot in calf, per report",
    "sport": "nba",
    "n": 12,
-   "score": 19.8,
+   "score": 19.1,
    "sources": [
     "Bleacher Report",
     "CBS NBA",
@@ -2360,11 +2778,11 @@
     "OregonLive.com",
     "RealGM",
     "Reuters",
+    "SLAM Online",
     "The Athletic",
     "The Athletic NBA",
     "The New York Times",
-    "Yahoo NBA",
-    "slamonline.com"
+    "Yahoo NBA"
    ],
    "members": [
     [
@@ -2445,10 +2863,198 @@
    ]
   },
   {
+   "title": "Arsenal confirm Jurrien Timber's new contract until 2031",
+   "sport": "soccer",
+   "n": 8,
+   "score": 19.0,
+   "sources": [
+    "ESPN",
+    "Football London",
+    "Goal.com",
+    "London Evening Standard",
+    "RealGM",
+    "Sky Sports",
+    "The Athletic",
+    "The New York Times",
+    "Yahoo Soccer"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "soccer",
+     "Arsenal confirm Jurrien Timber's new contract until 2031"
+    ],
+    [
+     "ESPN",
+     "soccer",
+     "Jurri\u00ebn Timber signs new Arsenal contract through to 2031"
+    ],
+    [
+     "ESPN",
+     "soccer",
+     "Jurri\u00ebn Timber signs new Arsenal contract through to 2031"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Arsenal confirm Jurrien Timber\u2019s new contract until 2031"
+    ],
+    [
+     "Sky Sports",
+     "soccer",
+     "'We're not at our top yet' - Timber signs new Arsenal contract"
+    ],
+    [
+     "Yahoo Soccer",
+     "soccer",
+     "Jurrien Timber becomes latest star player to sign Arsenal contract extension"
+    ],
+    [
+     "Goal.com",
+     "soccer",
+     "Official: Arsenal extend star's contract"
+    ],
+    [
+     "RealGM",
+     "soccer",
+     "Jurrien Timber, Arsenal Agree To Five-Year Contract Extension"
+    ],
+    [
+     "Football London",
+     "soccer",
+     "Arsenal confirm Jurrien Timber contract extension with two more new deals on agenda"
+    ],
+    [
+     "London Evening Standard",
+     "soccer",
+     "Jurrien Timber signs new Arsenal contract as Gunners continue push to keep core of title-winning squ"
+    ],
+    [
+     "London Evening Standard",
+     "soccer",
+     "\u2018Trust me\u2019: Jurrien Timber makes exciting Arsenal claim after new contract announcement"
+    ]
+   ]
+  },
+  {
+   "title": "IPL 2027 auction: Full list of players sold in Goa",
+   "sport": "other",
+   "n": 9,
+   "score": 19.0,
+   "sources": [
+    "Business Standard",
+    "Hindustan Times",
+    "India Today",
+    "NDTV Profit",
+    "The Federal",
+    "The Hindu",
+    "The Indian Express",
+    "The Times of India",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "Yahoo Sports",
+     "other",
+     "IPL 2027 mini auction results: Complete list of players sold"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "IPL 2027 mini auction results: Complete list of players unsold"
+    ],
+    [
+     "The Federal",
+     "other",
+     "IPL 2027 auction: Full list of players sold in Goa"
+    ],
+    [
+     "The Hindu",
+     "other",
+     "IPL Auction 2027: Full list of sold, unsold players"
+    ],
+    [
+     "The Indian Express",
+     "other",
+     "IPL Auction 2027 Sold and Unsold Players List: MI bet house on Pathirana; Stokes to KKR"
+    ],
+    [
+     "India Today",
+     "other",
+     "IPL 2027 Auction: Full list of players sold and unsold in Goa"
+    ],
+    [
+     "NDTV Profit",
+     "other",
+     "IPL 2027 Auction: Full List Of Unsold Players So Far"
+    ],
+    [
+     "Hindustan Times",
+     "other",
+     "Full list of sold and unsold players at IPL 2027 auction (updated live): Delhi Capitals splash INR 2"
+    ],
+    [
+     "The Times of India",
+     "other",
+     "IPL Auction 2027: Full list of sold and unsold players for all teams"
+    ],
+    [
+     "NDTV Profit",
+     "other",
+     "CSK Squad For IPL 2027: Complete List Of Chennai Super Kings Players After Auction"
+    ],
+    [
+     "The Times of India",
+     "other",
+     "IPL 2027 auction: Complete list of players, set-wise breakdown and base prices"
+    ],
+    [
+     "The Hindu",
+     "other",
+     "RCB squad, IPL auction 2027: Full list of players bought, retained and more"
+    ],
+    [
+     "NDTV Profit",
+     "other",
+     "RCB Squad For IPL 2027: Complete List Of Royal Challengers Bengaluru Players After Auction"
+    ],
+    [
+     "NDTV Profit",
+     "other",
+     "RR Squad For IPL 2027: Complete List Of Rajasthan Royals Players After Auction"
+    ],
+    [
+     "Business Standard",
+     "other",
+     "IPL 2027 auction live streaming: Full list of sold, unsold players big buys"
+    ]
+   ]
+  },
+  {
    "title": "Ole Miss hires former California head coach Tosh Lupoi as defensive coordinator",
    "sport": "cfb",
    "n": 8,
-   "score": 19.7,
+   "score": 18.9,
    "sources": [
     "Charlotte Observer",
     "ESPN",
@@ -2516,11 +3122,6 @@
      "What Pete Golding is looking for in Ole Miss\u2019 next two coordinators"
     ],
     [
-     "Hotty Toddy",
-     "cfb",
-     "Pete Golding reveals his ideal timeline for hiring Ole Miss\u2019 new coordinators"
-    ],
-    [
      "Raleigh News & Observer",
      "other",
      "Ole Miss hires former Cal coach Tosh Lupoi as DC"
@@ -2539,6 +3140,11 @@
      "Lexington Herald Leader",
      "other",
      "Ole Miss hires former Cal coach Tosh Lupoi as DC"
+    ],
+    [
+     "Saturday Down South",
+     "cfb",
+     "Ole Miss announces hiring of Tosh Lupoi as new defensive coordinator"
     ]
    ]
   },
@@ -2546,7 +3152,7 @@
    "title": "Capitals surge to a fifth straight win, beating the Stars 3-1 behind Protas and Ovechkin",
    "sport": "nhl",
    "n": 9,
-   "score": 19.7,
+   "score": 18.9,
    "sources": [
     "CBS Sports",
     "ClutchPoints",
@@ -2607,96 +3213,269 @@
    ]
   },
   {
-   "title": "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973",
-   "sport": "nba",
+   "title": "Blake, Stankoven lead Hurricanes past Blue Jackets for fifth straight win",
+   "sport": "nhl",
    "n": 9,
-   "score": 19.1,
+   "score": 18.6,
    "sources": [
-    "AP News",
-    "Bleacher Report",
-    "ESPN",
-    "Fox News",
-    "NBA.com",
+    "CBS Sports",
+    "Cleveland.com Sports",
+    "NHL.com",
+    "PuckGM | PuckPedia",
+    "Raleigh News & Observer",
     "Reuters",
-    "Sportsnet.ca",
-    "The Arkansas Democrat-Gazette",
-    "Yahoo NBA"
+    "TSN",
+    "The Washington Post",
+    "theScore"
    ],
    "members": [
     [
-     "AP News",
-     "nba",
-     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+     "Reuters",
+     "nhl",
+     "Hurricanes win fifth straight, rout Blue Jackets"
     ],
     [
-     "AP News",
-     "nba",
-     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+     "The Washington Post",
+     "nhl",
+     "Blake, Stankoven lead Hurricanes past Blue Jackets 8-2 for fifth straight win"
     ],
     [
-     "AP News",
-     "nba",
-     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+     "NHL.com",
+     "nhl",
+     "Blake extends point streak to 11, Hurricanes defeat Blue Jackets"
+    ],
+    [
+     "NHL.com",
+     "nhl",
+     "Hurricanes at Blue Jackets projected lineups"
+    ],
+    [
+     "CBS Sports",
+     "nhl",
+     "Hurricanes rout Blue Jackets 8-2 for fifth straight win"
+    ],
+    [
+     "TSN",
+     "nhl",
+     "Blake, Stankoven lead Hurricanes past Blue Jackets for fifth straight win"
+    ],
+    [
+     "TSN",
+     "nhl",
+     "Blake, Stankoven help Hurricanes rout Blue Jackets for fifth straight win"
+    ],
+    [
+     "Cleveland.com Sports",
+     "nhl",
+     "Blue Jackets blown out by Jackson Blake and the Hurricanes, 8-2"
+    ],
+    [
+     "Raleigh News & Observer",
+     "nhl",
+     "Columbus Blue Jackets face crossroads after 8-2 loss to Carolina Hurricanes"
+    ],
+    [
+     "theScore",
+     "nhl",
+     "Blake, Stankoven lead Hurricanes past Blue Jackets for 5th straight win"
+    ],
+    [
+     "theScore",
+     "nhl",
+     "Blake, Stankoven lead Hurricanes past Blue Jackets for 5th straight win"
+    ],
+    [
+     "PuckGM | PuckPedia",
+     "nhl",
+     "Columbus Blue Jackets"
+    ]
+   ]
+  },
+  {
+   "title": "Flames forward Jonathan Huberdeau to make his season debut Tuesday night against the Buffalo Sabres",
+   "sport": "nhl",
+   "n": 10,
+   "score": 18.4,
+   "sources": [
+    "CBS Sports",
+    "ClutchPoints",
+    "ESPN",
+    "Globe and Mail",
+    "NHL.com",
+    "Reuters",
+    "Sportsnet",
+    "TSN",
+    "Yahoo NHL",
+    "theScore"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nhl",
+     "Flames' Jonathan Huberdeau (hip) makes season debut vs. Sabres"
     ],
     [
      "ESPN",
-     "nba",
-     "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73"
+     "nhl",
+     "Flames' Jonathan Huberdeau (hip) makes season debut vs. Sabres"
+    ],
+    [
+     "ESPN",
+     "nhl",
+     "Flames' Jonathan Huberdeau (hip) to make season debut Tuesday"
+    ],
+    [
+     "NHL.com",
+     "nhl",
+     "Huberdeau makes season debut for Flames at Sabres"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Jonathan Huberdeau Set to Return to Flames Lineup Against Sabres"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Flames forward Jonathan Huberdeau to make his season debut Tuesday night against the Buffalo Sabres"
+    ],
+    [
+     "CBS Sports",
+     "nhl",
+     "Jonathan Huberdeau could make season debut as Flames visit Sabres"
+    ],
+    [
+     "TSN",
+     "nhl",
+     "Flames F Huberdeau to make his season debut Tuesday vs. Sabres"
+    ],
+    [
+     "ClutchPoints",
+     "nhl",
+     "Flames\u2019 Jonathan Huberdeau gets encouraging update after early exit in Sabres game"
+    ],
+    [
+     "TSN",
+     "nhl",
+     "Flames F Huberdeau to make his season debut Tuesday vs. Sabres"
+    ],
+    [
+     "theScore",
+     "nhl",
+     "Flames' Huberdeau to make season debut vs. Sabres"
     ],
     [
      "Reuters",
-     "nba",
-     "Knicks' Jalen Brunson named AP Male Athlete of Year"
+     "nhl",
+     "Sabres blow 3rd-period lead, edge Flames in OT on Tage Thompson's goal"
     ],
     [
-     "AP News",
-     "nba",
-     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+     "NHL.com",
+     "nhl",
+     "At the Horn | Sabres 4 - Flames 3 (OT)"
     ],
     [
-     "AP News",
-     "nba",
-     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
+     "Yahoo NHL",
+     "nhl",
+     "Tage Thompson scores on a breakaway in OT and Sabres beat Flames 4-3 after blowing late lead"
     ],
     [
-     "ESPN",
-     "nba",
-     "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73"
-    ],
+     "CBS Sports",
+     "nhl",
+     "Tage Thompson scores in OT as Sabres recover to edge Flames 4-3"
+    ]
+   ]
+  },
+  {
+   "title": "McIlroy to help design 2031 Ryder Cup course",
+   "sport": "other",
+   "n": 8,
+   "score": 18.3,
+   "sources": [
+    "BBC",
+    "CNBC",
+    "Golf Monthly",
+    "Reuters",
+    "Ryder Cup | Official Site",
+    "Sky Sports",
+    "The Daily News | Texas' Oldest Newspaper",
+    "Yahoo Sports"
+   ],
+   "members": [
     [
-     "AP News",
-     "nba",
-     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
-    ],
-    [
-     "AP News",
-     "nba",
-     "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973"
-    ],
-    [
-     "AP News",
+     "Yahoo Sports",
      "other",
-     "Jalen Brunson named AP Male Athlete of the Year"
+     "Rory McIlroy handed new role in boost to Europe\u2019s Ryder Cup 2031 hopes"
     ],
     [
-     "NBA.com",
-     "nba",
-     "Knicks' Jalen Brunson named AP Male Athlete of the Year"
+     "Yahoo Sports",
+     "other",
+     "McIlroy to help design 2031 Ryder Cup course"
     ],
     [
-     "Yahoo NBA",
-     "nba",
-     "Jalen Brunson gets prestigious honor after leading Knicks to championship"
+     "Reuters",
+     "other",
+     "McIlroy to help design 2031 Ryder Cup course in Spain"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "Jalen Brunson Named AP Male Athlete of the Year After Winning NBA Title with Knicks and Time's Award"
+     "Sky Sports",
+     "other",
+     "McIlroy to design 2031 Ryder Cup course in Spain"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "Jalen Brunson Named AP Male Athlete of the Year After Winning NBA Title with Knicks and Time's Award"
+     "BBC",
+     "other",
+     "Rory McIlroy: Six-time major winner to design 2031 Ryder Cup course"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Rory McIlroy to co-design Ryder Cup host course with Gil Hanse"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Rory McIlroy handed new role in boost to Europe\u2019s Ryder Cup 2031 hopes"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Rory McIlroy, Gil Hanse to design 2031 Ryder Cup host course in Spain"
+    ],
+    [
+     "CNBC",
+     "other",
+     "Rory McIlroy to design 2031 Ryder Cup golf course in Spain"
+    ],
+    [
+     "CNBC",
+     "other",
+     "Rory McIlroy to design 2031 Ryder Cup golf course in Spain"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Rory McIlroy, Gil Hanse to design 2031 Ryder Cup host course in Spain"
+    ],
+    [
+     "Ryder Cup | Official Site",
+     "other",
+     "Rory McIlroy and Gil Hanse to Design 2031 Ryder Cup Course at Camiral"
+    ],
+    [
+     "Sky Sports",
+     "other",
+     "Rory McIlroy to design 2031 Ryder Cup venue at Camiral in Spain alongside golf course architect Gil "
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Rory McIlroy handed new role in boost to Europe\u2019s Ryder Cup 2031 hopes"
+    ],
+    [
+     "Golf Monthly",
+     "other",
+     "Rory McIlroy To Design 2031 Ryder Cup Course"
     ]
    ]
   },
@@ -2704,7 +3483,7 @@
    "title": "LSU RB Harlem Berry plans to enter NCAA transfer portal",
    "sport": "cfb",
    "n": 14,
-   "score": 18.9,
+   "score": 18.2,
    "sources": [
     "247Sports",
     "AL.com",
@@ -2802,10 +3581,104 @@
    ]
   },
   {
+   "title": "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says",
+   "sport": "nba",
+   "n": 7,
+   "score": 18.2,
+   "sources": [
+    "Athlon Sports",
+    "Bleacher Report",
+    "ESPN",
+    "IndyStar",
+    "Pro Football Network",
+    "TSN",
+    "The Athletic",
+    "The Athletic NBA",
+    "The New York Times"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nba",
+     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+    ],
+    [
+     "The Athletic NBA",
+     "nba",
+     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Pacers assistant Jenny Boucek not a candidate for WNBA's Fever job"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Pacers assistant Jenny Boucek not a candidate for WNBA's Fever job"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Pacers assistant Jenny Boucek isn\u2019t candidate for Indiana Fever job, Rick Carlisle says"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Pacers' Jenny Boucek 'Will Not Be a Candidate' for Fever to Replace Stephanie White, Carlisle Says"
+    ],
+    [
+     "Pro Football Network",
+     "nba",
+     "\u2018Disappointing,\u2019 \u2018His Tone Is Nasty\u2019 \u2014 Linda Cohn, WNBA Fans Sound Off on Pacers HC Rick Carlisle Sh"
+    ],
+    [
+     "Pro Football Network",
+     "nba",
+     "\u2018Terrible PR Person,\u2019 \u2018Bad Answer and Look\u2019 \u2014 Jason Whitlock Sounds Off As Rick Carlisle Bluntly Rul"
+    ],
+    [
+     "Pro Football Network",
+     "nba",
+     "\u2018A Great Candidate for NBA Teams\u2019 \u2014 Pacers HC Rick Carlisle Reveals Assistant Coach Jenny Boucek Wil"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Pacers assistant Boucek not a candidate for WNBA\u2019s Fever job"
+    ],
+    [
+     "IndyStar",
+     "nba",
+     "Pacers coach Rick Carlisle says assistant Jenny Boucek not a candidate for Fever job"
+    ]
+   ]
+  },
+  {
    "title": "Taking It Literally: Western Michigan Coach Brian Kelly Rolls Up In Ford Bronco",
    "sport": "cfb",
    "n": 9,
-   "score": 18.8,
+   "score": 18.1,
    "sources": [
     "CBS College Football",
     "Fox News",
@@ -2882,99 +3755,175 @@
    ]
   },
   {
-   "title": "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032",
-   "sport": "nhl",
-   "n": 9,
-   "score": 18.6,
+   "title": "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics \u2013 but futsal may get call",
+   "sport": "other",
+   "n": 10,
+   "score": 18.1,
    "sources": [
-    "Charlotte Observer",
-    "Golfmagic",
-    "Kansas City Star",
-    "New Zealand Olympic Team",
-    "Raleigh News & Observer",
-    "Sportcal",
-    "Sports Business Journal",
+    "BBC Sport",
+    "Inside Lacrosse",
+    "Japan Wire by Kyodo News",
+    "Korea JoongAng Daily",
+    "NBC Sports",
+    "Olympics",
+    "Reuters",
+    "The Guardian US Sport",
+    "chinadailyhk",
+    "ziregolf.com"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "other",
+     "Disciplines in contention for Brisbane 2032 Olympics"
+    ],
+    [
+     "The Guardian US Sport",
+     "nhl",
+     "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics \u2013 but futsal may get call"
+    ],
+    [
+     "BBC Sport",
+     "nhl",
+     "Hockey and equestrian miss out on automatic 2032 Olympics spots"
+    ],
+    [
+     "NBC Sports",
+     "other",
+     "IOC board sets 18 sport disciplines to be evaluated for Brisbane 2032 Olympic spots"
+    ],
+    [
+     "Olympics",
+     "other",
+     "Brisbane 2032 Olympic sports programme: IOC Executive Board confirms disciplines recommended for inc"
+    ],
+    [
+     "NBC Sports",
+     "other",
+     "IOC board sets 18 sport disciplines to be evaluated for Brisbane 2032 Olympic spots"
+    ],
+    [
+     "ziregolf.com",
+     "other",
+     "Golf Could Be Cut From the 2032 Olympics After IOC Leaves It Off Brisbane's Guaranteed List"
+    ],
+    [
+     "Japan Wire by Kyodo News",
+     "other",
+     "Baseball-softball, karate among 9 candidates for 2032 Brisbane Olympics"
+    ],
+    [
+     "Reuters",
+     "other",
+     "Disciplines in contention for Brisbane 2032 Olympics"
+    ],
+    [
+     "Korea JoongAng Daily",
+     "other",
+     "Tradition holds no guarantees for event inclusion as IOC reshapes Olympics for Brisbane 2032"
+    ],
+    [
+     "Inside Lacrosse",
+     "other",
+     "Lacrosse's Path For Brisbane 2032 Olympics Will Go Through Host Committee"
+    ],
+    [
+     "chinadailyhk",
+     "other",
+     "IOC proposes 38 disciplines for Brisbane 2032; Golf, equestrian left waiting"
+    ],
+    [
+     "Olympics",
+     "other",
+     "Brisbane 2032 Olympic sports programme: IOC Executive Board confirms disciplines recommended for inc"
+    ]
+   ]
+  },
+  {
+   "title": "Prince William calls football financial rules 'not fit for purpose' and a 'pain' for clubs like Aston Villa",
+   "sport": "soccer",
+   "n": 6,
+   "score": 17.4,
+   "sources": [
+    "ESPN",
+    "La Gazzetta dello Sport",
     "The Athletic",
+    "The Athletic Soccer",
+    "The Guardian US Sport",
+    "The Independent",
     "The New York Times",
-    "UkrMedia News",
-    "Yahoo Sports",
-    "bunkered.co.uk"
+    "theScore"
    ],
    "members": [
     [
      "The Athletic",
-     "nhl",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+     "other",
+     "Prince William has criticised football's financial rules. Does he have a point?"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Prince William calls football financial rules 'not fit for purpose' and a 'pain' for clubs like Asto"
+    ],
+    [
+     "The Athletic Soccer",
+     "soccer",
+     "Prince William weighs in on financial rules as City appeal continues. Plus: Should U.S. coach be Ame"
+    ],
+    [
+     "ESPN",
+     "soccer",
+     "Prince William says Premier League financial rules 'not fit for purpose'"
     ],
     [
      "The New York Times",
-     "nhl",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+     "soccer",
+     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
+    ],
+    [
+     "The Guardian US Sport",
+     "soccer",
+     "Prince William claims Premier League financial rules are \u2018not fit for purpose\u2019"
     ],
     [
      "The New York Times",
-     "nhl",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+     "soccer",
+     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
     ],
     [
      "The New York Times",
-     "other",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+     "soccer",
+     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
     ],
     [
      "The New York Times",
-     "nhl",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+     "soccer",
+     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
     ],
     [
      "The New York Times",
-     "nhl",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+     "soccer",
+     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
     ],
     [
      "The New York Times",
-     "nhl",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
+     "soccer",
+     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
     ],
     [
-     "Sports Business Journal",
-     "media",
-     "Golf, field hockey among sports facing IOC review for 2032 Brisbane Games"
+     "The Independent",
+     "soccer",
+     "Prince William criticises Premier League financial rules: \u2018They are not fit for purpose\u2019"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "Equestrian events at risk of being dropped from 2032 Olympics"
+     "theScore",
+     "soccer",
+     "Prince William: Premier League's financial rules 'not fit for purpose'"
     ],
     [
-     "The New York Times",
-     "other",
-     "Equestrian, field hockey, water polo among nine Olympic sports at risk of being cut for 2032"
-    ],
-    [
-     "New Zealand Olympic Team",
-     "other",
-     "IOC recommendations for Brisbane 2032 Olympic sports programme"
-    ],
-    [
-     "Sportcal",
-     "other",
-     "Golf, equestrian, hockey face cut from 2032 Brisbane Olympics"
-    ],
-    [
-     "Golfmagic",
-     "other",
-     "Golf among number of sports facing axe at 2032 Olympic Games"
-    ],
-    [
-     "bunkered.co.uk",
-     "other",
-     "Golf at risk of being axed from Olympic Games"
-    ],
-    [
-     "Sports Business Journal",
-     "other",
-     "Golf, field hockey among sports facing IOC review for 2032 Brisbane Games"
+     "La Gazzetta dello Sport",
+     "soccer",
+     "Premier League angers Prince William too: \"Rules are inadequate\""
     ]
    ]
   },
@@ -2982,7 +3931,7 @@
    "title": "Michal Postava Earns First Home Start With Red Wings",
    "sport": "nhl",
    "n": 10,
-   "score": 18.0,
+   "score": 17.3,
    "sources": [
     "Biloxi Sun Herald",
     "CBS Sports",
@@ -3080,7 +4029,7 @@
    "title": "Imane Khelif wins first professional bout by TKO after referee stops fight in sixth round",
    "sport": "other",
    "n": 9,
-   "score": 17.4,
+   "score": 16.8,
    "sources": [
     "Al Jazeera",
     "Anadolu Ajans\u0131",
@@ -3135,14 +4084,14 @@
      "Imane Khelif: Boxer at centre of gender row wins on comeback"
     ],
     [
-     "Al Jazeera",
-     "other",
-     "Algeria\u2019s Olympic boxing champ Khelif wins first fight as a pro"
-    ],
-    [
      "Anadolu Ajans\u0131",
      "other",
      "Algeria\u2019s Olympic boxing champion Imane Khelif wins professional debut"
+    ],
+    [
+     "Al Jazeera",
+     "other",
+     "Algeria\u2019s Olympic boxing champ Khelif wins first fight as a pro"
     ],
     [
      "The New Arab",
@@ -3175,7 +4124,7 @@
    "title": "Jets\u2019 Viggo Bjorck, Stuart Skinner secure shootout win",
    "sport": "nhl",
    "n": 8,
-   "score": 17.3,
+   "score": 16.6,
    "sources": [
     "CBS Sports",
     "Globe and Mail",
@@ -3201,11 +4150,6 @@
      "NHL.com",
      "nhl",
      "Skinner brilliant in return to net, Jets win in a shootout"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Skinner stops penalty shot in OT"
     ],
     [
      "CBS Sports",
@@ -3250,89 +4194,68 @@
    ]
   },
   {
-   "title": "One Trade 76ers Could Use to Pull Off Joel Embiid, Anthony Davis Swap",
-   "sport": "nba",
-   "n": 7,
-   "score": 17.2,
+   "title": "Miami Dolphins fan confidence survey: Week 15 vs. Green Bay Packers",
+   "sport": "nfl",
+   "n": 6,
+   "score": 16.6,
    "sources": [
-    "Bleacher Report",
-    "CBS NBA",
-    "HoopsHype",
-    "Pro Football Network",
-    "RealGM",
-    "SB Nation",
-    "Sports Illustrated"
+    "Athlon Sports",
+    "ESPN",
+    "Milwaukee Journal Sentinel",
+    "Sun Sentinel",
+    "Yahoo NFL",
+    "Yardbarker"
    ],
    "members": [
     [
-     "Sports Illustrated",
-     "nba",
-     "One Trade 76ers Could Use to Pull Off Joel Embiid, Anthony Davis Swap"
+     "ESPN",
+     "nfl",
+     "Green Bay Packers Roster"
     ],
     [
-     "CBS NBA",
-     "nba",
-     "Top 50 NBA trade candidates of the 2027 deadline: Anthony Davis, Joel Embiid, Paul George and more"
+     "Yahoo NFL",
+     "nfl",
+     "Miami Dolphins fan confidence survey: Week 15 vs. Green Bay Packers"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz"
+     "Milwaukee Journal Sentinel",
+     "nfl",
+     "Ask columnist Pete Dougherty your questions about the Green Bay Packers"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "76ers' Top Trade Targets Updated in New NBA Rumors amid Anthony Davis, Joel Embiid Buzz"
+     "Athlon Sports",
+     "nfl",
+     "Cowboys' 2027 First-Round Pick From Packers Hinges on Green Bay and Rams Results in Week 15"
     ],
     [
-     "HoopsHype",
-     "nba",
-     "76ers have a 'level of interest' in Anthony Davis, but there are 'factions' in Philly that don't wan"
+     "Yardbarker",
+     "nfl",
+     "Green Bay Packers release two players from their practice squad"
     ],
     [
-     "HoopsHype",
-     "nba",
-     "76ers 'would never' trade Joel Embiid?"
+     "ESPN",
+     "nfl",
+     "Dolphins' Hafley, Willis, Sullivan bring 'Green Bay South' to Lambeau vs. Packers"
     ],
     [
-     "Sports Illustrated",
-     "nba",
-     "One Trade 76ers Could Use to Pull Off Joel Embiid, Anthony Davis Swap"
+     "ESPN",
+     "nfl",
+     "Dolphins' Hafley, Willis, Sullivan bring 'Green Bay South' to Lambeau vs. Packers"
     ],
     [
-     "Pro Football Network",
-     "nba",
-     "\u2018His Limbs Still Work,\u2019 \u2018(Joel) Embiid Can\u2019t Do Nothing\u2019 \u2013 NBA Champion Makes Ruthless Case for 76er"
+     "Sun Sentinel",
+     "nfl",
+     "Dolphins\u2019 Austin Jackson has special motivation to push through injury for Packers game"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "76ers' Top Trade Targets Updated in New NBA Rumors amid Anthony Davis, Joel Embiid Buzz"
+     "Milwaukee Journal Sentinel",
+     "nfl",
+     "5 questions with LeRoy Butler: Will Packers take Dolphins too lightly?"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "76ers' Top Trade Targets Updated in New NBA Rumors amid Anthony Davis, Joel Embiid Buzz"
-    ],
-    [
-     "SB Nation",
-     "nba",
-     "Joel Embiid for Anthony Davis is the NBA\u2019s wildest trade rumor, but there\u2019s a catch"
-    ],
-    [
-     "RealGM",
-     "nba",
-     "Joel Embiid Can't Recall 76ers Ever Being 'This Bad' After Loss To Magic"
+     "Milwaukee Journal Sentinel",
+     "nfl",
+     "X\u2019s and O\u2019s with LeRoy Butler: What\u2019s wrong with Packers\u2019 zone defense"
     ]
    ]
   },
@@ -3340,7 +4263,7 @@
    "title": "Patrick Ngongba II injury: Duke star's high ankle sprain in victory vs. Campbell concerns coach Jon Scheyer",
    "sport": "cbb",
    "n": 6,
-   "score": 17.2,
+   "score": 16.5,
    "sources": [
     "CBS College Basketball",
     "CBS Sports",
@@ -3399,58 +4322,219 @@
    ]
   },
   {
-   "title": "Jets To Waive CB Jarvis Brownlee",
-   "sport": "nfl",
+   "title": "One reason why each College Football Playoff team can win the national championship",
+   "sport": "cfb",
    "n": 6,
-   "score": 16.9,
+   "score": 16.4,
    "sources": [
-    "ESPN",
+    "247Sports",
+    "CBS College Football",
+    "CBS Sports",
     "NBC Sports",
-    "Pro Football Rumors",
-    "The Washington Post",
-    "Yahoo NFL",
-    "Yardbarker"
+    "NCAA.com",
+    "Sports Illustrated",
+    "Yahoo College Football"
    ],
    "members": [
     [
-     "ESPN",
-     "nfl",
-     "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games"
+     "CBS Sports",
+     "cfb",
+     "One reason why each College Football Playoff team can win the national championship"
     ],
     [
-     "ESPN",
-     "nfl",
-     "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games"
-    ],
-    [
-     "The Washington Post",
-     "nfl",
-     "Jets cut nickel cornerback Jarvis Brownlee Jr. after 4 straight healthy scratches"
+     "Sports Illustrated",
+     "cfb",
+     "What Is Each College Football Playoff Team\u2019s Biggest Weakness?"
     ],
     [
      "NBC Sports",
-     "nfl",
-     "Report: Jets waive DB Jarvis Brownlee Jr."
+     "cfb",
+     "College Football"
     ],
     [
-     "NBC Sports",
-     "nfl",
-     "Report: Jets waive DB Jarvis Brownlee Jr."
+     "CBS College Football",
+     "cfb",
+     "One reason why each College Football Playoff team can win the national championship"
     ],
     [
-     "Pro Football Rumors",
-     "nfl",
-     "Jets To Waive CB Jarvis Brownlee"
+     "Yahoo College Football",
+     "cfb",
+     "Georgia transfer expected to miss the College Football Playoff"
     ],
     [
-     "Yahoo NFL",
-     "nfl",
-     "New York Jets News: The end of the Jarvis Brownlee Jr. \u2018Era\u2019"
+     "Yahoo College Football",
+     "cfb",
+     "TCU Remains The Standard For Big 12 in College Football Playoff"
     ],
     [
-     "Yardbarker",
-     "nfl",
-     "Cornerback Jarvis Brownlee Jr. Cut by New York Jets"
+     "247Sports",
+     "cfb",
+     "Why Utah Will Win the College Football Playoff"
+    ],
+    [
+     "247Sports",
+     "cfb",
+     "Assessing Miami's College Football Playoff Path"
+    ],
+    [
+     "NCAA.com",
+     "cfb",
+     "College Football Playoff bracket, schedule, rankings, seeds"
+    ]
+   ]
+  },
+  {
+   "title": "Top 50 NBA trade candidates of the 2027 deadline: Anthony Davis, Joel Embiid, Paul George and more",
+   "sport": "nba",
+   "n": 7,
+   "score": 16.4,
+   "sources": [
+    "Bleacher Report",
+    "CBS NBA",
+    "College Football Network",
+    "Pro Football Network",
+    "SB Nation",
+    "Sports Illustrated",
+    "Yahoo NBA"
+   ],
+   "members": [
+    [
+     "CBS NBA",
+     "nba",
+     "Anthony Davis trade rumors: 76ers a 'team to watch' for star big, so how could they reunite him with"
+    ],
+    [
+     "CBS NBA",
+     "nba",
+     "Top 50 NBA trade candidates of the 2027 deadline: Anthony Davis, Joel Embiid, Paul George and more"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "NBA trade rumors 2026-27: What direction will 76ers go at deadline? Chase Anthony Davis?"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "76ers' Top Trade Targets Updated in New NBA Rumors amid Anthony Davis, Joel Embiid Buzz"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Knicks Trade Targets Revealed in New NBA Rumors amid 'Aggressive' Approach to Deadline"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "One Trade 76ers Could Use to Pull Off Joel Embiid, Anthony Davis Swap"
+    ],
+    [
+     "Pro Football Network",
+     "nba",
+     "\u2018His Limbs Still Work,\u2019 \u2018(Joel) Embiid Can\u2019t Do Nothing\u2019 \u2013 NBA Champion Makes Ruthless Case for 76er"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "76ers' Top Trade Targets Updated in New NBA Rumors amid Anthony Davis, Joel Embiid Buzz"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Knicks Trade Targets Revealed in New NBA Rumors amid 'Aggressive' Approach to Deadline"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Knicks Trade Targets Revealed in New NBA Rumors amid 'Aggressive' Approach to Deadline"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "76ers' Top Trade Targets Updated in New NBA Rumors amid Anthony Davis, Joel Embiid Buzz"
+    ],
+    [
+     "College Football Network",
+     "nba",
+     "NBA Rumors: After Weeks of Speculation, Anthony Davis to Sixers Trade Buzz Finally Surfaces"
+    ]
+   ]
+  },
+  {
+   "title": "Cael Sanderson issues response to David Taylor call out for Penn State vs. Oklahoma State",
+   "sport": "other",
+   "n": 8,
+   "score": 16.1,
+   "sources": [
+    "Bellingham Herald",
+    "On3",
+    "Onward State",
+    "PennLive",
+    "Sports Illustrated",
+    "The Oklahoman",
+    "York Daily Record",
+    "ocolly.com"
+   ],
+   "members": [
+    [
+     "Sports Illustrated",
+     "other",
+     "Cael Sanderson Says Penn State-Oklahoma State Wrestling Match 'Definitely Will Happen'"
+    ],
+    [
+     "Bellingham Herald",
+     "other",
+     "What beef? Maybe Penn State wrestling coach Cael Sanderson, OSU's David Taylor have plan"
+    ],
+    [
+     "York Daily Record",
+     "other",
+     "Penn State wrestling vs Oklahoma State? Cael Sanderson weighs in"
+    ],
+    [
+     "Onward State",
+     "other",
+     "Penn State-Oklahoma State Wrestling Dual 'Will Definitely Happen' At Some Point Following David Tayl"
+    ],
+    [
+     "ocolly.com",
+     "other",
+     "Wertzberger: It's time for an OSU-Penn State wrestling dual"
+    ],
+    [
+     "The Oklahoman",
+     "other",
+     "Penn State wrestling coach Cael Sanderson responds to Oklahoma State challenge"
+    ],
+    [
+     "On3",
+     "cfb",
+     "Cael Sanderson issues response to David Taylor call out for Penn State vs. Oklahoma State"
+    ],
+    [
+     "The Oklahoman",
+     "other",
+     "Penn State wrestling coach Cael Sanderson responds to Oklahoma State challenge"
+    ],
+    [
+     "PennLive",
+     "other",
+     "Cael Sanderson teases possible Oklahoma State dual, with a catch"
     ]
    ]
   },
@@ -3458,7 +4542,7 @@
    "title": "Islanders 3, Mammoth 2 (OT): Horvat\u2019s hot streak continues",
    "sport": "nhl",
    "n": 8,
-   "score": 16.7,
+   "score": 16.1,
    "sources": [
     "CBS Sports",
     "ClutchPoints",
@@ -3474,7 +4558,7 @@
     [
      "NHL.com",
      "nhl",
-     "Takeaways: Bo Horvat\u2019s Heroics Power Isles To 3-2 Comeback Win Over Mammoth | New York Islanders"
+     "Horvat wins it with second goal in OT, Islanders defeat Mammoth to end four-game skid"
     ],
     [
      "Yahoo NHL",
@@ -3525,94 +4609,11 @@
      "Newsday",
      "nhl",
      "Former Islanders captain Anders Lee emotional before first game vs. former team"
-    ]
-   ]
-  },
-  {
-   "title": "Coleman nets OT winner as Wild beat Maple Leafs 3-2",
-   "sport": "nhl",
-   "n": 8,
-   "score": 16.4,
-   "sources": [
-    "CBS Sports",
-    "Globe and Mail",
-    "NHL.com",
-    "Reuters",
-    "Sportsnet",
-    "TSN",
-    "The Washington Post",
-    "Toronto Star"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nhl",
-     "Wild rally late, nip Maple Leafs in OT on Blake Coleman's goal"
-    ],
-    [
-     "The Washington Post",
-     "nhl",
-     "Ryan Hartman scores twice and Blake Coleman nets game-winner in OT as Wild beat Maple Leafs 3-2"
     ],
     [
      "NHL.com",
      "nhl",
-     "Hartman\u2019s second goal ties it late, Wild edge Maple Leafs in OT"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Coleman ends it with OT-winning goal"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Energizer OT Winner: Coleman"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
-     "Blake Coleman's OT goal lifts Wild past Maple Leafs 3-2"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Maple Leafs fall to Wild in OT as another one-goal game slips away"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Wild\u2019s Hartman has goal called off vs. Maple Leafs due to unmoored net"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Wild\u2019s Coleman scores breakaway OT-winner after Maple Leafs miss 2-on-1 chance"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Hartman scores twice, Coleman nets OT winner as Wild rally past Maple Leafs"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Coleman\u2019s OT goal caps off come-from-behind victory for Wild over Maple Leafs"
-    ],
-    [
-     "Globe and Mail",
-     "nhl",
-     "Coleman nets OT winner as Wild beat Maple Leafs 3-2"
-    ],
-    [
-     "Toronto Star",
-     "nhl",
-     "Hartman scores twice, Coleman nets OT winner as Wild beat Maple Leafs 3-2"
-    ],
-    [
-     "Toronto Star",
-     "nhl",
-     "Maple Leafs vs. Wild: Anthony Stolarz steals a point, then blames himself in Minnesota mismatch"
+     "Takeaways: Bo Horvat\u2019s Heroics Power Isles To 3-2 Comeback Win Over Mammoth | New York Islanders"
     ]
    ]
   },
@@ -3620,7 +4621,7 @@
    "title": "Patriots use final IR return on TreVeyon Henderson, not A.J. Brown",
    "sport": "nfl",
    "n": 12,
-   "score": 16.3,
+   "score": 15.7,
    "sources": [
     "Boston Globe Sports",
     "Boston Herald",
@@ -3718,321 +4719,69 @@
    ]
   },
   {
-   "title": "JJ Peterka's goal in closing seconds of OT lifts Bruins past Panthers, 4-3",
-   "sport": "nhl",
-   "n": 8,
-   "score": 15.9,
-   "sources": [
-    "Boston Globe Sports",
-    "Boston Herald",
-    "NHL.com",
-    "Reuters",
-    "Sportsnet",
-    "TSN",
-    "The Washington Post",
-    "Yahoo NHL"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nhl",
-     "JJ Peterka\u2019s late OT goal rallies Bruins past Panthers"
-    ],
-    [
-     "The Washington Post",
-     "nhl",
-     "Beat the clock: Bruins' JJ Peterka charges in for OT winner with 3 seconds left"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Peterka scores with three seconds left in OT, Bruins rally past Panthers"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Peterka Scores Overtime Winner in 4-3 Comeback Against Panthers | Boston Bruins"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "JJ Peterka's goal in closing seconds of OT lifts Bruins past Panthers, 4-3"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Peterka wins it for Bruins with three seconds left in overtime vs. Panthers"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "NHL Roundup: Peterka\u2019s OT goal in closing seconds lifts Bruins past Panthers"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Peterka\u2019s goal in closing seconds of OT lifts Bruins past Panthers"
-    ],
-    [
-     "Boston Globe Sports",
-     "nhl",
-     "Bruins rally for two goals to tie in third period, then beat the Panthers in overtime on a JJ Peterk"
-    ],
-    [
-     "Boston Globe Sports",
-     "nhl",
-     "JJ Peterka takes direct route to OT winner and other observations from a Bruins rally past the Panth"
-    ],
-    [
-     "Boston Globe Sports",
-     "nhl",
-     "JJ Peterka takes direct route to OT winner and other observations from a Bruins rally past the Panth"
-    ],
-    [
-     "Boston Globe Sports",
-     "nhl",
-     "Bruins rally for two goals to tie in third period, then beat the Panthers in overtime on a JJ Peterk"
-    ],
-    [
-     "Boston Globe Sports",
-     "nhl",
-     "JJ Peterka takes direct route to OT winner and other observations from a Bruins rally past the Panth"
-    ],
-    [
-     "Boston Globe Sports",
-     "nhl",
-     "Bruins rally for two goals to tie in third period, then beat the Panthers in overtime on a JJ Peterk"
-    ],
-    [
-     "Boston Herald",
-     "nhl",
-     "Bruins beat Panthers, 4-3, in OT thriller"
-    ]
-   ]
-  },
-  {
-   "title": "Prince William calls football financial rules 'not fit for purpose' and a 'pain' for clubs like Aston Villa",
+   "title": "Newcastle United announce plan to build new stadium",
    "sport": "soccer",
-   "n": 5,
-   "score": 15.5,
+   "n": 6,
+   "score": 15.2,
    "sources": [
-    "ESPN",
+    "BBC Sport",
+    "London Evening Standard",
     "The Athletic",
-    "The Athletic Soccer",
     "The Guardian US Sport",
     "The Independent",
     "The New York Times",
-    "theScore"
+    "Yahoo Soccer"
    ],
    "members": [
     [
      "The Athletic",
      "other",
-     "Prince William has criticised football's financial rules. Does he have a point?"
-    ],
-    [
-     "The Athletic",
-     "soccer",
-     "Prince William calls football financial rules 'not fit for purpose' and a 'pain' for clubs like Asto"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "Prince William says Premier League financial rules 'not fit for purpose'"
-    ],
-    [
-     "The Athletic Soccer",
-     "soccer",
-     "Prince William weighs in on financial rules as City appeal continues. Plus: Should U.S. coach be Ame"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "Prince William says Premier League financial rules 'not fit for purpose'"
+     "Newcastle intend to leave St James' Park and build new \u00a31.3bn stadium in city"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
+     "other",
+     "Newcastle intend to leave St James\u2019 Park and build new \u00a31.3bn stadium in city - The Athletic"
     ],
     [
      "The Guardian US Sport",
+     "other",
+     "Newcastle confirm plan to leave St James\u2019 Park for new \u00a31.3bn Leazes Park stadium"
+    ],
+    [
+     "BBC Sport",
      "soccer",
-     "Prince William claims Premier League financial rules are \u2018not fit for purpose\u2019"
+     "Newcastle United announce plan to build new stadium"
+    ],
+    [
+     "BBC Sport",
+     "soccer",
+     "Newcastle United announce plan to build new stadium"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
+     "other",
+     "Newcastle intend to leave St James\u2019 Park and build new \u00a31.3bn stadium in city - The Athletic"
     ],
     [
      "The New York Times",
-     "soccer",
-     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
+     "other",
+     "Newcastle intend to leave St James\u2019 Park and build new \u00a31.3bn stadium in city - The Athletic"
     ],
     [
-     "The New York Times",
+     "Yahoo Soccer",
      "soccer",
-     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Prince William calls football financial rules \u2018not fit for purpose\u2019 and a \u2018pain\u2019 for clubs like Asto"
+     "Newcastle United announce plan to leave St James\u2019 Park and build new stadium"
     ],
     [
      "The Independent",
      "soccer",
-     "Prince William criticises Premier League financial rules: \u2018They are not fit for purpose\u2019"
+     "Newcastle United to leave St James\u2019 Park to build new stadium after more than 130 years"
     ],
     [
-     "theScore",
+     "London Evening Standard",
      "soccer",
-     "Prince William: Premier League's financial rules 'not fit for purpose'"
-    ]
-   ]
-  },
-  {
-   "title": "Blake, Stankoven lead Hurricanes past Blue Jackets for fifth straight win",
-   "sport": "nhl",
-   "n": 7,
-   "score": 15.4,
-   "sources": [
-    "CBS Sports",
-    "Cleveland.com Sports",
-    "NHL.com",
-    "Reuters",
-    "TSN",
-    "The Washington Post",
-    "theScore"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nhl",
-     "Hurricanes win fifth straight, rout Blue Jackets"
-    ],
-    [
-     "The Washington Post",
-     "nhl",
-     "Blake, Stankoven lead Hurricanes past Blue Jackets 8-2 for fifth straight win"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Blake extends point streak to 11, Hurricanes defeat Blue Jackets"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Hurricanes at Blue Jackets projected lineups"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
-     "Hurricanes rout Blue Jackets 8-2 for fifth straight win"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Blake, Stankoven lead Hurricanes past Blue Jackets for fifth straight win"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Blake, Stankoven help Hurricanes rout Blue Jackets for fifth straight win"
-    ],
-    [
-     "Cleveland.com Sports",
-     "nhl",
-     "Blue Jackets blown out by Jackson Blake and the Hurricanes, 8-2"
-    ],
-    [
-     "theScore",
-     "nhl",
-     "Blake, Stankoven lead Hurricanes past Blue Jackets for 5th straight win"
-    ],
-    [
-     "theScore",
-     "nhl",
-     "Blake, Stankoven lead Hurricanes past Blue Jackets for 5th straight win"
-    ]
-   ]
-  },
-  {
-   "title": "Wembanyama takes control in 4th quarter as Spurs rally to beat Cavaliers",
-   "sport": "nba",
-   "n": 7,
-   "score": 15.0,
-   "sources": [
-    "NBA.com",
-    "Reuters",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Washington Post",
-    "Yahoo NBA"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nba",
-     "Victor Wembanyama dominates in Spurs' comeback win against Cavaliers"
-    ],
-    [
-     "The Washington Post",
-     "nba",
-     "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Victor Wembanyama goes off late for Spurs to deliver another tough loss to Cavaliers"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Wembanyama takes control in 4th quarter as Spurs rally to beat Cavaliers"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Wembanyama takes control in fourth quarter as Spurs rally for victory over Cavaliers"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "San Antonio Spurs vs Cleveland Cavaliers Dec 15, 2026 Box Scores"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "San Antonio Spurs Best Plays vs. Cleveland Cavaliers"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "It\u2019s time for Basketball: San Antonio Spurs at Cleveland Cavaliers"
-    ],
-    [
-     "TSN",
-     "nba",
-     "San Antonio Spurs vs. Cleveland Cavaliers - 2026-12-16"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "How Spurs Leaned on 'Fun' to Piece Together 'One of Their Best Games' vs. Cavaliers"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "How Spurs Leaned on 'Fun' to Piece Together 'One of Their Best Games' vs. Cavaliers"
+     "Newcastle make St James\u2019 Park decision as new stadium plans approved to compete with Premier League "
     ]
    ]
   },
@@ -4040,7 +4789,7 @@
    "title": "Sherrone Moore's former assistant sues Michigan, claiming ex-coach's abuse was an 'open secret'",
    "sport": "cfb",
    "n": 10,
-   "score": 15.0,
+   "score": 14.5,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -4135,136 +4884,48 @@
    ]
   },
   {
-   "title": "Brad Marchand addresses his heated exchange with Flyers\u2019 Matvei Michkov",
-   "sport": "nhl",
+   "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
+   "sport": "nfl",
    "n": 6,
-   "score": 14.8,
+   "score": 14.3,
    "sources": [
-    "Bleacher Report",
-    "Daily Faceoff",
-    "NHL Trade Rumors",
-    "TSN",
-    "The Hockey News",
-    "Yahoo NHL",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "nhl",
-     "Brad Marchand addresses his heated exchange with Flyers\u2019 Matvei Michkov"
-    ],
-    [
-     "Yahoo Sports",
-     "nhl",
-     "Marchand Doubles Down on Michkov Criticism After Heated Flyers\u2013Panthers Clash"
-    ],
-    [
-     "Daily Faceoff",
-     "nhl",
-     "Is there a rivalry between Matvei Michkov and Brad Marchand?"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Flyers Breakfast: Brad Marchand Doubles Down, Dylan Larkin Surging for Canadiens"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Flyers X-Factor: Matvei Michkov Out-Witted Brad Marchand with Impressive Maturity"
-    ],
-    [
-     "The Hockey News",
-     "nhl",
-     "'He's Got A Lot To Learn': Panthers' Marchand Responds To Flyers' Michkov After Heated On-Ice Exchan"
-    ],
-    [
-     "Bleacher Report",
-     "nhl",
-     "Flyers' Matvei Michkov Called Out by Brad Marchand Amid NHL Trade Rumors, 'A Lot to Learn'"
-    ],
-    [
-     "Bleacher Report",
-     "nhl",
-     "Flyers' Matvei Michkov Called Out by Brad Marchand Amid NHL Trade Rumors, 'A Lot to Learn'"
-    ],
-    [
-     "Bleacher Report",
-     "nhl",
-     "Flyers' Matvei Michkov Called Out by Brad Marchand Amid NHL Trade Rumors, 'A Lot to Learn'"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Marchand says Michkov has \u2018a lot to learn\u2019 after Flyers F pointed at him after goal"
-    ],
-    [
-     "NHL Trade Rumors",
-     "nhl",
-     "Brad Marchand: Matvei Michkov has a lot to learn after on-ice incident"
-    ]
-   ]
-  },
-  {
-   "title": "Watch singer Usher give Nikola Vucevic some unexpected \u2018coaching\u2019 during Magic vs 76ers",
-   "sport": "nba",
-   "n": 7,
-   "score": 14.7,
-   "sources": [
-    "MARCA",
-    "NBA.com",
-    "Orlando Sentinel",
+    "Baltimore Sun",
+    "ClutchPoints",
+    "Pro Football Talk",
     "Sports Illustrated",
-    "Yahoo Sports",
-    "Yardbarker",
-    "theScore"
+    "The Washington Post",
+    "Yahoo NFL"
    ],
    "members": [
     [
-     "Yahoo Sports",
-     "nba",
-     "Watch singer Usher give Nikola Vucevic some unexpected \u2018coaching\u2019 during Magic vs 76ers"
+     "Pro Football Talk",
+     "nfl",
+     "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick"
     ],
     [
-     "MARCA",
-     "nba",
-     "Usher embraces unexpected role as an NBA coach with Nikola Vucevic"
+     "The Washington Post",
+     "nfl",
+     "Giants sign kicker Ben Sauls to the practice squad to compete with Dominic Zvada"
     ],
     [
-     "Orlando Sentinel",
-     "nba",
-     "Until Wagner, Banchero return, Magic show what\u2019s possible in win vs. 76ers"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "How the Magic's Complementary Basketball Destroyed LeBron's 76ers"
-    ],
-    [
-     "Orlando Sentinel",
-     "nba",
-     "Pictures: Orlando Magic Rout LeBron and 76ers"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Magic Four-Point Play: Follow-Up vs. 76ers"
-    ],
-    [
-     "theScore",
-     "nba",
-     "LeBron: Magic 'look like they could win' NBA title when they play 76ers"
-    ],
-    [
-     "Yardbarker",
-     "nba",
-     "Magic Beat 76ers as Jalen Suggs, Anthony Black Score 26 Apiece"
+     "Yahoo NFL",
+     "nfl",
+     "NY Giants news: Giants sign kicker to practice squad, Dennard Wilson, more"
     ],
     [
      "Sports Illustrated",
-     "nba",
-     "76ers Left With 2 Harsh Truths on Heels of Demoralizing Magic Loss"
+     "nfl",
+     "Giants Turn to Kicker Who Was Perfect Last Season to Push Dominic Zvada"
+    ],
+    [
+     "Baltimore Sun",
+     "nfl",
+     "Giants could replace struggling kicker Dominic Zvada as they cling to first place in the NFC East"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Giants make kicker roster move amid Dominic Zvada\u2019s struggles this season"
     ]
    ]
   },
@@ -4272,7 +4933,7 @@
    "title": "Seth Trimble, Skyy Clark, Mark Mitchell ruled ineligible: What it means for Louisville, LSU and Missouri",
    "sport": "cbb",
    "n": 5,
-   "score": 14.2,
+   "score": 13.7,
    "sources": [
     "Bleacher Report",
     "CBS College Basketball",
@@ -4325,158 +4986,47 @@
    ]
   },
   {
-   "title": "TPC Twin Cities staying on PGA Tour as 3M Open elevated to Championship Series",
-   "sport": "other",
-   "n": 10,
-   "score": 14.1,
+   "title": "LSU hiring Joe Judge as OC, reuniting with Lane Kiffin: Report",
+   "sport": "cfb",
+   "n": 4,
+   "score": 13.6,
    "sources": [
-    "CBS News",
     "ESPN",
-    "Golf Digest",
-    "Golf.com",
-    "Golfweek",
-    "PGA Tour",
-    "Reuters",
-    "Sports Business Journal",
-    "TSN",
+    "Football Scoop",
+    "NOLA.com",
+    "Yahoo College Football",
     "Yahoo Sports"
    ],
    "members": [
-    [
-     "Reuters",
-     "other",
-     "PGA Tour adds 3M Open to Championship Series in '28"
-    ],
     [
      "ESPN",
-     "other",
-     "PGA Tour raises 3M Open to Championship Series tier for '28"
-    ],
-    [
-     "Sports Business Journal",
-     "media",
-     "PGA Tour taps 3M Open as latest Championship Series tournament"
+     "nfl",
+     "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC"
     ],
     [
      "Yahoo Sports",
-     "other",
-     "3M Open to join PGA Tour Championship Series starting in 2028"
+     "cfb",
+     "LSU hiring Joe Judge as OC, reuniting with Lane Kiffin: Report"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "3M Open gets PGA Tour Championship Series status for 2028"
+     "Yahoo College Football",
+     "cfb",
+     "LSU hiring Joe Judge as OC, reuniting with Lane Kiffin: Report"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "3M Open in Minnesota began in 2019 and now has elite status on the PGA Tour"
+     "Yahoo College Football",
+     "cfb",
+     "Report: LSU expected to hire Ole Miss QBs coach Joe Judge as offensive coordinator"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "3M Open to join PGA Tour's Championship Series in 2028"
+     "Football Scoop",
+     "cfb",
+     "Lane Kiffin and LSU reportedly expected to hire Ole Miss quarterbacks coach Joe Judge as new offensi"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "Minnesota's 3M Open is about to become a much bigger deal on the PGA Tour"
-    ],
-    [
-     "TSN",
-     "other",
-     "TPC Twin Cities staying on PGA Tour as 3M Open elevated to Championship Series"
-    ],
-    [
-     "Golf Digest",
-     "other",
-     "Opportunities to be on the PGA Tour's Championship Series are narrowing with 3M Open named as latest"
-    ],
-    [
-     "CBS News",
-     "other",
-     "Minnesota's 3M Open selected for PGA Tour Championship Series beginning in 2028"
-    ],
-    [
-     "Golfweek",
-     "other",
-     "PGA Tour names 3M Open to Championship Series beginning in 2028"
-    ],
-    [
-     "Golf.com",
-     "other",
-     "PGA Tour makes surprise addition to 2028 Championship Series slate"
-    ],
-    [
-     "PGA Tour",
-     "other",
-     "PGA Tour adds 3M Open to Championship Series schedule beginning in 2028"
-    ],
-    [
-     "PGA Tour",
-     "other",
-     "PGA Tour Americas announces 2026 Tournament Awards; Diners Club Peru Open earns highest distinction"
-    ]
-   ]
-  },
-  {
-   "title": "Newcastle United announce plan to leave St James\u2019 Park and build new stadium",
-   "sport": "soccer",
-   "n": 5,
-   "score": 14.1,
-   "sources": [
-    "BBC Sport",
-    "The Athletic",
-    "The Guardian US Sport",
-    "The Independent",
-    "Yahoo Soccer",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "other",
-     "Newcastle intend to leave St James' Park and build new \u00a31.3bn stadium in city"
-    ],
-    [
-     "Yahoo Sports",
-     "soccer",
-     "Newcastle United announce plans to build new stadium"
-    ],
-    [
-     "Yahoo Sports",
-     "soccer",
-     "Newcastle United announce plan to leave St James\u2019 Park and build new stadium"
-    ],
-    [
-     "The Guardian US Sport",
-     "other",
-     "Newcastle confirm plan to leave St James\u2019 Park for new \u00a31.3bn Leazes Park stadium"
-    ],
-    [
-     "BBC Sport",
-     "soccer",
-     "Newcastle United announce plan to build new stadium"
-    ],
-    [
-     "BBC Sport",
-     "soccer",
-     "Newcastle United announce plan to build new stadium"
-    ],
-    [
-     "Yahoo Soccer",
-     "soccer",
-     "Newcastle United announce plan to leave St James\u2019 Park and build new stadium"
-    ],
-    [
-     "The Independent",
-     "soccer",
-     "Newcastle United to leave St James\u2019 Park to build new stadium"
-    ],
-    [
-     "The Independent",
-     "soccer",
-     "Newcastle United to leave St James\u2019 Park to build new stadium after more than 130 years"
+     "NOLA.com",
+     "nfl",
+     "Lane Kiffin filling LSU OC vacancy with a former NFL head coach and Ole Miss assistant"
     ]
    ]
   },
@@ -4484,7 +5034,7 @@
    "title": "Eberle, Beniers post four-point games as Kraken rout Predators",
    "sport": "nhl",
    "n": 6,
-   "score": 13.9,
+   "score": 13.4,
    "sources": [
     "CBS Sports",
     "NHL.com",
@@ -4532,141 +5082,131 @@
    ]
   },
   {
-   "title": "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources",
-   "sport": "nba",
-   "n": 6,
-   "score": 13.8,
+   "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+   "sport": "nfl",
+   "n": 4,
+   "score": 13.2,
    "sources": [
-    "AP News",
-    "ESPN",
-    "Hoops Rumors",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The Athletic NBA",
-    "The New York Times"
+    "CBS NFL",
+    "CBS Sports",
+    "Pro Football Network",
+    "Sports Illustrated",
+    "Yahoo Sports"
    ],
    "members": [
     [
-     "The Athletic",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources"
+     "Yahoo Sports",
+     "nfl",
+     "Is Bucky Irving retiring? What we know about Bucs RB\u2019s NFL future at 24 after cryptic social media p"
     ],
     [
-     "AP News",
-     "nba",
-     "Damian Lillard says he doesn\u2019t have a blood clot as Blazers await clearance for his return"
+     "CBS Sports",
+     "nfl",
+     "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media"
     ],
     [
-     "AP News",
-     "nba",
-     "Damian Lillard says he doesn\u2019t have a blood clot as Blazers await clearance for his return"
+     "CBS NFL",
+     "nfl",
+     "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media"
     ],
     [
-     "ESPN",
-     "nba",
-     "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot"
+     "Sports Illustrated",
+     "nfl",
+     "Buccaneers Star Bucky Irving Posts Cryptic Messages on Social Media"
     ],
     [
-     "The Athletic NBA",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Damian Lillard\u2019s return halted by NBA panel review, though blood clot in dispute: Sources - The Athl"
-    ],
-    [
-     "Hoops Rumors",
-     "nba",
-     "Damian Lillard Being Assessed By Fitness-To-Play Panel"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Lillard says he doesn\u2019t have blood clot as Trail Blazers await clearance for his return"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Sources: NBA fitness panel reviewing Lillard over possible new blood clot"
+     "Pro Football Network",
+     "nfl",
+     "\u2018Maybe He\u2019s Just Quitting Social Media?\u2019 \u2018I See 3 Possibilities\u2019 \u2014 NFL Reporters Dissect Bucky Irvin"
     ]
    ]
   },
   {
-   "title": "Curt Cignetti Hypes Up Georgia Football But Takes Major Shot at Disney, ESPN and the College Football Playoff",
-   "sport": "cfb",
-   "n": 6,
-   "score": 13.8,
+   "title": "Tyson Fury sparring partner Jarrell Miller suspects injury affected Anthony Joshua defeat",
+   "sport": "other",
+   "n": 5,
+   "score": 13.1,
    "sources": [
-    "College Football Network",
-    "Fox News",
-    "IndyStar",
-    "Saturday Down South",
-    "Sports Illustrated",
-    "The Atlanta Journal-Constitution"
+    "Bloody Elbow",
+    "Boxing Scene",
+    "DAZN",
+    "ESPN",
+    "The Independent"
    ],
    "members": [
     [
-     "Sports Illustrated",
-     "cfb",
-     "Curt Cignetti Hypes Up Georgia Football But Takes Major Shot at Disney, ESPN and the College Footbal"
+     "ESPN",
+     "other",
+     "Anthony Joshua visits Watford children's hospital after Tyson Fury win"
     ],
     [
-     "The Atlanta Journal-Constitution",
-     "cfb",
-     "Curt Cignetti takes another shot at the SEC, but praises Georgia"
+     "DAZN",
+     "other",
+     "Tyson Fury carried injury into Anthony Joshua fight: Your daily boxing news round-up"
     ],
     [
-     "College Football Network",
-     "cfb",
-     "\u201cHope BYU Sends Him Home,\u201d \u201cPlease Shut Him Up\u201d: Fans React as Curt Cignetti Takes Subtle Shot at Bi"
+     "The Independent",
+     "other",
+     "Anthony Joshua brings title belt and Christmas cheer to hospital children\u2019s ward"
     ],
     [
-     "IndyStar",
-     "cfb",
-     "Indiana football coach Curt Cignetti took a shot at the Big 12. Here's why BYU is different"
+     "Boxing Scene",
+     "other",
+     "Tyson Fury sparring partner Jarrell Miller suspects injury affected Anthony Joshua defeat"
     ],
     [
-     "Saturday Down South",
-     "cfb",
-     "Curt Cignetti blames Disney, ESPN for Indiana not hosting CFP First Round game"
+     "Bloody Elbow",
+     "other",
+     "Turki Alalshikh disputes reported $202 million Tyson Fury vs. Anthony Joshua fighter payroll"
     ],
     [
-     "Fox News",
-     "cfb",
-     "Indiana head coach Curt Cignetti rips CFP seeding snub as business decision for ESPN, Disney | OutKi"
+     "DAZN",
+     "other",
+     "Tyson Fury carried injury into Anthony Joshua fight: Your daily boxing news round-up"
+    ]
+   ]
+  },
+  {
+   "title": "New York Jets News: The end of the Jarvis Brownlee Jr. \u2018Era\u2019",
+   "sport": "nfl",
+   "n": 4,
+   "score": 13.0,
+   "sources": [
+    "ESPN",
+    "NBC Sports",
+    "The Washington Post",
+    "Yahoo NFL"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nfl",
+     "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games"
+    ],
+    [
+     "The Washington Post",
+     "nfl",
+     "Jets cut nickel cornerback Jarvis Brownlee Jr. after 4 straight healthy scratches"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Report: Jets waive DB Jarvis Brownlee Jr."
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Report: Jets waive DB Jarvis Brownlee Jr."
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "New York Jets News: The end of the Jarvis Brownlee Jr. \u2018Era\u2019"
     ]
    ]
   },
@@ -4674,10 +5214,10 @@
    "title": "Japan\u2019s Olympic golden couple, Riku Miura and Ryuichi Kihara, tie the knot",
    "sport": "other",
    "n": 5,
-   "score": 13.3,
+   "score": 12.8,
    "sources": [
+    "AOL.com",
     "Olympics",
-    "People.com",
     "The Japan News",
     "The Japan Times",
     "The Straits Times"
@@ -4689,14 +5229,14 @@
      "It's official: Olympic pairs figure skating champions Miura Riku/Kihara Ryuichi announce marriage"
     ],
     [
-     "People.com",
-     "other",
-     "Olympic Champion Pairs Skaters Riku Miura and Ryuichi Kihara Get Married, 3 Months After Announcing "
-    ],
-    [
      "The Japan Times",
      "other",
      "Japan\u2019s \u2018Rikuryu\u2019 Olympic figure-skating pairs champions announce marriage"
+    ],
+    [
+     "AOL.com",
+     "other",
+     "Olympic Champion Pairs Skaters Riku Miura and Ryuichi Kihara Get Married, 3 Months After Announcing "
     ],
     [
      "The Japan Times",
@@ -4729,7 +5269,7 @@
    "title": "Deion Sanders gets emotional about Shedeur's NFL success, recalls painful criticism before draft",
    "sport": "nfl",
    "n": 5,
-   "score": 13.2,
+   "score": 12.7,
    "sources": [
     "CBS NFL",
     "CBS Sports",
@@ -4772,629 +5312,53 @@
    ]
   },
   {
-   "title": "Ranking All 12 Starting Quarterbacks in the 2026 College Football Playoff",
+   "title": "Former FSU Football QB Entering Transfer Portal For Second Time",
    "sport": "cfb",
    "n": 5,
-   "score": 13.2,
+   "score": 12.4,
    "sources": [
-    "247Sports",
-    "NBC Sports",
-    "NCAA.com",
+    "Deseret News",
+    "Newsday",
     "Sports Illustrated",
-    "The New York Times"
+    "The Commercial Appeal",
+    "Yahoo College Football"
    ],
    "members": [
-    [
-     "The New York Times",
-     "cfb",
-     "Ranking the College Football Playoff\u2019s 12 starting quarterbacks, from Dampier to MacIntyre - The Ath"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Ranking the College Football Playoff\u2019s 12 starting quarterbacks, from Dampier to MacIntyre - The Ath"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Ranking the College Football Playoff\u2019s 12 starting quarterbacks, from Dampier to MacIntyre - The Ath"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Ranking the College Football Playoff\u2019s 12 starting quarterbacks, from Dampier to MacIntyre - The Ath"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Ranking the College Football Playoff\u2019s 12 starting quarterbacks, from Dampier to MacIntyre - The Ath"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Ranking the College Football Playoff\u2019s 12 starting quarterbacks, from Dampier to MacIntyre - The Ath"
-    ],
     [
      "Sports Illustrated",
      "cfb",
-     "Ranking All 12 Starting Quarterbacks in the 2026 College Football Playoff"
+     "Former FSU Football QB Entering Transfer Portal For Second Time"
     ],
     [
-     "NBC Sports",
+     "Yahoo College Football",
      "cfb",
-     "College Football"
+     "Notre Dame QB Removed From Marcus Freeman\u2019s Official Roster Without Entering Transfer Portal"
     ],
     [
-     "247Sports",
+     "Newsday",
      "cfb",
-     "Why Utah Will Win the College Football Playoff"
+     "Former Hills West star QB Joseph Filardi leaving Syracuse, entering transfer portal, will focus on f"
     ],
     [
-     "247Sports",
+     "Deseret News",
      "cfb",
-     "Assessing Miami's College Football Playoff Path"
+     "This Utah QB is reportedly entering the transfer portal"
     ],
     [
-     "NCAA.com",
+     "The Commercial Appeal",
      "cfb",
-     "College Football Playoff bracket, schedule, rankings, seeds"
-    ]
-   ]
-  },
-  {
-   "title": "Darryn Peterson (Groin) Expected To Miss 1-2 Weeks",
-   "sport": "nba",
-   "n": 9,
-   "score": 12.7,
-   "sources": [
-    "Bleacher Report",
-    "ESPN",
-    "Hoops Rumors",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "Raleigh News & Observer",
-    "Sports Illustrated",
-    "Sportsnet.ca",
-    "TSN",
-    "The Salt Lake Tribune",
-    "Yahoo NBA"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Sources - Jazz rookie Peterson out 1-2 weeks with groin injury"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Sources - Jazz rookie Peterson out 1-2 weeks with groin injury"
-    ],
-    [
-     "Hoops Rumors",
-     "nba",
-     "Darryn Peterson (Groin) Expected To Miss 1-2 Weeks"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Jazz rookie Darryn Peterson reportedly out 1 to 2 weeks with groin strain"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Darryn Peterson Injured, Latest Return Timeline Revealed in New NBA Rumors After Groin Injury"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Darryn Peterson Ruled Out 1-2 Weeks: What It Means for Utah Jazz"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Predicting Utah Jazz's Starting Five While Darryn Peterson Is Out"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Sources: Jazz rookie Peterson out one to two weeks with groin injury"
-    ],
-    [
-     "Sportsnet.ca",
-     "nba",
-     "Report: Jazz's Peterson to miss time with groin injury"
-    ],
-    [
-     "Miami Herald",
-     "nba",
-     "Report: Jazz G Darryn Peterson (groin) out 1-2 weeks"
-    ],
-    [
-     "Kansas City Star",
-     "nba",
-     "Report: Jazz G Darryn Peterson (groin) out 1-2 weeks"
-    ],
-    [
-     "Raleigh News & Observer",
-     "nba",
-     "Report: Jazz G Darryn Peterson (groin) out 1-2 weeks"
-    ],
-    [
-     "Lexington Herald Leader",
-     "nba",
-     "Report: Jazz G Darryn Peterson (groin) out 1-2 weeks"
-    ],
-    [
-     "The Salt Lake Tribune",
-     "nba",
-     "Jazz\u2019s Darryn Peterson to miss 1-2 weeks with strained groin"
-    ]
-   ]
-  },
-  {
-   "title": "So you want to go to the women\u2019s World Cup? What you need to know from ticket prices to travel tips - The Athl",
-   "sport": "soccer",
-   "n": 3,
-   "score": 12.5,
-   "sources": [
-    "AL.com",
-    "BBC Sport",
-    "The New York Times"
-   ],
-   "members": [
-    [
-     "The New York Times",
-     "soccer",
-     "So you want to go to the women\u2019s World Cup? What you need to know from ticket prices to travel tips "
-    ],
-    [
-     "BBC Sport",
-     "other",
-     "All you need to know about World Darts Championship"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "So you want to go to the women\u2019s World Cup? What you need to know from ticket prices to travel tips "
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "So you want to go to the women\u2019s World Cup? What you need to know from ticket prices to travel tips "
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "So you want to go to the women\u2019s World Cup? What you need to know from ticket prices to travel tips "
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "So you want to go to the women\u2019s World Cup? What you need to know from ticket prices to travel tips "
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "So you want to go to the women\u2019s World Cup? What you need to know from ticket prices to travel tips "
-    ],
-    [
-     "AL.com",
-     "other",
-     "Scouting report: What you need to know about Tuesday\u2019s San Juan Bowl"
-    ],
-    [
-     "AL.com",
-     "other",
-     "Scouting report: What you need to know about Tuesday\u2019s Salute to Veterans Bowl"
-    ]
-   ]
-  },
-  {
-   "title": "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft",
-   "sport": "nfl",
-   "n": 9,
-   "score": 12.5,
-   "sources": [
-    "Biloxi Sun Herald",
-    "Bleacher Report",
-    "Charlotte Observer",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "NBC Sports",
-    "Post and Courier",
-    "Pro Football Rumors",
-    "Raleigh News & Observer",
-    "RealGM",
-    "The Athletic",
-    "The Athletic NFL",
-    "The Columbus Dispatch",
-    "The New York Times"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nfl",
-     "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Clemson All-American DB Ashton Hampton declares for NFL draft"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Clemson All-American DB Ashton Hampton declares for NFL draft"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Clemson CB Ashton Hampton, potential top-10 pick, declares for 2027 NFL Draft"
-    ],
-    [
-     "NBC Sports",
-     "other",
-     "Clemson CB Ashton Hampton declares for the 2027 draft"
-    ],
-    [
-     "Pro Football Rumors",
-     "nfl",
-     "Clemson CB Ashton Hampton Declares For NFL Draft"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Ashton Hampton Declares for 2027 NFL Draft, Where Does Clemson CB Rank on B/R Big Board?"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Ashton Hampton Declares for 2027 NFL Draft, Where Does Clemson CB Rank on B/R Big Board?"
-    ],
-    [
-     "Miami Herald",
-     "nfl",
-     "Clemson CB Ashton Hampton enters NFL draft"
-    ],
-    [
-     "Miami Herald",
-     "nfl",
-     "NFL Draft: Potential QB1 Drew Mestemaker declares"
-    ]
-   ]
-  },
-  {
-   "title": "Man City routs Bradford and advances to the English League Cup semifinals",
-   "sport": "soccer",
-   "n": 5,
-   "score": 12.4,
-   "sources": [
-    "ESPN",
-    "Soccer America",
-    "TSN",
-    "The Washington Post",
-    "theScore"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "soccer",
-     "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result"
-    ],
-    [
-     "The Washington Post",
-     "soccer",
-     "Man City routs Bradford 5-0 and advances to the English League Cup semifinals"
-    ],
-    [
-     "TSN",
-     "soccer",
-     "Man City routs Bradford and advances to the English League Cup semifinals"
-    ],
-    [
-     "Soccer America",
-     "soccer",
-     "England: Man City thrashes Bradford to reach League Cup semifinals"
-    ],
-    [
-     "theScore",
-     "soccer",
-     "Man City thrash Bradford to reach League Cup semifinals"
-    ]
-   ]
-  },
-  {
-   "title": "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader",
-   "sport": "nhl",
-   "n": 6,
-   "score": 12.4,
-   "sources": [
-    "Daily Faceoff",
-    "NHL.com",
-    "Pro Hockey Rumors",
-    "TSN",
-    "The Athletic",
-    "The New York Times",
-    "Yahoo NHL"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nhl",
-     "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Minnesota Wild Signs Forward Arthur Kaliyev to a Two-Way Contract"
-    ],
-    [
-     "Daily Faceoff",
-     "nhl",
-     "Wild sign Arthur Kaliyev to one-year, two-way contract"
-    ],
-    [
-     "Pro Hockey Rumors",
-     "nhl",
-     "Wild Sign, Waive Arthur Kaliyev"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Minnesota Wild Sign Arthur Kaliyev To A Two-Way NHL Contract"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Wild sign F Kaliyev to one-year deal after AHL PTO"
-    ]
-   ]
-  },
-  {
-   "title": "Charania: Jokic Only Untouchable On Nuggets\u2019 Roster",
-   "sport": "nba",
-   "n": 7,
-   "score": 12.4,
-   "sources": [
-    "Bleacher Report",
-    "ESPN",
-    "Hoops Rumors",
-    "HoopsHype",
-    "Pro Football Network",
-    "TSN",
-    "theScore"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Sources--Jokic is Nuggets' only untouchable in trade talks"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Sources--Jokic is Nuggets' only untouchable in trade talks"
-    ],
-    [
-     "Hoops Rumors",
-     "nba",
-     "Charania: Jokic Only Untouchable On Nuggets\u2019 Roster"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline"
-    ],
-    [
-     "HoopsHype",
-     "nba",
-     "Nuggets not eager to trade Jamal Murray"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018(Nikola) Joki\u0107 Should Be in Trade Talks Instead,\u2019 \u2018Bad Business\u2019 \u2013 NBA Fans React As ESPN\u2019s Shams C"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Report: Jokic is Nuggets\u2019 only untouchable in trade talks"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Report: Jokic is Nuggets\u2019 only untouchable in trade talks"
-    ],
-    [
-     "theScore",
-     "nba",
-     "Report: Jokic the only Nuggets player off table in trade talks"
-    ]
-   ]
-  },
-  {
-   "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-   "sport": "soccer",
-   "n": 5,
-   "score": 12.2,
-   "sources": [
-    "Reuters",
-    "TSN",
-    "The Guardian US Sport",
-    "The Independent",
-    "The Washington Post"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "soccer",
-     "Barcelona team bus attacked before match against Zaragoza"
-    ],
-    [
-     "The Guardian US Sport",
-     "soccer",
-     "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match"
-    ],
-    [
-     "The Washington Post",
-     "soccer",
-     "Barcelona's team bus attacked and windows shattered ahead of 3-0 victory over Zaragoza"
-    ],
-    [
-     "TSN",
-     "soccer",
-     "Barcelona\u2019s team bus attacked, windows shattered ahead of victory over Zaragoza"
-    ],
-    [
-     "The Independent",
-     "soccer",
-     "Barcelona team bus attacked before Copa del Rey clash"
-    ]
-   ]
-  },
-  {
-   "title": "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athletic",
-   "sport": "soccer",
-   "n": 5,
-   "score": 12.1,
-   "sources": [
-    "CBS Sports",
-    "Racing Louisville FC",
-    "Sports Business Journal",
-    "The Mercury News",
-    "The New York Times"
-   ],
-   "members": [
-    [
-     "The New York Times",
-     "soccer",
-     "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athlet"
-    ],
-    [
-     "Sports Business Journal",
-     "media",
-     "NWSL sets 2027 schedule with early start, break for Women\u2019s World Cup"
-    ],
-    [
-     "CBS Sports",
-     "soccer",
-     "2027 NWSL schedule: Regular season kicks off in February, includes summer break for Women's World Cu"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches - The Athlet"
-    ],
-    [
-     "Racing Louisville FC",
-     "soccer",
-     "Racing\u2019s 2027 NWSL regular season schedule unveiled"
-    ],
-    [
-     "Sports Business Journal",
-     "soccer",
-     "NWSL sets 2027 schedule with early start, break for Women\u2019s World Cup"
-    ],
-    [
-     "The Mercury News",
-     "soccer",
-     "Bay FC releases schedule with big opening homestand, long World Cup break"
+     "What Memphis' Charles Huff said about QB Marcus Stokes entering transfer portal"
     ]
    ]
   }
  ],
  "by_sport_women": {
-  "nhl": 2,
-  "nba": 20,
+  "nhl": 1,
+  "other": 60,
+  "nfl": 4,
+  "cfb": 1,
+  "nba": 19,
   "soccer": 16,
-  "other": 57,
-  "mlb": 1,
-  "cbb": 25,
-  "nfl": 4
+  "cbb": 19
  }
 }
