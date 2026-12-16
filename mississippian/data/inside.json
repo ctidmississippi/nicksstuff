@@ -1,125 +1,128 @@
 {
- "as_of": "Dec. 15, 2026",
+ "as_of": "Dec. 16, 2026",
  "brief": [
-  "No. 21 Ole Miss hosts Youngstown State tonight at the Pavilion; tipoff is 6 p.m. Central.",
-  "Trump signed trade deals with Vietnam and India on the G20's first day at Doral; the summit ends today.",
-  "Putin addressed the G20 by video, and Trump announced a new Christmas ceasefire in Ukraine.",
-  "John David Baker will call plays in the Las Vegas Bowl on New Year's Eve before leaving for Baylor.",
-  "Wall Street fell Monday, with the S&P 500 closing at 6,984.58, down 1.15%.",
-  "Oracle beat revenue and earnings forecasts after the close Monday."
+  "No. 20 Ole Miss beat Youngstown State 94-64 and plays NC State in Jackson on Saturday.",
+  "Tosh Lupoi is Ole Miss football's new defensive coordinator.",
+  "Trump and Xi dined privately at Doral as the G20 ended, with no new truce extension reported.",
+  "The Dow fell 786 points Tuesday and is now down for the year.",
+  "Oracle shares rose about 10% Tuesday after its earnings report.",
+  "Oxford's mayor has answered concerns about the planned $7.6 million pickleball facility at Stone Park."
  ],
  "world": [
   {
-   "kicker": "G20",
-   "hed": "Deals Signed, Xi Dinner Ahead",
+   "kicker": "China",
+   "hed": "Chips and Taiwan at the Dinner Table",
    "body": [
-    "Trump signed trade agreements with Vietnam and India on Monday. Xi Jinping called for economic cooperation and spoke against protectionism; it was the third Trump-Xi meeting this year, and the U.S.-China trade deal expires in a few weeks.",
-    "Meetings resume this morning, with a news conference and a private Trump-Xi dinner expected."
+    "China's account of the Doral dinner says both sides pledged cooperation on semiconductors and that Trump said Washington does not support the actions of Taiwan's leadership. The White House had not confirmed that account.",
+    "The trade truce expires Jan. 10. A person familiar with the talks told Bloomberg, as cited by CBNC, that rare earths, farm purchases and chips were discussed."
    ],
-   "src": "Source: WSVN 7News."
+   "src": "Sources: ABC News (Australia); CBNC."
   },
   {
    "kicker": "Ukraine",
-   "hed": "Putin Speaks by Video, Ceasefire Announced",
+   "hed": "Summit Declaration Leaves Out the War",
    "body": [
-    "Putin said he is ready to work with the U.S. and Europe to end the nearly five-year war. Trump announced a new Christmas ceasefire; details were not available in the report we read.",
-    "Ukraine's president was not invited, and European leaders including Ursula von der Leyen spoke on its behalf."
+    "The Doral declaration does not mention Ukraine, unlike last year's G20 statement. Ukraine's president was not invited.",
+    "Trump, who announced a Christmas Day ceasefire on Monday, said he thinks Putin wants a deal and Zelenskyy does not."
    ],
-   "src": "Source: WSVN 7News."
+   "src": "Source: ABC News."
   }
  ],
  "business": [
   {
-   "kicker": "Monday's Close",
-   "hed": "Stocks Fade Ahead of Oracle",
+   "kicker": "Tuesday's Close",
+   "hed": "A Broad Sell-Off",
    "body": [
-    "The S&P 500 closed at 6,984.58, down 1.15%. The Dow fell 1.01% to 48,499.55 and the Nasdaq Composite 1.18% to 23,308.75. WTI crude settled at $77.62."
+    "All 11 sectors of the S&P 500 fell, leaving the index at 6,893.46, down 1.30%. The S&P and Dow posted their lowest closes since April. Oracle bucked the trend, rising about 10%."
    ],
-   "src": "Source: Meta Trading Club."
+   "src": "Sources: The Company Chronicle; PiQ Markets."
   },
   {
-   "kicker": "Earnings",
-   "hed": "Oracle Tops Forecasts, Burns Cash",
+   "kicker": "Early Wednesday",
+   "hed": "Futures Point Higher",
    "body": [
-    "Oracle's fiscal second-quarter revenue rose 38% to $22.1 billion, with adjusted earnings of $2.04 a share. Cloud infrastructure revenue grew 146%, but free cash flow was negative $24.4 billion and debt is near $135 billion, CNBC reportedly said.",
-    "Shares were up about 3% to 5% after hours, per differing reports; the exact move was not confirmed. The stock had fallen nearly half this year."
+    "Premarket, as of 5:20 a.m. Eastern Wednesday: S&P 500 futures were up 0.55%, Nasdaq 100 futures 0.96% and Dow futures 0.15%. These are not closing figures."
    ],
-   "src": "Sources: Meta Trading Club; The Bay Area Brief."
+   "src": "Source: SocastCMS market report."
+  },
+  {
+   "kicker": "The Fed",
+   "hed": "Williams Signals More Tightening",
+   "body": [
+    "A week after the Fed raised its target range to 4% to 4.25%, New York Fed President John Williams said further increases will likely be appropriate next year. Tuesday's producer price report showed headline prices down 0.1% but core prices up 0.4%."
+   ],
+   "src": "Source: The Company Chronicle."
   }
  ],
  "local": [
   {
-   "kicker": "Parade",
-   "hed": "Christmas Parade Winners Named",
+   "kicker": "City Hall",
+   "hed": "Mayor Defends Pickleball Project",
    "body": [
-    "Winners were announced for the Dec. 7 Oxford Christmas Parade, which drew many floats and school entries."
+    "Mayor Robyn Tannehill addressed concerns about the $7.6 million facility planned at Stone Park, with 18 covered and six outdoor courts that can also host basketball and volleyball. She said the board sees it as meeting a growing need and could draw tournaments."
    ],
-   "src": "Source: The Oxford Eagle, Dec. 14."
+   "src": "Source: The Oxford Eagle, Dec. 15."
+  },
+  {
+   "kicker": "Education",
+   "hed": "Northwest Breaks Ground in Oxford",
+   "body": [
+    "A 9,000-square-foot addition at Northwest's Lafayette-Yalobusha Technical Center will house surgical technology and paramedic programs, funded by a state appropriation."
+   ],
+   "src": "Source: The Oxford Eagle, Dec. 15."
   },
   {
    "kicker": "Schools",
-   "hed": "Arbuckle Is Administrator of the Year",
+   "hed": "Local Third Graders Top State Rate",
    "body": [
-    "Chasity Arbuckle, principal of Central Elementary, was named the Oxford School District's 2026-27 Administrator of the Year."
-   ],
-   "src": "Source: The Oxford Eagle, Dec. 12."
-  },
-  {
-   "kicker": "Winter Weather",
-   "hed": "County Has a Shelter Plan Ready",
-   "body": [
-    "Lafayette County supervisors last week approved winter weather operations and shelter plans coordinated with Oxford and the university. The shelter plan centers on ice storms, so not every snow warning or advisory will open one. Both plans are posted at lafayettems.com."
+    "Final third-grade reading pass rates were 89.3% in the Oxford district and 87.3% in Lafayette County, both above the statewide 83.8%."
    ],
    "src": "Source: The Oxford Eagle, Dec. 9."
   },
   {
-   "kicker": "Development",
-   "hed": "Supervisors Approve Commercial Park on Highway 6",
+   "kicker": "Honors",
+   "hed": "County District Names Its Best",
    "body": [
-    "The board approved a conditional use permit for a commercial park on about 55 acres on Highway 6 West, over neighbors' objections and the planning staff's recommendation to deny. The developer had cut the planned flex space by about 60%. Final site plan approval is still required."
+    "Nickie Malone is the Lafayette County School District's Principal of the Year. Teacher honorees are Alex Logan, Mary Kate Hinshaw, Melanie Cooper, Courtney Simpson and Josh Thweatt."
    ],
-   "src": "Source: The Oxford Eagle, Dec. 9."
+   "src": "Source: The Oxford Eagle, Dec. 10."
   }
  ],
  "around_town": [
   [
-   "Tuesday",
-   "Yoknapatawpha Community Band, \"Sounds of the Season,\" 7 p.m. at the Powerhouse. Free."
-  ],
-  [
-   "Tuesday",
-   "Ole Miss men vs. Youngstown State, 6 p.m. at the SJB Pavilion."
+   "Wednesday",
+   "Last day of Holiday Village; Oxford on Ice and the Walk of Lights, 5 to 9 p.m. at mTrade Park."
   ],
   [
    "Thursday",
-   "Golden Hours Holiday Concert, 6:30 p.m. at the former Greyhound station, 925 Van Buren Ave. $25."
+   "Golden Hours holiday concert, 6:30 p.m., 925 Van Buren Ave."
   ],
   [
    "Saturday",
-   "Santa visits Holly Jolly Holidays at mTrade Park."
+   "Santa visits Holly Jolly Holidays at mTrade Park, 5 to 8 p.m."
   ]
  ],
  "crossword": {
   "rows": [
-   "#GET#",
-   "HEART",
-   "ANGER",
-   "DELAY",
-   "#SET#"
+   "#HIT#",
+   "MODEL",
+   "OPERA",
+   "BEARD",
+   "#SLY#"
   ],
   "across": [
-   "Obtain",
-   "Organ in your chest",
-   "Rage",
-   "Postpone",
-   "Ready, ___, go"
+   "Chart-topping song",
+   "Small-scale replica",
+   "\"Carmen\" or \"Aida\"",
+   "Growth on a chin",
+   "Crafty as a fox"
   ],
   "down": [
-   "DNA segments",
-   "Bald bird of prey",
-   "Halloween candy, say",
-   "Owned",
-   "Attempt"
+   "Wishes for the future",
+   "Just right, perfect",
+   "Towel fabric",
+   "Unruly crowd",
+   "Young fellow"
   ]
  },
  "atlantic": [
