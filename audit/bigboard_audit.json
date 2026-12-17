@@ -1,74 +1,53 @@
 {
- "generated": "2026-12-17T03:44:26.176587+00:00",
- "raw_items": 15953,
- "raw_women": 457,
- "after_filters": 7801,
- "women_after_filters": 324,
- "clusters": 3653,
+ "generated": "2026-12-17T04:50:35.626292+00:00",
+ "raw_items": 15945,
+ "raw_women": 455,
+ "after_filters": 7827,
+ "women_after_filters": 323,
+ "clusters": 3618,
  "women_clusters": 163,
- "women_n2": 31,
- "all_n2": 553,
- "women_n5": 2,
- "all_n5": 96,
+ "women_n2": 30,
+ "all_n2": 527,
+ "women_n5": 3,
+ "all_n5": 100,
  "top_women_clusters": [
   {
    "title": "No. 15 Volleyball\u2019s Stafford named AVCA All-American",
    "sport": "other",
    "outlets": 10,
    "rank_in_sport": 1,
-   "score": 16.4
+   "score": 15.7
   },
   {
    "title": "Pitt Volleyball Chases History in Final Four",
    "sport": "other",
    "outlets": 5,
    "rank_in_sport": 1,
-   "score": 13.3
+   "score": 13.1
   },
   {
    "title": "Why Arsenal & Man City enter play-offs without fear",
    "sport": "soccer",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 10.4
+   "score": 10.0
   },
   {
-   "title": "2027 HSBC Women's World Championship Leaderboard",
-   "sport": "other",
-   "outlets": 3,
+   "title": "2027 FIFA Women's World Cup",
+   "sport": "soccer",
+   "outlets": 2,
    "rank_in_sport": 1,
-   "score": 9.6
+   "score": 9.0
   },
   {
    "title": "\u201cI\u2019m Crying\u201d \u2013 Harper Murray, Lexi Rodriguez, Ally Batenhorst and Others React as Bergen Reilly Pens Emotional Farewell ",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 9.4
-  },
-  {
-   "title": "San Diego State's Jaylon Hawkins adds to historic All-America haul ahead of transfer portal move",
-   "sport": "cfb",
-   "outlets": 3,
-   "rank_in_sport": 1,
    "score": 9.0
   },
   {
-   "title": "No. 1 South Carolina too much for UAlbany women's basketball",
-   "sport": "cbb",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 8.9
-  },
-  {
    "title": "USD launches San Diego's first college beach volleyball program",
-   "sport": "other",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 8.3
-  },
-  {
-   "title": "Andi Jackson signs with Supernovas after leaving Nebraska volleyball",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
@@ -79,147 +58,168 @@
    "sport": "nba",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 8.0
-  },
-  {
-   "title": "West Texas A&M names Avery Moore head volleyball coach",
-   "sport": "other",
-   "outlets": 3,
-   "rank_in_sport": 1,
    "score": 7.7
   },
   {
-   "title": "Abby Newhook's third-period goal lifts Fleet to 3-2 victory over Victoire in PWHL",
-   "sport": "cbb",
+   "title": "2027 HSBC Women's World Championship Leaderboard",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.5
+   "score": 7.2
   },
   {
-   "title": "Clutch\u2019s Daryl Watts highest-paid PWHL player in 2026-27",
-   "sport": "nhl",
-   "outlets": 3,
+   "title": "James Wade says he's ready to get New York Liberty 'back to the top' as new head coach",
+   "sport": "nba",
+   "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.4
+   "score": 6.8
   },
   {
    "title": "Acrylci BYU Cougars Womens Earrings - Navy Blue",
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.9
+   "score": 6.6
   },
   {
-   "title": "NEXT STEP: At 13-0, Molly Miller and No. 25 ASU Women's Basketball Are Ready For Whatever Comes Their Way",
-   "sport": "cbb",
+   "title": "San Diego State's Jaylon Hawkins adds to historic All-America haul ahead of transfer portal move",
+   "sport": "cfb",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.6
   },
   {
-   "title": "Women's Champions League: Lyon, Bayern, Barcelona and Chelsea finish top four. Here's what's next",
+   "title": "Bay FC Announces 2027 NWSL Regular Season Schedule",
    "sport": "soccer",
-   "outlets": 2,
+   "outlets": 5,
    "rank_in_sport": 1,
-   "score": 6.5
+   "score": 6.4
   },
   {
-   "title": "\u201cIt\u2019s So Annoying\u201d \u2013 Fans Slam WTA After Alex Eala Wins Singles Fan Favorite Award Over Iga Swiatek, Zheng Qinwen and Ot",
+   "title": "Women's Tennis Tournament Leaves Barnes Center, San Diego",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.4
   },
   {
-   "title": "Forbes: WNBA Teams Dominate Top Spots of Valuable Women's Sports Teams",
-   "sport": "nba",
+   "title": "NEXT STEP: At 13-0, Molly Miller and No. 25 ASU Women's Basketball Are Ready For Whatever Comes Their Way",
+   "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.3
   },
   {
-   "title": "Corpay extends WTA payments partnership through 2027 Finals",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.3
-  },
-  {
-   "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+   "title": "Women's Champions League: Lyon, Bayern, Barcelona and Chelsea finish top four. Here's what's next",
    "sport": "soccer",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.2
   },
   {
-   "title": "Who will coach the Indiana Fever in 2027? + WNBA schedule release & a sneak peak into the Players Era Showcase",
-   "sport": "nba",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.2
-  },
-  {
-   "title": "Alex Eala ends her best season yet by winning two WTA awards",
+   "title": "\u201cIt\u2019s So Annoying\u201d \u2013 Fans Slam WTA After Alex Eala Wins Singles Fan Favorite Award Over Iga Swiatek, Zheng Qinwen and Ot",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.1
   },
   {
-   "title": "NCAA volleyball Final Four: What each team needs to win it all",
+   "title": "Forbes: WNBA Teams Dominate Top Spots of Valuable Women's Sports Teams",
+   "sport": "nba",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.1
+  },
+  {
+   "title": "Corpay extends WTA payments partnership through 2027 Finals",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 6.0
   },
   {
-   "title": "Unrivaled Moving to Santa Monica With 3x Larger Arena",
+   "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+   "sport": "soccer",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.0
+  },
+  {
+   "title": "Alex Eala ends her best season yet by winning two WTA awards",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 5.8
   },
   {
-   "title": "She arrived a year early. Now Decelise Champion has Wisconsin volleyball chasing a national title",
+   "title": "Andi Jackson signs with Supernovas after leaving Nebraska volleyball",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.8
+  },
+  {
+   "title": "NCAA volleyball Final Four: What each team needs to win it all",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.8
+  },
+  {
+   "title": "West Texas A&M names Avery Moore head volleyball coach",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 5.6
   },
   {
-   "title": "2027 NWSL Schedule 03/20/2027 - The Athletic",
-   "sport": "soccer",
+   "title": "Virginia Men's Lacrosse Season Tickets on Sale",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.2
+   "score": 5.6
   },
   {
-   "title": "Top 11 NWSL games we\u2019re most excited for on 2027 regular season schedule",
-   "sport": "soccer",
+   "title": "Unrivaled Moving to Santa Monica With 3x Larger Arena",
+   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.0
+   "score": 5.5
   },
   {
-   "title": "Pitt volleyball star Olivia Babcock speaks out against online abuse of athletes",
+   "title": "She arrived a year early. Now Decelise Champion has Wisconsin volleyball chasing a national title",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.4
+  },
+  {
+   "title": "Longview volleyball clinic brings young athletes together for a good cause",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
    "score": 4.9
   },
   {
+   "title": "Pitt volleyball star Olivia Babcock speaks out against online abuse of athletes",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.7
+  },
+  {
    "title": "Unrivaled heads west as Santa Monica OKs 15-year deal for women\u2019s 3x3 league",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.9
+   "score": 4.7
   },
   {
    "title": "Spring 2027 Slate Announced for Women's Tennis",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.9
+   "score": 4.7
   }
  ],
  "women_dropped_by_filters": [
@@ -248,21 +248,21 @@
   "Paige Sauer Career Stats - WNBA",
   "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
   "ShopRite LPGA powered by Wakefern Leaderboard 2027",
-  "PWHL: Sea Lions 2, Charge 3 (SO)",
-  "Kansas City Current, NWSL Unveils 2027 Regular Season Schedule",
+  "NWSL Announces 2027 Season Schedule and Broadcast Details",
   "The New Rules of Winning in the WNBA",
-  "WNBA Community Facing Criticism For Compaing Caitlin Clark To Michael Jordan",
-  "When did the Chicago Sky join the WNBA?",
-  "Unrivaled, Project B, and EuroLeague Women \u2013 where to watch the WNBA\u2019s biggest stars this winter",
+  "Kansas City Current, NWSL Unveils 2027 Regular Season Schedule",
   "Gotham FC Announces 2027 NWSL Season Schedule",
+  "Unrivaled, Project B, and EuroLeague Women \u2013 where to watch the WNBA\u2019s biggest stars this winter",
   "2027 WNBA Schedule Release: Key Dates and What to Know",
+  "When did the Chicago Sky join the WNBA?",
+  "WNBA Community Facing Criticism For Compaing Caitlin Clark To Michael Jordan",
+  "WNBA Star Angel Reese On Verge Of \u2018Massive\u2019 Salary Increase",
   "James Wade regrets leaving Sky for NBA 'every day,' OK with being 'villain' in return to WNBA with Liberty",
   "Liz Cambage reveals the real reason she sat out of the WNBA",
   "\u201cInsulting and Disrespectful to Try to Make Her Michael Jordan\u201d \u2013 WNBA Fans Call Out Feature Suggesting Caitlin Clark Ne",
   "Las Vegas Aces star A\u2019ja Wilson weighs in on the WNBA commissioner search",
-  "Notre Dame Is RISING Behind Hannah Hidalgo! Plus, WNBA's BIG Plans for 2027",
   "New York Liberty Announce 2027 WNBA Schedule",
-  "Winners and losers of the 2027 WNBA schedule: Fever get easy start, Liberty have tough travel"
+  "Notre Dame Is RISING Behind Hannah Hidalgo! Plus, WNBA's BIG Plans for 2027"
  ],
  "tone_dropped": [
   "Don La Greca absolutely loses it on Mike Florio\u2019s \u2018moron\u2019 Giants take: \u2018Maybe I need to say stupid stuff\u2019",
@@ -292,10 +292,10 @@
    "n": 5,
    "sources": [
     "Audacy",
+    "Badger Observer",
     "Milwaukee Journal Sentinel",
     "PittsburghPanthers.com",
-    "Sports Illustrated",
-    "TribLIVE.com"
+    "Sports Illustrated"
    ]
   },
   {
@@ -310,26 +310,6 @@
    ]
   },
   {
-   "title": "2027 HSBC Women's World Championship Leaderboard",
-   "sport": "other",
-   "n": 3,
-   "sources": [
-    "ESPN",
-    "LPGA",
-    "Yahoo Sports"
-   ]
-  },
-  {
-   "title": "San Diego State's Jaylon Hawkins adds to historic All-America haul ahead of transfer portal move",
-   "sport": "cfb",
-   "n": 3,
-   "sources": [
-    "Hoodline",
-    "Sports Illustrated",
-    "University of Arizona Athletics"
-   ]
-  },
-  {
    "title": "USD launches San Diego's first college beach volleyball program",
    "sport": "other",
    "n": 3,
@@ -340,45 +320,43 @@
    ]
   },
   {
-   "title": "Andi Jackson signs with Supernovas after leaving Nebraska volleyball",
-   "sport": "other",
-   "n": 3,
-   "sources": [
-    "KETV",
-    "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-    "Omaha World-Herald"
-   ]
-  },
-  {
    "title": "A\u2019ja Wilson Says WNBA Needs a Player-First Commissioner",
    "sport": "nba",
    "n": 3,
    "sources": [
     "CNBC",
     "Fox News",
-    "Yahoo",
     "Yahoo Sports"
    ]
   },
   {
-   "title": "West Texas A&M names Avery Moore head volleyball coach",
+   "title": "2027 HSBC Women's World Championship Leaderboard",
    "sport": "other",
-   "n": 3,
+   "n": 2,
    "sources": [
-    "KVII",
-    "NewsChannel 10",
-    "West Texas A&M University Athletics"
+    "ESPN",
+    "Yahoo Sports"
    ]
   },
   {
-   "title": "Clutch\u2019s Daryl Watts highest-paid PWHL player in 2026-27",
-   "sport": "nhl",
-   "n": 3,
+   "title": "San Diego State's Jaylon Hawkins adds to historic All-America haul ahead of transfer portal move",
+   "sport": "cfb",
+   "n": 2,
    "sources": [
-    "Daily Faceoff",
-    "Just Women's Sports",
-    "Kansas City Star",
-    "Miami Herald"
+    "Sports Illustrated",
+    "University of Arizona Athletics"
+   ]
+  },
+  {
+   "title": "Bay FC Announces 2027 NWSL Regular Season Schedule",
+   "sport": "soccer",
+   "n": 5,
+   "sources": [
+    "Bay FC",
+    "Orlando City",
+    "Real Salt Lake",
+    "San Diego Wave F\u00fatbol Club",
+    "theScore"
    ]
   },
   {
@@ -391,12 +369,12 @@
    ]
   },
   {
-   "title": "Who will coach the Indiana Fever in 2027? + WNBA schedule release & a sneak peak into the Players Era Showcase",
-   "sport": "nba",
+   "title": "Andi Jackson signs with Supernovas after leaving Nebraska volleyball",
+   "sport": "other",
    "n": 2,
    "sources": [
-    "IndyStar",
-    "Yahoo Sports"
+    "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "Omaha World-Herald"
    ]
   },
   {
@@ -419,13 +397,12 @@
    ]
   },
   {
-   "title": "San Diego Wave FC Announces 2027 NWSL Regular Season Schedule",
+   "title": "NWSL releases 2027 schedule: Early start, Women\u2019s World Cup break, more midweek matches",
    "sport": "soccer",
-   "n": 3,
+   "n": 2,
    "sources": [
-    "Orlando City",
-    "San Diego Wave F\u00fatbol Club",
-    "theScore"
+    "The Mercury News",
+    "The New York Times"
    ]
   }
  ],
@@ -433,11 +410,12 @@
   {
    "title": "CFP issues warns Texas Tech over QB Thomas Castellanos",
    "sport": "cfb",
-   "n": 30,
-   "score": 46.5,
+   "n": 29,
+   "score": 45.2,
    "sources": [
     "AL.com",
     "AP News",
+    "Baltimore Sun",
     "Bleacher Report",
     "CBS College Football",
     "CBS Sports",
@@ -454,7 +432,6 @@
     "Pro Football Talk",
     "Reuters",
     "SB Nation",
-    "San Antonio Express-News",
     "Saturday Down South",
     "Sporting News",
     "Sports Business Journal",
@@ -544,7 +521,7 @@
    "title": "Bucky Irving seemingly announces retirement from NFL at age 24",
    "sport": "nfl",
    "n": 22,
-   "score": 35.1,
+   "score": 33.6,
    "sources": [
     "AP News",
     "Biloxi Sun Herald",
@@ -651,10 +628,115 @@
    ]
   },
   {
+   "title": "Pacers\u2019 Rick Carlisle provides initial update on Tyrese Haliburton hamstring injury",
+   "sport": "nba",
+   "n": 18,
+   "score": 33.0,
+   "sources": [
+    "Bleacher Report",
+    "ClutchPoints",
+    "ESPN",
+    "Eurohoops",
+    "Houston Chronicle",
+    "IndyStar",
+    "NBA.com",
+    "Newsday",
+    "Reuters",
+    "San Francisco Chronicle",
+    "Sportando",
+    "Sports Illustrated",
+    "Sportsnet",
+    "Sportsnet.ca",
+    "TSN",
+    "The Mercury News",
+    "Toronto Star",
+    "Yahoo NBA",
+    "Yahoo Sports",
+    "theScore"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nba",
+     "Warriors without Steph Curry vs. Pacers due to right elbow inflammation"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Warriors, Pacers on upswing with Steph Curry, Tyrese Haliburton back in fold"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Warriors without Steph Curry vs. Pacers due to right elbow inflammation"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Stephen Curry out vs. Pacers with right elbow soreness"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Steve Kerr diagnoses Warriors\u2019 issues without Steph Curry after blowout loss to Pacers"
+    ],
+    [
+     "Yahoo Sports",
+     "nba",
+     "Stephen Curry officially ruled out vs. Pacers with right elbow issue"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Warriors Make Call on Steph Curry's Game Status for Pacers Game"
+    ],
+    [
+     "Yahoo Sports",
+     "nba",
+     "Stephen Curry officially ruled out vs. Pacers with right elbow issue"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Warriors rule out Curry vs. Pacers due to right elbow inflammation"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Warriors\u2019 Steph Curry misses Wednesday\u2019s game against Pacers with elbow issue"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Without Steph Curry, Steve Kerr\u2019s lineup experimentation can\u2019t give Warriors a spark in rough loss t"
+    ],
+    [
+     "Sportsnet.ca",
+     "nba",
+     "Warriors' Stephen Curry ruled out vs. Pacers with elbow injury"
+    ],
+    [
+     "The Mercury News",
+     "nba",
+     "Steph Curry ruled out for Pacers-Warriors with new injury"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Warriors\u2019 Steve Kerr provides encouraging update on Stephen Curry\u2019s \u2018mystery\u2019 elbow inflammation"
+    ],
+    [
+     "Houston Chronicle",
+     "nba",
+     "Stephen Curry to miss Warriors' game in Indiana with elbow injury, but Tyrese Haliburton will play"
+    ]
+   ]
+  },
+  {
    "title": "Scheffler equals Woods record with fifth PGA Tour award",
    "sport": "other",
    "n": 19,
-   "score": 34.1,
+   "score": 32.7,
    "sources": [
     "BBC Sport",
     "Bleacher Report",
@@ -758,14 +840,15 @@
    "title": "NBA to vote on Las Vegas expansion team next week, Seattle decision to follow",
    "sport": "nba",
    "n": 19,
-   "score": 32.5,
+   "score": 31.2,
    "sources": [
     "AP News",
+    "Biloxi Sun Herald",
     "Bleacher Report",
     "Boston Globe Sports",
     "CBS NBA",
     "CBS Sports",
-    "ClutchPoints",
+    "Charlotte Observer",
     "ESPN",
     "Fox News",
     "Front Office Sports",
@@ -775,6 +858,7 @@
     "NBC News",
     "NBC Sports",
     "Pro Football Network",
+    "Raleigh News & Observer",
     "STLtoday.com",
     "Sports Business Journal",
     "Sportsnet",
@@ -826,6 +910,11 @@
      "NBA to vote on Las Vegas expansion team next week, Seattle decision to follow - The Athletic"
     ],
     [
+     "AP News",
+     "nba",
+     "NBA schedules vote on Las Vegas expansion, Seattle deal moves closer as well, AP source says"
+    ],
+    [
      "ESPN",
      "nba",
      "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps"
@@ -854,115 +943,302 @@
      "The New York Times",
      "nba",
      "NBA to vote on Las Vegas expansion team next week, Seattle decision to follow - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "NBA to vote on Las Vegas expansion team next week, Seattle decision to follow - The Athletic"
     ]
    ]
   },
   {
-   "title": "Steve Kerr diagnoses Warriors\u2019 issues without Steph Curry after blowout loss to Pacers",
+   "title": "Nuggets-Clippers trade grades: How does Aaron Gordon's departure help Denver?",
    "sport": "nba",
-   "n": 17,
-   "score": 31.9,
+   "n": 16,
+   "score": 31.2,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
     "ESPN",
-    "Eurohoops",
-    "Houston Chronicle",
-    "IndyStar",
-    "NBA.com",
-    "Newsday",
-    "Reuters",
-    "San Francisco Chronicle",
-    "Sportando",
+    "Hoops Rumors",
+    "HoopsHype",
+    "NBC Sports",
+    "Orange County Register",
+    "RealGM",
+    "SLAM Online",
     "Sports Illustrated",
     "Sportsnet",
-    "Sportsnet.ca",
-    "TSN",
-    "The Mercury News",
+    "The Athletic",
+    "The Athletic NBA",
+    "The Denver Post",
+    "The New York Times",
     "Yahoo NBA",
     "Yahoo Sports",
+    "Yardbarker",
+    "theScore"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nba",
+     "Nuggets-Clippers trade grades: How does Aaron Gordon's departure help Denver?"
+    ],
+    [
+     "The Athletic",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "BREAKING: The Denver Nuggets are trading Aaron Gordon, Zeke..."
+    ],
+    [
+     "Yahoo Sports",
+     "nba",
+     "Nuggets agree to trade Aaron Gordon to Clippers in multiplayer deal, AP source says"
+    ],
+    [
+     "The Athletic NBA",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source - The Athletic"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source - The Athletic"
+    ],
+    [
+     "Hoops Rumors",
+     "nba",
+     "Nuggets To Trade Aaron Gordon To Clippers In Five-Player Deal"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Aaron Gordon Trade Grades: Nuggets Escape Second Apron in Deal With Clippers"
+    ]
+   ]
+  },
+  {
+   "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
+   "sport": "soccer",
+   "n": 11,
+   "score": 30.0,
+   "sources": [
+    "247Sports",
+    "Diario AS",
+    "ESPN",
+    "FourFourTwo",
+    "Goal.com",
+    "La Gazzetta dello Sport",
+    "MARCA",
+    "Reuters",
+    "TSN",
+    "The Washington Post",
     "theScore"
    ],
    "members": [
     [
      "ESPN",
-     "nba",
-     "Warriors without Steph Curry vs. Pacers due to right elbow inflammation"
+     "soccer",
+     "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup"
     ],
     [
-     "Yahoo Sports",
-     "nba",
-     "Steve Kerr diagnoses Warriors\u2019 issues without Steph Curry after blowout loss to Pacers"
+     "ESPN",
+     "soccer",
+     "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup"
     ],
     [
      "Reuters",
-     "nba",
-     "Warriors, Pacers on upswing with Steph Curry, Tyrese Haliburton back in fold"
+     "soccer",
+     "PSG beat Mamelodi Sundowns to retain Intercontinental Cup"
     ],
     [
-     "ESPN",
-     "nba",
-     "Warriors without Steph Curry vs. Pacers due to right elbow inflammation"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Stephen Curry out vs. Pacers with right elbow soreness"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Steve Kerr diagnoses Warriors\u2019 issues without Steph Curry after blowout loss to Pacers"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Stephen Curry officially ruled out vs. Pacers with right elbow issue"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Warriors Make Call on Steph Curry's Game Status for Pacers Game"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Stephen Curry officially ruled out vs. Pacers with right elbow issue"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Warriors\u2019 Stephen Curry ruled out vs. Pacers with elbow injury"
+     "The Washington Post",
+     "other",
+     "Paris Saint-Germain beats Mamelodi Sundowns 2-0 to win back-to-back Intercontinental Cup titles"
     ],
     [
      "TSN",
-     "nba",
-     "Warriors rule out Curry vs. Pacers due to right elbow inflammation"
+     "other",
+     "Paris Saint-Germain beats Mamelodi Sundowns to win back-to-back Intercontinental Cup titles"
     ],
     [
-     "San Francisco Chronicle",
-     "nba",
-     "Warriors\u2019 Steph Curry to miss Wednesday\u2019s game against Pacers with elbow issue"
+     "247Sports",
+     "soccer",
+     "PSG Beat Mamelodi Sundowns to Win Intercontinental Cup"
     ],
     [
-     "San Francisco Chronicle",
-     "nba",
-     "Without Steph Curry, Steve Kerr\u2019s lineup experimentation can\u2019t give Warriors a spark in rough loss t"
+     "Goal.com",
+     "soccer",
+     "Paris Saint-Germain win FIFA Intercontinental Cup with 2-0 final victory over Mamelodi Sundowns"
     ],
     [
-     "The Mercury News",
-     "nba",
-     "Steph Curry ruled out for Pacers-Warriors with new injury"
+     "FourFourTwo",
+     "soccer",
+     "Watch PSG vs Mamelodi Sundowns for FREE: Live Streams"
+    ],
+    [
+     "Diario AS",
+     "soccer",
+     "What\u2019s at stake in PSG vs Mamelodi Sundowns: FIFA Intercontinental Cup prize money and trophy explai"
+    ],
+    [
+     "Diario AS",
+     "soccer",
+     "Line up PSG vs Mamelodi Sundowns, Copa Intercontinental 2026"
+    ],
+    [
+     "theScore",
+     "soccer",
+     "PSG beat Mamelodi Sundowns to win back-to-back Intercontinental Cup titles"
+    ],
+    [
+     "MARCA",
+     "soccer",
+     "Ferran shines for a PSG side for the ages, as they retain their Intercontinental Cup title"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "soccer",
+     "Mamelodi hold out for 44 minutes, then PSG break through to claim the Intercontinental Cup"
+    ]
+   ]
+  },
+  {
+   "title": "Heisman finalist Devon Dampier returning to Utah for 2027",
+   "sport": "cfb",
+   "n": 17,
+   "score": 29.9,
+   "sources": [
+    "Baltimore Sun",
+    "Bleacher Report",
+    "CBS College Football",
+    "CBS Sports",
+    "Charlotte Observer",
+    "Deseret News",
+    "ESPN",
+    "Miami Herald",
+    "On3",
+    "Reuters",
+    "Sacramento Bee",
+    "Saturday Down South",
+    "TSN",
+    "The Athletic",
+    "The Des Moines Register",
+    "The New York Times",
+    "The Salt Lake Tribune",
+    "The Washington Post",
+    "Yahoo College Football",
+    "Yardbarker",
+    "theScore"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "cfb",
+     "Heisman finalist Devon Dampier returning to Utah for 2027"
+    ],
+    [
+     "ESPN",
+     "cfb",
+     "Heisman finalist Devon Dampier re-signs with Utah for 2027"
+    ],
+    [
+     "CBS Sports",
+     "cfb",
+     "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027"
+    ],
+    [
+     "ESPN",
+     "cfb",
+     "Heisman finalist Devon Dampier re-signs with Utah for 2027"
+    ],
+    [
+     "Reuters",
+     "cfb",
+     "Heisman runner-up Devon Dampier re-signs with Utah"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
+    ],
+    [
+     "The Washington Post",
+     "nfl",
+     "Heisman finalist Devon Dampier puts NFL dream on hold, will return to Utah for fifth year"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Devon Dampier Returns to Utah: Why the Heisman Trophy Runner-Up Made the Right NFL Draft Decision"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Heisman Finalist Devon Dampier Will Return to Utah on New Contract, Forego 2027 NFL Draft"
+    ],
+    [
+     "On3",
+     "cfb",
+     "Heisman Trophy runner-up Devon Dampier signs deal to return to Utah for 2027 season"
+    ],
+    [
+     "TSN",
+     "cfb",
+     "Heisman finalist QB Dampier re-signs with Utah for 2027"
     ]
    ]
   },
@@ -970,7 +1246,7 @@
    "title": "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15",
    "sport": "nfl",
    "n": 19,
-   "score": 29.8,
+   "score": 28.5,
    "sources": [
     "Athlon Sports",
     "Bears Wire",
@@ -1073,114 +1349,10 @@
    ]
   },
   {
-   "title": "Heisman finalist Devon Dampier returning to Utah for 2027",
-   "sport": "cfb",
-   "n": 16,
-   "score": 28.7,
-   "sources": [
-    "Baltimore Sun",
-    "Bleacher Report",
-    "CBS College Football",
-    "CBS Sports",
-    "Deseret News",
-    "ESPN",
-    "Houston Chronicle",
-    "On3",
-    "Reuters",
-    "San Francisco Chronicle",
-    "Saturday Down South",
-    "TSN",
-    "The Athletic",
-    "The Des Moines Register",
-    "The New York Times",
-    "The Salt Lake Tribune",
-    "Yahoo College Football",
-    "Yardbarker",
-    "theScore"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "cfb",
-     "Heisman finalist Devon Dampier returning to Utah for 2027"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "Heisman finalist Devon Dampier re-signs with Utah for 2027"
-    ],
-    [
-     "CBS Sports",
-     "cfb",
-     "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "Heisman finalist Devon Dampier re-signs with Utah for 2027"
-    ],
-    [
-     "Reuters",
-     "cfb",
-     "Heisman runner-up Devon Dampier re-signs with Utah"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Heisman finalist Devon Dampier returning to Utah for 2027 - The Athletic"
-    ],
-    [
-     "CBS College Football",
-     "cfb",
-     "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "Devon Dampier Returns to Utah: Why the Heisman Trophy Runner-Up Made the Right NFL Draft Decision"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Heisman Finalist Devon Dampier Will Return to Utah on New Contract, Forego 2027 NFL Draft"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Heisman Trophy runner-up Devon Dampier signs deal to return to Utah for 2027 season"
-    ],
-    [
-     "TSN",
-     "cfb",
-     "Heisman finalist QB Dampier re-signs with Utah for 2027"
-    ],
-    [
-     "San Francisco Chronicle",
-     "nfl",
-     "Heisman finalist Devon Dampier puts NFL dream on hold, will return to Utah for fifth year"
-    ]
-   ]
-  },
-  {
-   "title": "Luka Doncic red-hot vs. Timberwolves in Lakers return: Points, stats",
+   "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
    "sport": "nba",
    "n": 13,
-   "score": 27.8,
+   "score": 27.7,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
@@ -1190,6 +1362,7 @@
     "Orange County Register",
     "OregonLive.com",
     "Reuters",
+    "San Antonio Express-News",
     "San Francisco Chronicle",
     "Sports Illustrated",
     "Sportsnet",
@@ -1207,12 +1380,7 @@
     [
      "Yahoo Sports",
      "nba",
-     "Luka Doncic red-hot vs. Timberwolves in Lakers return: Points, stats"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Lakers celebrate Luka Doncic with 48\u00d7100 foot banner over Kobe Bryant Entrance"
+     "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild"
     ],
     [
      "Reuters",
@@ -1227,12 +1395,22 @@
     [
      "ESPN",
      "nba",
+     "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves"
+    ],
+    [
+     "ESPN",
+     "nba",
      "Lakers upgrade Luka Doncic to available vs. Timberwolves"
     ],
     [
-     "Sports Illustrated",
+     "Yahoo NBA",
      "nba",
-     "Lakers\u2019 JJ Redick Makes Surprising Comparison Between Luka Doncic and Victor Wembanyama"
+     "Luka Doncic makes Lakers history with hot start against Timberwolves"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Lakers unveil giant banner outside of arena to celebrate Luka Doncic"
     ],
     [
      "Yahoo NBA",
@@ -1242,7 +1420,17 @@
     [
      "Yahoo NBA",
      "nba",
+     "Luka Don\u010di\u0107 returns from injury with 31 first-quarter points, breaking Kobe Bryant's Lakers record"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
      "Lakers star Luka Doncic to make return against Timberwolves tonight"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Luka Don\u010di\u0107 returns for Lakers vs. Wolves"
     ],
     [
      "Yahoo NBA",
@@ -1255,124 +1443,112 @@
      "Luka Doncic Hyped by Wolves' HC, Lakers Star Has 'Gotten Better at Everything' amid MVP Campaign"
     ],
     [
-     "Sports Illustrated",
+     "Yahoo Sports",
      "nba",
-     "Lakers Reportedly Taking a Different Approach With Luka Doncic\u2019s Injury"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Why the Lakers\u2019 All-Star Conversation Shouldn\u2019t Stop at Luka Doncic"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Lakers\u2019 JJ Redick Makes Surprising Comparison Between Luka Doncic and Victor Wembanyama"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Luka Doncic returns to Lakers with 31-point 1st quarter vs. Timberolves"
+     "Luka Don\u010di\u0107 returns from injury with 31 first-quarter points, breaking Kobe Bryant's Lakers record"
     ]
    ]
   },
   {
-   "title": "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source",
+   "title": "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game",
    "sport": "nba",
-   "n": 12,
-   "score": 26.6,
+   "n": 13,
+   "score": 25.7,
    "sources": [
-    "ClutchPoints",
+    "AP News",
+    "Charlotte Observer",
+    "College Football Network",
     "ESPN",
-    "Hoops Rumors",
-    "HoopsHype",
-    "NY Post Sports",
-    "RealGM",
+    "Eurohoops",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "NBC Sports",
+    "OregonLive.com",
     "Sports Illustrated",
-    "Sportsnet",
+    "Sportsnet.ca",
+    "TSN",
     "The Athletic",
     "The Athletic NBA",
     "The Denver Post",
     "The New York Times",
-    "Yahoo NBA",
-    "Yahoo Sports",
-    "theScore"
+    "Yardbarker"
    ],
    "members": [
     [
      "The Athletic",
      "nba",
-     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source"
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
     ],
     [
      "ESPN",
      "nba",
-     "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn"
+     "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle"
     ],
     [
-     "Yahoo Sports",
+     "AP News",
      "nba",
-     "Aaron Gordon trade grades: Who won Clippers and Nuggets deal?"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Aaron Gordon traded to Clippers in five-player trade"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Nuggets trading Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones and Kris Dunn"
+     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
     ],
     [
      "The Athletic NBA",
      "nba",
-     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn"
-    ],
-    [
-     "Hoops Rumors",
-     "nba",
-     "Nuggets To Trade Aaron Gordon To Clippers In Five-Player Deal"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Nuggets trading Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones and Kris Dunn"
-    ],
-    [
-     "HoopsHype",
-     "nba",
-     "Aaron Gordon for Naz Reid among trade scenarios involving Nuggets"
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game"
     ],
     [
      "The New York Times",
      "nba",
-     "Nuggets trade Aaron Gordon to Clippers for Rui Hachimura, Derrick Jones: Source"
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
     ],
     [
-     "Sports Illustrated",
+     "ESPN",
      "nba",
-     "Trade Grade: Nuggets Send Aaron Gordon to LA Clippers for 3-Player Package"
+     "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle"
     ],
     [
-     "Sportsnet",
+     "AP News",
      "nba",
-     "Report: Nuggets trading Aaron Gordon to Clippers in five-player trade"
+     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
     ],
     [
-     "NY Post Sports",
+     "The New York Times",
      "nba",
-     "Clippers trade former Laker to Nuggets in blockbuster deal for Aaron Gordon, picks in roster reset"
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
     ],
     [
-     "The Denver Post",
+     "The New York Times",
      "nba",
-     "Nuggets trade Aaron Gordon, draft picks to LA Clippers for 3 players"
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
     ]
    ]
   },
@@ -1380,7 +1556,7 @@
    "title": "McIlroy to co-design course to host 2031 Ryder Cup",
    "sport": "other",
    "n": 15,
-   "score": 26.5,
+   "score": 25.2,
    "sources": [
     "BBC",
     "BBC Sport",
@@ -1482,90 +1658,10 @@
    ]
   },
   {
-   "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
-   "sport": "soccer",
-   "n": 10,
-   "score": 25.3,
-   "sources": [
-    "Diario AS",
-    "ESPN",
-    "FourFourTwo",
-    "Goal.com",
-    "La Gazzetta dello Sport",
-    "MARCA",
-    "Reuters",
-    "San Francisco Chronicle",
-    "TSN",
-    "theScore"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "soccer",
-     "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup"
-    ],
-    [
-     "Reuters",
-     "soccer",
-     "PSG beat Mamelodi Sundowns to retain Intercontinental Cup"
-    ],
-    [
-     "TSN",
-     "other",
-     "Paris Saint-Germain beats Mamelodi Sundowns to win back-to-back Intercontinental Cup titles"
-    ],
-    [
-     "San Francisco Chronicle",
-     "other",
-     "Paris Saint-Germain beats Mamelodi Sundowns 2-0 to win back-to-back Intercontinental Cup titles"
-    ],
-    [
-     "Goal.com",
-     "soccer",
-     "Paris Saint-Germain win FIFA Intercontinental Cup with 2-0 final victory over Mamelodi Sundowns"
-    ],
-    [
-     "FourFourTwo",
-     "soccer",
-     "Watch PSG vs Mamelodi Sundowns for FREE: Live Streams"
-    ],
-    [
-     "Diario AS",
-     "soccer",
-     "What\u2019s at stake in PSG vs Mamelodi Sundowns: FIFA Intercontinental Cup prize money and trophy explai"
-    ],
-    [
-     "Diario AS",
-     "soccer",
-     "Line up PSG vs Mamelodi Sundowns, Copa Intercontinental 2026"
-    ],
-    [
-     "theScore",
-     "soccer",
-     "PSG beat Mamelodi Sundowns to win back-to-back Intercontinental Cup titles"
-    ],
-    [
-     "MARCA",
-     "soccer",
-     "Ferran shines for a PSG side for the ages, as they retain their Intercontinental Cup title"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "soccer",
-     "Mamelodi hold out for 44 minutes, then PSG break through to claim the Intercontinental Cup"
-    ]
-   ]
-  },
-  {
    "title": "Rangers acquire Victor Mancini from Canucks for Vincent Iorio and a draft pick",
    "sport": "nhl",
    "n": 12,
-   "score": 23.5,
+   "score": 25.1,
    "sources": [
     "Bleacher Report",
     "Daily Faceoff",
@@ -1596,11 +1692,6 @@
      "The New York Times",
      "nhl",
      "Rangers acquire Victor Mancini from Canucks for Vincent Iorio and a draft pick"
-    ],
-    [
-     "ESPN",
-     "nhl",
-     "Rangers acquire Victor Mancini, trade Vincent Iorio, pick to Canucks"
     ],
     [
      "ESPN",
@@ -1655,105 +1746,87 @@
     [
      "Yahoo NHL",
      "nhl",
+     "Rangers Bring Back Victor Mancini In Trade With Canucks, Bolstering Defensive Depth"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
      "Rangers, Canucks swap defensemen with Mancini returning to NY and Iorio headed to Vancouver"
     ]
    ]
   },
   {
-   "title": "Cardinals Stick With Kedon Slovis Over Carson Beck at QB For Week 15 vs. Jets",
-   "sport": "nfl",
-   "n": 12,
-   "score": 21.9,
+   "title": "No. 16 Duke snaps No. 10 UCLA's 41-game winning streak",
+   "sport": "cbb",
+   "n": 9,
+   "score": 22.1,
    "sources": [
-    "ClutchPoints",
     "ESPN",
-    "Fox Sports",
-    "Houston Chronicle",
-    "NBC Sports",
-    "NFL.com",
-    "Newsday",
-    "Pro Football Rumors",
+    "Just Women's Sports",
+    "LA Times Sports",
+    "NJ.com",
+    "Orange County Register",
     "Reuters",
-    "San Francisco Chronicle",
-    "Sportsnet",
-    "Yardbarker",
+    "TSN",
+    "Yahoo College Basketball",
+    "Yahoo Sports",
     "theScore"
    ],
    "members": [
     [
      "ESPN",
-     "nfl",
-     "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
+     "other",
+     "Aaliyah Crump, Duke end UCLA's 41-game winning streak"
     ],
     [
-     "ESPN",
-     "nfl",
-     "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
+     "Yahoo Sports",
+     "cbb",
+     "No. 16 Duke snaps No. 10 UCLA's 41-game winning streak"
     ],
     [
      "Reuters",
-     "nfl",
-     "Cardinals starting Kedon Slovis at QB vs. Jets"
+     "cbb",
+     "Women's college basketball: Aaliyah Crump, No. 16 Duke give No. 10 UCLA first loss"
     ],
     [
-     "Fox Sports",
-     "nfl",
-     "Cardinals Stick With Kedon Slovis Over Carson Beck at QB For Week 15 vs. Jets"
+     "Yahoo College Basketball",
+     "cbb",
+     "No. 16 Duke ends No. 10 UCLA's 41-game win streak in dominant fashion"
     ],
     [
-     "NFL.com",
-     "nfl",
-     "NFL news roundup: Cardinals' Kedon Slovis to start Sunday vs. Jets; Carson Beck will serve as backup"
+     "Yahoo College Basketball",
+     "cbb",
+     "Crump scores 19, No. 16 Duke beats No. 10 UCLA 65-56 to end Bruins' 41-game winning streak"
     ],
     [
-     "NBC Sports",
-     "nfl",
-     "Kedon Slovis will start for Cardinals in Week 15 vs. Jets"
+     "LA Times Sports",
+     "cfb",
+     "UCLA's 41-game win streak faces its toughest test yet against No. 16 Duke"
     ],
     [
-     "NBC Sports",
-     "nfl",
-     "Kedon Slovis will start in Week 15 vs. Jets"
+     "TSN",
+     "nhl",
+     "No. 16 Duke beats No. 10 UCLA to end Bruins\u2019 41-game winning streak"
     ],
     [
-     "NBC Sports",
-     "nfl",
-     "Kedon Slovis will start for Cardinals in Week 15 vs. Jets"
+     "Just Women's Sports",
+     "other",
+     "Undefeated UCLA Rides 41-Game Winning Streak Into Duke Showdown"
     ],
     [
-     "Pro Football Rumors",
-     "nfl",
-     "Cardinals To Start QB Kedon Slovis In Week 15; Carson Beck To Serve As Backup"
+     "NJ.com",
+     "nhl",
+     "Devils\u2019 10-game winning streak ends in brutal fashion against Rangers"
     ],
     [
      "theScore",
-     "nfl",
-     "Cards to start Slovis over Beck; RB Love expected back vs. Jets"
+     "other",
+     "Duke ends UCLA's 41-game winning streak"
     ],
     [
-     "Yardbarker",
-     "nfl",
-     "Cardinals To Start Kedon Slovis Over Carson Beck"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Cardinals to start Slovis over Beck, Love expected back vs. Jets"
-    ],
-    [
-     "San Francisco Chronicle",
-     "nfl",
-     "Cardinals to start Slovis over Beck at quarterback, rookie RB Jeremiyah Love expected back vs. Jets"
-    ],
-    [
-     "Houston Chronicle",
-     "nfl",
-     "Cardinals to start Slovis over Beck at quarterback, rookie RB Jeremiyah Love expected back vs. Jets"
+     "Orange County Register",
+     "cbb",
+     "No. 10 UCLA women fall to No. 16 Duke as 41-game winning streak ends"
     ]
    ]
   },
@@ -1761,7 +1834,7 @@
    "title": "Oilers Acquire Justin Brazeau From Penguins",
    "sport": "nhl",
    "n": 12,
-   "score": 21.8,
+   "score": 21.5,
    "sources": [
     "ClutchPoints",
     "Daily Faceoff",
@@ -1855,14 +1928,187 @@
    ]
   },
   {
-   "title": "How the squads stack up after IPL 2027 auction",
-   "sport": "other",
+   "title": "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl",
+   "sport": "nfl",
    "n": 9,
-   "score": 21.5,
+   "score": 21.2,
+   "sources": [
+    "Bleacher Report",
+    "CBS NFL",
+    "CBS Sports",
+    "Chicago Sun-Times",
+    "ClutchPoints",
+    "Fox News",
+    "Fox Sports",
+    "Sports Illustrated",
+    "The Athletic",
+    "The Athletic NFL",
+    "The New York Times",
+    "Yahoo NFL",
+    "Yahoo Sports",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Lions' fans support Caleb Williams for the Pro Bowl \u2014 to drive up his 2028 cap number"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Lions blogger concocts diabolical plan to hurt Bears by voting Caleb Williams into the Pro Bowl, but"
+    ],
+    [
+     "CBS Sports",
+     "nfl",
+     "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl \u2014 at great cost to"
+    ],
+    [
+     "The Athletic NFL",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
+    ],
+    [
+     "Fox Sports",
+     "nfl",
+     "Why Lions Fans Are Campaigning For Bears QB Caleb Williams To Make Pro Bowl"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
+    ],
+    [
+     "CBS NFL",
+     "nfl",
+     "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl \u2014 at great cost to"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Lions' fans support Caleb Williams for the Pro Bowl \u2014 to drive up his 2028 cap number"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Lions blogger concocts diabolical plan to hurt Bears by voting Caleb Williams into the Pro Bowl, but"
+    ]
+   ]
+  },
+  {
+   "title": "Bulls' Caleb Wilson uncertain of return date from hand injury but 'feels great'",
+   "sport": "nba",
+   "n": 8,
+   "score": 20.7,
+   "sources": [
+    "Chicago Sun-Times",
+    "ClutchPoints",
+    "ESPN",
+    "NBA.com",
+    "RealGM",
+    "San Francisco Chronicle",
+    "TSN",
+    "The Athletic",
+    "The Athletic NBA",
+    "The New York Times"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nba",
+     "Bulls' Caleb Wilson uncertain of return date from hand injury but 'feels great'"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Caleb Wilson cleared for contact after breaking hand, will travel with Bulls"
+    ],
+    [
+     "The Athletic NBA",
+     "nba",
+     "Bulls' Caleb Wilson uncertain of return date from hand injury but 'feels great'"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Caleb Wilson cleared for contact after breaking hand, will travel with Bulls"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Bulls rookie Caleb Wilson progressing in recovery from hand fracture"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Bulls\u2019 Caleb Wilson uncertain of return date from hand injury but \u2018feels great\u2019"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Bulls rookie Wilson cleared for contact after broken hand, will travel with team"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Bulls rookie Caleb Wilson cleared for contact after broken hand, will travel with team"
+    ],
+    [
+     "Chicago Sun-Times",
+     "nba",
+     "Bulls' Caleb Wilson's hand may have scar; confidence remains untouched"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab"
+    ],
+    [
+     "RealGM",
+     "nba",
+     "Caleb Wilson To Be Reevaluated In Two Weeks As Bulls Ease Return"
+    ]
+   ]
+  },
+  {
+   "title": "How the squads stack up after the IPL 2027 auction",
+   "sport": "other",
+   "n": 8,
+   "score": 20.3,
    "sources": [
     "Cricbuzz",
     "ESPN",
-    "Hindustan Times",
     "IPL",
     "NDTV Profit",
     "Olympics",
@@ -1874,7 +2120,7 @@
     [
      "ESPN",
      "nfl",
-     "How the squads stack up after IPL 2027 auction"
+     "How the squads stack up after the IPL 2027 auction"
     ],
     [
      "ESPN",
@@ -1889,7 +2135,27 @@
     [
      "Yahoo Sports",
      "other",
+     "PBKS IPL Squad 2027: Punjab Kings full players list with prices, complete list of players bought at "
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "RR IPL Squad 2027: Rajasthan Royals full players list with prices, complete list of players bought a"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
      "IPL 2027: Full squads of all 10 teams after mini-auction, check retained players, auction buys and t"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "PBKS predicted playing XI, IPL 2027: How Punjab Kings could line up for the IPL 2027 season"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "MI IPL Squad 2027: Mumbai Indians full players list with prices, complete list of players bought at "
     ],
     [
      "Olympics",
@@ -1907,6 +2173,11 @@
      "IPL Auction 2027: Full Players List With Sold Price, Team And Complete Details"
     ],
     [
+     "Yahoo Sports",
+     "other",
+     "DC IPL Squad 2027: Delhi Capitals full players list with prices, complete list of players bought at "
+    ],
+    [
      "IPL",
      "other",
      "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru"
@@ -1917,34 +2188,9 @@
      "TATA IPL Player Auction 2027 - Rajasthan Royals"
     ],
     [
-     "IPL",
+     "The Indian Express",
      "other",
-     "TATA IPL Player Auction 2027 - Delhi Capitals"
-    ],
-    [
-     "IPL",
-     "other",
-     "TATA IPL Player Auction 2027 - Mumbai Indians"
-    ],
-    [
-     "Cricbuzz",
-     "other",
-     "Jhathavedh Subramanyan Auction Price & Team - IPL 2027"
-    ],
-    [
-     "IPL",
-     "other",
-     "TATA IPL Player Auction 2027 - Gujarat Titans"
-    ],
-    [
-     "IPL",
-     "other",
-     "TATA IPL Player Auction 2027 - Chennai Super Kings"
-    ],
-    [
-     "Cricbuzz",
-     "other",
-     "Ashwin Hebbar Auction Price & Team - IPL 2027"
+     "Behind two record uncapped player buys at IPL auction, two ambitious fathers"
     ]
    ]
   },
@@ -1952,7 +2198,7 @@
    "title": "FIFA ends plan for 64-team 2030 World Cup, with entry quotas agreed for 48",
    "sport": "soccer",
    "n": 6,
-   "score": 21.1,
+   "score": 20.2,
    "sources": [
     "AP News",
     "Diario AS",
@@ -2008,7 +2254,7 @@
    "title": "Rockets\u2019 Ime Udoka Fined $50K By NBA",
    "sport": "nba",
    "n": 10,
-   "score": 21.0,
+   "score": 20.2,
    "sources": [
     "Bleacher Report",
     "ESPN",
@@ -2038,11 +2284,6 @@
      "Rockets coach Ime Udoka fined $50K for Monday's ejection vs. Knicks"
     ],
     [
-     "ESPN",
-     "nba",
-     "Rockets coach Ime Udoka fined $50K for Monday's ejection vs. Knicks"
-    ],
-    [
      "Hoops Rumors",
      "nba",
      "Rockets\u2019 Ime Udoka Fined $50K By NBA"
@@ -2060,12 +2301,17 @@
     [
      "Yahoo",
      "nba",
-     "NBA fines Rockets' head coach Ime Udoka $50,000 after ejection in loss to the Knicks"
+     "Rockets head coach Ime Udoka has been fined $50K by the NBA for directing profane and derogatory lan"
     ],
     [
      "Yahoo",
      "nba",
-     "Rockets head coach Ime Udoka has been fined $50K by the NBA for directing profane and derogatory lan"
+     "NBA fines Rockets' head coach Ime Udoka $50,000 after ejection vs. Knicks"
+    ],
+    [
+     "Yahoo",
+     "nba",
+     "NBA fines Rockets' head coach Ime Udoka $50,000 after ejection in loss to the Knicks"
     ],
     [
      "Sportsnet",
@@ -2095,167 +2341,99 @@
    ]
   },
   {
-   "title": "Bulls' Caleb Wilson uncertain of return date from hand injury but 'feels great'",
+   "title": "Victor Wembanyama, Spurs strive to stay hot vs. Raptors",
    "sport": "nba",
-   "n": 8,
-   "score": 20.6,
+   "n": 10,
+   "score": 20.2,
    "sources": [
-    "Chicago Sun-Times",
-    "ClutchPoints",
-    "ESPN",
+    "Globe and Mail",
+    "Houston Chronicle",
     "NBA.com",
-    "RealGM",
+    "Reuters",
+    "San Antonio Express-News",
     "San Francisco Chronicle",
+    "Sports Illustrated",
+    "Sportsnet",
+    "Sportsnet.ca",
     "TSN",
-    "The Athletic",
-    "The Athletic NBA",
-    "The New York Times"
+    "Toronto Star",
+    "Yahoo NBA"
    ],
    "members": [
     [
-     "The Athletic",
+     "Reuters",
      "nba",
-     "Bulls' Caleb Wilson uncertain of return date from hand injury but 'feels great'"
+     "Victor Wembanyama\u2019s 26 points, 16 rebounds propel Spurs past Raptors"
     ],
     [
-     "The Athletic NBA",
+     "Reuters",
      "nba",
-     "Bulls' Caleb Wilson uncertain of return date from hand injury but 'feels great'"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Caleb Wilson cleared for contact after breaking hand, will travel with Bulls"
+     "Victor Wembanyama, Spurs strive to stay hot vs. Raptors"
     ],
     [
      "NBA.com",
      "nba",
-     "Bulls rookie Caleb Wilson progressing in recovery from hand fracture"
+     "Victor Wembanyama, Post\u2011Game vs Toronto Raptors | 12/16/26"
     ],
     [
-     "The New York Times",
-     "other",
-     "Bulls\u2019 Caleb Wilson uncertain of return date from hand injury but \u2018feels great\u2019"
-    ],
-    [
-     "TSN",
+     "Sports Illustrated",
      "nba",
-     "Bulls rookie Wilson cleared for contact after broken hand, will travel with team"
+     "Raptors vs. Spurs: Victor Wembanyama Provides Big Test for Toronto's Depleted Frontcourt"
     ],
     [
      "San Francisco Chronicle",
      "nba",
-     "Bulls rookie Caleb Wilson cleared for contact after broken hand, will travel with team"
+     "Wembanyama scores 26, Toronto's Barnes leaves with right leg injury as Spurs beat Raptors 106-93"
     ],
     [
-     "Chicago Sun-Times",
+     "Houston Chronicle",
      "nba",
-     "Bulls' Caleb Wilson's hand may have scar; confidence remains untouched"
+     "Wembanyama scores 26, Toronto's Barnes leaves with right leg injury as Spurs beat Raptors 106-93"
     ],
     [
-     "ClutchPoints",
+     "San Antonio Express-News",
      "nba",
-     "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab"
+     "Wembanyama scores 26, Toronto's Barnes leaves with right leg injury as Spurs beat Raptors 106-93"
     ],
     [
-     "RealGM",
+     "Globe and Mail",
      "nba",
-     "Caleb Wilson To Be Reevaluated In Two Weeks As Bulls Ease Return"
-    ]
-   ]
-  },
-  {
-   "title": "Lightning\u2019s Andrei Vasilevskiy exits game against Penguins",
-   "sport": "nhl",
-   "n": 10,
-   "score": 20.5,
-   "sources": [
-    "CBS Sports",
-    "Daily Faceoff",
-    "ESPN",
-    "NHL.com",
-    "Orlando Sentinel",
-    "Pro Hockey Rumors",
-    "Reuters",
-    "TSN",
-    "Tampa Bay Times",
-    "Yahoo NHL"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nhl",
-     "Lightning await injury update on Andrei Vasilevskiy as Flames visit"
+     "Wembanyama dominant as Spurs top Raptors 106-93"
     ],
     [
-     "Daily Faceoff",
-     "nhl",
-     "Lightning\u2019s Andrei Vasilevskiy exits game against Penguins"
-    ],
-    [
-     "Pro Hockey Rumors",
-     "nhl",
-     "Andrei Vasilevskiy Exits Game After First Period"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
-     "Lightning host Flames with Andrei Vasilevskiy's status uncertain"
-    ],
-    [
-     "Tampa Bay Times",
-     "nhl",
-     "Lightning lose goaltender Andrei Vasilevskiy, game in Pittsburgh"
-    ],
-    [
-     "Tampa Bay Times",
-     "nhl",
-     "Where do the Lightning turn if Andrei Vasilevskiy misses time?"
-    ],
-    [
-     "ESPN",
-     "nhl",
-     "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'"
-    ],
-    [
-     "ESPN",
-     "nhl",
-     "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'"
-    ],
-    [
-     "ESPN",
-     "nhl",
-     "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'"
-    ],
-    [
-     "Daily Faceoff",
-     "nhl",
-     "Penguins\u2019 Erik Karlsson scores empty-net goal 52 seconds into third period"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Erik Karlsson knows 'crazy' early empty-netter in Pens' win could be among his last in Pittsburgh"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Erik Karlsson scores early empty-netter as Penguins beat Lightning 6-2"
+     "Toronto Star",
+     "nba",
+     "Wembanyama dominant as Spurs top Raptors 106-93; Barnes avoids knee injury"
     ],
     [
      "TSN",
-     "nhl",
-     "Karlsson knows \u2018crazy\u2019 early empty-netter in Pens\u2019 win could be among his last in Pittsburgh"
+     "nba",
+     "Raptors\u2019 Murray-Boyles (leg), Battle (back) out for Wednesday\u2019s game vs. Spurs"
     ],
     [
-     "Orlando Sentinel",
-     "nhl",
-     "Karlsson scores early empty-netter, Penguins beat Lightning to sweep home-and-home set"
+     "Sportsnet.ca",
+     "nba",
+     "Raptors' Murray-Boyles, Battle out, Spurs' Wembanyama and Harper available"
     ],
     [
-     "Reuters",
-     "nhl",
-     "Erik Karlsson, Ben Kindel lead Penguins past Lightning"
+     "Sports Illustrated",
+     "nba",
+     "1 Winner and 3 Losers In Raptors Blowout Loss to the Spurs"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "1 Winner and 3 Losers In Raptors Blowout Loss to the Spurs"
+    ],
+    [
+     "Sportsnet",
+     "nba",
+     "Spurs\u2019 Wembanyama blocks two Raptors on same possession"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "It\u2019s time for Basketball: San Antonio Spurs at Toronto Raptors"
     ]
    ]
   },
@@ -2263,7 +2441,7 @@
    "title": "49ers chase bye while Chargers aim to play Thursday Night spoiler on TSN",
    "sport": "nfl",
    "n": 11,
-   "score": 20.3,
+   "score": 19.5,
    "sources": [
     "ClutchPoints",
     "NFL.com",
@@ -2356,106 +2534,95 @@
    ]
   },
   {
-   "title": "F2 champion Alex Dunne makes IndyCar move for 2027",
+   "title": "Root reacts to Baker becoming IPL's most expensive England player",
    "sport": "other",
-   "n": 14,
-   "score": 20.0,
+   "n": 8,
+   "score": 19.4,
    "sources": [
-    "Autosport",
     "BBC",
-    "Catchfence",
-    "Charlotte Observer",
-    "FOX Sports",
-    "Forbes",
-    "Fort Worth Star-Telegram",
-    "Fox Sports",
-    "Frontstretch",
-    "INDYCAR.com",
-    "IndyStar",
-    "Miami Herald",
-    "Motorsport.com",
-    "RaceFans",
-    "Racer",
-    "Racing News",
-    "Raleigh News & Observer",
-    "Road & Track",
-    "Sacramento Bee"
+    "BBC Sport",
+    "Cricinfo",
+    "ESPN",
+    "Hindustan Times",
+    "Open Magazine",
+    "Stamford Advocate",
+    "The Guardian"
    ],
    "members": [
     [
-     "Fox Sports",
+     "ESPN",
+     "nfl",
+     "MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history"
+    ],
+    [
+     "ESPN",
      "other",
-     "INDYCAR Silly Season Tracker: F2 Champion Alex Dunne Signs With Dale Coyne Racing"
+     "KKR buy Ben Stokes for INR 14 crore at IPL auction"
+    ],
+    [
+     "ESPN",
+     "other",
+     "Matheesha Pathirana becomes most expensive buy in IPL auction history"
+    ],
+    [
+     "ESPN",
+     "other",
+     "MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history"
+    ],
+    [
+     "BBC Sport",
+     "other",
+     "Baker becomes IPL's most expensive England player & Stokes returns"
+    ],
+    [
+     "BBC Sport",
+     "other",
+     "Root reacts to Baker becoming IPL's most expensive England player"
+    ],
+    [
+     "ESPN",
+     "other",
+     "MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history"
+    ],
+    [
+     "ESPN",
+     "other",
+     "Pathirana becomes most expensive player in IPL auction history"
+    ],
+    [
+     "The Guardian",
+     "other",
+     "Fast-rising Sonny Baker becomes IPL\u2019s most expensive England player"
+    ],
+    [
+     "The Guardian",
+     "other",
+     "Fast-rising Sonny Baker becomes IPL\u2019s most expensive England player"
+    ],
+    [
+     "The Guardian",
+     "other",
+     "Fast-rising Sonny Baker becomes IPL\u2019s most expensive England player"
+    ],
+    [
+     "The Guardian",
+     "other",
+     "Fast-rising Sonny Baker becomes IPL\u2019s most expensive England player"
+    ],
+    [
+     "Stamford Advocate",
+     "other",
+     "Fast bowler Matheesha Pathirana becomes most expensive player ever at IPL auction"
     ],
     [
      "BBC",
      "other",
-     "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027"
+     "IPL auction: Ben Stokes signed & Sonny Baker most expensive England player"
     ],
     [
-     "BBC",
+     "Cricinfo",
      "other",
-     "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027"
-    ],
-    [
-     "BBC",
-     "other",
-     "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027"
-    ],
-    [
-     "FOX Sports",
-     "other",
-     "INDYCAR Silly Season Tracker: F2 Champion Alex Dunne Signs With Dale Coyne Racing"
-    ],
-    [
-     "INDYCAR.com",
-     "other",
-     "Alex Dunne Joins Dale Coyne Racing for 2027 Season"
-    ],
-    [
-     "Motorsport.com",
-     "other",
-     "F2 champion Alex Dunne makes IndyCar move for 2027"
-    ],
-    [
-     "Frontstretch",
-     "other",
-     "Alex Dunne Running IndyCar Season for Coyne"
-    ],
-    [
-     "Racing News",
-     "other",
-     "F2 champion Dunne confirmed at DCR for 2027 IndyCar season - RACER"
-    ],
-    [
-     "IndyStar",
-     "other",
-     "Formula 2 champion Alex Dunne joins 2027 IndyCar grid with Dale Coyne Racing"
-    ],
-    [
-     "Forbes",
-     "other",
-     "F2 Champion Alex Dunne Is Coming To IndyCar With Dale Coyne Racing"
-    ],
-    [
-     "Catchfence",
-     "other",
-     "Dale Coyne Racing Adds Alex Dunne to 2027 INDYCAR Driver Lineup"
-    ],
-    [
-     "Road & Track",
-     "other",
-     "Reigning Formula 2 Champion Alex Dunne Is Moving to IndyCar for 2027"
-    ],
-    [
-     "Autosport",
-     "other",
-     "F2 champion Dunne joins Dale Coyne 2027 IndyCar line-up"
-    ],
-    [
-     "Motorsport.com",
-     "other",
-     "F2 champion Alex Dunne makes IndyCar move for 2027"
+     "Siddharth Joon breaks IPL auction record for most expensive uncapped player"
     ]
    ]
   },
@@ -2463,7 +2630,7 @@
    "title": "\u2018Don\u2019t Ease Me In\u2019: Parker Washington Ready For Jaguars Return Sunday",
    "sport": "nfl",
    "n": 9,
-   "score": 20.0,
+   "score": 19.2,
    "sources": [
     "ClutchPoints",
     "ESPN",
@@ -2554,7 +2721,7 @@
    "title": "Lions S Chuck Clark Issued One-Game Suspension",
    "sport": "nfl",
    "n": 10,
-   "score": 19.5,
+   "score": 18.7,
    "sources": [
     "Bleacher Report",
     "Charlotte Observer",
@@ -2649,722 +2816,170 @@
    ]
   },
   {
-   "title": "Mavericks\u2019 Kyrie Irving exits Nets showdown with left knee soreness",
-   "sport": "nba",
+   "title": "Imane Khelif wins first professional bout by TKO after referee stops fight in sixth round",
+   "sport": "other",
    "n": 7,
-   "score": 19.1,
+   "score": 18.6,
    "sources": [
-    "ClutchPoints",
-    "Dallas News",
+    "BBC Sport",
+    "Boxing Scene",
     "ESPN",
-    "NBA.com",
-    "NY Post Sports",
-    "Sports Illustrated",
-    "Yahoo NBA",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Mavericks' Kyrie Irving exits return with left knee soreness"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Mavericks\u2019 Kyrie Irving exits Nets showdown with left knee soreness"
-    ],
-    [
-     "Dallas News",
-     "nba",
-     "Mavericks' Kyrie Irving exits game vs. Nets with 'left knee soreness'"
-    ],
-    [
-     "NY Post Sports",
-     "nba",
-     "Nets\u2019 dominant quarter not enough against Cooper Flagg\u2019s Mavericks"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Mavericks\u2019 Cooper Flagg makes NBA history with single half double-double vs. Nets"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Dallas Mavericks vs Brooklyn Nets Dec 16, 2026 Box Scores"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "LIVE DISCUSSION: Dallas Mavericks vs. Brooklyn Nets, 7:30 p.m. ET"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "3 Winners, 2 Losers From Mavericks' Thrilling Win Over Brooklyn Nets"
-    ]
-   ]
-  },
-  {
-   "title": "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl",
-   "sport": "nfl",
-   "n": 9,
-   "score": 19.0,
-   "sources": [
-    "Bleacher Report",
-    "CBS NFL",
-    "CBS Sports",
-    "Chicago Sun-Times",
-    "ClutchPoints",
-    "Fox News",
-    "Fox Sports",
-    "Sports Illustrated",
-    "The Athletic",
-    "The Athletic NFL",
-    "The New York Times",
-    "Yahoo NFL",
-    "Yardbarker"
+    "Facebook",
+    "OutSports",
+    "RFI",
+    "The Athletic"
    ],
    "members": [
     [
      "The Athletic",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl"
+     "other",
+     "Imane Khelif wins first professional bout by TKO after referee stops fight in sixth round"
     ],
     [
-     "CBS Sports",
-     "nfl",
-     "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl \u2014 at great cost to"
+     "BBC Sport",
+     "other",
+     "Boxer Khelif wins first fight since Olympic controversy"
     ],
     [
-     "The Athletic NFL",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl"
+     "RFI",
+     "other",
+     "Algeria's Olympic boxing champion Khelif wins professional debut fight"
     ],
     [
-     "The New York Times",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
+     "Facebook",
+     "other",
+     "Algerian boxer Imane Khelif returned to the ring for the first time since her controversial gold med"
     ],
+    [
+     "ESPN",
+     "other",
+     "Imane Khelif wins pro boxing debut 2 years after Olympic sex eligibility dispute"
+    ],
+    [
+     "OutSports",
+     "other",
+     "Imane Khelif nearly quit boxing. She just won her pro debut by TKO."
+    ],
+    [
+     "RFI",
+     "other",
+     "Algeria's Olympic boxing champion Khelif wins professional debut fight"
+    ],
+    [
+     "Boxing Scene",
+     "other",
+     "Imane Khelif wins professional debut after two-year layoff"
+    ]
+   ]
+  },
+  {
+   "title": "F2 champion Alex Dunne makes IndyCar move for 2027",
+   "sport": "other",
+   "n": 13,
+   "score": 18.4,
+   "sources": [
+    "Autosport",
+    "BBC",
+    "Charlotte Observer",
+    "FOX Sports",
+    "Forbes",
+    "Fort Worth Star-Telegram",
+    "Fox Sports",
+    "Frontstretch",
+    "INDYCAR.com",
+    "IndyStar",
+    "Miami Herald",
+    "Motorsport.com",
+    "RaceFans",
+    "Racer",
+    "Racing News",
+    "Raleigh News & Observer",
+    "Road & Track",
+    "Sacramento Bee"
+   ],
+   "members": [
     [
      "Fox Sports",
-     "nfl",
-     "Why Lions Fans Are Campaigning For Bears QB Caleb Williams To Make Pro Bowl"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl - The Athletic"
-    ],
-    [
-     "CBS NFL",
-     "nfl",
-     "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl \u2014 at great cost to"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Lions fans want Bears\u2019 Caleb Williams as the NFC\u2019s Pro Bowl QB"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Lions Fans Advocate for Caleb Williams Pro Bowl Votes, Citing Salary Cap Consequences for Bears"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Lions Fans Are Going to Hilarious Lengths to Increase Caleb Williams\u2019s Cap Hit"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Lions Fans Casting Pro Bowl Votes for Caleb Williams to Hurt Bears in Diabolical Move"
-    ]
-   ]
-  },
-  {
-   "title": "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game",
-   "sport": "nba",
-   "n": 11,
-   "score": 18.1,
-   "sources": [
-    "AP News",
-    "Charlotte Observer",
-    "College Football Network",
-    "ESPN",
-    "Eurohoops",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "NBC Sports",
-    "OregonLive.com",
-    "Sports Illustrated",
-    "Sportsnet.ca",
-    "The Athletic",
-    "The Athletic NBA",
-    "The Denver Post",
-    "The New York Times"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nba",
-     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game"
-    ],
-    [
-     "AP News",
-     "nba",
-     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
-    ],
-    [
-     "AP News",
-     "nba",
-     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
-    ],
-    [
-     "AP News",
-     "nba",
-     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle"
-    ],
-    [
-     "AP News",
-     "nba",
-     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
-    ],
-    [
-     "The Athletic NBA",
-     "nba",
-     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle"
-    ],
-    [
-     "AP News",
-     "nba",
-     "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Nikola Joki\u0107, Ja Morant ejected for fourth-quarter fight in Nuggets-Trail Blazers game - The Athleti"
-    ]
-   ]
-  },
-  {
-   "title": "Kyrie Irving injury update: What we know after Mavs star exits game vs. Nets",
-   "sport": "nba",
-   "n": 7,
-   "score": 18.1,
-   "sources": [
-    "Athlon Sports",
-    "Bleacher Report",
-    "ESPN",
-    "Sportsnet.ca",
-    "TSN",
-    "Yahoo NBA",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Mavs' Kyrie Irving (thumb fracture) cleared to play Wednesday vs. Nets"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Mavs' Kyrie Irving (thumb fracture) cleared to play Wednesday vs. Nets"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Kyrie Irving injury update: What we know after Mavs star exits game vs. Nets"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Kyrie Irving ruled out of Mavs-Nets game with soreness in his oft-injured left knee"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "New Kyrie Irving Trade Rumors Update Star's Future, Mavs' Strategy for Cooper Flagg at NBA Deadline"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Mavs\u2019 Irving (thumb fracture) cleared to play Wednesday vs. Nets"
-    ],
-    [
-     "Sportsnet.ca",
-     "nba",
-     "Mavericks' Kyrie Irving ruled out vs. Nets with left knee soreness"
-    ],
-    [
-     "Athlon Sports",
-     "nba",
-     "Mavericks Announce Unfortunate Kyrie Irving News After Leaving Nets Game"
-    ],
-    [
-     "Yardbarker",
-     "nba",
-     "Mavericks Get Clear Kyrie Irving Update Before Nets Game"
-    ],
-    [
-     "Yardbarker",
-     "nba",
-     "Mavericks Land Big Kyrie Irving Update Before Nets Game"
-    ]
-   ]
-  },
-  {
-   "title": "No. 16 Duke ends No. 10 UCLA's 41-game win streak in dominant fashion",
-   "sport": "cbb",
-   "n": 7,
-   "score": 18.1,
-   "sources": [
-    "ESPN",
-    "Just Women's Sports",
-    "LA Times Sports",
-    "NJ.com",
-    "Orange County Register",
-    "Yahoo College Basketball",
-    "theScore"
-   ],
-   "members": [
-    [
-     "ESPN",
      "other",
-     "Aaliyah Crump, Duke end UCLA's 41-game winning streak"
+     "INDYCAR Silly Season Tracker: F2 Champion Alex Dunne Signs With Dale Coyne Racing"
     ],
     [
-     "Yahoo College Basketball",
-     "cbb",
-     "No. 16 Duke ends No. 10 UCLA's 41-game win streak in dominant fashion"
-    ],
-    [
-     "Yahoo College Basketball",
-     "cbb",
-     "Crump scores 19, No. 16 Duke beats No. 10 UCLA 65-56 to end Bruins' 41-game winning streak"
-    ],
-    [
-     "LA Times Sports",
-     "cfb",
-     "UCLA's 41-game win streak faces its toughest test yet against No. 16 Duke"
-    ],
-    [
-     "Just Women's Sports",
+     "BBC",
      "other",
-     "Undefeated UCLA Rides 41-Game Winning Streak Into Duke Showdown"
+     "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027"
     ],
     [
-     "NJ.com",
-     "nhl",
-     "Devils\u2019 10-game winning streak ends in brutal fashion against Rangers"
-    ],
-    [
-     "theScore",
+     "BBC",
      "other",
-     "Duke ends UCLA's 41-game winning streak"
+     "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027"
     ],
     [
-     "Orange County Register",
-     "cbb",
-     "No. 10 UCLA women fall to No. 16 Duke as 41-game winning streak ends"
-    ]
-   ]
-  },
-  {
-   "title": "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge",
-   "sport": "nfl",
-   "n": 7,
-   "score": 17.3,
-   "sources": [
-    "CBS NFL",
-    "CBS Sports",
-    "Front Office Sports",
-    "NFL.com",
-    "NY Post Sports",
-    "Pro Football Talk",
-    "The Athletic",
-    "The Athletic NFL",
-    "The New York Times",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nfl",
-     "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge"
-    ],
-    [
-     "CBS Sports",
-     "nfl",
-     "Cardinals exec Ryan Gold expected to be charged with felony related to gambling, per report"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge - The Athleti"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Suspended Cardinals exec Ryan Gold will be charged with a felony"
-    ],
-    [
-     "The New York Times",
+     "BBC",
      "other",
-     "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge - The Athleti"
+     "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027"
     ],
     [
-     "The New York Times",
-     "nfl",
-     "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge - The Athleti"
-    ],
-    [
-     "The New York Times",
-     "mlb",
-     "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge - The Athleti"
-    ],
-    [
-     "Front Office Sports",
-     "media",
-     "Cardinals Exec Suspended for Gambling Violations to Plead Guilty"
-    ],
-    [
-     "NFL.com",
-     "nfl",
-     "Suspended Cardinals exec Ryan Gold charged in Brooklyn federal court"
-    ],
-    [
-     "CBS NFL",
-     "nfl",
-     "Cardinals exec Ryan Gold expected to be charged with felony related to gambling, per report"
-    ],
-    [
-     "NY Post Sports",
-     "nfl",
-     "Suspended Cardinals exec facing felony charge after NFL gambling violation"
-    ],
-    [
-     "Yardbarker",
-     "nfl",
-     "Arizona Cardinals executive facing felony charge in gambling case"
-    ]
-   ]
-  },
-  {
-   "title": "Mika Zibanejad scores late winner as Rangers rally for 3-2 win over Devils",
-   "sport": "nhl",
-   "n": 7,
-   "score": 16.7,
-   "sources": [
-    "CBS Sports",
-    "NHL.com",
-    "Newsday",
-    "Reuters",
-    "TSN",
-    "Yahoo NHL",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nhl",
-     "NHL roundup: Mika Zibanejad scores late as Rangers snap Devils' win streak"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Zibanejad scores late, Rangers rally to end Devils' winning streak at 10"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Mika Zibanejad scores late winner as Rangers rally for 3-2 win over Devils"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
-     "Rangers rally late to stun Devils, snap 10-game streak"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Zibanejad scores in dying seconds as Rangers end Devils\u2019 10-game winning streak"
-    ],
-    [
-     "Newsday",
-     "nhl",
-     "Colin Stephenson: These Rangers are 'resilient' and they showed it against the Devils"
-    ],
-    [
-     "Newsday",
-     "nhl",
-     "Colin Stephenson: Rangers didn't have much time to dwell on thrilling win over Devils"
-    ],
-    [
-     "Yardbarker",
-     "nhl",
-     "Adam Fox comes through again in Rangers' win over Devils"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Game Story: Devils vs Rangers \u2022 Dec 15, 2026 | New Jersey Devils"
-    ]
-   ]
-  },
-  {
-   "title": "Ryan Rollins, P.J. Washington Fined $25K Apiece For Altercation",
-   "sport": "nba",
-   "n": 9,
-   "score": 16.7,
-   "sources": [
-    "Dallas News",
-    "Hoops Rumors",
-    "Houston Chronicle",
-    "Lexington Herald Leader",
-    "Milwaukee Journal Sentinel",
-    "NBA.com",
-    "Official NBA",
-    "San Antonio Express-News",
-    "San Francisco Chronicle",
-    "Sportsnet.ca",
-    "Yahoo"
-   ],
-   "members": [
-    [
-     "Hoops Rumors",
-     "nba",
-     "Ryan Rollins, P.J. Washington Fined $25K Apiece For Altercation"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Bucks' Ryan Rollins and Mavericks' P.J. Washington fined $25,000 for altercation"
-    ],
-    [
-     "Official NBA",
-     "nba",
-     "Bucks\u2019 Ryan Rollins and Mavericks\u2019 P.J. Washington Fined"
-    ],
-    [
-     "Yahoo",
-     "nba",
-     "NBA fines PJ Washington, Ryan Rollins $25,000 each for roles in fight on Monday night"
-    ],
-    [
-     "San Francisco Chronicle",
-     "nba",
-     "Rockets coach Udoka gets $50,000 fine. Bucks' Rollins and Mavericks' Washington each fined $25,000"
-    ],
-    [
-     "Sportsnet.ca",
-     "nba",
-     "Bucks' Rollins, Mavericks' Washington fined following altercation"
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "nba",
-     "Bucks guard Ryan Rollins fined for altercation in Mavericks game"
-    ],
-    [
-     "Houston Chronicle",
-     "nba",
-     "Rockets coach Udoka gets $50,000 fine. Bucks' Rollins and Mavericks' Washington each fined $25,000"
-    ],
-    [
-     "San Antonio Express-News",
-     "nba",
-     "Rockets coach Udoka gets $50,000 fine. Bucks' Rollins and Mavericks' Washington each fined $25,000"
-    ],
-    [
-     "Dallas News",
-     "nba",
-     "Mavs' P.J. Washington to miss time with hand injury after scuffle with Bucks' Ryan Rollins"
-    ],
-    [
-     "Dallas News",
-     "nba",
-     "NBA fines Mavericks forward P.J. Washington for altercation with Ryan Rollins"
-    ],
-    [
-     "Lexington Herald Leader",
-     "nba",
-     "Bucks' Ryan Rollins and Mavs' P.J. Washington each fined $25K for altercation"
-    ]
-   ]
-  },
-  {
-   "title": "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over",
-   "sport": "nfl",
-   "n": 7,
-   "score": 16.6,
-   "sources": [
-    "Charlotte Observer",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "Houston Chronicle",
-    "Miami Herald",
-    "Pro Football Rumors",
-    "Pro Football Talk",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "Sports Illustrated",
-    "The Athletic",
-    "The Athletic NFL",
-    "The New York Times"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nfl",
-     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Giants bench K Dominic Zvada, but he will remain on roster"
-    ],
-    [
-     "The New York Times",
+     "FOX Sports",
      "other",
-     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
+     "INDYCAR Silly Season Tracker: F2 Champion Alex Dunne Signs With Dale Coyne Racing"
     ],
     [
-     "The New York Times",
-     "nfl",
-     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
+     "INDYCAR.com",
+     "other",
+     "Alex Dunne Joins Dale Coyne Racing for 2027 Season"
     ],
     [
-     "The New York Times",
-     "mlb",
-     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
+     "Motorsport.com",
+     "other",
+     "F2 champion Alex Dunne makes IndyCar move for 2027"
     ],
     [
-     "Pro Football Rumors",
-     "nfl",
-     "Giants To Start Ben Sauls At Kicker"
+     "Racing News",
+     "other",
+     "F2 champion Dunne confirmed at DCR for 2027 IndyCar season - RACER"
     ],
     [
-     "Sports Illustrated",
-     "nfl",
-     "John Harbaugh Benches Giants Kicker Dominic Zvada After Eighth Missed Field Goal"
+     "IndyStar",
+     "other",
+     "Formula 2 champion Alex Dunne joins 2027 IndyCar grid with Dale Coyne Racing"
     ],
     [
-     "Miami Herald",
-     "nfl",
-     "Giants bench but don't cut rookie kicker Dominic Zvada"
+     "Forbes",
+     "other",
+     "F2 Champion Alex Dunne Is Coming To IndyCar With Dale Coyne Racing"
     ],
     [
-     "Houston Chronicle",
-     "nfl",
-     "Ben Sauls to take over as Giants' kicker after beating out incumbent Dominic Zvada in tryout"
+     "Frontstretch",
+     "other",
+     "Alex Dunne Running IndyCar Season for Coyne"
     ],
     [
-     "Raleigh News & Observer",
-     "nfl",
-     "Giants bench but don't cut rookie kicker Dominic Zvada"
+     "Road & Track",
+     "other",
+     "Reigning Formula 2 Champion Alex Dunne Is Moving to IndyCar for 2027"
     ],
     [
-     "Fort Worth Star-Telegram",
-     "nfl",
-     "Giants bench but don't cut rookie kicker Dominic Zvada"
+     "Autosport",
+     "other",
+     "F2 champion Dunne joins Dale Coyne 2027 IndyCar line-up"
+    ],
+    [
+     "Motorsport.com",
+     "other",
+     "F2 champion Alex Dunne makes IndyCar move for 2027"
+    ],
+    [
+     "BBC",
+     "other",
+     "Alex Dunne: Irish Formula 2 champion moves to IndyCar for 2027"
     ]
    ]
   },
   {
    "title": "Fifa to revamp Peace Prize after Trump controversy",
    "sport": "soccer",
-   "n": 7,
-   "score": 16.5,
+   "n": 8,
+   "score": 17.0,
    "sources": [
     "BBC Sport",
     "ESPN",
@@ -3372,7 +2987,8 @@
     "Reuters",
     "Soccer America",
     "The Independent",
-    "The Washington Post"
+    "The Washington Post",
+    "theScore"
    ],
    "members": [
     [
@@ -3411,6 +3027,11 @@
      "FIFA confirms Peace Prize will be revamped"
     ],
     [
+     "theScore",
+     "soccer",
+     "FIFA to overhaul peace prize with focus on soccer after Trump backlash"
+    ],
+    [
      "Lexington Herald Leader",
      "soccer",
      "Soccer-FIFA's Peace Prize to be revamped after Trump award"
@@ -3418,403 +3039,222 @@
    ]
   },
   {
-   "title": "Nurse says 76ers aren\u2019t looking to trade Embiid amid Davis rumour",
+   "title": "Devin Booker Drops 40-Burger in Suns Win Over Pistons",
    "sport": "nba",
    "n": 7,
-   "score": 16.5,
+   "score": 17.0,
    "sources": [
-    "Bleacher Report",
-    "ClutchPoints",
-    "ESPN",
-    "TSN",
-    "The Athletic",
-    "The Athletic NBA",
-    "The New York Times",
-    "Yahoo NBA",
+    "CBS News",
+    "NBA.com",
+    "Newsday",
+    "Reuters",
+    "Sports Illustrated",
+    "Sportsnet.ca",
     "theScore"
    ],
    "members": [
     [
-     "The Athletic",
+     "Reuters",
      "nba",
-     "Sixers' coach Nick Nurse addresses Joel Embiid trade rumors: 'We can't react to it'"
+     "Devin Booker pours in 40, Suns hand Pistons third straight loss"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Devin Booker Drops 40-Burger in Suns Win Over Pistons"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Devin Booker with 16 Points vs. Detroit Pistons"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Devin Booker Drops 40-Burger in Suns Win Over Pistons"
+    ],
+    [
+     "CBS News",
+     "nba",
+     "Devin Booker scores 40 points in Phoenix Suns' 120-108 win over Detroit Pistons"
+    ],
+    [
+     "Sportsnet.ca",
+     "nba",
+     "Booker scores 40 points in Suns' win over Pistons"
+    ],
+    [
+     "Newsday",
+     "nba",
+     "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons"
+    ],
+    [
+     "theScore",
+     "nba",
+     "Wearing Red Wings-themed shoes, Booker drops 40 in Suns' win over Pistons"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Dejounte Murray Headlines Suns Starting Lineup vs Pistons"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "3 Expert-Backed Bets Tonight for Suns vs Pistons"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Suns Can't Be All Talk vs Pistons"
+    ]
+   ]
+  },
+  {
+   "title": "Kyrie Irving ruled out of Mavs-Nets game with soreness in his oft-injured left knee",
+   "sport": "nba",
+   "n": 7,
+   "score": 16.9,
+   "sources": [
+    "Athlon Sports",
+    "ClutchPoints",
+    "Dallas News",
+    "ESPN",
+    "Sportsnet.ca",
+    "Yahoo NBA",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nba",
+     "Mavericks' Kyrie Irving exits return with left knee soreness"
     ],
     [
      "ESPN",
      "nba",
-     "76ers' Nick Nurse dismisses Joel Embiid trade narrative amid Anthony Davis rumor"
-    ],
-    [
-     "The Athletic NBA",
-     "nba",
-     "Sixers' coach Nick Nurse addresses Joel Embiid trade rumors: 'We can't react to it'"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Sixers\u2019 coach Nick Nurse addresses Joel Embiid trade rumors: \u2018We can\u2019t react to it\u2019"
+     "Mavericks' Kyrie Irving exits return with left knee soreness"
     ],
     [
      "ESPN",
      "nba",
-     "76ers' Nick Nurse dismisses Joel Embiid trade narrative amid Anthony Davis rumor"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Sixers\u2019 coach Nick Nurse addresses Joel Embiid trade rumors: \u2018We can\u2019t react to it\u2019"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Sixers\u2019 coach Nick Nurse addresses Joel Embiid trade rumors: \u2018We can\u2019t react to it\u2019"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Sixers\u2019 coach Nick Nurse addresses Joel Embiid trade rumors: \u2018We can\u2019t react to it\u2019"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Sixers\u2019 coach Nick Nurse addresses Joel Embiid trade rumors: \u2018We can\u2019t react to it\u2019"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "Sixers\u2019 coach Nick Nurse addresses Joel Embiid trade rumors: \u2018We can\u2019t react to it\u2019"
+     "Mavericks' Kyrie Irving exits return with left knee soreness"
     ],
     [
      "Yahoo NBA",
      "nba",
-     "Nick Nurse addresses Joel Embiid trade rumors amid 76ers' struggles"
+     "Kyrie Irving ruled out of Mavs-Nets game with soreness in his oft-injured left knee"
     ],
     [
-     "Bleacher Report",
+     "Sportsnet.ca",
      "nba",
-     "Joel Embiid-Anthony Davis Trade Rumors Addressed by 76ers' Nick Nurse amid Recent Slump"
+     "Mavericks' Kyrie Irving ruled out vs. Nets with left knee soreness"
     ],
     [
-     "TSN",
+     "ClutchPoints",
      "nba",
-     "Nurse says 76ers aren\u2019t looking to trade Embiid amid Davis rumour"
+     "Mavericks\u2019 Kyrie Irving exits Nets showdown with left knee soreness"
     ],
     [
-     "Bleacher Report",
+     "Dallas News",
      "nba",
-     "76ers' Top Trade Targets Updated in New NBA Rumors amid Anthony Davis, Joel Embiid Buzz"
+     "Mavericks' Kyrie Irving exits game vs. Nets with 'left knee soreness'"
     ],
     [
-     "Bleacher Report",
+     "Athlon Sports",
      "nba",
-     "New Anthony Davis Trade Rumors Link 76ers and Joel Embiid's Role amid Contract Buzz"
+     "Mavericks Announce Unfortunate Kyrie Irving News After Leaving Nets Game"
+    ],
+    [
+     "Yardbarker",
+     "nba",
+     "Mavericks Get Clear Kyrie Irving Update Before Nets Game"
+    ],
+    [
+     "Yardbarker",
+     "nba",
+     "Mavericks Land Big Kyrie Irving Update Before Nets Game"
     ]
    ]
   },
   {
-   "title": "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense",
-   "sport": "nfl",
-   "n": 9,
-   "score": 16.4,
-   "sources": [
-    "AL.com",
-    "Bleacher Report",
-    "CBS NFL",
-    "Charlotte Observer",
-    "Fort Worth Star-Telegram",
-    "Houston Chronicle",
-    "NBC Sports",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "Sports Illustrated",
-    "The Providence Journal",
-    "The Washington Post"
-   ],
-   "members": [
-    [
-     "The Washington Post",
-     "nfl",
-     "Texans claim DT Christian Barmore off waivers from Patriots"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Texans claim Barmore off waivers from Patriots"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Titans claim DeMonte Capehart off waivers from TB"
-    ],
-    [
-     "CBS NFL",
-     "nfl",
-     "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Texans' Will Anderson Loves What Christian Barmore Brings to Houston"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Christian Barmore Reportedly Claimed by Texans After Being Waived by Patriots"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Christian Barmore Reportedly Claimed by Texans After Being Waived by Patriots"
-    ],
-    [
-     "AL.com",
-     "nfl",
-     "Houston Texans sign former Alabama defensive tackle Christian Barmore"
-    ],
-    [
-     "Houston Chronicle",
-     "nfl",
-     "Texans claim defensive lineman Christian Barmore on waivers to boost run defense"
-    ],
-    [
-     "Raleigh News & Observer",
-     "nfl",
-     "Texans claim DL Christian Barmore off waivers from Patriots"
-    ],
-    [
-     "Fort Worth Star-Telegram",
-     "nfl",
-     "Texans claim DL Christian Barmore off waivers from Patriots"
-    ],
-    [
-     "Charlotte Observer",
-     "nfl",
-     "Texans claim DL Christian Barmore off waivers from Patriots"
-    ],
-    [
-     "Sacramento Bee",
-     "nfl",
-     "Texans claim DL Christian Barmore off waivers from Patriots"
-    ],
-    [
-     "The Providence Journal",
-     "nfl",
-     "Former Patriots DT Christian Barmore gets claimed by AFC team"
-    ]
-   ]
-  },
-  {
-   "title": "No. 15 Volleyball\u2019s Stafford named AVCA All-American",
-   "sport": "other",
-   "n": 10,
-   "score": 16.4,
-   "sources": [
-    "247Sports",
-    "Atlantic Coast Conference",
-    "Big 12 Conference",
-    "Big Ten Conference",
-    "Hurrdat Sports",
-    "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-    "Lexington Herald Leader",
-    "Omaha World-Herald",
-    "UMBC Retrievers",
-    "University of Texas Athletics"
-   ],
-   "members": [
-    [
-     "Atlantic Coast Conference",
-     "other",
-     "Thirteen ACC Volleyball Players named to 2026 AVCA All-America List"
-    ],
-    [
-     "Big 12 Conference",
-     "other",
-     "Sixteen Big 12 Volleyball Players Earn 2026 AVCA All-America Recognition"
-    ],
-    [
-     "University of Texas Athletics",
-     "other",
-     "No. 15 Volleyball\u2019s Stafford named AVCA All-American"
-    ],
-    [
-     "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-     "other",
-     "6 Nebraska volleyball players earn AVCA All-America honors"
-    ],
-    [
-     "UMBC Retrievers",
-     "other",
-     "All-American! Ostvig Named UMBC Volleyball's First-Ever AVCA All-American"
-    ],
-    [
-     "Hurrdat Sports",
-     "other",
-     "Three Seniors Highlight Nebraska Volleyball AVCA All-America Honors"
-    ],
-    [
-     "247Sports",
-     "other",
-     "Louisville Volleyball Makes Program History with Four AVCA All-American Selections"
-    ],
-    [
-     "Big 12 Conference",
-     "other",
-     "Sixteen Big 12 Volleyball Players Earn 2026 AVCA All-America Recognition"
-    ],
-    [
-     "Big Ten Conference",
-     "other",
-     "Champion Named National Freshman of the Year, One of 14 from Big Ten Volleyball Named AVCA All-Ameri"
-    ],
-    [
-     "Atlantic Coast Conference",
-     "other",
-     "Thirteen ACC Volleyball Players named to 2026 AVCA All-America List"
-    ],
-    [
-     "Lexington Herald Leader",
-     "other",
-     "Four from Kentucky volleyball named AVCA All-Americans"
-    ],
-    [
-     "Omaha World-Herald",
-     "other",
-     "Five Nebraska volleyball players earn All-America honors, including two first-timers"
-    ]
-   ]
-  },
-  {
-   "title": "Skenes says extension with Pirates not \u2018off the board\u2019",
-   "sport": "mlb",
+   "title": "Miller scores 23 points as Hornets beat Clippers for third straight win",
+   "sport": "nba",
    "n": 7,
-   "score": 16.3,
+   "score": 16.5,
    "sources": [
-    "CBS Sports",
-    "ESPN",
-    "Fox News",
-    "Pittsburgh Post-Gazette",
+    "Houston Chronicle",
+    "Newsday",
+    "Orange County Register",
+    "Reuters",
+    "San Francisco Chronicle",
     "Sports Illustrated",
     "TSN",
-    "theScore"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "mlb",
-     "Paul Skenes says extension with Pirates not 'off the board'"
-    ],
-    [
-     "ESPN",
-     "mlb",
-     "Paul Skenes says extension with Pirates not 'off the board'"
-    ],
-    [
-     "CBS Sports",
-     "mlb",
-     "Why Paul Skenes doesn't seem interested in discussing a contract extension with the Pirates"
-    ],
-    [
-     "Sports Illustrated",
-     "mlb",
-     "Paul Skenes, Olivia Dunne Rip Reporter Over \u2018Hit Piece\u2019 On His Future With Pirates"
-    ],
-    [
-     "Sports Illustrated",
-     "mlb",
-     "MLB Veteran Writer Defends Pirates' Paul Skenes Story"
-    ],
-    [
-     "Sports Illustrated",
-     "mlb",
-     "Paul Skenes Fires Back at Report of Wanting to Leave Pirates"
-    ],
-    [
-     "Sports Illustrated",
-     "mlb",
-     "Direct Anger Towards Pirates, Not Paul Skenes"
-    ],
-    [
-     "TSN",
-     "mlb",
-     "Skenes says extension with Pirates not \u2018off the board\u2019"
-    ],
-    [
-     "Pittsburgh Post-Gazette",
-     "mlb",
-     "Pirates star Paul Skenes appears on \u2018The Pat McAfee Show\u2019 to try to explain his controversial remark"
-    ],
-    [
-     "theScore",
-     "mlb",
-     "Skenes: Article about my Pirates future 'pissed me off'"
-    ],
-    [
-     "Fox News",
-     "mlb",
-     "Paul Skenes clarifies his remarks about leaving Pittsburgh Pirates and reaching free agency"
-    ],
-    [
-     "Fox News",
-     "mlb",
-     "Olivia Dunne, the First Lady of MLB, takes blowtorch to Forbes writer for 'hit piece' on Paul Skenes"
-    ]
-   ]
-  },
-  {
-   "title": "Flyers hold off the Rangers 4-2 for their 3rd straight victory to open 4-game homestand",
-   "sport": "nhl",
-   "n": 5,
-   "score": 16.2,
-   "sources": [
-    "ESPN",
-    "NHL.com",
-    "NY Post Sports",
-    "Reuters",
     "Yahoo Sports"
    ],
    "members": [
     [
-     "Yahoo Sports",
-     "nhl",
-     "Flyers hold off the Rangers 4-2 for their 3rd straight victory to open 4-game homestand"
+     "TSN",
+     "nba",
+     "Miller scores 23 points as Hornets beat Clippers for third straight win"
     ],
     [
-     "NY Post Sports",
-     "nhl",
-     "Rangers follow up thrilling win with loss to Flyers in vexing finish to back-to-back"
+     "San Francisco Chronicle",
+     "nba",
+     "Brandon Miller scores 23 points as the Hornets beat the Clippers 109-86 for their third straight win"
     ],
     [
-     "ESPN",
-     "nhl",
-     "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games"
+     "Houston Chronicle",
+     "nba",
+     "Brandon Miller scores 23 points as the Hornets beat the Clippers 109-86 for their third straight win"
     ],
     [
-     "ESPN",
-     "nhl",
-     "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Rangers at Flyers projected lineups"
+     "Newsday",
+     "nba",
+     "Brandon Miller scores 23 as Hornets snap their 17-game losing streak vs. Clippers with 109-86 win"
     ],
     [
      "Reuters",
-     "nhl",
-     "Fresh off late rally, Rangers ride momentum into clash vs. Flyers"
+     "nba",
+     "Brandon Miller helps Hornets end 17-game head-to-head skid vs. Clippers"
     ],
     [
-     "NHL.com",
-     "nhl",
-     "RAV4 Things: Flyers vs. Rangers | Philadelphia Flyers"
+     "Sports Illustrated",
+     "nba",
+     "Hornets Snap 17-Game Skid Against Clippers, Extend Win Streak"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Hornets Snap 17-Game Skid Against Clippers, Extend Win Streak"
+    ],
+    [
+     "Yahoo Sports",
+     "nba",
+     "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win"
+    ],
+    [
+     "Orange County Register",
+     "nba",
+     "Clippers blown out by Hornets before shaking up roster"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Starter Lineups for Hornets-Clippers Revealed"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Starter Lineups for Hornets-Clippers Revealed"
     ]
    ]
   },
   {
    "title": "Arsenal confirm Jurrien Timber's new contract until 2031",
    "sport": "soccer",
-   "n": 9,
-   "score": 16.1,
+   "n": 10,
+   "score": 16.4,
    "sources": [
     "BBC",
     "ESPN",
@@ -3825,7 +3265,8 @@
     "The Athletic",
     "The Independent",
     "The New York Times",
-    "The Washington Post"
+    "The Washington Post",
+    "theScore"
    ],
    "members": [
     [
@@ -3906,99 +3347,532 @@
    ]
   },
   {
-   "title": "Jahmyr Gibbs' Injury Status Updated by Lions Ahead of Vikings Game After Missing Week 14",
-   "sport": "nfl",
+   "title": "Jayson Tatum leads Celtics to big win over AJ Dybantsa\u2019s Wizards with epic 4th quarter stand",
+   "sport": "nba",
    "n": 7,
-   "score": 16.0,
+   "score": 16.3,
    "sources": [
-    "Athlon Sports",
-    "Bleacher Report",
+    "Boston Globe Sports",
+    "Boston Herald",
     "ClutchPoints",
-    "Fort Worth Star-Telegram",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "NBC Sports",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "Sports Illustrated",
-    "The Detroit News"
+    "Houston Chronicle",
+    "NBA.com",
+    "Reuters",
+    "San Francisco Chronicle",
+    "Yahoo NBA",
+    "Yahoo Sports"
    ],
    "members": [
     [
-     "Bleacher Report",
-     "nfl",
-     "Jahmyr Gibbs' Injury Status Updated by Lions Ahead of Vikings Game After Missing Week 14"
+     "Yahoo Sports",
+     "nba",
+     "Jayson Tatum leads Celtics to big win over AJ Dybantsa\u2019s Wizards with epic 4th quarter stand"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "Jahmyr Gibbs' Injury Status Updated by Lions Ahead of Vikings Game After Missing Week 14"
+     "Reuters",
+     "nba",
+     "Jayson Tatum pours in 36, lifts Celtics to 14th straight win over Wizards"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "Jahmyr Gibbs' Injury Status Updated by Lions Ahead of Vikings Game After Missing Week 14"
+     "San Francisco Chronicle",
+     "nba",
+     "Tatum scores 36 including the go-ahead 3-pointer as the Celtics beat the Wizards 119-114"
     ],
     [
-     "The Detroit News",
-     "nfl",
-     "Lions hopeful Jahmyr Gibbs can return vs. Vikings"
+     "Boston Globe Sports",
+     "nba",
+     "The true grit of Mike Conley Jr., Jayson Tatum helps the Celtics stave off the revenge-minded Wizard"
     ],
     [
-     "Raleigh News & Observer",
-     "nfl",
-     "Jahmyr Gibbs takes part in walk-through as Lions prep for Vikings"
+     "Boston Globe Sports",
+     "nba",
+     "The true grit of Mike Conley Jr., Jayson Tatum helps the Celtics stave off the revenge-minded Wizard"
+    ],
+    [
+     "Boston Globe Sports",
+     "nba",
+     "The true grit of Mike Conley Jr., Jayson Tatum helps the Celtics stave off the revenge-minded Wizard"
+    ],
+    [
+     "Boston Globe Sports",
+     "nba",
+     "The true grit of Mike Conley Jr., Jayson Tatum helps the Celtics stave off the revenge-minded Wizard"
+    ],
+    [
+     "Houston Chronicle",
+     "nba",
+     "Tatum scores 36 including the go-ahead 3-pointer as the Celtics beat the Wizards 119-114."
+    ],
+    [
+     "Boston Herald",
+     "nba",
+     "Jayson Tatum, 20th-year veteran lift Celtics past Wizards after late scratches"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Keys to the Game: Celtics 119, Wizards 114"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Washington Wizards vs Boston Celtics Dec 16, 2026 Play-by-Play"
+    ],
+    [
+     "Boston Herald",
+     "nba",
+     "Celtics scratch starter, sixth man shortly before Wizards game"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Why Celtics\u2019 Payton Pritchard is not playing in game vs. Wizards"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Celtics get late injury news ahead of game vs Wizards"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "The concerning reason Celtics\u2019 Paul George is not playing vs. Wizards"
+    ]
+   ]
+  },
+  {
+   "title": "Ryan Rollins, P.J. Washington Fined $25K Apiece For Altercation",
+   "sport": "nba",
+   "n": 9,
+   "score": 16.0,
+   "sources": [
+    "Dallas News",
+    "Hoops Rumors",
+    "Houston Chronicle",
+    "Lexington Herald Leader",
+    "Milwaukee Journal Sentinel",
+    "NBA.com",
+    "Official NBA",
+    "San Antonio Express-News",
+    "San Francisco Chronicle",
+    "Sportsnet.ca",
+    "Yahoo"
+   ],
+   "members": [
+    [
+     "Hoops Rumors",
+     "nba",
+     "Ryan Rollins, P.J. Washington Fined $25K Apiece For Altercation"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Bucks' Ryan Rollins and Mavericks' P.J. Washington fined $25,000 for altercation"
+    ],
+    [
+     "Official NBA",
+     "nba",
+     "Bucks\u2019 Ryan Rollins and Mavericks\u2019 P.J. Washington Fined"
+    ],
+    [
+     "Yahoo",
+     "nba",
+     "NBA fines PJ Washington, Ryan Rollins $25,000 each for roles in fight on Monday night"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Rockets coach Udoka gets $50,000 fine. Bucks' Rollins and Mavericks' Washington each fined $25,000"
+    ],
+    [
+     "Sportsnet.ca",
+     "nba",
+     "Bucks' Rollins, Mavericks' Washington fined following altercation"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "nba",
+     "Bucks guard Ryan Rollins fined for altercation in Mavericks game"
+    ],
+    [
+     "Houston Chronicle",
+     "nba",
+     "Rockets coach Udoka gets $50,000 fine. Bucks' Rollins and Mavericks' Washington each fined $25,000"
+    ],
+    [
+     "San Antonio Express-News",
+     "nba",
+     "Rockets coach Udoka gets $50,000 fine. Bucks' Rollins and Mavericks' Washington each fined $25,000"
+    ],
+    [
+     "Dallas News",
+     "nba",
+     "Mavs' P.J. Washington to miss time with hand injury after scuffle with Bucks' Ryan Rollins"
+    ],
+    [
+     "Dallas News",
+     "nba",
+     "NBA fines Mavericks forward P.J. Washington for altercation with Ryan Rollins"
     ],
     [
      "Lexington Herald Leader",
+     "nba",
+     "Bucks' Ryan Rollins and Mavs' P.J. Washington each fined $25K for altercation"
+    ]
+   ]
+  },
+  {
+   "title": "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over",
+   "sport": "nfl",
+   "n": 7,
+   "score": 15.9,
+   "sources": [
+    "Charlotte Observer",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "Houston Chronicle",
+    "Kansas City Star",
+    "Pro Football Rumors",
+    "Pro Football Talk",
+    "Raleigh News & Observer",
+    "Sacramento Bee",
+    "Sports Illustrated",
+    "The Athletic",
+    "The Athletic NFL",
+    "The New York Times"
+   ],
+   "members": [
+    [
+     "The Athletic",
      "nfl",
-     "Jahmyr Gibbs takes part in walk-through as Lions prep for Vikings"
+     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles"
+    ],
+    [
+     "The Athletic NFL",
+     "nfl",
+     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "Giants bench K Dominic Zvada, but he will remain on roster"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "mlb",
+     "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over - The Athletic"
+    ],
+    [
+     "Pro Football Rumors",
+     "nfl",
+     "Giants To Start Ben Sauls At Kicker"
     ],
     [
      "Sports Illustrated",
      "nfl",
-     "Initial Vikings Week 15 Injury Round-Up Injects More Optimism Before SNF Clash vs. Lions"
+     "John Harbaugh Benches Giants Kicker Dominic Zvada After Eighth Missed Field Goal"
     ],
     [
-     "Miami Herald",
+     "Kansas City Star",
      "nfl",
-     "3 Positions the Vikings have an edge against the Lions in Week 15"
+     "Giants bench but don't cut rookie kicker Dominic Zvada"
+    ],
+    [
+     "Houston Chronicle",
+     "nfl",
+     "Ben Sauls to take over as Giants' kicker after beating out incumbent Dominic Zvada in tryout"
     ],
     [
      "Raleigh News & Observer",
      "nfl",
-     "3 Keys for the Vikings' offense in Week 15 against the Lions"
+     "Giants bench but don't cut rookie kicker Dominic Zvada"
     ],
     [
      "Fort Worth Star-Telegram",
      "nfl",
-     "3 Keys for the Vikings' offense in Week 15 against the Lions"
+     "Giants bench but don't cut rookie kicker Dominic Zvada"
+    ]
+   ]
+  },
+  {
+   "title": "No. 15 Volleyball\u2019s Stafford named AVCA All-American",
+   "sport": "other",
+   "n": 10,
+   "score": 15.7,
+   "sources": [
+    "247Sports",
+    "Atlantic Coast Conference",
+    "Big 12 Conference",
+    "Big Ten Conference",
+    "Hurrdat Sports",
+    "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "Lexington Herald Leader",
+    "Omaha World-Herald",
+    "UMBC Retrievers",
+    "University of Texas Athletics"
+   ],
+   "members": [
+    [
+     "Atlantic Coast Conference",
+     "other",
+     "Thirteen ACC Volleyball Players named to 2026 AVCA All-America List"
+    ],
+    [
+     "Big 12 Conference",
+     "other",
+     "Sixteen Big 12 Volleyball Players Earn 2026 AVCA All-America Recognition"
+    ],
+    [
+     "University of Texas Athletics",
+     "other",
+     "No. 15 Volleyball\u2019s Stafford named AVCA All-American"
+    ],
+    [
+     "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+     "other",
+     "6 Nebraska volleyball players earn AVCA All-America honors"
+    ],
+    [
+     "UMBC Retrievers",
+     "other",
+     "All-American! Ostvig Named UMBC Volleyball's First-Ever AVCA All-American"
+    ],
+    [
+     "Hurrdat Sports",
+     "other",
+     "Three Seniors Highlight Nebraska Volleyball AVCA All-America Honors"
+    ],
+    [
+     "247Sports",
+     "other",
+     "Louisville Volleyball Makes Program History with Four AVCA All-American Selections"
+    ],
+    [
+     "Big 12 Conference",
+     "other",
+     "Sixteen Big 12 Volleyball Players Earn 2026 AVCA All-America Recognition"
+    ],
+    [
+     "Big Ten Conference",
+     "other",
+     "Champion Named National Freshman of the Year, One of 14 from Big Ten Volleyball Named AVCA All-Ameri"
+    ],
+    [
+     "Atlantic Coast Conference",
+     "other",
+     "Thirteen ACC Volleyball Players named to 2026 AVCA All-America List"
     ],
     [
      "Lexington Herald Leader",
-     "nfl",
-     "3 Positions the Vikings have an edge against the Lions in Week 15"
+     "other",
+     "Four from Kentucky volleyball named AVCA All-Americans"
     ],
     [
-     "Sacramento Bee",
-     "nfl",
-     "3 Positions the Vikings have an edge against the Lions in Week 15"
+     "Omaha World-Herald",
+     "other",
+     "Five Nebraska volleyball players earn All-America honors, including two first-timers"
+    ]
+   ]
+  },
+  {
+   "title": "Skenes says extension with Pirates not \u2018off the board\u2019",
+   "sport": "mlb",
+   "n": 7,
+   "score": 15.6,
+   "sources": [
+    "CBS Sports",
+    "ESPN",
+    "Fox News",
+    "Pittsburgh Post-Gazette",
+    "Sports Illustrated",
+    "TSN",
+    "theScore"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "mlb",
+     "Paul Skenes says extension with Pirates not 'off the board'"
     ],
     [
-     "Sacramento Bee",
-     "nfl",
-     "3 Keys for the Vikings' offense in Week 15 against the Lions"
+     "ESPN",
+     "mlb",
+     "Paul Skenes says extension with Pirates not 'off the board'"
     ],
     [
-     "Athlon Sports",
-     "nfl",
-     "Vikings Make Andrew Van Ginkel IR Move Ahead of Lions Game"
+     "CBS Sports",
+     "mlb",
+     "Why Paul Skenes doesn't seem interested in discussing a contract extension with the Pirates"
+    ],
+    [
+     "Sports Illustrated",
+     "mlb",
+     "Paul Skenes, Olivia Dunne Rip Reporter Over \u2018Hit Piece\u2019 On His Future With Pirates"
+    ],
+    [
+     "Sports Illustrated",
+     "mlb",
+     "MLB Veteran Writer Defends Pirates' Paul Skenes Story"
+    ],
+    [
+     "Sports Illustrated",
+     "mlb",
+     "Paul Skenes Fires Back at Report of Wanting to Leave Pirates"
+    ],
+    [
+     "Sports Illustrated",
+     "mlb",
+     "Direct Anger Towards Pirates, Not Paul Skenes"
+    ],
+    [
+     "TSN",
+     "mlb",
+     "Skenes says extension with Pirates not \u2018off the board\u2019"
+    ],
+    [
+     "Pittsburgh Post-Gazette",
+     "mlb",
+     "Pirates star Paul Skenes appears on \u2018The Pat McAfee Show\u2019 to try to explain his controversial remark"
+    ],
+    [
+     "theScore",
+     "mlb",
+     "Skenes: Article about my Pirates future 'pissed me off'"
+    ],
+    [
+     "Fox News",
+     "mlb",
+     "Paul Skenes clarifies his remarks about leaving Pittsburgh Pirates and reaching free agency"
+    ],
+    [
+     "Fox News",
+     "mlb",
+     "Olivia Dunne, the First Lady of MLB, takes blowtorch to Forbes writer for 'hit piece' on Paul Skenes"
+    ]
+   ]
+  },
+  {
+   "title": "Nets\u2019 dominant quarter not enough against Cooper Flagg\u2019s Mavericks",
+   "sport": "nba",
+   "n": 7,
+   "score": 15.5,
+   "sources": [
+    "Biloxi Sun Herald",
+    "Charlotte Observer",
+    "ClutchPoints",
+    "Dallas News",
+    "Fort Worth Star-Telegram",
+    "Houston Chronicle",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Raleigh News & Observer",
+    "Sacramento Bee",
+    "San Antonio Express-News",
+    "San Francisco Chronicle",
+    "Sports Illustrated",
+    "Yahoo NBA",
+    "theScore"
+   ],
+   "members": [
+    [
+     "Yahoo NBA",
+     "nba",
+     "Nets\u2019 dominant quarter not enough against Cooper Flagg\u2019s Mavericks"
+    ],
+    [
+     "Kansas City Star",
+     "nba",
+     "Cooper Flagg excels as torrid Mavericks slide past Nets"
     ],
     [
      "ClutchPoints",
-     "nfl",
-     "Vikings practice without TJ Hockenson before pivotal Lions clash"
+     "nba",
+     "Mavericks\u2019 Cooper Flagg makes NBA history with single half double-double vs. Nets"
+    ],
+    [
+     "Raleigh News & Observer",
+     "nba",
+     "Cooper Flagg excels as torrid Mavericks slide past Nets"
+    ],
+    [
+     "Dallas News",
+     "nba",
+     "5 thoughts from Mavericks-Nets: Cooper Flagg's playmaking dazzles in career night"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "nba",
+     "Cooper Flagg excels as torrid Mavericks slide past Nets"
+    ],
+    [
+     "Charlotte Observer",
+     "nba",
+     "Cooper Flagg excels as torrid Mavericks slide past Nets"
+    ],
+    [
+     "Lexington Herald Leader",
+     "nba",
+     "Cooper Flagg excels as torrid Mavericks slide past Nets"
+    ],
+    [
+     "Sacramento Bee",
+     "nba",
+     "Cooper Flagg excels as torrid Mavericks slide past Nets"
+    ],
+    [
+     "Biloxi Sun Herald",
+     "nba",
+     "Cooper Flagg excels as torrid Mavericks slide past Nets"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118"
+    ],
+    [
+     "Houston Chronicle",
+     "nba",
+     "Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118"
+    ],
+    [
+     "San Antonio Express-News",
+     "nba",
+     "Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118"
+    ],
+    [
+     "theScore",
+     "nba",
+     "Flagg puts up 35 points, career-high 13 assists as Mavericks beat Nets"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "3 Winners, 2 Losers From Mavericks' Thrilling Win Over Brooklyn Nets"
     ]
    ]
   },
@@ -4006,7 +3880,7 @@
    "title": "Colts lose CB Sauce Gardner for rest of season because of fractured neck vertebra",
    "sport": "nfl",
    "n": 6,
-   "score": 16.0,
+   "score": 15.3,
    "sources": [
     "Bleacher Report",
     "ESPN",
@@ -4064,47 +3938,57 @@
    ]
   },
   {
-   "title": "Timberwolves\u2019 Beringer To Miss Time Due To Knee Sprain",
-   "sport": "nba",
+   "title": "Denver Barkey, Flyers win 3rd straight with win over Rangers",
+   "sport": "nhl",
    "n": 5,
-   "score": 15.8,
+   "score": 15.3,
    "sources": [
     "ESPN",
-    "Hoops Rumors",
-    "NBA.com",
-    "San Francisco Chronicle",
-    "Sports Illustrated"
+    "Houston Chronicle",
+    "NHL.com",
+    "Reuters",
+    "Yahoo NHL"
    ],
    "members": [
     [
-     "ESPN",
-     "nba",
-     "Timberwolves backup center Joan Beringer sidelined with left knee sprain"
+     "Reuters",
+     "nhl",
+     "Denver Barkey, Flyers win 3rd straight with win over Rangers"
+    ],
+    [
+     "Houston Chronicle",
+     "nhl",
+     "Flyers hold off the Rangers 4-2 for their 3rd straight victory to open 4-game homestand"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Rangers follow up thrilling win with loss to Flyers in vexing finish to back-to-back"
     ],
     [
      "ESPN",
-     "nba",
-     "Timberwolves backup center Joan Beringer sidelined with left knee sprain"
+     "nhl",
+     "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games"
     ],
     [
-     "Hoops Rumors",
-     "nba",
-     "Timberwolves\u2019 Beringer To Miss Time Due To Knee Sprain"
+     "ESPN",
+     "nhl",
+     "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games"
     ],
     [
-     "NBA.com",
-     "nba",
-     "Joan Beringer Injury Update | Minnesota Timberwolves"
+     "NHL.com",
+     "nhl",
+     "Rangers at Flyers projected lineups"
     ],
     [
-     "Sports Illustrated",
-     "nba",
-     "Joan Beringer\u2019s Injury Troubles Might Require a Timberwolves Move"
+     "Reuters",
+     "nhl",
+     "Fresh off late rally, Rangers ride momentum into clash vs. Flyers"
     ],
     [
-     "San Francisco Chronicle",
-     "nba",
-     "Timberwolves backup center Joan Beringer sidelined with a knee sprain"
+     "NHL.com",
+     "nhl",
+     "RAV4 Things: Flyers vs. Rangers | Philadelphia Flyers"
     ]
    ]
   },
@@ -4112,7 +3996,7 @@
    "title": "Anthony Richardson wants to prove he can be the Colts' 'franchise guy'",
    "sport": "nfl",
    "n": 8,
-   "score": 15.8,
+   "score": 15.2,
    "sources": [
     "Bleacher Report",
     "IndyStar",
@@ -4166,6 +4050,16 @@
      "Anthony Richardson Wants to Stay With the Indianapolis Colts"
     ],
     [
+     "Bleacher Report",
+     "nfl",
+     "Anthony Richardson Eyeing 'Franchise Guy' Status for Colts Ahead of NFL Free Agency"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Anthony Richardson Eyeing 'Franchise Guy' Status for Colts Ahead of NFL Free Agency"
+    ],
+    [
      "IndyStar",
      "nfl",
      "Why Anthony Richardson Sr. is open to returning to Colts after previous trade request"
@@ -4173,12 +4067,255 @@
     [
      "IndyStar",
      "nfl",
-     "Colts quarterback Anthony Richardson Sr. talks victory, opportunity"
+     "Why Anthony Richardson's resurgence hasn't surprised Colts safety Cam Bynum"
     ],
     [
      "IndyStar",
      "nfl",
-     "Why Anthony Richardson's resurgence hasn't surprised Colts safety Cam Bynum"
+     "Colts quarterback Anthony Richardson Sr. talks victory, opportunity"
+    ]
+   ]
+  },
+  {
+   "title": "Timberwolves\u2019 Beringer To Miss Time Due To Knee Sprain",
+   "sport": "nba",
+   "n": 5,
+   "score": 15.2,
+   "sources": [
+    "ESPN",
+    "Hoops Rumors",
+    "NBA.com",
+    "San Francisco Chronicle",
+    "Sports Illustrated"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nba",
+     "Timberwolves backup center Joan Beringer sidelined with left knee sprain"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Timberwolves backup center Joan Beringer sidelined with left knee sprain"
+    ],
+    [
+     "Hoops Rumors",
+     "nba",
+     "Timberwolves\u2019 Beringer To Miss Time Due To Knee Sprain"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Joan Beringer Injury Update | Minnesota Timberwolves"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Joan Beringer\u2019s Injury Troubles Might Require a Timberwolves Move"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Timberwolves backup center Joan Beringer sidelined with a knee sprain"
+    ]
+   ]
+  },
+  {
+   "title": "LaFleur disagrees with Bills player\u2019s take that Packers defence quit Sunday",
+   "sport": "nfl",
+   "n": 5,
+   "score": 15.0,
+   "sources": [
+    "ClutchPoints",
+    "ESPN",
+    "Pro Football Talk",
+    "TSN",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nfl",
+     "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "LaFleur disagrees with Bills player\u2019s take that Packers defence quit Sunday"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Matt LaFleur fires \u2018challenge\u2019 back at Bills player who claimed Packers\u2019 defense quit"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "LaFleur disagrees with Bills player\u2019s take that Packers defence quit Sunday"
+    ],
+    [
+     "Yardbarker",
+     "nfl",
+     "Matt LaFleur disagrees with Bills' Alec Anderson about Packers defense 'dying morally' amid collapse"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "Bills-Packers averaged 23.9 million on Sunday night"
+    ],
+    [
+     "Yardbarker",
+     "nfl",
+     "Jordan Love Climbs QB Rankings Following Packers\u2019 Loss to Bills"
+    ]
+   ]
+  },
+  {
+   "title": "Cedric Coward\u2019s fourth-quarter surge lifts Grizzlies past Heat",
+   "sport": "nba",
+   "n": 6,
+   "score": 15.0,
+   "sources": [
+    "Miami Herald",
+    "NBA.com",
+    "Reuters",
+    "San Francisco Chronicle",
+    "Sports Illustrated",
+    "Sun Sentinel"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "nba",
+     "Cedric Coward\u2019s fourth-quarter surge lifts Grizzlies past Heat"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Winners and losers as Coward leads Grizzlies past Giannis, Bam and the Heat"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Cedric Coward with 27 Points vs. Miami Heat"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Winners and losers as Coward leads Grizzlies past Giannis, Bam and the Heat"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Coward scores 27 points to help the Grizzlies beat the Heat 113-106"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Bam Shines but Giannis Struggles as Heat Fall to Grizzlies"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Bam Shines but Giannis Struggles as Heat Fall to Grizzlies"
+    ],
+    [
+     "Miami Herald",
+     "nba",
+     "Heat falls to Grizzlies in Memphis, ending clutch game winning streak at nine. Takeaways"
+    ],
+    [
+     "Sun Sentinel",
+     "nba",
+     "Grizzlies turn back Heat on night Adebayo\u2019s 30 points not enough offset Antetokounmpo\u2019s 12"
+    ]
+   ]
+  },
+  {
+   "title": "Lightning\u2019s Andrei Vasilevskiy exits game against Penguins",
+   "sport": "nhl",
+   "n": 7,
+   "score": 14.7,
+   "sources": [
+    "CBS Sports",
+    "Daily Faceoff",
+    "Orlando Sentinel",
+    "Pro Hockey Rumors",
+    "Reuters",
+    "Tampa Bay Times",
+    "Yahoo NHL"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "nhl",
+     "Lightning await injury update on Andrei Vasilevskiy as Flames visit"
+    ],
+    [
+     "Daily Faceoff",
+     "nhl",
+     "Lightning\u2019s Andrei Vasilevskiy exits game against Penguins"
+    ],
+    [
+     "Pro Hockey Rumors",
+     "nhl",
+     "Andrei Vasilevskiy Exits Game After First Period"
+    ],
+    [
+     "CBS Sports",
+     "nhl",
+     "Lightning host Flames with Andrei Vasilevskiy's status uncertain"
+    ],
+    [
+     "Tampa Bay Times",
+     "nhl",
+     "Lightning lose goaltender Andrei Vasilevskiy, game in Pittsburgh"
+    ],
+    [
+     "Tampa Bay Times",
+     "nhl",
+     "Where do the Lightning turn if Andrei Vasilevskiy misses time?"
+    ],
+    [
+     "Reuters",
+     "nhl",
+     "Erik Karlsson, Ben Kindel lead Penguins past Lightning"
+    ],
+    [
+     "Daily Faceoff",
+     "nhl",
+     "Penguins\u2019 Erik Karlsson scores empty-net goal 52 seconds into third period"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Erik Karlsson knows 'crazy' early empty-netter in Pens' win could be among his last in Pittsburgh"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Erik Karlsson scores early empty-netter as Penguins beat Lightning 6-2"
+    ],
+    [
+     "Orlando Sentinel",
+     "nhl",
+     "Karlsson scores early empty-netter, Penguins beat Lightning to sweep home-and-home set"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "'Every Single Game, We're Getting Better And Better': 3 Takeaways From Penguins' Commanding 6-2 Win "
     ]
    ]
   },
@@ -4186,7 +4323,7 @@
    "title": "Cowboys at Rams: 2 players Dallas should use more in Los Angeles",
    "sport": "nfl",
    "n": 6,
-   "score": 15.3,
+   "score": 14.6,
    "sources": [
     "Dallas News",
     "ESPN",
@@ -4199,12 +4336,12 @@
     [
      "ESPN",
      "nfl",
-     "Los Angeles Rams Roster"
+     "Los Angeles Chargers Roster"
     ],
     [
      "ESPN",
      "nfl",
-     "Los Angeles Chargers Roster"
+     "Los Angeles Rams Roster"
     ],
     [
      "Yahoo NFL",
@@ -4254,10 +4391,50 @@
    ]
   },
   {
+   "title": "Matas Buzelis helps Bulls clobber Jazz",
+   "sport": "nba",
+   "n": 5,
+   "score": 14.6,
+   "sources": [
+    "CBS News",
+    "Chicago Sun-Times",
+    "Reuters",
+    "San Francisco Chronicle",
+    "Sports Illustrated"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "nba",
+     "Matas Buzelis helps Bulls clobber Jazz"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Matas Buzelis scores 19 and reserves help Bulls to biggest win since 2023, 131-96 over Jazz"
+    ],
+    [
+     "CBS News",
+     "nba",
+     "Bulls beat Jazz 131-96, their biggest win since 2023"
+    ],
+    [
+     "Chicago Sun-Times",
+     "nba",
+     "On a night Bulls dominate Jazz plenty of Caleb Wilson talk to go around"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Bulls vs. Jazz (7:00 PM CT): 3 Keys to Victory, Comparing Stats, Starting Lineups"
+    ]
+   ]
+  },
+  {
    "title": "FIFA agrees formula for Club World Cup solidarity payments, top clubs to receive up to $892k",
    "sport": "soccer",
    "n": 4,
-   "score": 15.2,
+   "score": 14.6,
    "sources": [
     "Charlotte Observer",
     "ESPN",
@@ -4351,14 +4528,14 @@
    "title": "Cycling\u2019s rising star Seixas will chase podium finish at next year\u2019s Tour de France",
    "sport": "other",
    "n": 8,
-   "score": 15.2,
+   "score": 14.6,
    "sources": [
     "Canadian Cycling Magazine",
     "Columbia Missourian",
     "Cycling News",
-    "France 24",
     "IDLprocycling.com",
     "ProCyclingUK",
+    "RFI",
     "TSN",
     "Yahoo Sports"
    ],
@@ -4379,7 +4556,7 @@
      "Paul Seixas will race the Tour de France in 2027, but no Giro"
     ],
     [
-     "France 24",
+     "RFI",
      "other",
      "French cycling star Seixas opts for Tour de France over Giro"
     ],
@@ -4409,7 +4586,7 @@
    "title": "Trevor Lawrence in meetings, but out of practice due to a concussion",
    "sport": "nfl",
    "n": 7,
-   "score": 15.1,
+   "score": 14.4,
    "sources": [
     "Athlon Sports",
     "Globe and Mail",
@@ -4468,10 +4645,76 @@
    ]
   },
   {
+   "title": "Cardinals To Start QB Kedon Slovis In Week 15; Carson Beck To Serve As Backup",
+   "sport": "nfl",
+   "n": 6,
+   "score": 14.3,
+   "sources": [
+    "ESPN",
+    "NBC Sports",
+    "NFL.com",
+    "Pro Football Rumors",
+    "Reuters",
+    "theScore"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nfl",
+     "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
+    ],
+    [
+     "Reuters",
+     "nfl",
+     "Cardinals starting Kedon Slovis at QB vs. Jets"
+    ],
+    [
+     "NFL.com",
+     "nfl",
+     "NFL news roundup: Cardinals' Kedon Slovis to start Sunday vs. Jets; Carson Beck will serve as backup"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Kedon Slovis will start for Cardinals in Week 15 vs. Jets"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Kedon Slovis will start in Week 15 vs. Jets"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Kedon Slovis will start for Cardinals in Week 15 vs. Jets"
+    ],
+    [
+     "Pro Football Rumors",
+     "nfl",
+     "Cardinals To Start QB Kedon Slovis In Week 15; Carson Beck To Serve As Backup"
+    ],
+    [
+     "theScore",
+     "nfl",
+     "Cards to start Slovis over Beck; RB Love expected back vs. Jets"
+    ]
+   ]
+  },
+  {
    "title": "Chiefs sign K Justin Tucker to 53-man roster",
    "sport": "nfl",
    "n": 7,
-   "score": 14.9,
+   "score": 14.3,
    "sources": [
     "ClutchPoints",
     "Kansas City Star",
@@ -4530,63 +4773,42 @@
    ]
   },
   {
-   "title": "Raptors\u2019 Murray-Boyles (leg), Battle (back) out for Wednesday\u2019s game vs. Spurs",
-   "sport": "nba",
-   "n": 6,
-   "score": 14.8,
+   "title": "Canucks\u2019 Elias Pettersson leaves game vs. Ducks",
+   "sport": "nhl",
+   "n": 5,
+   "score": 14.2,
    "sources": [
-    "Reuters",
-    "Sports Illustrated",
+    "CBS Sports",
+    "Daily Faceoff",
+    "NHL.com",
     "Sportsnet",
-    "Sportsnet.ca",
-    "TSN",
-    "Yahoo NBA"
+    "Toronto Star"
    ],
    "members": [
     [
-     "TSN",
-     "nba",
-     "Raptors\u2019 Murray-Boyles (leg), Battle (back) out for Wednesday\u2019s game vs. Spurs"
-    ],
-    [
-     "Sportsnet.ca",
-     "nba",
-     "Raptors' Murray-Boyles, Battle out, Spurs' Wembanyama and Harper available"
-    ],
-    [
-     "Reuters",
-     "nba",
-     "Victor Wembanyama, Spurs strive to stay hot vs. Raptors"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Raptors vs. Spurs: Victor Wembanyama Provides Big Test for Toronto's Depleted Frontcourt"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "1 Winner and 3 Losers In Raptors Blowout Loss to the Spurs"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "1 Winner and 3 Losers In Raptors Blowout Loss to the Spurs"
+     "Daily Faceoff",
+     "nhl",
+     "Canucks\u2019 Elias Pettersson leaves game vs. Ducks"
     ],
     [
      "Sportsnet",
-     "nba",
-     "Spurs\u2019 Wembanyama blocks two Raptors on same possession"
+     "nhl",
+     "Canucks\u2019 Pettersson forced to leave game vs. Ducks after collision"
     ],
     [
-     "Yahoo NBA",
-     "nba",
-     "It\u2019s time for Basketball: San Antonio Spurs at Toronto Raptors"
+     "Toronto Star",
+     "nhl",
+     "Canucks forward Elias Pettersson exits Ducks game after colliding with teammate"
     ],
     [
-     "TSN",
-     "nba",
-     "Raptors in for tough test vs. Spurs on TSN in first of difficult stretch ahead"
+     "NHL.com",
+     "nhl",
+     "Canucks at Ducks projected lineups"
+    ],
+    [
+     "CBS Sports",
+     "nhl",
+     "High-scoring Ducks host league-worst Canucks"
     ]
    ]
   },
@@ -4594,7 +4816,7 @@
    "title": "Browns Evaluating Shedeur Sanders, 2027 Class For Future QB",
    "sport": "nfl",
    "n": 6,
-   "score": 14.8,
+   "score": 14.1,
    "sources": [
     "Athlon Sports",
     "Bleacher Report",
@@ -4652,76 +4874,10 @@
    ]
   },
   {
-   "title": "Devin Booker Drops 40-Burger in Suns Win Over Pistons",
-   "sport": "nba",
-   "n": 6,
-   "score": 14.8,
-   "sources": [
-    "NBA.com",
-    "Newsday",
-    "Reuters",
-    "Sports Illustrated",
-    "Sportsnet.ca",
-    "theScore"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nba",
-     "Devin Booker pours in 40, Suns hand Pistons third straight loss"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Devin Booker Drops 40-Burger in Suns Win Over Pistons"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Devin Booker with 16 Points vs. Detroit Pistons"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Devin Booker Drops 40-Burger in Suns Win Over Pistons"
-    ],
-    [
-     "Sportsnet.ca",
-     "nba",
-     "Booker scores 40 points in Suns' win over Pistons"
-    ],
-    [
-     "Newsday",
-     "nba",
-     "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons"
-    ],
-    [
-     "theScore",
-     "nba",
-     "Wearing Red Wings-themed shoes, Booker drops 40 in Suns' win over Pistons"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Dejounte Murray Headlines Suns Starting Lineup vs Pistons"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "3 Expert-Backed Bets Tonight for Suns vs Pistons"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Suns Can't Be All Talk vs Pistons"
-    ]
-   ]
-  },
-  {
    "title": "Arsenal agree deal to appoint Nick Cushing as new head coach",
    "sport": "soccer",
    "n": 6,
-   "score": 14.6,
+   "score": 14.0,
    "sources": [
     "BBC Sport",
     "ESPN",
@@ -4803,12 +4959,11 @@
    "title": "5 Players Browns Must Count on to Secure a Win in Week 15 vs. Giants",
    "sport": "nfl",
    "n": 7,
-   "score": 14.5,
+   "score": 13.9,
    "sources": [
     "Athlon Sports",
     "Biloxi Sun Herald",
     "Cleveland.com Sports",
-    "Houston Chronicle",
     "Kansas City Star",
     "Sacramento Bee",
     "San Francisco Chronicle",
@@ -4858,11 +5013,6 @@
      "Todd Monken to face John Harbaugh in a high-stakes reunion when Browns visit Giants"
     ],
     [
-     "Houston Chronicle",
-     "nfl",
-     "Todd Monken to face John Harbaugh in a high-stakes reunion when Browns visit Giants"
-    ],
-    [
      "Cleveland.com Sports",
      "nfl",
      "Denzel Boston and Quinshon Judkins in concussion protocol; what Todd Monken said about Judkins facin"
@@ -4870,80 +5020,243 @@
    ]
   },
   {
-   "title": "Scottie Barnes injury update: Raptors All-Star suffers apparent knee injury",
+   "title": "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender",
+   "sport": "cfb",
+   "n": 5,
+   "score": 13.8,
+   "sources": [
+    "Bleacher Report",
+    "CBS College Football",
+    "CBS Sports",
+    "On3",
+    "Sports Illustrated",
+    "Yahoo College Football"
+   ],
+   "members": [
+    [
+     "CBS Sports",
+     "cfb",
+     "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "One reason why each College Football Playoff team can win the national championship"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "One thing to watch in all four College Football Playoff first-round games"
+    ],
+    [
+     "Bleacher Report",
+     "cfb",
+     "2026 College Football Playoff First-Round Picks for Every Game"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Every Super Bowl Contender's Fatal Flaw"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "What Is Each College Football Playoff Team\u2019s Biggest Weakness?"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "Ranking All 12 Starting Quarterbacks in the 2026 College Football Playoff"
+    ],
+    [
+     "On3",
+     "cfb",
+     "Danny Kanell ranks all 12 head coaches in College Football Playoff"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Every Super Bowl Contender's Fatal Flaw"
+    ],
+    [
+     "Bleacher Report",
+     "cfb",
+     "2026 College Football Playoff First-Round Picks for Every Game"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Every Super Bowl Contender's Fatal Flaw"
+    ],
+    [
+     "Bleacher Report",
+     "cfb",
+     "2026 College Football Playoff First-Round Picks for Every Game"
+    ]
+   ]
+  },
+  {
+   "title": "Cavaliers snap losing streak with 130-112 win over Magic",
    "sport": "nba",
    "n": 6,
-   "score": 14.4,
+   "score": 13.7,
    "sources": [
-    "ClutchPoints",
-    "Houston Chronicle",
-    "San Antonio Express-News",
-    "San Francisco Chronicle",
-    "Sportsnet",
-    "Toronto Star",
-    "Yahoo NBA",
-    "theScore"
+    "Charlotte Observer",
+    "Cleveland.com Sports",
+    "Kansas City Star",
+    "NBA.com",
+    "Orlando Sentinel",
+    "Raleigh News & Observer",
+    "Sacramento Bee",
+    "Sports Illustrated",
+    "Yahoo NBA"
    ],
    "members": [
     [
      "Yahoo NBA",
      "nba",
-     "Raptors All-Star Scottie Barnes limps back to locker room after scary right knee injury in loss to S"
+     "Cavaliers snap losing streak with 130-112 win over Magic"
+    ],
+    [
+     "Cleveland.com Sports",
+     "nba",
+     "Cavaliers rout Magic 130-112 to snap 4-game skid"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "How Donovan Mitchell, Cavaliers blew past Magic"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "How Donovan Mitchell, Cavaliers blew past Magic"
+    ],
+    [
+     "Orlando Sentinel",
+     "nba",
+     "Beede\u2019s Breakdown: Slow start hurts Magic, who get taken down by Cavaliers"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Cleveland Cavaliers vs Orlando Magic Dec 16, 2026 Play-by-Play"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Cleveland Cavaliers vs Orlando Magic Dec 16, 2026 Box Scores"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Sacramento Kings vs Oklahoma City Thunder Dec 16, 2026 Box Scores"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Sacramento Kings vs Oklahoma City Thunder Dec 16, 2026 Play-by-Play"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Cavaliers vs. Magic: Injuries, Storylines and X-Factors"
+    ],
+    [
+     "Kansas City Star",
+     "nba",
+     "Sinking Cavaliers seek to conjure up much-needed win vs. Magic"
+    ],
+    [
+     "Raleigh News & Observer",
+     "nba",
+     "Sinking Cavaliers seek to conjure up much-needed win vs. Magic"
+    ],
+    [
+     "Charlotte Observer",
+     "nba",
+     "Sinking Cavaliers seek to conjure up much-needed win vs. Magic"
+    ],
+    [
+     "Sacramento Bee",
+     "nba",
+     "Sinking Cavaliers seek to conjure up much-needed win vs. Magic"
+    ]
+   ]
+  },
+  {
+   "title": "Jalen Brunson logs double-double as Knicks escape Pelicans, 114-113",
+   "sport": "nba",
+   "n": 5,
+   "score": 13.7,
+   "sources": [
+    "NBA.com",
+    "NBC Sports",
+    "NOLA.com",
+    "Reuters",
+    "Yahoo NBA",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "Yahoo Sports",
+     "nba",
+     "Jalen Brunson logs double-double as Knicks escape Pelicans, 114-113"
+    ],
+    [
+     "Yahoo Sports",
+     "nba",
+     "Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+    ],
+    [
+     "NOLA.com",
+     "nba",
+     "Jalen Brunson, NBA champion New York Knicks hold off New Orleans Pelicans"
+    ],
+    [
+     "Yahoo Sports",
+     "nba",
+     "New Orleans Pelicans Can't Close Again As New York Knicks Win One Possession Game"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "New York Knicks vs New Orleans Pelicans Dec 16, 2026 Play-by-Play"
+    ],
+    [
+     "NBC Sports",
+     "nba",
+     "Knicks at Pelicans"
+    ],
+    [
+     "Yahoo Sports",
+     "nba",
+     "Jalen Brunson\u2019s clutch gene returns to deliver thrilling Knicks win over Pelicans"
     ],
     [
      "Yahoo NBA",
      "nba",
-     "Scottie Barnes injury update: Raptors All-Star suffers apparent knee injury"
+     "Jalen Brunson\u2019s clutch gene returns to deliver thrilling Knicks win over Pelicans"
     ],
     [
-     "Sportsnet",
+     "NBA.com",
      "nba",
-     "Raptors lose to dominant Wembanyama and Spurs, Barnes avoids injury"
+     "Photos: Pelicans vs. Knicks | Game Action 12/16/26"
     ],
     [
-     "San Francisco Chronicle",
+     "Yahoo NBA",
      "nba",
-     "Wembanyama scores 26, Toronto's Barnes leaves with right leg injury as Spurs beat Raptors 106-93"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Raptors\u2019 Scottie Barnes draws major concern after suffering injury vs. Spurs"
-    ],
-    [
-     "Houston Chronicle",
-     "nba",
-     "Wembanyama scores 26, Toronto's Barnes leaves with right leg injury as Spurs beat Raptors 106-93"
-    ],
-    [
-     "San Antonio Express-News",
-     "nba",
-     "Wembanyama scores 26, Toronto's Barnes leaves with right leg injury as Spurs beat Raptors 106-93"
-    ],
-    [
-     "Toronto Star",
-     "nba",
-     "Raptors vs. Spurs: Injury to Scottie Barnes looms over a loss to NBA-leading San Antonio"
-    ],
-    [
-     "Toronto Star",
-     "nba",
-     "Wembanyama dominant as Spurs top Raptors 106-93; Barnes avoids knee injury"
-    ],
-    [
-     "theScore",
-     "nba",
-     "Raptors' Barnes helped off court with apparent knee injury"
-    ],
-    [
-     "theScore",
-     "nba",
-     "Raptors' Barnes helped off court with knee injury"
-    ],
-    [
-     "theScore",
-     "nba",
-     "Raptors' Barnes helped off court with knee injury in loss to Spurs"
+     "Jose Alvarado\u2019s Pelicans beginnings prepared him for Knicks survival"
     ]
    ]
   },
@@ -4951,7 +5264,7 @@
    "title": "JJ Peterka's goal in closing seconds of OT lifts Bruins past Panthers, 4-3",
    "sport": "nhl",
    "n": 9,
-   "score": 14.2,
+   "score": 13.7,
    "sources": [
     "Boston Globe Sports",
     "Boston Herald",
@@ -4973,11 +5286,6 @@
      "NHL.com",
      "nhl",
      "Peterka scores with three seconds left in OT, Bruins rally past Panthers"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Peterka Scores Overtime Winner in 4-3 Comeback Against Panthers | Boston Bruins"
     ],
     [
      "Yahoo NHL",
@@ -5040,296 +5348,16 @@
      "Panthers let third-period lead slip away in loss to Bruins"
     ]
    ]
-  },
-  {
-   "title": "Coleman nets OT winner as Wild beat Maple Leafs 3-2",
-   "sport": "nhl",
-   "n": 10,
-   "score": 14.2,
-   "sources": [
-    "CBS Sports",
-    "Globe and Mail",
-    "NHL.com",
-    "Reuters",
-    "TSN",
-    "The Athletic",
-    "The Hockey News",
-    "The New York Times",
-    "The Washington Post",
-    "Toronto Star",
-    "Yahoo NHL"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nhl",
-     "Wild rally late, nip Maple Leafs in OT on Blake Coleman's goal"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild dominate Maple Leafs but still need Blake Coleman\u2019s OT winner: Takeaways - The Athletic"
-    ],
-    [
-     "The Washington Post",
-     "nhl",
-     "Ryan Hartman scores twice and Blake Coleman nets game-winner in OT as Wild beat Maple Leafs 3-2"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild dominate Maple Leafs but still need Blake Coleman\u2019s OT winner: Takeaways - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild dominate Maple Leafs but still need Blake Coleman\u2019s OT winner: Takeaways - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild dominate Maple Leafs but still need Blake Coleman\u2019s OT winner: Takeaways - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild dominate Maple Leafs but still need Blake Coleman\u2019s OT winner: Takeaways - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Wild dominate Maple Leafs but still need Blake Coleman\u2019s OT winner: Takeaways - The Athletic"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Hartman\u2019s second goal ties it late, Wild edge Maple Leafs in OT"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
-     "Blake Coleman's OT goal lifts Wild past Maple Leafs 3-2"
-    ],
-    [
-     "Globe and Mail",
-     "nhl",
-     "Coleman nets OT winner as Wild beat Maple Leafs 3-2"
-    ],
-    [
-     "Toronto Star",
-     "nhl",
-     "Hartman scores twice, Coleman nets OT winner as Wild beat Maple Leafs 3-2"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Hartman scores twice, Coleman nets OT winner as Wild rally past Maple Leafs"
-    ],
-    [
-     "The Athletic",
-     "other",
-     "Ryan Hartman says comment on William Nylander cheating behind defense was 'nothing against him'"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Ryan Hartman says comment on William Nylander cheating behind defense was \u2018nothing against him\u2019 - Th"
-    ]
-   ]
-  },
-  {
-   "title": "One thing to watch in all four College Football Playoff first-round games",
-   "sport": "cfb",
-   "n": 5,
-   "score": 14.2,
-   "sources": [
-    "Bleacher Report",
-    "CBS College Football",
-    "On3",
-    "Sports Illustrated",
-    "Yahoo College Football"
-   ],
-   "members": [
-    [
-     "CBS College Football",
-     "cfb",
-     "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender"
-    ],
-    [
-     "CBS College Football",
-     "cfb",
-     "One reason why each College Football Playoff team can win the national championship"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "One thing to watch in all four College Football Playoff first-round games"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Every Super Bowl Contender's Fatal Flaw"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "What Is Each College Football Playoff Team\u2019s Biggest Weakness?"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "Ranking All 12 Starting Quarterbacks in the 2026 College Football Playoff"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Danny Kanell ranks all 12 head coaches in College Football Playoff"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Every Super Bowl Contender's Fatal Flaw"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Every Super Bowl Contender's Fatal Flaw"
-    ]
-   ]
-  },
-  {
-   "title": "Syracuse football\u2019s starting RB will enter name in transfer portal (report)",
-   "sport": "cfb",
-   "n": 5,
-   "score": 13.9,
-   "sources": [
-    "ESPN",
-    "IndyStar",
-    "Syracuse.com",
-    "The Oklahoman",
-    "Yahoo College Football"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "cfb",
-     "Purdue RB Fame Ijeboi to enter transfer portal after breakout season"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "Purdue RB Fame Ijeboi to enter transfer portal after breakout season"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "Purdue RB Fame Ijeboi to enter transfer portal after breakout season"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "Purdue Star, Ex-Minnesota RB Leaving for Transfer Portal"
-    ],
-    [
-     "IndyStar",
-     "cfb",
-     "Purdue football's lone all-Big Ten offensive player reportedly planning to enter transfer portal"
-    ],
-    [
-     "The Oklahoman",
-     "cfb",
-     "OU football RB Tory Blaylock to enter transfer portal for 2027 season"
-    ],
-    [
-     "Syracuse.com",
-     "cfb",
-     "Syracuse football\u2019s starting RB will enter name in transfer portal (report)"
-    ]
-   ]
-  },
-  {
-   "title": "New Zealand win toss, to bat in second Test vs Australia",
-   "sport": "other",
-   "n": 4,
-   "score": 13.8,
-   "sources": [
-    "Corsicana Daily Sun",
-    "ESPN",
-    "Reuters",
-    "Rutland Herald"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "other",
-     "New Zealand win toss, to bat in second Test vs Australia"
-    ],
-    [
-     "ESPN",
-     "other",
-     "Aus vs NZ 2nd Tets 20260-27 - New Zealand bat first, play four quicks; Swepson, Neser in for Austral"
-    ],
-    [
-     "Rutland Herald",
-     "other",
-     "New Zealand reaches 71-0 at lunch after Latham wins toss in 2nd cricket test against Australia"
-    ],
-    [
-     "Corsicana Daily Sun",
-     "other",
-     "Australia New Zealand Cricket"
-    ]
-   ]
-  },
-  {
-   "title": "Jason Crowe Sr. will not coach Mizzou Friday over spat with fans online",
-   "sport": "cbb",
-   "n": 5,
-   "score": 13.7,
-   "sources": [
-    "ESPN",
-    "Fox News",
-    "Kansas City Star",
-    "Reuters",
-    "Saturday Down South"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "other",
-     "Missouri assistant Jason Crowe Sr. to miss game after chat spat"
-    ],
-    [
-     "Reuters",
-     "other",
-     "Missouri assistant to miss game after vulgar posts"
-    ],
-    [
-     "Kansas City Star",
-     "other",
-     "Mizzou assistant Jason Crowe Sr. to miss Indiana game after social media messages"
-    ],
-    [
-     "Saturday Down South",
-     "cbb",
-     "Jason Crowe Sr. will not coach Mizzou Friday over spat with fans online"
-    ],
-    [
-     "Fox News",
-     "other",
-     "Missouri\u2019s $500K assistant coach to miss Indiana game after telling fans to \u2018shut the f--- up\u2019"
-    ]
-   ]
   }
  ],
  "by_sport_women": {
-  "nhl": 5,
-  "nba": 25,
+  "nba": 27,
+  "cbb": 16,
   "cfb": 1,
-  "nfl": 10,
-  "other": 80,
-  "mlb": 1,
-  "soccer": 18,
-  "cbb": 23
+  "nhl": 3,
+  "soccer": 22,
+  "nfl": 7,
+  "other": 86,
+  "mlb": 1
  }
 }
