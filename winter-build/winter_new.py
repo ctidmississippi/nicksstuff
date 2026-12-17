@@ -1,19 +1,16 @@
-# Winter Agate refresh · Dec. 16, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 17, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
-  sub('Downhill training · Val Gardena, Italy · Wed., Dec. 16'),
-  row('1. Vincent Kriechmayr, Austria', '2:01.23', H),
-  row('2. Alexis Monney, Switzerland', '+0.10'),
-  row('3. Blaise Giezendanner, France', '+0.11'),
-  row('4. Marco Odermatt, Switzerland', '+0.28'),
-  row('5. Miha Hrobat, Slovenia', '+0.57'),
-  sub('Downhill training · Val Gardena · Tue., Dec. 15'),
-  row('1. Blaise Giezendanner, France', '2:02.62', H),
-  row('2. Sandro Manser, Switzerland', '+0.73'),
-  row('3. Ken Caillot, France', '+0.82'),
-  row('4. (tie) Felix Monsen, Sweden, and Alexis Monney, Switzerland', '+0.84'),
-  nt('Training times, not race results. Some leading racers eased off near the finish Wednesday. The make-up downhill is Thursday at 5 a.m. CT.'),
+  sub('Downhill · Val Gardena, Italy · Thu., Dec. 17'),
+  row('1. Dominik Paris, Italy', '1:26.14', H),
+  row('2. Marco Odermatt, Switzerland', '+0.16'),
+  row('3. Mattia Casse, Italy', '+0.19'),
+  row('4. Vincent Kriechmayr, Austria', '+0.23'),
+  row('5. Franjo von Allmen, Switzerland', '+0.41'),
+  row('6. Daniel Hemetsberger, Austria', '+0.46'),
+  row('9. Ryan Cochran-Siegle, USA (top American)', '+0.55'),
+  nt('Paris’s 27th World Cup win. At 37 he is the oldest man to win a World Cup race, passing Didier Cuche. Fog forced a shortened start in this make-up of the cancelled Beaver Creek downhill.'),
   sub('Slalom · Val d’Isère, France · Sun., Dec. 13'),
   row('1. Lucas Pinheiro Braathen, Brazil', '1:35.95', H),
   row('2. Antoine Azzolin, France', '+0.80'),
@@ -26,6 +23,7 @@ alpine_m = block('Alpine World Cup · Men · 2026-27', [
   row('4. Stefan Brennsteiner, Austria', '+0.68'),
   row('5. Raphael Haaser, Austria', '+0.97'),
   nt('Pinheiro Braathen led by 1.16 seconds after the first run and held on for his third giant slalom win of the season. Radamus had the fastest second run and climbed from 11th to third. Timon Haugan of Norway crashed in the first run and was taken down the hill on a sled.'),
+  nt('Injury: Timon Haugan of Norway, the slalom standings leader, tore a knee ligament in that Val d’Isère fall and is out for the season.'),
   sub('Beaver Creek, Colo. · Dec. 4-6'),
   sub('Giant slalom · Sun., Dec. 6'),
   row('1. Marco Odermatt, Switzerland', '56th career win', H),
@@ -45,6 +43,7 @@ alpine_m = block('Alpine World Cup · Men · 2026-27', [
 ])
 
 alpine_w = block('Alpine World Cup · Women · 2026-27', [
+  nt('Injury: Sara Hector of Sweden, the 2022 Olympic giant slalom champion, hurt a chest muscle in training and is likely out until late January.'),
   sub('Super-G · Beaver Creek, Colo. · Sun., Dec. 13'),
   row('1. Sofia Goggia, Italy', '1:17.32', H),
   row('2. Marta Bassino, Italy', '+0.15'),
@@ -85,7 +84,6 @@ alpine_w = block('Alpine World Cup · Women · 2026-27', [
 
 alpine_sched = block('Alpine World Cup · Next two weeks', [
   sub('Men'),
-  row('Val Gardena · downhill (rescheduled from Beaver Creek)', 'Thu., Dec. 17 · 5 a.m. CT', H),
   row('Val Gardena · super-G', 'Fri., Dec. 18 · 5 a.m. CT'),
   row('Val Gardena · downhill', 'Sat., Dec. 19 · 5 a.m. CT'),
   row('Alta Badia, Italy · giant slalom', 'Sun., Dec. 20'),
@@ -98,7 +96,7 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
   row('Gosau, Austria · giant slalom, slalom', 'Mon.-Tue., Dec. 28-29'),
   sub('Holidays'),
   row('Bormio, Italy · men’s downhill, super-G', 'Mon.-Tue., Dec. 28-29'),
-  nt('Dates from the FIS calendar; weather has already moved or cancelled four races this season, and the Val Gardena downhill is a make-up date. Start times are not yet listed except where shown.'),
+  nt('Dates from the FIS calendar; weather has already moved or cancelled four races this season, Start times are not yet listed except where shown.'),
 ])
 
 # ---- Nordic
@@ -295,7 +293,7 @@ sliding = block('Sliding · Luge, Bobsled, Skeleton', [
   row('Women’s singles: 1. Dorothea Schwarz, Austria; 2. Julia Taubitz, Germany; 3. Madeleine Egle, Austria', ''),
   row('Team relay: 1. Austria (3:11.820); 2. United States; 3. Germany (3:12.288)', ''),
   nt('The U.S. took three top-three finishes in the opening weekend, including a team relay silver; Ashley Farquharson, the Olympic women’s bronze medalist, led the Americans. Men’s and doubles podiums were not in the reports available.'),
-  row('Yanqing, China', 'race week Dec. 14-20'),
+  row('Luge · Yanqing, China (World Cup and Asian Championships; mixed events Sun.)', 'Dec. 19-20'),
   row('Bobsled &amp; skeleton · Cortina d’Ampezzo, Italy', 'Dec. 18-20'),
   row('World Championships · Innsbruck-Igls, Austria', 'Feb. 1-7'),
   sub('Bobsled · Innsbruck-Igls, Austria'),
@@ -318,6 +316,11 @@ sliding = block('Sliding · Luge, Bobsled, Skeleton', [
 ])
 
 snow = block('Snowboard', [
+  sub('Parallel giant slalom · Carezza, Italy · Thu., Dec. 17'),
+  row('Men: 1. Dario Caviezel, Switzerland; 2. Cho Wanhee, South Korea; 3. Edwin Coratti, Italy', 'win', H),
+  row('Women: 1. Sofiya Nadyrshina (neutral athlete); 2. Jasmin Coratti, Italy +0.08; 3. Lanxi Wei, Canada', 'win', H),
+  row('Women’s PGS standings: 1. Nadyrshina 420; 2. Michelle Dekker 316; 3. Zuzana Maderova 275', ''),
+  nt('Caviezel’s second World Cup win of the season. It was Wei’s first World Cup podium. Jasmin and Edwin Coratti are sister and brother.'),
   sub('Slopestyle · Breckenridge, Colo. · Sun., Dec. 13'),
   row('Men: 1. Øyvind Kirkhus, Norway; 2. Ian Matteoli, Italy 73.76; 3. Jonas Hasler, Switzerland 70.23', '83.93', H),
   row('Women: 1. Kokomo Murase, Japan; 2. Mari Fukada, Japan 69.68; 3. Ariane Burri, Switzerland 69.36', '76.90', H),
@@ -336,7 +339,6 @@ snow = block('Snowboard', [
   row('Women: 1. Kokomo Murase, Japan; 2. Momo Suzuki, Japan; 3. Marilu Poluzzi, Italy', '175.75', H),
   nt('Murase, the Olympic and world champion, has won both big air events this season. Kira Kimura, the Olympic big air champion, was fourth in the men’s final.'),
   sub('Next'),
-  row('Parallel giant slalom · Carezza, Italy (finals 6:30 a.m. CT, subject to change)', 'Thu., Dec. 17'),
   row('Halfpipe · Copper Mountain · qualifying, women 9:15 a.m., men noon', 'Thu., Dec. 17'),
   row('Halfpipe · Copper Mountain · finals, 11 a.m.', 'Sat., Dec. 19', H),
   row('Big air · Kreischberg, Austria', 'January'),
@@ -348,6 +350,9 @@ snow = block('Snowboard', [
 ])
 
 free = block('Freestyle Skiing', [
+  sub('Ski cross qualifying · Innichen, Italy · Thu., Dec. 17'),
+  row('Men, fastest in both runs: Florian Wilmsmann, Germany', '1:14.67 · 1:14.64'),
+  row('Women, fastest in both runs: Sandra Näslund, Sweden', '1:17.96 · 1:18.49'),
   sub('Slopestyle · Breckenridge, Colo. · Sat., Dec. 12'),
   row('Men: 1. Mac Forehand, USA; 2. Sebastian Schjerve, Norway 71.19; 3. Alexander Henderson, Canada 70.55', '80.25', H),
   row('Women: 1. Lara Wolf, Austria; 2. Lainey Belle Steen, USA 66.77; 3. Marin Hamill, USA 66.00', '68.44', H),
@@ -363,7 +368,7 @@ free = block('Freestyle Skiing', [
   row('Women: 1. Indra Brown, Australia; 2. Liu Yishan, China 86.25; 3. Amy Fraser, Canada 83.75', '91.00', H),
   row('Men: 1. Finley Melville Ives, N.Z.; 2. Matthew Labaugh, USA 89.75; 3. Hunter Hess, USA 88.00', '92.75', H),
   sub('Next'),
-  row('Ski cross · Innichen, Italy', 'Dec. 18-19'),
+  row('Ski cross · Innichen, Italy · finals Fri. 3:30 a.m., Sat. 3:15 a.m. CT', 'Dec. 18-19', H),
   row('Halfpipe · Copper Mountain, Colo. · qualifying, women 9:15 a.m., men noon', 'Fri., Dec. 18'),
   row('Halfpipe · Copper Mountain · finals, 11 a.m.', 'Sun., Dec. 20', H),
   row('Ski cross at Arosa, Switzerland (Dec. 15)', 'cancelled'),
@@ -379,8 +384,19 @@ free = block('Freestyle Skiing', [
 ])
 
 curling = block('Curling', [
-  sub('Grand Slam · Players’ Cup · Kingston, Ont. · Tue., Dec. 15 · men'),
-  row('Matt Dunstone, Canada 6, Danny Casper, USA 5', 'shootout', H),
+  sub('Grand Slam · Players’ Cup · Kingston, Ont. · Wed., Dec. 16 · women'),
+  row('Rachel Homan, Canada 7, Eun-ji Gim, South Korea 3', '', H),
+  row('Rachel Homan, Canada 8, Satsuki Fujisawa, Japan 4', 'Homan 3-0', H),
+  row('Kerri Einarson, Canada 7, Selena Sturmay, Canada 2', ''),
+  sub('Players’ Cup · Wed., Dec. 16 · men'),
+  row('Marco Hösli, Switzerland 9, Matt Dunstone, Canada 5', 'Hösli 3-0', H),
+  row('Brad Jacobs, Canada 8, Danny Casper, USA 5', ''),
+  row('Magnus Ramsfjell, Norway 7, Brad Jacobs, Canada 5', ''),
+  sub('Players’ Cup · also reported · men'),
+  row('Grant Hardie’s Scottish team 8, Oskar Eriksson, Sweden 7', ''),
+  row('Marco Hösli, Switzerland 6, Bruce Mouat, Scotland 5', 'shootout'),
+  sub('Players’ Cup · Tue., Dec. 15 · men'),
+  row('Matt Dunstone, Canada 6, Danny Casper, USA 5', 'shootout'),
   row('Yannick Schwaller, Switzerland 6, John Epping, Canada 3', ''),
   row('Magnus Ramsfjell, Norway 7, Bruce Mouat, Scotland 3', ''),
   row('Grant Hardie, Scotland 9, Brendan Bottcher, Canada 5', ''),
@@ -391,9 +407,8 @@ curling = block('Curling', [
   row('Selena Sturmay, Canada 6, Anne O’Hara, USA 4', ''),
   row('Miku Nihira, Japan 6, Alina Pätz, Switzerland 2', ''),
   row('Eun-ji Gim, South Korea 6, Miyu Ueno, Japan 5', ''),
-  nt('Wednesday’s scores and Tuesday’s late women’s results were not in the reports available.'),
   sub('Next'),
-  row('Players’ Cup draws Wed., Dec. 16', '7 and 10:30 a.m.; 2:30 and 6:30 p.m.'),
+  row('Players’ Cup round robin continues', 'Thu., Dec. 17'),
   row('Quarterfinals · semifinals', 'Sat., Dec. 19 · 2 and 6 p.m.'),
   row('Finals · women 11 a.m., men 3 p.m.', 'Sun., Dec. 20', H),
   row('12 men’s and 12 women’s teams; the field includes Homan, Einarson and Pätz (women), Jacobs, Dunstone and Mouat (men)', ''),
@@ -431,7 +446,13 @@ hockey = block('Hockey', [
   sub('World Juniors · rosters'),
   row('USA: 28 players in camp at Plymouth, Mich.; final 25 expected by Dec. 24', 'opened Tue.'),
   row('USA forward Will Horcoff is missing camp (illness)', ''),
-  row('Canada: defenseman Landon DuPont, projected No. 1 pick in the 2027 NHL Draft, is on the roster', ''),
+  row('Canada: 22-player roster includes defenseman Landon DuPont and forward Dima Zhilkin; camp in Calgary', 'Dec. 13-20'),
+  sub('World Juniors · exhibitions'),
+  row('Canada vs. Finland', 'Fri., Dec. 18'),
+  row('Canada vs. Sweden', 'Sun., Dec. 20'),
+  row('United States vs. Latvia', 'Mon., Dec. 21', H),
+  row('Canada vs. Sweden', 'Tue., Dec. 22'),
+  row('United States vs. Czechia', 'Wed., Dec. 23', H),
   sub('Women’s World Championship · Herning, Denmark · Nov. 16'),
   row('<b>United States 6, Canada 2</b> (gold) · Knight 2, Pannek 2', 'Final', H),
   sub('Milano Cortina Olympics · gold medal games'),
