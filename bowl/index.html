@@ -72,7 +72,7 @@ V.c=N=>{const T=N.slice(0,10);const sec=[['TODAY',k=>diffDays(k,T)==0],['TOMORRO
  return h+'</div>'};
 V.d=N=>{const T=N.slice(0,10),bk=[['Morning/Noon',0,13],['Afternoon',13,17],['Evening',17,20],['Late',20,99]];
  const ks=days.filter(k=>diffDays(k,T)>=0).slice(0,10);if(!ks.length)return '<p>Season complete.</p>';
- let h='<p class="sm">Next ten game days, soonest first. Rows = time of day.</p><table><tr><th></th>'+ks.map(k=>`<th class="${diffDays(k,T)==0?'now':''}">${dlab(k)}<br>${rel(diffDays(k,T))}</th>`).join('')+'</tr>';
+ let h='<table><tr><th></th>'+ks.map(k=>`<th class="${diffDays(k,T)==0?'now':''}">${dlab(k)}<br>${rel(diffDays(k,T))}</th>`).join('')+'</tr>';
  for(const b of bk)h+=`<tr><td class="dy">${b[0]}</td>`+ks.map(k=>'<td'+(diffDays(k,T)==0?' style="background:var(--hi);color:#000"':'')+'>'+G.filter(g=>dkey(g)==k&&+g.dt.slice(11,13)>=b[1]&&+g.dt.slice(11,13)<b[2]).map(g=>`<div class="mx${cls(g,'')}"><b>${g.t}</b> ${e(g.g)}<br><span class="sm">${e(g.mx||g.m)}</span>${resTxt(g)?'<br>'+resTxt(g):''}</div>`).join('')+'</td>').join('')+'</tr>';
  return h+'</table>'};
 V.e=N=>{const up=G.filter(g=>state(g,N)!='past');let h='<div class="cols">';let last='';
