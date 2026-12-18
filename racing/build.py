@@ -126,6 +126,76 @@ def horse_sections(print_=False):
     return "".join(out)
 
 
+EN = DATA.get("endurance") or {}  # Endurance Racing (added Dec. 17, 2026): IMSA, WEC, Le Mans, Bathurst, Nurburgring
+
+
+def en_items():
+    """Every endurance date for 2027 as (start, end, series, name, place, race note), in date order."""
+    out = [(it.get("start"), it.get("end"), "IMSA", it.get("name", ""), it.get("place", ""), it.get("race", "")) for it in EN.get("imsa_2027") or []]
+    out += [(it.get("start"), it.get("end"), "WEC", it.get("name", ""), it.get("place", ""), it.get("race", "")) for it in EN.get("wec_2027") or []]
+    out += [(it.get("start"), it.get("end"), it.get("series", ""), it.get("name", ""), it.get("place", ""), it.get("race", "")) for it in EN.get("other_2027") or []]
+    return sorted(out, key=lambda x: x[0] or "")
+
+
+def en_season(items, label):
+    rows = []
+    for it in items:
+        rd = f'<span class="seed">{it.get("round")}</span>' if it.get("round") else ""
+        nt = f' <span class="note">{e_(clean(it.get("race")))}</span>' if clean(it.get("race")) else ""
+        rows.append(f'<div class="ln g" data-t="{e_(it.get("name", "") + " " + it.get("place", ""))}"><span>{rd}{e_(it.get("name", ""))}'
+                    f'{" <span class=tv>" + e_(it.get("place", "")) + "</span>" if it.get("place") else ""}{nt}</span>'
+                    f'<span>{e_(span(it.get("start"), it.get("end")))}</span></div>')
+    return blk(label, "".join(rows)) if rows else ""
+
+
+def endurance_sections(print_=False):
+    out = []
+    nu = EN.get("next_up") or {}
+    if print_:
+        ch = [f'<div class="fact g" data-t="{e_(c.get("series", ""))}">{run_in(c.get("series", ""))} {e_(c.get("short") or c.get("champion", ""))}</div>'
+              for c in EN.get("champions_2026") or []]
+        ch += [f'<div class="fact g" data-t="{e_(r.get("race", ""))}">{run_in(r.get("race", ""))} {e_(r.get("short") or r.get("winner", ""))}</div>'
+               for r in EN.get("big_races_2026") or [] if r.get("print") is not False]
+        if ch:
+            out.append(blk("Endurance: 2026 champions", "".join(ch)))
+        soon_en = []
+        for s_, e2, ser, nm, pl, rc in en_items():
+            a, b = dparse(s_), dparse(e2) or dparse(s_)
+            if a and b and b >= TODAY and (a - TODAY).days <= 90:
+                extra = f' <span class="note">{e_(nu["entry_short"])}</span>' if "Rolex 24 at Daytona" == nm and nu.get("entry_short") else ""
+                soon_en.append(dated_line(s_, e2, f"{e_(ser)}: {e_(nm)}", (f", <span class=tv>{e_(pl)}</span>" if pl else "") + extra, f"{ser} {nm} {pl}"))
+        if soon_en:
+            out.append(blk("Endurance: next 90 days", "".join(soon_en)))
+        return "".join(out)
+    if nu:
+        pairs = [(k, e_(clean(nu.get(f)))) for k, f in (("The Roar", "roar"), ("The race", "race"), ("Entries", "entry")) if clean(nu.get(f))]
+        pairs += [(f"TV, {t[0]}", e_(clean(t[1]))) for t in EN.get("tv") or [] if t[0] == "IMSA"]
+        out.append(facts("Next up: Rolex 24 at Daytona", pairs))
+    ch = "".join(f'<div class="fact g" data-t="{e_(c.get("series", "") + " " + c.get("champion", ""))}">{run_in(c.get("series", ""))} '
+                 f'{e_(c.get("champion", ""))}{". <span class=note>" + e_(clean(c.get("note"))) + "</span>" if clean(c.get("note")) else ""}</div>'
+                 for c in EN.get("champions_2026") or [])
+    if ch:
+        out.append(blk("2026 endurance champions", ch))
+    big = []
+    for r in EN.get("big_races_2026") or []:
+        cl = f' <span class="note">{e_(clean(r.get("classes")))}</span>' if clean(r.get("classes")) else ""
+        if r.get("start"):
+            big.append(dated_line(r.get("start"), r.get("end"), f'{e_(r.get("race", ""))}: {e_(r.get("winner", ""))}', cl, f'{r.get("race", "")} {r.get("winner", "")}'))
+        else:
+            big.append(f'<div class="fact g done" data-t="{e_(r.get("race", "") + " " + r.get("winner", ""))}">{e_(r.get("race", ""))}: {e_(r.get("winner", ""))}{cl}</div>')
+    if big:
+        out.append(blk("2026's big races, overall winners", "".join(big)))
+    out.append(en_season(EN.get("imsa_2027") or [], f"IMSA WeatherTech, 2027 ({len(EN.get('imsa_2027') or [])} rounds)"))
+    out.append(en_season(EN.get("wec_2027") or [], f"World Endurance Championship, 2027 ({len([x for x in EN.get('wec_2027') or [] if x.get('round')])} rounds)"))
+    out.append(en_season(EN.get("other_2027") or [], "More endurance dates, 2027"))
+    tv = EN.get("tv") or []
+    if tv:
+        out.append(facts("On TV in the U.S.", [(t[0], e_(clean(t[1]))) for t in tv]))
+    return "".join(out)
+
+
+if EN:
+    SECTIONS.append(("endurance", "Endurance Racing", endurance_sections()))
 if HR:
     SECTIONS.append(("horse", "Horse Racing", horse_sections()))
 news = DATA.get("news") or []
@@ -133,8 +203,17 @@ if news:
     SECTIONS.append(("news", "Offseason Notes", blk("What's changed for 2027", "".join(f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>' for x in news))))
 
 # Print: horse races sit in their own section, so the 90-day list leaves them out to keep the page to one sheet.
-soon_p = [x for x in soon if "Horse racing:" not in x]
+# Endurance dates and champions sit in their own print block too, so the general lists leave them out.
+EN_SER = ("IMSA", "WEC", "IGTC") if EN else ()
+soon_p = [x for x in soon if not any(f"{s_}:" in x for s_ in ("Horse racing",) + EN_SER)]
+champs_p = "".join(f'<div class="fact g"><b>{e_(c.get("series", ""))}:</b> {e_(c.get("champion", ""))}'
+                   f'{". <span class=note>" + e_(clean(c.get("note"))) + "</span>" if clean(c.get("note")) else ""}</div>'
+                   for c in DATA.get("champions_2026") or [] if not (EN_SER and c.get("series", "").startswith(EN_SER)))
+# With the endurance block on the sheet, the printed points tables keep the top five (the web page keeps 10).
+pts_print = [b for k, t in SER for b in final_points(k, t, 5 if EN else 10)]
 PRINT = {"horse": horse_sections(print_=True),
+         "endurance": endurance_sections(print_=True),
+         "champs": blk("Champions", champs_p) + "".join(pts_print),
          "next": blk("Coming up, every series", "".join(soon_p)) if soon_p else SECTIONS[0][2]}
 PDF_SECTIONS = [(sid, t, PRINT.get(sid, h)) for sid, t, h in SECTIONS]
 
@@ -143,6 +222,8 @@ page(HERE, "The Racing Agate", "The Agate Page · Motor sports and horse racing"
      f"Formula1.com, IndyCar.com, NASCAR.com, IMSA, Dakar and series sites, checked as of {DATA.get('as_of', '')}. "
      "Horse racing: NYRA, Gulfstream Park, Churchill Downs (Road to the Kentucky Derby), the Breeders' Cup, Saudi Cup and Dubai Racing Club, "
      f"checked as of {HR.get('as_of', '')}; TV shown where the network holds the rights, and 2027 post times are not yet announced. "
+     f"Endurance racing: IMSA.com, FIAWEC.com, 24h-rennen.de and Bathurst12Hour.com.au, checked as of {EN.get('as_of', '')}; "
+     "2026 results and full-season GTP entries from the series' published results and entry tables. "
      "Dates are race weekends; small numbers are round numbers, or first-place Derby points on the Derby trail. Past items are in gray.",
-     lede="Where every major series stands: the 2026 champions, the next 90 days of racing from the Dakar to Daytona, the full 2027 F1, IndyCar and NASCAR Cup calendars, and horse racing's road from the Pegasus to the Triple Crown and the Breeders' Cup.",
+     lede="Where every major series stands: the 2026 champions, the next 90 days of racing from the Dakar to Daytona, the full 2027 F1, IndyCar and NASCAR Cup calendars, endurance racing from the Rolex 24 to Le Mans, and horse racing's road from the Pegasus to the Triple Crown and the Breeders' Cup.",
      filter_hint="Find a race, track, driver or horse…", pdf="racing-agate", pdf_sections=PDF_SECTIONS)

@@ -673,7 +673,7 @@
   {
    "series": "IGTC",
    "name": "Bathurst 12 Hour",
-   "start": "2027-02-11",
+   "start": "2027-02-12",
    "end": "2027-02-14"
   },
   {
@@ -1196,5 +1196,305 @@
     ]
    ]
   }
+ },
+ "endurance": {
+  "as_of": "Dec. 17, 2026",
+  "champions_2026": [
+   {
+    "series": "IMSA GTP",
+    "champion": "Jack Aitken, No. 31 Cadillac Whelen (Cadillac V-Series.R)",
+    "short": "Aitken (Cadillac Whelen); Cadillac makers' title",
+    "note": "Cadillac won the manufacturers' title"
+   },
+   {
+    "series": "IMSA LMP2",
+    "champion": "George Kurtz/Alex Quinn, No. 04 CrowdStrike Racing by APR (Oreca)",
+    "short": "Kurtz/Quinn (CrowdStrike by APR)"
+   },
+   {
+    "series": "IMSA GTD Pro",
+    "champion": "Connor De Phillippi/Neil Verhagen, No. 1 Paul Miller Racing (BMW M4)",
+    "short": "De Phillippi/Verhagen (Paul Miller BMW)",
+    "note": "Chevrolet won the GTD Pro manufacturers' title"
+   },
+   {
+    "series": "IMSA GTD",
+    "champion": "Philip Ellis/Russell Ward, No. 57 Winward Racing (Mercedes-AMG)",
+    "short": "Ellis/Ward (Winward Mercedes)"
+   },
+   {
+    "series": "WEC Hypercar drivers",
+    "champion": "Sebastien Buemi/Brendon Hartley/Ryo Hirakawa, No. 8 Toyota",
+    "short": "Buemi/Hartley/Hirakawa (Toyota No. 8)"
+   },
+   {
+    "series": "WEC Hypercar manufacturers",
+    "champion": "Toyota",
+    "short": "Toyota"
+   },
+   {
+    "series": "WEC LMGT3",
+    "champion": "Jonny Edgar, No. 33 TF Sport (Corvette)",
+    "short": "Edgar (TF Sport Corvette)",
+    "note": "TF Sport won the LMGT3 teams' title"
+   }
+  ],
+  "big_races_2026": [
+   {
+    "start": "2026-01-24",
+    "end": "2026-01-25",
+    "race": "Rolex 24 at Daytona",
+    "winner": "No. 7 Porsche Penske Porsche 963 (Julien Andlauer, Laurin Heinrich, Felipe Nasr)",
+    "short": "Porsche Penske No. 7 (Andlauer/Heinrich/Nasr)",
+    "classes": "LMP2: No. 04 CrowdStrike by APR. GTD Pro: No. 1 Paul Miller BMW. GTD: No. 57 Winward Mercedes."
+   },
+   {
+    "start": "2026-03-21",
+    "race": "Twelve Hours of Sebring",
+    "winner": "No. 7 Porsche Penske Porsche 963 (Andlauer, Heinrich, Nasr)",
+    "short": "Porsche Penske No. 7 (Andlauer/Heinrich/Nasr)",
+    "classes": "LMP2: No. 2 United Autosports. GTD Pro: No. 911 Manthey Porsche. GTD: No. 21 AF Corse Ferrari."
+   },
+   {
+    "start": "2026-06-13",
+    "end": "2026-06-14",
+    "race": "24 Hours of Le Mans",
+    "winner": "No. 7 Toyota TR010 (Mike Conway, Kamui Kobayashi, Nyck de Vries)",
+    "short": "Toyota No. 7 (Conway/Kobayashi/de Vries)",
+    "classes": "LMP2: No. 43 Inter Europol (Dillmann, Smiechowski, Yelloly). LMP2 Pro-Am: No. 4 CrowdStrike by APR (Heinrich, Kurtz, Quinn). LMGT3: No. 33 TF Sport Corvette (Catsburg, Edgar, Keating)."
+   },
+   {
+    "start": "2026-10-03",
+    "race": "Petit Le Mans",
+    "winner": "No. 6 Porsche Penske Porsche 963 (Matt Campbell, Kevin Estre, Laurens Vanthoor)",
+    "short": "Porsche Penske No. 6 (Campbell/Estre/Vanthoor)",
+    "classes": "LMP2: No. 04 CrowdStrike by APR. GTD Pro: No. 68 Car Blanche. GTD: No. 57 Winward Mercedes."
+   },
+   {
+    "race": "Nurburgring 24 Hours",
+    "winner": "Mercedes-AMG Team Ravenol (Maro Engel, Maxime Martin, Fabian Schiller, Luca Stolz)",
+    "print": false
+   }
+  ],
+  "imsa_2027": [
+   {
+    "round": 1,
+    "name": "Rolex 24 at Daytona",
+    "place": "Daytona Beach, Fla.",
+    "start": "2027-01-28",
+    "end": "2027-01-31",
+    "race": "Race Jan. 30-31; 65th running"
+   },
+   {
+    "round": 2,
+    "name": "Twelve Hours of Sebring",
+    "place": "Sebring, Fla.",
+    "start": "2027-03-17",
+    "end": "2027-03-20",
+    "race": "Race Sat., March 20; 75th running"
+   },
+   {
+    "round": 3,
+    "name": "Grand Prix of Long Beach",
+    "place": "Long Beach, Calif.",
+    "start": "2027-04-16",
+    "end": "2027-04-17",
+    "race": "100 minutes; GTP, GTD"
+   },
+   {
+    "round": 4,
+    "name": "Laguna Seca",
+    "place": "Monterey, Calif.",
+    "start": "2027-04-30",
+    "end": "2027-05-02"
+   },
+   {
+    "round": 5,
+    "name": "Detroit Grand Prix",
+    "place": "Detroit",
+    "start": "2027-06-04",
+    "end": "2027-06-05",
+    "race": "GTP, GTD Pro"
+   },
+   {
+    "round": 6,
+    "name": "Six Hours of The Glen",
+    "place": "Watkins Glen, N.Y.",
+    "start": "2027-06-24",
+    "end": "2027-06-27"
+   },
+   {
+    "round": 7,
+    "name": "Canadian Tire Motorsport Park",
+    "place": "Bowmanville, Ont.",
+    "start": "2027-07-09",
+    "end": "2027-07-11",
+    "race": "No GTP"
+   },
+   {
+    "round": 8,
+    "name": "Road America (6 hours)",
+    "place": "Elkhart Lake, Wis.",
+    "start": "2027-08-05",
+    "end": "2027-08-08",
+    "race": "Moved a week later, to Aug. 8"
+   },
+   {
+    "round": 9,
+    "name": "VIR",
+    "place": "Alton, Va.",
+    "start": "2027-08-20",
+    "end": "2027-08-22",
+    "race": "GT classes only"
+   },
+   {
+    "round": 10,
+    "name": "Battle on the Bricks",
+    "place": "Indianapolis",
+    "start": "2027-09-17",
+    "end": "2027-09-19"
+   },
+   {
+    "round": 11,
+    "name": "Petit Le Mans (10 hours)",
+    "place": "Braselton, Ga.",
+    "start": "2027-10-06",
+    "end": "2027-10-09",
+    "race": "30th running; finale"
+   }
+  ],
+  "wec_2027": [
+   {
+    "round": 0,
+    "name": "Prologue (test)",
+    "place": "Lusail, Qatar",
+    "start": "2027-03-21",
+    "end": "2027-03-22"
+   },
+   {
+    "round": 1,
+    "name": "Qatar 1812km",
+    "place": "Lusail, Qatar",
+    "start": "2027-03-25",
+    "end": "2027-03-27"
+   },
+   {
+    "round": 2,
+    "name": "6 Hours of Imola",
+    "place": "Imola, Italy",
+    "start": "2027-04-09",
+    "end": "2027-04-11"
+   },
+   {
+    "round": 3,
+    "name": "6 Hours of Silverstone",
+    "place": "Silverstone, England",
+    "start": "2027-04-23",
+    "end": "2027-04-25"
+   },
+   {
+    "round": 4,
+    "name": "6 Hours of Spa-Francorchamps",
+    "place": "Spa, Belgium",
+    "start": "2027-05-13",
+    "end": "2027-05-15"
+   },
+   {
+    "round": 5,
+    "name": "24 Hours of Le Mans",
+    "place": "Le Mans, France",
+    "start": "2027-06-09",
+    "end": "2027-06-13",
+    "race": "Race June 12-13; 95th running"
+   },
+   {
+    "round": 6,
+    "name": "6 Hours of Sao Paulo",
+    "place": "Interlagos, Brazil",
+    "start": "2027-07-09",
+    "end": "2027-07-11"
+   },
+   {
+    "round": 7,
+    "name": "Lone Star Le Mans",
+    "place": "COTA, Austin, Texas",
+    "start": "2027-09-10",
+    "end": "2027-09-12"
+   },
+   {
+    "round": 8,
+    "name": "6 Hours of Fuji",
+    "place": "Oyama, Japan",
+    "start": "2027-09-24",
+    "end": "2027-09-26"
+   },
+   {
+    "round": 9,
+    "name": "8 Hours of Bahrain",
+    "place": "Sakhir, Bahrain",
+    "start": "2027-11-04",
+    "end": "2027-11-06",
+    "race": "Finale"
+   }
+  ],
+  "other_2027": [
+   {
+    "series": "IMSA",
+    "name": "Roar Before the Rolex 24 (test)",
+    "place": "Daytona Beach, Fla.",
+    "start": "2027-01-22",
+    "end": "2027-01-24"
+   },
+   {
+    "series": "IGTC",
+    "name": "Bathurst 12 Hour",
+    "place": "Mount Panorama, Australia",
+    "start": "2027-02-12",
+    "end": "2027-02-14"
+   },
+   {
+    "series": "N24",
+    "name": "Nurburgring 24 Hours qualifiers",
+    "place": "Nurburg, Germany",
+    "start": "2027-04-30",
+    "end": "2027-05-02"
+   },
+   {
+    "series": "N24",
+    "name": "Nurburgring 24 Hours",
+    "place": "Nurburg, Germany",
+    "start": "2027-05-27",
+    "end": "2027-05-30"
+   }
+  ],
+  "tv": [
+   [
+    "IMSA",
+    "NBC Sports; which races air on NBC, USA Network or Peacock, and start times, TBA"
+   ],
+   [
+    "WEC and Le Mans",
+    "U.S. TV for 2027 TBA; FIAWEC+ is the series' own streaming service"
+   ]
+  ],
+  "next_up": {
+   "roar": "Fri., Jan. 22 to Sun., Jan. 24: three days of testing, required for every Rolex 24 team",
+   "race": "Weekend Thurs., Jan. 28 to Sun., Jan. 31; the 24 hours run Sat., Jan. 30 to Sun., Jan. 31 (start time TBA)",
+   "entry": "Entry list of 61 cars published Dec. 9. Full-season GTP entries: Porsche (Penske Nos. 6 and 7, JDC-Miller No. 5), Cadillac (Wayne Taylor Nos. 10 and 40, Whelen No. 31), BMW (WRT Nos. 24 and 25), Aston Martin (THOR Team No. 23)",
+   "entry_short": "61 cars entered. GTP makes: Porsche, Cadillac, BMW, Aston Martin"
+  },
+  "sources": [
+   "https://imsa.com/news/2026/03/19/2027-schedules-revealed-for-imsa-weathertech-sportscar-championship-imsa-michelin-pilot-challenge/",
+   "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+   "https://en.wikipedia.org/wiki/2026_IMSA_SportsCar_Championship",
+   "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship",
+   "https://en.wikipedia.org/wiki/2026_FIA_World_Endurance_Championship",
+   "https://en.wikipedia.org/wiki/2027_FIA_World_Endurance_Championship",
+   "https://en.wikipedia.org/wiki/2026_24_Hours_of_Le_Mans",
+   "https://en.wikipedia.org/wiki/N%C3%BCrburgring_24_Hours",
+   "https://www.24h-rennen.de/en/",
+   "https://www.bathurst12hour.com.au/events/2027-bathurst-12-hour",
+   "https://en.wikipedia.org/wiki/IMSA_SportsCar_Championship"
+  ]
  }
 }
