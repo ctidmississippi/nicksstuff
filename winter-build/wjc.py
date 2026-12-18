@@ -21,5 +21,4 @@ for d,games in G:
     for m,a,t in games:
         cls=' class="hlr"' if ('United States' in m or 'Gold' in m) else ''
         rows+=f'<div{cls}><span>{m} · {"Edmonton" if a=="E" else "Red Deer"}</span><span>{_ct(t)}</span></div>'
-rows+='<div class="nt"><span>All times Central. Top four in each group reach the quarterfinals; matchups set after Dec. 31. Edmonton games at Rogers Place, Red Deer at Marchant Crane Centrium. U.S. TV: NHL Network. Schedule per IIHF/NHL.com.</span><span></span></div>'
 wjc_block='<div class="agblock"><h5>World Junior Championship · Edmonton &amp; Red Deer, Alta. · Dec. 26-Jan. 5</h5>'+rows+'</div>'

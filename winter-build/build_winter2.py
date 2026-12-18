@@ -74,5 +74,6 @@ body=f'''</head>
 </div>
 '''
 os.makedirs('out',exist_ok=True)
-open('out/index.html','w').write(head+body+scripts)
+from declutter import declutter
+open('out/index.html','w').write(declutter(head+body+scripts))
 print(len(head+body+scripts))

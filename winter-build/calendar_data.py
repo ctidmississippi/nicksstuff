@@ -69,5 +69,4 @@ def build_cal(block, sub, row, nt, pwhl_events=()):
         rows.append(sub('Big dates, 2027 and beyond'))
         for a, b, t, l, h, bg in big:
             rows.append(row(t, l, 'hlr' if h else ''))
-    rows.append(nt('The calendar picks the current week from today’s date and drops finished events on its own. Dates from the FIS, IBU, ISU, FIL, IBSF and PWHL calendars; weather has already cancelled or moved races, so check before travelling. Times are Central and shown only where the organizer has published them. Luge dates are race-week windows. PWHL games come from ESPN.'))
     return block('Winter Sports Calendar · ' + _lab(today, w[-1][1]), rows)

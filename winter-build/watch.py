@@ -1,9 +1,7 @@
 def W(rows, note=None):
-    out='<div class="agblock watch"><h5>Where to watch · U.S.</h5>'
-    for l,r in rows:
-        out+=f'<div><span>{l}</span><span>{r}</span></div>'
-    if note: out+=f'<div class="nt"><span>{note}</span><span></span></div>'
-    return out+'</div>'
+    # Rows with no confirmed U.S. home and the TV caveat notes are left off (Nick, Dec. 18: no TV explanations).
+    body=''.join(f'<div><span>{l}</span><span>{r}</span></div>' for l,r in rows if not r.startswith(U))
+    return f'<div class="agblock watch"><h5>Where to watch · U.S.</h5>{body}</div>' if body else ''
 U='<i>unconfirmed</i>'
 watch={
  'This Week &amp; Calendar': W([
