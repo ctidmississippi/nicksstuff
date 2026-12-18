@@ -2,7 +2,7 @@ import re, os
 s=open('index.html').read()
 head=s[:s.index('</head>')]
 head=re.sub(r'<title>.*?</title>','<title>The Winter Agate</title>',head,flags=re.S)
-head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Thursday, December 17, 2026')
+head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Friday, December 18, 2026')
 head+='<style>.agblock.watch{border:1px solid currentColor;padding:4px 6px 2px;background:rgba(127,127,127,.07)}.agblock.watch h5{margin-top:0}@media print{.seasonpage{break-before:page;margin-top:0}}</style>'+'<style id="fullwidth">/* Full screen width (Dec. 14): sport groups and long lists run on across every column instead of stacking down a few. */\n@media screen and (min-width:1100px){.wrap{max-width:none!important}html:not(.compact) .agate{column-count:auto!important;column-width:265px!important}.agate .sportgrp{break-inside:auto!important}.agate h3.sport,.agate .agblock h5,.agate .agblock div.sub,.agate table.ag caption{break-after:avoid}.agate .agblock{break-inside:auto!important}.agate .agblock>div,.agate .agblock>h5{break-inside:avoid}}</style>'+'<style id="readable">/* Readability first (Dec. 14): bold only for heads (sport, block and table captions, column heads), Ole Miss and live games. Results, winners, times and labels are plain type, as on a newspaper agate page. */\n.agate b,.agate strong,.strip b,.ticker span b,.dl b,.num b{font-weight:inherit!important}\n.g .w,.agate .g .w,.card .r.w,.card .r.w b,.agate p.bq,.agate table.lsc td,.agate table.ag tr.hl td,.agate .agblock div.hlr{font-weight:400!important}\n.agate table.ag tr.hl.om td,.agate .agblock div.hlr.om,.agate div.hl.om,.strip .card .r.om b,.strip .card .r.om span{font-weight:700!important}\n</style>'
 scripts=s[s.index('<script>', s.index('<div class="colophon">')):]
 exec(open('winter_more.py').read())
@@ -35,11 +35,11 @@ def _pwhl_card():
         return [card('PWHL',f"{pwhl._nm(w)} {max(sa,sh)}, {pwhl._nm(l)} {min(sa,sh)}",'Final',g['when'].strftime('%a.'))]
     except Exception:
         return []
-strip='<section class="strip"><div class="hd">Latest Winners<span>Through Thursday morning, Dec. 17</span></div>'+''.join([
+strip='<section class="strip"><div class="hd">Latest Winners<span>Through Friday morning, Dec. 18</span></div>'+''.join([
+ card('Alpine · W super-G','Lauren Macuga, USA','1:15.52','St. Moritz · Fri.'),
  card('Alpine · M downhill','Dominik Paris, ITA','1:26.14','Val Gardena · Thu.'),
  card('Snowboard · M parallel GS','Dario Caviezel, SUI','Final','Carezza · Thu.'),
  card('Snowboard · W parallel GS','Sofiya Nadyrshina, AIN','by 0.08','Carezza · Thu.'),
- card('Alpine · W super-G','Sofia Goggia, ITA','1:17.32','Beaver Creek · Sun.'),
  card('Alpine · M slalom','Lucas Pinheiro Braathen, BRA','1:35.95','Val d’Isère · Sun.'),
  card('Speed · M 500','Jordan Stolz, USA','34.53','Stavanger · Sun.'),
  card('Speed · W 500','Femke Kok, NED','37.43','Stavanger · Sun.'),
@@ -64,13 +64,13 @@ body=f'''</head>
 <h1>The Winter Agate</h1>
 <div class="motto">“Every slalom, every jump, every split. The Olympic winter sports, in small type.”</div>
 </header>
-<div class="dl"><span><b>Thursday Edition</b> · December 17, 2026</span><span>Oxford, Miss. — Results through Thursday morning, Dec. 17 · checked Thursday</span><span><b>Paris, 37, wins Val Gardena downhill</b> · Caviezel, Nadyrshina take Carezza PGS · Homan, Hösli 3-0 at Players’ Cup</span></div>
+<div class="dl"><span><b>Friday Edition</b> · December 18, 2026</span><span>Oxford, Miss. — Results through Friday morning, Dec. 18 · checked Friday</span><span><b>Macuga wins St. Moritz super-G in comeback</b> · Val Gardena super-G cancelled · Paris, 37, won Thursday’s downhill · Homan 4-0 at Players’ Cup</span></div>
 {nav}
 {strip}
 <div class="agate">
 {grp(names[0],cal)}{grp(names[2],alpine_m,alpine_w,alpine_sched)}{grp(names[3],nordic,xc,biath)}{grp(names[4],speed)}{grp(names[5],figure)}{grp(names[6],shorttrack)}{grp(names[7],sliding)}{grp(names[8],snow)}{grp(names[9],free)}{grp(names[10],curling)}{grp(names[11],hockey,wjc_block)}</div>
 <div class="agate seasonpage">{grp(names[1],season_blocks)}</div>
-<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing, FasterSkier, Ski Racing and NHL.com reports, checked Thursday, Dec. 17. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
+<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing, FasterSkier, Ski Racing and NHL.com reports, checked Friday, Dec. 18. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
 </div>
 '''
 os.makedirs('out',exist_ok=True)
