@@ -1,0 +1,682 @@
+{
+ "as_of": "2026-12-17",
+ "watch": [
+  [
+   "Super Bowl LXI",
+   "Sun., Feb. 14, SoFi Stadium, Inglewood, Calif. (ESPN/ABC). Seattle is the defending champion."
+  ],
+  [
+   "CFP title game",
+   "Mon., Jan. 25, Allegiant Stadium, Las Vegas, 6:30 p.m. (ABC). Last 12-team bracket."
+  ],
+  [
+   "March Madness at 76",
+   "First 76-team fields. Men's Final Four April 3 and 5 in Detroit; women's April 2 and 4 in Columbus."
+  ],
+  [
+   "The Masters",
+   "April 8-11, Augusta National. Then the PGA at Frisco, the U.S. Open at Pebble Beach and the Open at St Andrews."
+  ],
+  [
+   "Kentucky Derby",
+   "Sat., May 1, Churchill Downs (NBC). The Preakness runs on a Sunday, May 23, back at Pimlico."
+  ],
+  [
+   "Women's World Cup",
+   "June 24-July 25 in Brazil, the first in South America. Every match on Netflix; final at the Maracanã."
+  ],
+  [
+   "Tour de France",
+   "Starts Fri., July 2, in Edinburgh, with three stages in Britain; Paris finish July 25 (NBC/Peacock)."
+  ],
+  [
+   "Ryder Cup",
+   "Sept. 17-19, Adare Manor, Ireland (NBC). The centenary edition."
+  ],
+  [
+   "Rugby World Cup",
+   "Oct. 1-Nov. 13 in Australia, first with 24 teams; final in Sydney."
+  ],
+  [
+   "MLB lockout",
+   "Owners locked out players Dec. 2. Spring games Feb. 19 and Opening Day March 25 are at risk."
+  ]
+ ],
+ "storylines": [
+  "Baseball's labor fight: owners want a salary cap; the union refuses one. Every MLB date on this page depends on a deal.",
+  "College football's last 12-team playoff ends Jan. 25; the field grows to 24 in December, and reports say the power-conference title games, the SEC's included, go away.",
+  "Soccer summer: Gold Cup (June 17-July 11, with guest Saudi Arabia, a Copa América 2028 qualifier) runs into the Women's World Cup.",
+  "F1 lists 24 races, but the Bahrain, Saudi, Qatar and Abu Dhabi rounds are flagged as uncertain over Middle East security.",
+  "Pan Am Games in Lima (July 23-Aug. 8), swimming worlds in Budapest (July) and track worlds in Beijing (Sept.) set up the LA28 run-in.",
+  "Defending champions: Seattle (NFL), Knicks (NBA), Hurricanes (NHL), Brewers (MLB), Kimi Antonelli (F1), Kyle Larson (NASCAR)."
+ ],
+ "months": [
+  {
+   "m": "January",
+   "rows": [
+    {
+     "d": "2027-01-01",
+     "t": "CFP quarterfinals: Cotton, 11 a.m. (TNT); Peach, 3 p.m. (ABC/ESPN); Rose, 7 p.m. (ESPN)"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "PDC World Darts final, Alexandra Palace, London",
+     "tv": "ESPN2/ESPN+"
+    },
+    {
+     "d": "2027-01-11",
+     "t": "FCS final, Nashville",
+     "tv": "ESPN"
+    },
+    {
+     "d": "2027-01-14",
+     "e": "2027-01-15",
+     "t": "CFP semis: Orange, Miami Gardens (TNT); Sugar, New Orleans (ABC/ESPN), both 6:30 p.m."
+    },
+    {
+     "d": "2027-01-16",
+     "e": "2027-01-18",
+     "t": "NFL wild-card weekend"
+    },
+    {
+     "d": "2027-01-17",
+     "e": "2027-01-31",
+     "t": "Australian Open, Melbourne; finals Jan. 30-31",
+     "tv": "ESPN"
+    },
+    {
+     "d": "2027-01-19",
+     "t": "Baseball Hall of Fame vote, 5 p.m.",
+     "tv": "MLB Network",
+     "x": true
+    },
+    {
+     "d": "2027-01-23",
+     "e": "2027-01-24",
+     "t": "NFL divisional round"
+    },
+    {
+     "d": "2027-01-25",
+     "t": "CFP championship, Allegiant Stadium, Las Vegas, 6:30 p.m.",
+     "tv": "ABC"
+    },
+    {
+     "d": "2027-01-30",
+     "e": "2027-01-31",
+     "t": "Rolex 24 at Daytona",
+     "tv": "NBC/Peacock",
+     "x": true
+    },
+    {
+     "d": "2027-01-31",
+     "t": "AFC and NFC championship games"
+    }
+   ]
+  },
+  {
+   "m": "February",
+   "rows": [
+    {
+     "d": "2027-02-05",
+     "e": "2027-02-06",
+     "t": "NHL All-Star Weekend, UBS Arena, Elmont, N.Y."
+    },
+    {
+     "d": "2027-02-11",
+     "t": "NBA trade deadline"
+    },
+    {
+     "d": "2027-02-13",
+     "t": "Clash at Daytona, 7 p.m.",
+     "tv": "FS1"
+    },
+    {
+     "d": "2027-02-14",
+     "t": "Super Bowl LXI, SoFi Stadium, Inglewood, Calif.",
+     "tv": "ESPN/ABC"
+    },
+    {
+     "d": "2027-02-18",
+     "t": "Daytona Duels, 6 p.m.",
+     "tv": "FS1"
+    },
+    {
+     "d": "2027-02-19",
+     "e": "2027-02-21",
+     "t": "NBA All-Star Weekend, Phoenix"
+    },
+    {
+     "d": "2027-02-19",
+     "t": "MLB spring games begin, if lockout ends",
+     "x": true
+    },
+    {
+     "d": "2027-02-20",
+     "t": "NHL Stadium Series: Vegas at Dallas, AT&T Stadium"
+    },
+    {
+     "d": "2027-02-21",
+     "t": "Daytona 500, 1:30 p.m.",
+     "tv": "Fox"
+    }
+   ]
+  },
+  {
+   "m": "March",
+   "rows": [
+    {
+     "d": "2027-03-01",
+     "e": "2027-03-08",
+     "t": "NFL Combine, Indianapolis"
+    },
+    {
+     "d": "2027-03-07",
+     "t": "IndyCar opener, St. Petersburg, Fla.",
+     "tv": "Fox"
+    },
+    {
+     "d": "2027-03-11",
+     "e": "2027-03-14",
+     "t": "The Players, TPC Sawgrass"
+    },
+    {
+     "d": "2027-03-11",
+     "t": "NFL free agency opens, 3 p.m."
+    },
+    {
+     "d": "2027-03-14",
+     "t": "F1 opener, Bahrain GP",
+     "x": true
+    },
+    {
+     "d": "2027-03-14",
+     "t": "Selection Sunday"
+    },
+    {
+     "d": "2027-03-16",
+     "e": "2027-03-17",
+     "t": "Men's Opening Round, 12 games, Dayton and TBA"
+    },
+    {
+     "d": "2027-03-18",
+     "e": "2027-03-21",
+     "t": "Men's first and second rounds; women's March 17-22"
+    },
+    {
+     "d": "2027-03-24",
+     "t": "MLB Opening Night (Netflix); Opening Day, 14 games, March 25",
+     "x": true
+    },
+    {
+     "d": "2027-03-25",
+     "e": "2027-03-28",
+     "t": "Men's regionals: New York, Kansas City, San Antonio, Los Angeles"
+    },
+    {
+     "d": "2027-03-26",
+     "e": "2027-03-29",
+     "t": "Women's regionals: Philadelphia, Las Vegas"
+    }
+   ]
+  },
+  {
+   "m": "April",
+   "rows": [
+    {
+     "d": "2027-04-02",
+     "e": "2027-04-04",
+     "t": "Women's Final Four, Nationwide Arena, Columbus, Ohio",
+     "tv": "ESPN/ABC"
+    },
+    {
+     "d": "2027-04-03",
+     "e": "2027-04-05",
+     "t": "Men's Final Four, Ford Field, Detroit",
+     "tv": "TBS",
+     "x": true
+    },
+    {
+     "d": "2027-04-08",
+     "e": "2027-04-11",
+     "t": "The Masters, Augusta National",
+     "tv": "CBS/ESPN"
+    },
+    {
+     "d": "2027-04-08",
+     "e": "2027-04-10",
+     "t": "Frozen Four, Washington, D.C.",
+     "tv": "ESPN",
+     "x": true
+    },
+    {
+     "d": "2027-04-10",
+     "t": "NHL regular season ends; Stanley Cup playoffs follow (dates TBA)"
+    },
+    {
+     "d": "2027-04-11",
+     "t": "NBA regular season ends; Play-In April 13-16, playoffs April 17"
+    },
+    {
+     "d": "2027-04-19",
+     "t": "Boston Marathon",
+     "x": true
+    },
+    {
+     "d": "2027-04-22",
+     "e": "2027-04-25",
+     "t": "Chevron Championship, Houston",
+     "x": true
+    },
+    {
+     "d": "2027-04-29",
+     "e": "2027-05-01",
+     "t": "NFL Draft, National Mall, Washington, D.C.",
+     "tv": "ESPN/ABC/NFLN"
+    }
+   ]
+  },
+  {
+   "m": "May",
+   "rows": [
+    {
+     "d": "2027-05-01",
+     "t": "Kentucky Derby, Churchill Downs",
+     "tv": "NBC"
+    },
+    {
+     "d": "2027-05-02",
+     "t": "Miami Grand Prix",
+     "tv": "Apple TV"
+    },
+    {
+     "d": "2027-05-20",
+     "e": "2027-05-23",
+     "t": "PGA Championship, PGA Frisco, Frisco, Texas"
+    },
+    {
+     "d": "2027-05-23",
+     "t": "Preakness Stakes, Pimlico, run on a Sunday for the first time"
+    },
+    {
+     "d": "2027-05-23",
+     "e": "2027-06-06",
+     "t": "French Open, Paris",
+     "tv": "TNT"
+    },
+    {
+     "d": "2027-05-29",
+     "e": "2027-05-31",
+     "t": "MLS Cup, Memorial Day weekend, day TBA",
+     "x": true
+    },
+    {
+     "d": "2027-05-30",
+     "t": "Indianapolis 500",
+     "tv": "Fox"
+    }
+   ]
+  },
+  {
+   "m": "June",
+   "rows": [
+    {
+     "d": "2027-06-03",
+     "e": "2027-06-11",
+     "t": "Women's College World Series, Oklahoma City",
+     "x": true
+    },
+    {
+     "d": "2027-06-05",
+     "t": "Belmont Stakes, Belmont Park",
+     "x": true
+    },
+    {
+     "d": "2027-06-05",
+     "t": "Champions League final, Madrid",
+     "x": true
+    },
+    {
+     "d": "2027-06-17",
+     "e": "2027-06-20",
+     "t": "U.S. Open, Pebble Beach"
+    },
+    {
+     "d": "2027-06-17",
+     "t": "Gold Cup opens, U.S. and Canada"
+    },
+    {
+     "d": "2027-06-18",
+     "e": "2027-06-28",
+     "t": "Men's College World Series, Omaha",
+     "tv": "ESPN"
+    },
+    {
+     "d": "2027-06-24",
+     "t": "Women's World Cup opens: Brazil vs. New Zealand, Rio, 2 p.m.",
+     "tv": "Netflix"
+    },
+    {
+     "d": "2027-06-26",
+     "t": "World Aquatics Championships open, Budapest (to July 18)"
+    },
+    {
+     "d": "2027-06-28",
+     "e": "2027-07-11",
+     "t": "Wimbledon",
+     "tv": "ESPN"
+    },
+    {
+     "t": "NBA Finals (ABC) and Stanley Cup Final (TNT), dates TBA",
+     "x": true
+    },
+    {
+     "t": "NBA Draft, late June, dates TBA",
+     "x": true
+    }
+   ]
+  },
+  {
+   "m": "July",
+   "rows": [
+    {
+     "d": "2027-07-02",
+     "e": "2027-07-25",
+     "t": "Tour de France, Edinburgh to Paris",
+     "tv": "NBC/Peacock"
+    },
+    {
+     "d": "2027-07-04",
+     "t": "British Grand Prix, Silverstone"
+    },
+    {
+     "d": "2027-07-10",
+     "e": "2027-07-18",
+     "t": "Swimming worlds (pool), Budapest"
+    },
+    {
+     "d": "2027-07-11",
+     "t": "Gold Cup final, AT&T Stadium, Arlington, Texas",
+     "x": true
+    },
+    {
+     "d": "2027-07-13",
+     "t": "MLB All-Star Game, Wrigley Field (Fox); HR Derby July 12 (Netflix)",
+     "x": true
+    },
+    {
+     "d": "2027-07-15",
+     "e": "2027-07-18",
+     "t": "The Open, Old Course, St Andrews"
+    },
+    {
+     "d": "2027-07-20",
+     "e": "2027-07-21",
+     "t": "Women's World Cup semifinals, São Paulo and Rio"
+    },
+    {
+     "d": "2027-07-23",
+     "e": "2027-08-08",
+     "t": "Pan American Games, Lima, Peru"
+    },
+    {
+     "d": "2027-07-25",
+     "t": "Women's World Cup final, Maracanã, Rio, 2 p.m.",
+     "tv": "Netflix"
+    },
+    {
+     "d": "2027-07-30",
+     "e": "2027-08-07",
+     "t": "Tour de France Femmes, Leeds to Puy de Dôme",
+     "x": true
+    }
+   ]
+  },
+  {
+   "m": "August",
+   "rows": [
+    {
+     "d": "2027-08-01",
+     "t": "Hungarian Grand Prix, last race before F1's break"
+    },
+    {
+     "d": "2027-08-12",
+     "e": "2027-08-15",
+     "t": "FedEx St. Jude Championship, TPC Southwind, Memphis"
+    },
+    {
+     "d": "2027-08-24",
+     "e": "2027-09-05",
+     "t": "Cycling 'Super Worlds,' Haute-Savoie, France",
+     "x": true
+    },
+    {
+     "d": "2027-08-26",
+     "e": "2027-08-29",
+     "t": "Tour Championship, East Lake, Atlanta"
+    },
+    {
+     "d": "2027-08-27",
+     "e": "2027-09-12",
+     "t": "FIBA World Cup, Doha, Qatar",
+     "x": true
+    },
+    {
+     "d": "2027-08-28",
+     "t": "College football Week 0 Saturday",
+     "x": true
+    },
+    {
+     "d": "2027-08-29",
+     "e": "2027-09-12",
+     "t": "US Open tennis, New York",
+     "tv": "ESPN"
+    }
+   ]
+  },
+  {
+   "m": "September",
+   "rows": [
+    {
+     "d": "2027-09-05",
+     "t": "Italian Grand Prix, Monza"
+    },
+    {
+     "d": "2027-09-10",
+     "e": "2027-09-19",
+     "t": "World Athletics Championships, Beijing",
+     "x": true
+    },
+    {
+     "d": "2027-09-17",
+     "e": "2027-09-19",
+     "t": "Ryder Cup, Adare Manor, Co. Limerick, Ireland",
+     "tv": "NBC"
+    },
+    {
+     "d": "2027-09-26",
+     "t": "MLB regular season ends",
+     "x": true
+    },
+    {
+     "t": "NFL season kickoff, date TBA",
+     "x": true
+    }
+   ]
+  },
+  {
+   "m": "October",
+   "rows": [
+    {
+     "d": "2027-10-01",
+     "t": "Rugby World Cup opens: Australia vs. Hong Kong China, Perth"
+    },
+    {
+     "d": "2027-10-24",
+     "t": "United States Grand Prix, Austin"
+    },
+    {
+     "d": "2027-10-29",
+     "e": "2027-10-30",
+     "t": "Breeders' Cup, Belmont Park",
+     "tv": "NBC",
+     "x": true
+    },
+    {
+     "d": "2027-10-30",
+     "e": "2027-10-31",
+     "t": "Rugby World Cup quarterfinals, Brisbane and Sydney"
+    },
+    {
+     "t": "MLB World Series, late October (Fox), dates TBA",
+     "x": true
+    }
+   ]
+  },
+  {
+   "m": "November",
+   "rows": [
+    {
+     "d": "2027-11-07",
+     "t": "New York City Marathon",
+     "x": true
+    },
+    {
+     "d": "2027-11-13",
+     "t": "Rugby World Cup final, Stadium Australia, Sydney"
+    },
+    {
+     "d": "2027-11-14",
+     "t": "NASCAR Cup championship race, Homestead",
+     "x": true
+    },
+    {
+     "d": "2027-11-14",
+     "e": "2027-11-21",
+     "t": "ATP Finals, Turin; WTA Finals in Charlotte the week before"
+    },
+    {
+     "d": "2027-11-20",
+     "t": "Las Vegas Grand Prix (Saturday)"
+    },
+    {
+     "d": "2027-11-28",
+     "t": "CFP selection day for the 24-team field (reported)",
+     "x": true
+    }
+   ]
+  },
+  {
+   "m": "December",
+   "rows": [
+    {
+     "d": "2027-12-09",
+     "e": "2027-12-11",
+     "t": "24-team CFP first round, campus sites (est.)",
+     "x": true
+    },
+    {
+     "d": "2027-12-12",
+     "t": "F1 finale, Abu Dhabi GP",
+     "x": true
+    },
+    {
+     "d": "2027-12-31",
+     "t": "Sugar Bowl CFP quarterfinal, New Orleans",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "olemiss": [
+  {
+   "h": "Basketball",
+   "rows": [
+    {
+     "d": "2027-01-02",
+     "t": "Men's SEC opener vs. Georgia, Oxford, Noon",
+     "tv": "SECN"
+    },
+    {
+     "d": "2027-03-06",
+     "t": "Men's regular-season finale at Mississippi State"
+    },
+    {
+     "d": "2027-03-03",
+     "e": "2027-03-07",
+     "t": "SEC women's tournament, Greenville, S.C.",
+     "x": true
+    },
+    {
+     "d": "2027-03-10",
+     "e": "2027-03-14",
+     "t": "SEC men's tournament, Bridgestone Arena, Nashville"
+    }
+   ]
+  },
+  {
+   "h": "Baseball",
+   "rows": [
+    {
+     "d": "2027-02-19",
+     "e": "2027-02-21",
+     "t": "Opener vs. Maryland, Oxford (3 games)"
+    },
+    {
+     "d": "2027-03-19",
+     "e": "2027-03-21",
+     "t": "SEC opener vs. Arkansas, Oxford"
+    },
+    {
+     "d": "2027-04-01",
+     "e": "2027-04-03",
+     "t": "At Mississippi State"
+    },
+    {
+     "d": "2027-04-16",
+     "e": "2027-04-18",
+     "t": "At LSU"
+    },
+    {
+     "d": "2027-05-20",
+     "e": "2027-05-22",
+     "t": "SEC finale at Texas A&M"
+    },
+    {
+     "d": "2027-05-25",
+     "e": "2027-05-30",
+     "t": "SEC tournament, Hoover Met, Hoover, Ala."
+    },
+    {
+     "d": "2027-06-04",
+     "e": "2027-06-07",
+     "t": "NCAA regionals; supers June 11-14"
+    }
+   ]
+  },
+  {
+   "h": "Football",
+   "rows": [
+    {
+     "d": "2027-07-12",
+     "e": "2027-07-15",
+     "t": "SEC Media Days, Nashville (day TBA)"
+    },
+    {
+     "d": "2027-08-28",
+     "t": "Opener vs. Eastern Illinois, Vaught-Hemingway"
+    },
+    {
+     "d": "2027-09-04",
+     "t": "Vs. Charlotte, Oxford"
+    },
+    {
+     "d": "2027-09-18",
+     "t": "Vs. Oregon State, Oxford"
+    },
+    {
+     "t": "SEC home: Alabama, Kentucky, Oklahoma, South Carolina. SEC road: Arkansas, LSU, Mississippi State, Tennessee, Texas A&M. SEC dates released Dec. 16; not yet checked here."
+    }
+   ]
+  }
+ ]
+}
