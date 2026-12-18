@@ -104,18 +104,14 @@ SECTIONS.append(("results", "Results", "".join(res_blocks)))
 sched = by_day(ahead, line=line) or [note("Schedule", "The schedule fills in from ESPN on the next hourly build.")]
 SECTIONS.append(("schedule", "Schedule", "".join(sched)))
 st_blocks = [stand_table(n, r) for n, r in CONF] or [note("Standings", "Standings fill in from ESPN on the next hourly build.")]
-st_blocks.append(note("Reading the table", "Seeds 1-6 go straight to the playoffs; 7-10 play in for the last two spots (April 13-16). "
-                       "Clinch marks are ESPN's."))
 SECTIONS.append(("standings", "Standings", "".join(st_blocks)))
 SECTIONS.append(("leaders", "Season Leaders", "".join(lead_blocks) or note("Leaders", "Season leaders fill in from ESPN on the next hourly build.")))
 kd = key_dates(DATA.get("key_dates"))
 cal = []
 if DATA.get("cup_2026"):
-    cal.append(note("NBA Cup", e_(DATA["cup_2026"])))
+    cal.append(facts("NBA Cup", [(k, e_(v)) for k, v in DATA["cup_2026"]]))
 if kd:
     cal.append(facts("Key dates", kd))
-for n_ in DATA.get("notes") or []:
-    cal.append(f'<div class="note">{e_(n_)}</div>')
 SECTIONS.append(("dates", "The Calendar", "".join(cal)))
 
 # print: same data, standings first, slimmer tables, two days each way
@@ -126,7 +122,5 @@ PRINT = [("standings", "Standings", "".join([stand_table(n, r, wide=False) for n
          ("dates", "The Calendar", "".join(cal))]
 
 page(HERE, "The NBA Agate", "The Agate Page · Pro basketball, every night", SECTIONS,
-     "<b>Sources.</b> Standings, scores, schedules, TV, game and season leaders: ESPN public data, rebuilt every hour. "
-     f"Key dates checked against NBA.com and news reports as of {DATA.get('as_of', '')}. Times Central.",
-     lede="Every NBA score from the last two nights with the top scorers, the next three nights with TV, the standings with seeds, and the league leaders.",
+     "Source: ESPN and NBA.com.",
      filter_hint="Find a team or player…", pdf="nba-agate", pdf_sections=PRINT)

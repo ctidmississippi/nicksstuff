@@ -125,19 +125,14 @@ SECTIONS.append(("leaders", "Season Leaders", "".join(lead_blocks) or note("Lead
 cal = []
 kd = key_dates(DATA.get("key_dates"), 14)
 if kd:
-    cal.append(facts("Road to Super Bowl LXI and beyond", kd))
-for n_ in DATA.get("notes") or []:
-    cal.append(f'<div class="note">{e_(n_)}</div>')
-cal.append(note("Playoff picture", 'Every clinching scenario and the full seed race are on <a href="/playoffs/">the Playoff Agate</a>.'))
+    cal.append(facts("Key dates", kd))
 SECTIONS.append(("dates", "The Calendar", "".join(cal)))
 
 PRINT = [("standings", "Standings", "".join(div_print + seed_blocks) or SECTIONS[2][2]),
          SECTIONS[0], SECTIONS[1],
          ("leaders", "Season Leaders", "".join(lead_blocks[:7])),
-         ("dates", "The Calendar", "".join(cal[:-1]))]
+         ("dates", "The Calendar", "".join(cal))]
 
 page(HERE, "The NFL Agate", "The Agate Page · Pro football, every week", SECTIONS,
-     "<b>Sources.</b> Standings, seeds, scores, schedules, TV, game and season leaders: ESPN public data, rebuilt every hour. "
-     f"Key dates checked against NFL.com and news reports as of {DATA.get('as_of', '')}. Small letters after a team are ESPN's clinch marks. Times Central.",
-     lede="This week's scores with the passing and rushing leaders, next week with TV, all eight divisions, today's seeds, the league leaders and the road to the Super Bowl.",
+     "Source: ESPN and NFL.com.",
      filter_hint="Find a team or player…", pdf="nfl-agate", pdf_sections=PRINT)

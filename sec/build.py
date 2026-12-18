@@ -178,9 +178,6 @@ fbg = sec_games("fb")
 fb_parts = [standings_table("fb", "Final standings")]
 post = [g for g in fbg if g["when"].date() >= TODAY - dt.timedelta(days=3)]
 fb_parts += day_blocks(post)
-if not post:
-    fb_parts.append(note("Bowls and playoff", "SEC bowl and CFP games appear here for the three days before each one and stay three days after. "
-                         "The full slate is on the Bowl Agate and the Playoff Agate."))
 SECTIONS.append(("fb", "Football", "".join(fb_parts)))
 PRINT.append(("fb", "Football", "".join([standings_table("fb", "Final standings")] + day_blocks([g for g in post if (g["when"].date() - TODAY).days <= 7]))))
 
@@ -188,14 +185,12 @@ vb = sec_games("vb")
 if vb:
     SECTIONS.append(("vb", "Volleyball", "".join(day_blocks(vb))))
 
-SECTIONS.append(("coming", "Coming Up", "".join([
-    note("Conference play", "SEC basketball play opens the first week of January; the standings above sort by league record once it starts."),
-    note("SEC tournaments", "Women's basketball in early March, men's in Nashville the next week; the Bracket Agate takes over from Selection Sunday, March 14."),
-    note("Spring sports", "Baseball, softball, gymnastics, track and the rest join this page as ESPN's feeds open in January-February."),
-])))
+SECTIONS.append(("coming", "Coming Up", facts("Dates", [
+    ("SEC basketball play opens", "First week of January"),
+    ("SEC women's tournament", "Early March"),
+    ("SEC men's tournament", "The next week, Nashville"),
+    ("Selection Sunday", "March 14")])))
 
 page(HERE, "The SEC Agate", "The Agate Page · The Southeastern Conference, every day", SECTIONS,
-     "<b>Sources.</b> Standings, scores, schedules, TV, polls and game leaders: ESPN public data, rebuilt every hour. "
-     "Small numbers are AP Top 25 ranks (football: CFP rankings). Ole Miss is marked in yellow. Times Central.",
-     lede="Standings, results, the day's schedule with TV, and the best individual games, for every SEC sport in season.",
+     "Source: ESPN.",
      filter_hint="Find a school or player…", pdf="sec-agate", pdf_sections=PRINT)

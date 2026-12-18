@@ -52,7 +52,7 @@ table.st th:first-child,table.st td:first-child,table.st td:nth-child(2),table.s
 """
 
 
-def make(path, slug, title, kicker, sections, url, tz=True):
+def make(path, slug, title, kicker, sections, url, tz=False):
     """sections: (id, title, html) as on the web page. Writes path/slug.pdf. Returns pages or None."""
     try:
         from weasyprint import HTML

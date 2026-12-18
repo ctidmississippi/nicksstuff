@@ -6,10 +6,6 @@
    "what": "NBA Cup semis: BOS 111, @ATL 97; SA 109, @MEM 91"
   },
   {
-   "date": "2026-12-11",
-   "what": "NBA Cup final, Hinkle Fieldhouse, Indianapolis"
-  },
-  {
    "date": "2026-12-25",
    "what": "Christmas: SA@NY, MIA@BOS, PHI@LAL, OKC@MIN, DEN@GS"
   },
@@ -42,8 +38,14 @@
    "what": "Playoffs begin"
   }
  ],
- "cup_2026": "Celtics 94, Spurs 84, Dec. 11, Indianapolis. MVP: Jayson Tatum",
- "notes": [
-  "NBA Finals in June 2027; exact dates not announced"
+ "cup_2026": [
+  [
+   "Final, Dec. 11",
+   "Celtics 94, Spurs 84"
+  ],
+  [
+   "MVP",
+   "Jayson Tatum"
+  ]
  ]
 }

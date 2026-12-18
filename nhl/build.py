@@ -114,9 +114,7 @@ res = by_day(past, line=line) or [note("Results", "Results fill in from ESPN on 
 SECTIONS.append(("results", "Results", "".join(res)))
 sch = by_day(ahead, line=line) or [note("Schedule", "The schedule fills in from ESPN on the next hourly build.")]
 SECTIONS.append(("schedule", "Schedule", "".join(sch)))
-how = note("How the playoffs work", "The top three in each division make it, plus two wild cards per conference: the two best "
-           "point totals among everyone else. Ties go to fewer games played, then regulation wins. First 84-game season.")
-SECTIONS.append(("standings", "Standings", "".join(div_tables + wc_blocks + [how]) if div_tables else note("Standings", "Standings fill in from ESPN on the next hourly build.")))
+SECTIONS.append(("standings", "Standings", "".join(div_tables + wc_blocks) if div_tables else note("Standings", "Standings fill in from ESPN on the next hourly build.")))
 SECTIONS.append(("leaders", "Season Leaders", "".join(lead_blocks) or note("Leaders", "Season leaders fill in from ESPN on the next hourly build.")))
 cal = []
 kd = key_dates(DATA.get("key_dates"))
@@ -125,8 +123,6 @@ if kd:
 other = key_dates(DATA.get("other"))
 if other:
     cal.append(facts("World Juniors and PWHL", other))
-for n_ in DATA.get("notes") or []:
-    cal.append(f'<div class="note">{e_(n_)}</div>')
 SECTIONS.append(("dates", "The Calendar", "".join(cal)))
 
 PRINT = [("standings", "Standings", "".join(div_print + wc_blocks) or SECTIONS[2][2]),
@@ -136,8 +132,5 @@ PRINT = [("standings", "Standings", "".join(div_print + wc_blocks) or SECTIONS[2
          ("dates", "The Calendar", "".join(cal))]
 
 page(HERE, "The NHL Agate", "The Agate Page · Pro hockey, every night", SECTIONS,
-     "<b>Sources.</b> Standings, scores, schedules, TV, game and season leaders: ESPN public data, rebuilt every hour. "
-     f"Wild-card order is computed here from points, games played and regulation wins. Calendar checked against NHL.com, "
-     f"IIHF and PWHL as of {DATA.get('as_of', '')}. Times Central.",
-     lede="Every NHL score from the last two nights, the next three nights with TV, division standings, the wild-card race and the league leaders.",
+     "Source: ESPN, NHL.com, the IIHF and the PWHL.",
      filter_hint="Find a team or player…", pdf="nhl-agate", pdf_sections=PRINT)

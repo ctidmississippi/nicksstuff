@@ -97,9 +97,6 @@ if cfp:
     if later:
         cfp_parts.append(blk("Semifinals and championship", "".join(
             f'<div class="note">{e_(bowl(g) or ("National championship" if rnd(g) == 4 else "Semifinal"))}</div>' + game_line(g) for g in later)))
-    cfp_parts.append(note("How the bracket works", "Twelve teams. Seeds 1-4 (the top conference champions) get byes and play in the quarterfinals; "
-                          "5 plays 12, 6 plays 11, 7 plays 10 and 8 plays 9 at the higher seed's stadium. Numbers are CFP seeds. "
-                          "Semifinal pairings fill in as the quarterfinals finish."))
 else:
     cfp_parts.append(note("Bracket pending", "The bracket fills in from ESPN on the next hourly build."))
 SECTIONS.append(("cfp", "College Football Playoff", "".join(cfp_parts)))
@@ -143,8 +140,6 @@ for ch in st.get("children", []) or []:
                         "".join(f'<div class="g" data-t="{e_(by[a]["name"] + " " + by[b]["name"])}"><span class="seed">{a}</span>{e_(by[a]["name"])} at <span class="seed">{b}</span>{e_(by[b]["name"])}</div>'
                                 for a, b in ((7, 2), (6, 3), (5, 4))) + f'<div class="note">Bye: {e_(by[1]["name"])}</div>'))
 if nfl_parts:
-    nfl_parts.append(note("Key", "Seeds 1-4 are division leaders; 5-7 are wild cards. Letters are ESPN's clinching marks "
-                          "(z: first-round bye, y: division, x: playoff spot, e: eliminated)."))
     if TODAY < D(2027, 1, 11):
         nfl_parts += proj
 else:
@@ -177,7 +172,4 @@ if wgames and not (post and TODAY >= D(2027, 1, 12)):
     SECTIONS.append(("week", f"NFL Week {label}" if label else "NFL This Week", "".join(parts)))
 
 page(HERE, "The Playoff Agate", "The Agate Page · College Football Playoff and NFL playoffs", SECTIONS,
-     "<b>Sources.</b> Pairings, scores, times, TV, seeds and NFL standings: ESPN public data, rebuilt every hour. "
-     "Dates: the CFP and the NFL. Seeds in small type. Times Central.",
-     lede="The bracket, the scores and the TV for both playoffs. The CFP fills in round by round; the NFL side shows "
-          "the playoff picture until the field is set on Jan. 10, then the games.", pdf="playoff-agate")
+     "Source: ESPN.", pdf="playoff-agate")

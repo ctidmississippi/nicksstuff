@@ -184,10 +184,7 @@ def table_for(grp):
 
 
 SECTIONS = []
-SECTIONS.append(("groups", "The Groups", "".join(table_for(g) for g in GROUPS) +
-                 note("Through to the knockouts", "The top two in each group reach the round of 16. Tables sort by points, goal difference, then goals "
-                      "once play starts; until then teams are listed in draw order. The three playoff places are settled in the "
-                      "February-March international window.")))
+SECTIONS.append(("groups", "The Groups", "".join(table_for(g) for g in GROUPS)))
 fx = []
 for d0 in sorted({f[1] for f in FIX}):
     fx.append(blk(wmd(d0), "".join(fixture_line(*f) for f in sorted(FIX, key=lambda f: (f[2], f[0])) if f[1] == d0)))
@@ -209,20 +206,8 @@ for rnd in ("Round of 16", "Quarterfinal", "Semifinal", "Third place", "Final"):
     ms = sorted((k for k in KO if k[4] == rnd), key=lambda k: (k[1], k[2]))
     ko_parts.append(blk({"Round of 16": "Round of 16", "Quarterfinal": "Quarterfinals", "Semifinal": "Semifinals"}.get(rnd, rnd),
                         "".join(ko_line(*k) for k in ms)))
-ko_parts.append(facts("Host cities", [
-    ("Rio de Janeiro", "Maracanã, with the opener, a quarterfinal, a semifinal and the final"),
-    ("São Paulo", "Arena Itaquera, with a semifinal and the third-place match"),
-    ("Belo Horizonte, Fortaleza", "to the quarterfinals"),
-    ("Brasília, Porto Alegre, Recife, Salvador", "to the round of 16")]))
-us = [f for f in FIX if "United States" in (f[5], f[6])]
-ko_parts.append(note("U.S. group", "The Americans play " + "; ".join(
-    f'{f[6] if f[5] == "United States" else f[5]} on {wmd(f[1])}, {tstr(kick(f[1], f[2]))}, {f[3]}' for f in us) + ". Times Central."))
-SECTIONS.append(("knockouts", "Knockouts and Venues", "".join(ko_parts)))
+SECTIONS.append(("knockouts", "Knockouts", "".join(ko_parts)))
 
 page(HERE, "The World Cup Agate", "The Agate Page · FIFA Women's World Cup, Brazil 2027", SECTIONS,
-     "<b>Sources.</b> Groups, dates, kickoff times and venues: FIFA's match schedule (Dec. 11, 2026), converted from Brasília time "
-     "(two hours ahead of Central in summer); FIFA says it may change after the playoffs (Feb. 23-Mar. 6). TV and scores: ESPN public data "
-     "once listed, rebuilt every hour. Group letters in small type; the U.S. group line is marked. Times Central.",
-     lede="Thirty-two teams in eight Brazilian cities, June 24-July 25. All 64 matches with FIFA's kickoff times in Central, "
-          "and scores as they come in.",
+     "Source: FIFA and ESPN.",
      filter_hint="Find a team…", pdf="world-cup-agate")

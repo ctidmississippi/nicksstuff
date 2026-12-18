@@ -7,7 +7,7 @@ tz: hours ahead of Central time in January.
 """
 import datetime as dt
 D = dt.date
-TC = "Tennis Channel (its U.S. home in 2026)"
+TC = "Tennis Channel"
 
 EVENTS = [
     dict(key="wtl", city="Bengaluru", name="World Tennis League", first=D(2026, 12, 17), last=D(2026, 12, 20),
@@ -18,16 +18,15 @@ EVENTS = [
                 ("Hawks", "Zizou Bergs, Ramkumar Ramanathan; Belinda Bencic, Vaishnavi Adkar"),
                 ("Kites", "Alexander Bublik, Yuki Bhambri; Karolina Pliskova, Maaya Rajeshwaran")]),
     dict(key="six", city="Riyadh", name="Six Kings Slam", first=D(2026, 12, 27), last=D(2026, 12, 30),
-         where="ANB Arena, Riyadh, Saudi Arabia", what="Exhibition: six men, knockout; moved from October",
-         espn=None, tz=9, tv="Netflix", holders="Jannik Sinner (2024 and 2025), out injured this year",
+         where="ANB Arena, Riyadh, Saudi Arabia", what="Exhibition: six men, knockout",
+         espn=None, tz=9, tv="Netflix", holders="Jannik Sinner (2024, 2025)",
          men=["Carlos Alcaraz", "Novak Djokovic", "Alexander Zverev", "Taylor Fritz", "Alex de Minaur", "Learner Tien"],
          field_note="As announced by Riyadh Season in October; it has not confirmed all six for the new dates."),
     dict(key="uc", city="Perth and Sydney", name="United Cup", first=D(2027, 1, 1), last=D(2027, 1, 10),
          where="RAC Arena, Perth, and Ken Rosewall Arena, Sydney", what="Mixed teams, 18 nations",
          espn=("united cup",), tz=None, tv=TC, holders="Poland (beat Switzerland in the 2026 final)",
          schedule=[("Perth groups", "Jan. 1-5; quarterfinal Jan. 6"), ("Sydney groups", "Jan. 2-6; quarterfinals Jan. 7-8"),
-                   ("Semifinals", "Sat., Jan. 9, Sydney"), ("Final", "Sun., Jan. 10, Sydney"),
-                   ("Local time", "Perth 14 hours ahead of Central; Sydney 17")],
+                   ("Semifinals", "Sat., Jan. 9, Sydney"), ("Final", "Sun., Jan. 10, Sydney")],
          groups=[("A", "Perth", [("United States", "Ben Shelton", "Coco Gauff"), ("Croatia", "Dino Prizmic", "Donna Vekic"), ("Kazakhstan", "Aleksandr Shevchenko", "Yulia Putintseva")]),
                  ("C", "Perth", [("Canada", "Felix Auger-Aliassime", "Victoria Mboko"), ("Italy", "Flavio Cobolli", "Elisabetta Cocciaretto"), ("Denmark", "Holger Rune", "Clara Tauson")]),
                  ("E", "Perth", [("Poland", "Hubert Hurkacz", "Maja Chwalinska"), ("Germany", "Yannick Hanfmann", "Tamara Korpatsch"), ("Switzerland", "Jerome Kym", "Belinda Bencic")]),
@@ -78,6 +77,6 @@ EVENTS = [
          where="Kooyong club, Melbourne", what="Exhibition", espn=None, tz=17, tv=None,
          holders="Karen Khachanov; Alexandra Eala", brief=True),
     dict(key="aoq", city="Melbourne", name="Australian Open qualifying", first=D(2027, 1, 11), last=D(2027, 1, 16),
-         where="Melbourne Park", what="Opening Week; 128 players a side play for 16 places in each main draw",
+         where="Melbourne Park", what="Qualifying",
          espn=None, tz=17, tv=None, holders=None, brief=True),
 ]

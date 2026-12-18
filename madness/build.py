@@ -102,15 +102,17 @@ SECTIONS.append(("dates", "Dates and Sites", "".join([
     facts("Men's tournament", [
         ("Selection Sunday", "March 14"),
         ("First Four", "March 16-17, Dayton, Ohio, and Wichita, Kan."),
-        ("First and second rounds", "March 18 & 20: Pittsburgh, Omaha, Fort Worth, Spokane. March 19 & 21: Charlotte, Minneapolis, Louisville, Sacramento"),
-        ("Regionals", "South, San Antonio, and West, Los Angeles, March 25 & 27; Midwest, Kansas City, and East, New York (Madison Square Garden), March 26 & 28"),
-        ("Final Four", "Ford Field, Detroit: semifinals Sat., April 3; final Mon., April 5")]),
+        ("First and second rounds, March 18 & 20", "Pittsburgh, Omaha, Fort Worth, Spokane"),
+        ("First and second rounds, March 19 & 21", "Charlotte, Minneapolis, Louisville, Sacramento"),
+        ("South Regional", "San Antonio, March 25 & 27"),
+        ("West Regional", "Los Angeles, March 25 & 27"),
+        ("Midwest Regional", "Kansas City, March 26 & 28"),
+        ("East Regional", "New York, March 26 & 28"),
+        ("Final Four", "Detroit, Sat., April 3; final Mon., April 5")]),
     facts("Women's tournament", [
-        ("First and second rounds", "On the campuses of the top 16 seeds, the weekend after Selection Sunday"),
-        ("Regionals", "Philadelphia (Xfinity Mobile Arena) and Las Vegas (T-Mobile Arena), March 26-29"),
-        ("Final Four", "Nationwide Arena, Columbus, Ohio: semifinals Fri., April 2; final Sun., April 4")]),
-    note("How it fills in", "Sixty-eight teams a side. When the brackets come out on Selection Sunday, every region appears here "
-         "with seeds and tip times, then the scores, round by round, rebuilt every hour."),
+        ("First and second rounds", "Top-16 seeds' campuses"),
+        ("Regionals", "Philadelphia and Las Vegas, March 26-29"),
+        ("Final Four", "Columbus, Ohio, Fri., April 2; final Sun., April 4")]),
 ])))
 for key, sport, reg, ffi in (("m", "Men's", MEN_REG, "Detroit, April 3 & 5"), ("w", "Women's", {}, "Columbus, April 2 & 4")):
     b = bracket(key, sport, reg, ffi)
@@ -119,13 +121,10 @@ for key, sport, reg, ffi in (("m", "Men's", MEN_REG, "Detroit, April 3 & 5"), ("
 # Both polls share one section so they sit side by side across the width.
 polls = "".join(poll(key, sport) for key, sport in (("m", "Men"), ("w", "Women")))
 if polls and TODAY < D(2027, 3, 15):
-    SECTIONS.append(("poll", "The Polls", polls + note("Seeding", "The committee seeds from its own S-curve, not the poll; "
-                                                         "the poll is a guide to who is on the top lines.")))
+    SECTIONS.append(("poll", "The Polls", polls))
 if not any(s[0] == "poll" or s[0].endswith("br") for s in SECTIONS):
     SECTIONS.append(("poll", "The Polls", note("Polls pending", "The AP polls fill in from ESPN on the next hourly build.")))
 
 page(HERE, "The Bracket Agate", "The Agate Page · NCAA basketball tournaments, men's and women's", SECTIONS,
-     "<b>Sources.</b> Brackets, seeds, scores, times, TV and polls: ESPN public data, rebuilt every hour. Dates and sites: the NCAA. "
-     "Seeds in small type. Ole Miss is marked in yellow. Times Central.",
-     lede="March Madness on one sheet. The dates and sites now; from Selection Sunday, March 14, every region, seed and score.",
+     "Source: ESPN and the NCAA.",
      filter_hint="Find a team…", pdf="bracket-agate")

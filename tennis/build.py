@@ -217,7 +217,6 @@ def event_section(e, L, printing=False):
         pairs.append(("Event", e_(L["what"])))
         if L.get("holders"): pairs.append(("Holders", e_(L["holders"])))
         if L.get("tv"): pairs.append(("U.S. TV", e_(L["tv"])))
-        if L.get("tz"): pairs.append(("Local time", f"{L['tz']:g} hours ahead of Central"))
     for draw, w, l, sc in champions(e or {"draws": {}, "key": ""}):
         pairs.append((f"{draw}'s champion", f"{pn(w)} d. {pn(l)}, {e_(sc)}"))
     parts = [facts("The event", pairs)]
@@ -250,33 +249,26 @@ def event_section(e, L, printing=False):
                 for i, (nat, man, wom) in enumerate(teams):
                     rows.append([e_(g) if i == 0 else "", e_(nat), e_(man), e_(wom)])
             parts.append(table("Groups: A, C, E in Perth; B, D, F in Sydney", ["Grp", "Nation", "Man", "Woman"], rows))
-            if not printing: parts.append(note("Format", e_(L["format"])))
             parts.append(facts("Schedule", [(k, e_(v)) for k, v in L["schedule"]]))
         if L.get("teams"):
             parts.append(facts("Teams (men; women)", [(t, e_(p)) for t, p in L["teams"]]))
         cap = 10 if printing else None
         if L.get("men"): parts.append(field_table("Men's field" if L["key"] != "six" else "The six", L["men"], "atp", cap))
         if L.get("women"): parts.append(field_table("Women's field", L["women"], "wta", cap))
-        if L.get("field_note") and not printing: parts.append(note("About the field", e_(L["field_note"]) +
-                                                                   " Listed by current ranking; seeds come from the rankings the week before."))
     return "".join(parts)
 
 
 # ---- sections -------------------------------------------------------------------------------
 SECTIONS, PRINT = [], []
-glance = "".join([
-    facts("Australian Open 2027", [
-        ("Where", "Melbourne Park, Melbourne"),
-        ("Qualifying", "Opening Week, Jan. 11-16"),
-        ("Main draw", "Sun., Jan. 17 - Sun., Jan. 31"),
-        ("Finals", "Women's Sat., Jan. 30; men's Sun., Jan. 31"),
-        ("Draws", "128 players a side; 32 seeds"),
-        ("Holders", "Carlos Alcaraz (beat Novak Djokovic in the 2026 final); Elena Rybakina (beat Aryna Sabalenka)"),
-        ("Surface", "Hard court")]),
-    note("Watching from Central time", "Melbourne is 17 hours ahead in January. A night match at 7 p.m. there starts at 2 a.m. here; "
-         "the 11 a.m. day session begins at 6 p.m. the evening before. Finals are at 7:30 p.m. Melbourne, 2:30 a.m. here. "
-         "In the U.S., the tournament is on ESPN's channels and ESPN+."),
-])
+glance = facts("Australian Open 2027", [
+    ("Where", "Melbourne Park, Melbourne"),
+    ("Qualifying", "Jan. 11-16"),
+    ("Main draw", "Sun., Jan. 17 - Sun., Jan. 31"),
+    ("Women's final", "Sat., Jan. 30"),
+    ("Men's final", "Sun., Jan. 31"),
+    ("TV", "ESPN networks, ESPN+"),
+    ("2026 men's final", "Carlos Alcaraz d. Novak Djokovic"),
+    ("2026 women's final", "Elena Rybakina d. Aryna Sabalenka")])
 if AO_BEFORE:
     SECTIONS.append(("glance", "The Australian Open", glance)); PRINT.append(SECTIONS[-1])
 
@@ -349,10 +341,6 @@ if AO_BEFORE:
             seeds.append(table(lab, ["", "Player", "", "Pts"], rows, "rank"))
             pseeds.append(table(f"{'ATP' if tour == 'atp' else 'WTA'} top 16", ["", "Player", "", "Pts"], rows[:16], "rank"))
     if seeds:
-        seeds.append(note("Seeds", "The 32 seeds follow the rankings on the Monday before the tournament, minus withdrawals; "
-                          "these lists move with the rankings until then."))
-        seeds.append(note("Draw", "The draw is made the week before play begins; every first-round match appears here then, "
-                          "with results by round as they come in."))
         SECTIONS.append(("seeds", "Australian Open: The Likely Seeds", "".join(seeds)))
         PRINT.append(("seeds", "Australian Open: The Likely Seeds", "".join(pseeds)))
 
@@ -373,17 +361,9 @@ if RACE:
         rows = [[str(r.get("current", "")), e_((r.get("athlete") or {}).get("displayName") or ""), e_(flag_of(r.get("athlete") or {})),
                  e_(pts(r.get("points")))] for r in ranks[:16]]
         parts.append(table(f"Race to the {'ATP' if tour == 'atp' else 'WTA'} Finals", ["", "Player", "", "Pts"], rows, "rank"))
-    parts.append(note("Who goes", "The top eight in each race at the end of the regular season play the Finals in November: "
-                      "the men in Turin, the women at the WTA Finals."))
     SECTIONS.append(("race", "The Race to the Finals", "".join(parts))); PRINT.append(SECTIONS[-1])
 
 kicker = "The Agate Page · ATP and WTA tours" + (", the road to Melbourne" if LEAD_ON else "")
-lede = ("Every ATP and WTA event as it is played: the order of play in Central time, TV and results by round, "
-        "and the fields and dates of what comes next.")
-if LEAD_ON:
-    lede += " Now: the exhibitions and tour events on the road to the Australian Open, each with its own section, then the Open itself from Jan. 17."
 page(HERE, "The Tennis Agate", kicker, SECTIONS,
-     "<b>Sources.</b> Draws, results, times, TV and rankings: ESPN public tennis data, rebuilt every hour. "
-     "Fields, holders and dates of coming events: the tournaments, the ATP and WTA calendars and the exhibitions' organizers. "
-     "Seeds in parentheses. Times Central.",
-     lede=lede, filter_hint="Find a player…", pdf="tennis-agate", pdf_sections=PRINT)
+     "Source: ESPN, the ATP, the WTA and the tournaments.",
+     filter_hint="Find a player…", pdf="tennis-agate", pdf_sections=PRINT)

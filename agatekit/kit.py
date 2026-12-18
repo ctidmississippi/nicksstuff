@@ -230,9 +230,9 @@ def sval(entry, *names):
     return s.get("displayValue") or s.get("summary") or ("" if s.get("value") is None else str(s.get("value")))
 
 
-def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a team…", extra_css="", pdf=None, pdf_sections=None, tz=True):
+def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a team…", extra_css="", pdf=None, pdf_sections=None, tz=False):
     """sections: list of (id, title, html). Writes path/index.html, and path/<pdf>.pdf (one landscape page) if pdf is given.
-    tz=False leaves off the "All times Central" line."""
+    tz=True adds an "All times Central" line (off by default: Nick finds it redundant)."""
     css = open(os.path.join(HERE, "style.css")).read() + extra_css
     nav = "".join(f'<a href="#{sid}">{e_(t)}</a>' for sid, t, _ in sections)
     def _cc(h):
