@@ -42,8 +42,8 @@ def champ_list(title, rows, i):
     return blk(title, "".join(line(f'{CL.format(e_(r[0]))} {e_(r[i])}', f"{r[0]} {r[i]}") for r in rows if r[i]))
 
 
-bbb = rank_table("Boys basketball (MaxPreps)", D["bb_boys"])
-bbg = rank_table("Girls basketball (MaxPreps)", D["bb_girls"])
+bbb = rank_table("Boys basketball (Capital Sports)", D["bb_boys"])
+bbg = rank_table("Girls basketball (Capital Sports)", D["bb_girls"])
 bbc = champ_list("2026 boys basketball champions", D["bb_champs_2026"], 1) + champ_list("2026 girls basketball champions", D["bb_champs_2026"], 2)
 socc = champ_list("2026 boys soccer champions", D["soccer_champs_2026"], 1) + champ_list("2026 girls soccer champions", D["soccer_champs_2026"], 2)
 
@@ -70,5 +70,5 @@ SECTIONS = [
 ]
 
 page(HERE, "The Mississippi Prep Agate", "The Agate Page · Mississippi high school sports", SECTIONS,
-     "Sources: MHSAA, MaxPreps, Ole Miss, Mississippi State.",
+     "Sources: MHSAA, MaxPreps, Capital Sports, Ole Miss, Mississippi State.",
      filter_hint="Find a school…", pdf="mississippi-prep-agate", tz=False)
