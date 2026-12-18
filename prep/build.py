@@ -44,6 +44,8 @@ def champ_list(title, rows, i):
 
 bbb = rank_table("Boys basketball (Capital Sports)", D["bb_boys"])
 bbg = rank_table("Girls basketball (Capital Sports)", D["bb_girls"])
+bbcl = "".join(rank_table(f"Boys {k}", {"rows": r}) for k, r in D.get("bb_class_boys", []))
+bbcl += "".join(rank_table(f"Girls {k}", {"rows": r}) for k, r in D.get("bb_class_girls", []))
 bbc = champ_list("2026 boys basketball champions", D["bb_champs_2026"], 1) + champ_list("2026 girls basketball champions", D["bb_champs_2026"], 2)
 socc = champ_list("2026 boys soccer champions", D["soccer_champs_2026"], 1) + champ_list("2026 girls soccer champions", D["soccer_champs_2026"], 2)
 
@@ -65,6 +67,7 @@ SECTIONS = [
     ("rank", "Final Football Rankings", rank_fb),
     ("area", "Area Teams", area),
     ("winter", "Winter Sports Now", bbb + bbg + bbc + socc),
+    ("bbclass", "Basketball by Class", bbcl),
     ("dates", "Key Dates", dates),
     ("signees", "In-State Signees", om + msu),
 ]
