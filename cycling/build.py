@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""The Cycling Agate (nicholasncarr.com/cycling/): cyclocross now (World Cup results, standings, next up, Worlds in Ostend),
-the 2027 road calendar by month, the 2026 champions, the final 2026 UCI rankings and a U.S. TV guide.
-Everything comes from data.json; nothing is fetched. Past races are set in gray and carry their winners;
-"Next up" and its day count are worked out from the build date, so a rebuild keeps the page current.
-Rebuilt hourly by site.yml. Facts researched Dec. 17, 2026 (sources in the footer).
+"""The Cycling Agate (nicholasncarr.com/cycling/): cyclocross World Cup (schedule, podiums, standings, Worlds),
+the 2027 road calendar by month (Grand Tour routes and Worlds race days under their lines), the 2026 champions
+with each podium one rider per line, the final 2026 UCI rankings and U.S. TV.
+Everything comes from data.json; nothing is fetched. Past races are set in gray, so a rebuild keeps the page current.
+Rebuilt hourly by site.yml. Facts researched Dec. 17, 2026.
 Run: python3 cycling/build.py   (AGATE_TODAY=YYYY-MM-DD to test another day)
 """
 import os, sys
@@ -14,135 +14,111 @@ from pro import *  # noqa  (this brings in the kit's own HERE, so this folder is
 D = load_json(os.path.join(MYDIR, "data.json"))
 CX = D.get("cx") or {}
 
-
-SUB = 'style="padding-left:1.4em"'  # an indented follow-on line (results under a round, key stages under a tour)
+SUB = 'style="padding-left:1.4em"'  # an indented follow-on line (stages under a tour, race days under Worlds)
 PAD = lambda x: f'<span style="padding-left:3pt">{x}</span>'  # the print sheet sets table cells with no gap
+LAB = 'style="text-transform:uppercase;font-size:.86em;letter-spacing:.04em;padding-top:2pt"'  # a small sub-head: race or Men/Women
 
 
-def until(d):
-    n = (d - TODAY).days
-    return "today" if n == 0 else "tomorrow" if n == 1 else f"in {n} days"
+def lab(text, key=""):
+    return f'<div class="fact g" {LAB} data-t="{e_(key or text)}">{e_(text)}</div>'
 
 
-def first_last(line):
-    """Winner of a results line: the text before the first semicolon."""
-    return (line or "").split(";")[0].strip()
+def podium(names, key="", gray=False):
+    """One rider per line: "1. Winner", then "2. ...", "3. ..."."""
+    return "".join(f'<div class="fact g{" done" if gray else ""}" data-t="{e_(key + " " + n)}">{i}. {e_(n)}</div>'
+                   for i, n in enumerate(names or [], 1))
 
 
-# ---------- 1. Cyclocross now ----------
+# ---------- 1. Cyclocross ----------
 rounds = CX.get("rounds") or []
-done = [r for r in rounds if dparse(r["date"]) < TODAY]
-ahead = [r for r in rounds if dparse(r["date"]) >= TODAY]
-
-nxt = []
-if ahead:
-    d0 = dparse(ahead[0]["date"])
-    wk = [r for r in ahead if (dparse(r["date"]) - d0).days <= 2]  # a weekend double counts as one "next up"
-    for r in wk:
-        d = dparse(r["date"])
-        nxt.append(f'<div class="fact g" data-t="{e_(r["place"])}"><span class="dt">{e_(wmd(d))}</span> World Cup, {e_(r["place"])} <span class="note">({until(d)})</span></div>')
-w = CX.get("worlds") or {}
-if w and dparse(w["end"]) >= TODAY:
-    a = dparse(w["start"])
-    nxt.append(f'<div class="fact g" data-t="worlds {e_(w["place"])}"><span class="dt">{e_(span(w["start"], w["end"]))}</span> Worlds, {e_(w["place"])} <span class="note">({until(a)})</span></div>')
-nxt_blk = blk("Next up", "".join(nxt) + '<div class="note">Start times TBA.</div>') if nxt else ""
-
 cal = []
-for i, r in enumerate(rounds, 1):
+for r in rounds:
     d = dparse(r["date"])
-    past = d < TODAY
     nt = f' <span class="note">({e_(r["note"])})</span>' if r.get("note") else ""
-    res = ""
-    if past and (r.get("men") or r.get("women")):
-        res = (f'<div class="fact g done" {SUB} data-t="{e_(r["place"] + " " + r.get("men", "") + " " + r.get("women", ""))}">'
-               f'Men: {e_(r.get("men") or "TBA")}. Women: {e_(r.get("women") or "TBA")}.</div>')
-    cal.append(f'<div class="fact g{" done" if past else ""}" data-t="{e_(r["place"])}"><span class="dt">{e_(wmd(d))}</span> '
-               f'<span class="seed">{i}</span>{e_(r["place"])}{nt}</div>' + res)
-cal_blk = blk(f"World Cup, 2026-27 ({len(done)} of {len(rounds)} done)", "".join(cal))
-
-sm = CX.get("standings_men") or []
-st_blk = (table(f"World Cup men, after {CX.get('standings_after', '')}", ["#", "Rider", "Pts"], [[r[0], PAD(e_(r[1])), PAD(r[2])] for r in sm], cls="rank")
-          if sm else "")
-if CX.get("standings_women_note"):
-    st_blk += blk("World Cup women", f'<div class="fact g" data-t="world cup women">{e_(CX["standings_women_note"])}</div>')
-
-cx_extra = []
+    cal.append(f'<div class="fact g{" done" if d < TODAY else ""}" data-t="{e_(r["place"])}"><span class="dt">{e_(wmd(d))}</span> {e_(r["place"])}{nt}</div>')
+w = CX.get("worlds") or {}
 if w:
-    cx_extra.append(f'<div class="fact g" data-t="worlds ostend"><span class="dt">{e_(span(w["start"], w["end"]))}</span> '
-                    f'World Championships, {e_(w["place"])}{". <span class=note>" + e_(w["note"]) + "</span>" if w.get("note") else ""}</div>')
-if CX.get("tv"):
-    cx_extra.append(f'<div class="fact g" data-t="tv streaming flobikes hbo max">U.S. streaming: {e_(CX["tv"])}</div>')
-cx_html = nxt_blk + cal_blk + st_blk + (blk("Worlds and streaming", "".join(cx_extra)) if cx_extra else "")
+    cal.append(f'<div class="fact g{" done" if dparse(w["end"]) < TODAY else ""}" data-t="worlds {e_(w["place"])}">'
+               f'<span class="dt">{e_(span(w["start"], w["end"]))}</span> Worlds, {e_(w["place"])}</div>')
+cal_blk = blk("World Cup, 2026-27", "".join(cal))
+
+res = []
+for r in rounds:
+    if dparse(r["date"]) >= TODAY or not (r.get("men") or r.get("women")):
+        continue
+    k = r["place"]
+    body = lab(f'{r["place"].split(",")[0]}, {md(dparse(r["date"]))}', k)
+    for who in ("men", "women"):
+        if r.get(who):
+            body += f'<div class="fact g" data-t="{e_(k)}"><i>{who.title()}</i></div>' + podium(r[who], k)
+    res.append(body)
+res_blk = blk("World Cup podiums", "".join(res)) if res else ""
+
+after = (CX.get("standings_after") or "").split(" (")[0]
+sm = CX.get("standings_men") or []
+st_blk = (table(f"Standings, men (after {after})", ["#", "Rider", "Pts"],
+                [[r[0], PAD(e_(r[1])), PAD(r[2])] for r in sm], cls="rank") if sm else "")
+sw = CX.get("standings_women") or []
+if sw:
+    st_blk += blk(f"Standings, women (after {after})",
+                  "".join(f'<div class="fact g" data-t="{e_(r[1])}">{e_(r[0])}. {e_(r[1])}{(" " + e_(r[2])) if r[2] else ""}</div>' for r in sw))
+cx_html = cal_blk + res_blk + st_blk
 
 # ---------- 2. 2027 road calendar ----------
+GT = {g["name"]: g for g in D.get("grand_tours_2027") or []}
+W27 = D.get("worlds_2027") or {}
 road = sorted(D.get("road_2027") or [], key=lambda x: (x["start"], x.get("who", "")))
 by_month = {}
 for it in road:
     by_month.setdefault(dparse(it["start"]).month, []).append(it)
-months = []
 MONTHS_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+months = []
 for m in sorted(by_month):
     lines = []
     for it in by_month[m]:
         who = f' <span class="tv">({e_(it["who"])})</span>' if it.get("who") else ""
-        mark = "*" if it.get("monument") else ""
-        lines.append(dated_line(it["start"], it.get("end"), e_(it["name"]) + mark, who + tent(it), it["name"] + " " + it.get("who", "")))
+        lines.append(dated_line(it["start"], it.get("end"), e_(it["name"]), who + tent(it), it["name"] + " " + it.get("who", "")))
+        g = GT.get(it["name"].split(",")[0]) if it.get("gt") else None
+        subs = []
+        if g:
+            subs = [f'<div class="fact g" {SUB} data-t="{e_(g["name"] + " " + s)}">{e_(s)}</div>'
+                    for s in ([g["route"]] if g.get("route") else []) + list(g.get("key") or [])]
+        elif it["name"].startswith("World Championships") and W27:
+            subs = [f'<div class="fact g" {SUB} data-t="worlds {e_(t)}">{e_(md(dparse(dd)))}: {e_(t)}</div>' for dd, t in W27.get("items") or []]
+        lines += subs
     months.append(blk(MONTHS_FULL[m - 1], "".join(lines)))
-road_key = blk("Key", '<div class="note">M, men; W, women. *Monument.</div>')
-
-gts = []
-for g in D.get("grand_tours_2027") or []:
-    head = f'<div class="fact g" data-t="{e_(g["name"])}"><span class="dt">{e_(span(g["start"], g["end"]))}</span> {e_(g["name"])}{tent(g)}. {e_(g["route"])}.</div>'
-    keys = "".join(f'<div class="fact g" {SUB} data-t="{e_(g["name"] + " " + k)}">{e_(k)}</div>' for k in g.get("key") or [])
-    gts.append(head + keys)
-gt_blk = blk("Grand Tours, 2027", "".join(gts))
-W27 = D.get("worlds_2027") or {}
-w27_blk = ""
-if W27:
-    rows = "".join(f'<div class="fact g" data-t="worlds {e_(t)}"><span class="dt">{e_(wmd(dparse(d)))}</span> {e_(t)}</div>' for d, t in W27.get("items") or [])
-    w27_blk = blk(f'Worlds, {span(W27["start"], W27["end"])}', f'<div class="fact g" data-t="worlds haute-savoie">{e_(W27["name"])}. <span class="note">{e_(W27.get("note", ""))}.</span></div>' + rows)
-road_html = "".join(months) + road_key + gt_blk + w27_blk
+road_html = "".join(months)
 
 # ---------- 3. 2026 champions ----------
 C = D.get("champions_2026") or {}
-gtl = []
+gtl = ""
 for g in C.get("grand_tours") or []:
-    extra = " ".join(x for x in (g.get("jerseys"), g.get("note")) if x)
-    gtl.append(f'<div class="fact g" data-t="{e_(g["race"] + " " + g["line"])}">{run_in(g["race"])} {e_(g["line"])}.'
-               f'{" <span class=note>" + e_(extra) + "</span>" if extra else ""}</div>')
-mon = []
+    gtl += lab(g["race"]) + podium(g.get("podium"), g["race"])
+    gtl += "".join(f'<div class="fact g" data-t="{e_(g["race"] + " " + j)}">{e_(j)}</div>' for j in g.get("jerseys") or [])
+mon = ""
 for m in C.get("monuments") or []:
-    wtxt = f' Women: {e_(m["women"])}.' if m.get("women") else ""
-    nt = f' <span class="note">{e_(m["note"])}.</span>' if m.get("note") else ""
-    mon.append(f'<div class="fact g" data-t="{e_(m["race"] + " " + m["men"] + " " + m.get("women", ""))}">{run_in(m["race"])} Men: {e_(m["men"])}.{wtxt}{nt}</div>')
+    mon += lab(m["race"])
+    for who in ("men", "women"):
+        if m.get(who):
+            mon += f'<div class="fact g" data-t="{e_(m["race"])}"><i>{who.title()}</i></div>' + podium(m[who], m["race"])
 WC = C.get("worlds") or {}
-wl = "".join(f'<div class="fact g" data-t="worlds {e_(a + " " + b)}">{run_in(a)} {e_(b)}.{" <span class=note>" + e_(n) + ".</span>" if n else ""}</div>'
-             for a, b, n in WC.get("items") or [])
-champ_html = blk("Grand Tours", "".join(gtl)) + blk("Monuments", "".join(mon)) + blk(f'World Championships, {WC.get("place", "")}', wl)
+wl = "".join(lab(a) + podium(b, a) for a, b in WC.get("items") or [])
+champ_html = blk("Grand Tours", gtl) + blk("Monuments", mon) + blk(f'Worlds, {WC.get("place", "")}', wl)
 
-# ---------- 4. Rankings ----------
+# ---------- 4. Rankings and TV ----------
 R = D.get("rankings_2026") or {}
 rk_html = (table("Men", ["#", "Rider", "Nat.", "Pts"], [[i, PAD(e_(n)), PAD(c), PAD(p)] for i, (n, c, p) in enumerate(R.get("men") or [], 1)], cls="rank")
            + table("Women", ["#", "Rider", "Nat.", "Pts"], [[i, PAD(e_(n)), PAD(c), PAD(p)] for i, (n, c, p) in enumerate(R.get("women") or [], 1)], cls="rank")
-           + (blk("Teams", f'<div class="fact g" data-t="teams">{e_(R["teams"])}</div>') if R.get("teams") else ""))
-
-# ---------- 5. U.S. TV ----------
-tv_html = blk("Who carries what", "".join(f'<div class="fact g" data-t="{e_(a + " " + b)}">{run_in(a)} {e_(b)}.</div>' for a, b in D.get("tv") or []))
+           + (blk("Top teams", "".join(f'<div class="fact g" data-t="{e_(b)}">{run_in(a)} {e_(b)}</div>' for a, b in R["teams"])) if R.get("teams") else ""))
+tv_html = blk("U.S. TV", "".join(f'<div class="fact g" data-t="{e_(a + " " + b)}">{run_in(a)} {e_(b)}</div>' for a, b in D.get("tv") or []))
 
 SECTIONS = [
-    ("cx", "Cyclocross Now", cx_html),
+    ("cx", "Cyclocross", cx_html),
     ("road", "2027 Road Calendar", road_html),
     ("champs", "2026 Champions", champ_html),
-    ("rank", "Final 2026 UCI Rankings", rk_html),
-    ("tv", "U.S. TV Guide", tv_html),
+    ("rank", "Final 2026 UCI Rankings", rk_html + tv_html),
 ]
 
 page(MYDIR, "The Cycling Agate", "The Agate Page · Pro cycling", SECTIONS,
-     "<b>Sources.</b> UCI Cyclo-cross World Cup site and results; UCI 2027 calendar and Worlds releases; Tour de France, Giro and Vuelta routes; "
-     "final 2026 UCI rankings (Oct. 2026); Cyclingnews, Cycling Weekly and race sites for results; NBC Sports, Warner Bros. Discovery and FloBikes for TV. "
-     f"Checked as of {D.get('as_of', '')}. Dates are race days in local time; start times are not yet set. Past races are in gray with their winners. "
-     "Small numbers in the World Cup list are round numbers.",
-     lede=("Cyclocross is in the thick of its Belgian holiday block, with Worlds in Ostend at the end of January. Then the road: "
-           if dparse(w.get("end")) and TODAY <= dparse(w["end"]) else "The cyclocross season and then the road: ")
-          + "every major 2027 race by month, the Grand Tours, Worlds in Haute-Savoie, and how 2026 ended.",
-     filter_hint="Find a race, rider or place…", pdf="cycling-agate")
+     "Sources: UCI, race organizers, Cyclingnews, Cycling Weekly, NBC Sports, Warner Bros. Discovery, FloBikes.",
+     filter_hint="Find a race, rider or place…", pdf="cycling-agate", tz=False)

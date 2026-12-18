@@ -52,7 +52,7 @@ table.st th:first-child,table.st td:first-child,table.st td:nth-child(2),table.s
 """
 
 
-def make(path, slug, title, kicker, sections, url):
+def make(path, slug, title, kicker, sections, url, tz=True):
     """sections: (id, title, html) as on the web page. Writes path/slug.pdf. Returns pages or None."""
     try:
         from weasyprint import HTML
@@ -67,7 +67,7 @@ def make(path, slug, title, kicker, sections, url):
     doc = None
     for fs, nc in FITS:
         h = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>{e_(title)}</title><style>{css(fs, nc, e_(foot))}</style></head><body>
-<div class="mast"><div class="top"><span>{e_(kicker)}</span><span>All times Central</span></div><h1>{e_(title)}</h1>
+<div class="mast"><div class="top"><span>{e_(kicker)}</span>{"<span>All times Central</span>" if tz else ""}</div><h1>{e_(title)}</h1>
 <div class="dl">{e_(stamp)}</div></div><div class="cols">{body}</div></body></html>"""
         doc = HTML(string=h, base_url=HERE + "/").render()
         if len(doc.pages) == 1:

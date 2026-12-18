@@ -230,8 +230,9 @@ def sval(entry, *names):
     return s.get("displayValue") or s.get("summary") or ("" if s.get("value") is None else str(s.get("value")))
 
 
-def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a team…", extra_css="", pdf=None, pdf_sections=None):
-    """sections: list of (id, title, html). Writes path/index.html, and path/<pdf>.pdf (one landscape page) if pdf is given."""
+def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a team…", extra_css="", pdf=None, pdf_sections=None, tz=True):
+    """sections: list of (id, title, html). Writes path/index.html, and path/<pdf>.pdf (one landscape page) if pdf is given.
+    tz=False leaves off the "All times Central" line."""
     css = open(os.path.join(HERE, "style.css")).read() + extra_css
     nav = "".join(f'<a href="#{sid}">{e_(t)}</a>' for sid, t, _ in sections)
     def _cc(h):
@@ -248,7 +249,7 @@ def page(path, title, kicker, sections, footer, lede="", filter_hint="Find a tea
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
 <style>{css}</style></head><body><div class="wrap">
 <header class="mast"><div class="kick">{e_(kicker)}</div><h1>{e_(title)}</h1>
-<div class="dateline"><span>{TODAY.strftime('%A, %B %-d, %Y')}</span><span>All times Central</span><span>Updated {stamp}</span></div></header>
+<div class="dateline"><span>{TODAY.strftime('%A, %B %-d, %Y')}</span>{"<span>All times Central</span>" if tz else ""}<span>Updated {stamp}</span></div></header>
 {lede_h}
 <nav><a href="/#agates" style="font-weight:700">← Agates</a>{nav}</nav>
 {flt}
@@ -267,7 +268,7 @@ document.querySelectorAll("section.sport").forEach(s=>s.classList.toggle("hide",
     if pdf:
         import pdf as pdfmod
         try:
-            pdfmod.make(path, pdf, title, kicker, pdf_sections or sections, "nicholasncarr.com/" + os.path.basename(path.rstrip("/")) + "/")
+            pdfmod.make(path, pdf, title, kicker, pdf_sections or sections, "nicholasncarr.com/" + os.path.basename(path.rstrip("/")) + "/", tz=tz)
         except Exception as ex:
             print("  PDF failed:", str(ex)[:200])
     print(os.path.basename(path), "bytes:", len(html_), "| fetch errors:", len(ERRORS))
