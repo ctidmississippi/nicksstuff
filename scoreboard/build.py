@@ -150,17 +150,17 @@ section("football", "Football", rankings("rank|fb", {"Playoff Committee Rankings
 for sid, title, key, rk in (("mbb", "Men's Basketball", "mbb", "rank|mbb"), ("wbb", "Women's Basketball", "wbb", "rank|wbb")):
     b, n = blocks_by_day(events(key)); COUNTS[sid] = n
     section(sid, title, b + rankings(rk, {"AP Top 25", "Coaches Poll"}))
-b, n = blocks_by_day(events("vb")); COUNTS["vb"] = n; section("vb", "Women's Volleyball", [note("NCAA Tournament", "Postseason results and schedule below.")] + b)
+b, n = blocks_by_day(events("vb")); COUNTS["vb"] = n; section("vb", "Women's Volleyball", b)
 b, n = blocks_by_day(events("msoc")); COUNTS["msoc"] = n
-section("msoc", "Men's Soccer", [note("NCAA College Cup", "Semifinals Fri., Dec. 11; final Mon., Dec. 14. Full bracket on the Brackets page.")] + b)
+section("msoc", "Men's Soccer", [lst("NCAA College Cup", ["Semifinals Fri., Dec. 11", "Final Mon., Dec. 14"])] + b)
 b, n = blocks_by_day(events("wsoc")); COUNTS["wsoc"] = n
-section("wsoc", "Women's Soccer", [note("NCAA College Cup", "Semifinals Thu., Dec. 10; final Sun., Dec. 13. Full bracket on the Brackets page.")] + b)
+section("wsoc", "Women's Soccer", [lst("NCAA College Cup", ["Semifinals Thu., Dec. 10", "Final Sun., Dec. 13"])] + b)
 b1, n1 = blocks_by_day(events("mhky"), "Men"); b2, n2 = blocks_by_day(events("whky"), "Women"); COUNTS["hockey"] = n1 + n2
 section("hockey", "Ice Hockey", b1 + b2)
-section("coming", "Coming Up", [
-    note("Indoor track & field", "The 2027 indoor season is under way; NCAA Division I Championships March 12-13 at Randal Tyson Track Center, Fayetteville, Ark."),
-    note("Gymnastics", "Women's and men's seasons open in January; NCAA Championships in April."),
-    note("Spring sports", "Baseball, softball, lacrosse, men's volleyball, beach volleyball, rowing and outdoor track begin in January-March.")])
+section("coming", "Coming Up", [lst("Dates", [
+    "Gymnastics seasons open in January",
+    "NCAA Indoor Track and Field Championships: March 12-13, Fayetteville, Ark.",
+    "NCAA Gymnastics Championships: April"])])
 
 TODAY_SRC = [("Football", None), ("Men's Basketball", "mbb"), ("Women's Basketball", "wbb"), ("Women's Volleyball", "vb"),
              ("Men's Soccer", "msoc"), ("Women's Soccer", "wsoc"), ("Men's Hockey", "mhky"), ("Women's Hockey", "whky")]
@@ -184,11 +184,11 @@ page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="wrap">
 <header class="mast"><div class="kick">The Agate Page · Every NCAA sport in season</div><h1>College Scoreboard</h1>
-<div class="dateline"><span>{TODAY.strftime('%A, %B %-d, %Y')}</span><span>All times Central</span><span>Updated {stamp}</span></div></header>
+<div class="dateline"><span>{TODAY.strftime('%A, %B %-d, %Y')}</span><span>Updated {stamp}</span></div></header>
 <nav><a href="/agates/" style="font-weight:700">← Hub</a>{nav}</nav>
 <div class="filter"><input id="q" type="search" placeholder="Find a school (e.g., Nebraska, Duke)…" aria-label="Filter by school"></div>
 <main>{body}</main>
-<footer><p><b>Sources.</b> Scores, schedules, polls and football standings: ESPN public scoreboard data. Rankings shown are those listed with each game. The page rebuilds every hour; sports outside the ESPN feed return when their seasons resume.</p></footer>
+<footer><p>Source: ESPN.</p></footer>
 </div>
 <script>
 const q=document.getElementById("q");

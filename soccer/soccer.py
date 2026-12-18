@@ -444,8 +444,7 @@ def standings(RES, slug, title="", big=False, short=True):
         lg = "".join(f'<span class="key"><span class="sw" style="background:{e_(c)}"></span>{e_(k)}</span>' for k, c in legend.items())
         name = ch.get("name") or ""
         head = (title + " — " + name) if (title and len(groups) > 1) else (title or name)
-        out.append(f'<div class="blk {"wide" if big else ""}"><h3>{e_(head)}</h3><table class="st"><tr>{th}</tr>{"".join(rows)}</table>'
-                   + (f'<div class="legend">{lg}</div>' if lg else "") + "</div>")
+        out.append(f'<div class="blk {"wide" if big else ""}"><h3>{e_(head)}</h3><table class="st"><tr>{th}</tr>{"".join(rows)}</table></div>')
     return out
 
 # ======================= page shell =======================
@@ -498,7 +497,7 @@ def page(tabs, filename):
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
 <style>{css}</style></head><body><div class="wrap">
 <header class="mast"><div class="kick">The Agate Page · Club and international soccer</div><h1>Soccer</h1>
-<div class="dateline"><span>{dl}</span><span>All times Central</span><span>Updated {stamp}</span></div>
+<div class="dateline"><span>{dl}</span><span>Updated {stamp}</span></div>
 <div class="tabs">{tabbar}</div>
 <div class="xlinks"><a href="{HUB}" target="_top">Nick\u2019s stuff</a></div></header>
 <div class="filter"><input id="q" type="search" placeholder="Find a team (e.g., Arsenal, Mexico)…" aria-label="Filter by team"></div>
@@ -568,7 +567,6 @@ def build_intl():
         evs.sort(key=lambda g: g["when"])
         counts[sid] = len(evs)
         parts = []
-        if blurb: parts.append(f'<p class="lede">{blurb}</p>')
         win = [g for g in evs if w0 <= g["when"].date() <= w1 and sid not in ("u17", "women")]
         rest = [g for g in evs if g not in win]
         cur = [g for g in rest if g["when"].date() < dt.date.fromisoformat(NEXT_MEN[0])]
@@ -607,11 +605,7 @@ def build_intl():
                     + f'<div class="g note">Women\'s window: {fmt_range(*NEXT_WOMEN)}. Men\'s: Dec. 9–Jan. 20 and Mar. 25–30.</div>'))
     sections.insert(0, ("now", "Now & Next", '<div class="cols">' + "".join(lead) + "</div>"))
     ttl = sum(1 for sid in counts for _ in range(counts[sid]))
-    footer = (f'<p><b>Sources.</b> Scores, goalscorers, schedules, U.S. TV and standings: ESPN public scoreboard data. '
-              f'Standings are ESPN\'s order; the colored edge marks the qualification or relegation zone named under each table. '
-              f'Official tiebreakers can differ. TV is shown only where ESPN lists a U.S. broadcaster.</p>'
-              f'<p>This page is refreshed after each international window and while tournaments are in progress. '
-              f'International games, standings and dates of the next windows are set per window.</p>')
+    footer = '<p>Source: ESPN.</p>'
     print("intl | games:", counts, "| errors:", len(errs))
     return dict(id="intl", label="International", dateline=f"{WINDOW_NAME}: {fmt_range(*WINDOW)}", sections=sections, footer=footer)
 
@@ -682,20 +676,15 @@ def build_club():
             counts["fest|" + slug] = len(fe)
         if fall:
             fall.sort(key=lambda x: x[1]["when"])
-            fblks = [blk("U.S. TV", "".join(f'<div class="note"><b>{e_(nm)}.</b> {e_((lambda t: t[:1].upper() + t[1:])(FEST_NOTES[sl].split(": ", 1)[1] if FEST_NOTES[sl].split(":")[0] == nm else FEST_NOTES[sl]))}</div>' for sl, nm in FEST_LEAGUES))]
-            fblks.append(blk("Printable", '<div class="note"><a href="../festive/festive-fixtures-2026-27.pdf">One-page PDF, in kickoff order</a> (as of Dec. 10; times can change).</div>'))
+            fblks = [blk("Printable", '<div class="note"><a href="../festive/festive-fixtures-2026-27.pdf">One-page PDF</a></div>')]
             for dy in sorted({g["when"].date() for _, g in fall}):
                 fblks.append(blk(day_label(dy), "".join(fmt_sched(g, show_group=False, label=lb) for lb, g in fall if g["when"].date() == dy)))
             tsec.append(("festive", "Festive Fixtures", '<div class="cols">' + "".join(fblks) + "</div>"))
     sections[0:0] = tsec
-    footer = (f'<p><b>Sources.</b> Scores, goalscorers, fixtures, U.S. TV and tables: ESPN public scoreboard data. '
-              f'Festive fixtures ({fmt_range(*FEST)}) are the Premier League, Championship, La Liga, Serie A and Bundesliga (MLS is in its offseason); where ESPN lists no U.S. channel, the league\'s U.S. rights holder is shown from NBC Sports, USA Sports/Bundesliga, ESPN, Paramount+ and beIN announcements, so check the channel closer to kickoff. '
-              f'Results cover the last {BACK} days and fixtures the next {AHEAD}. Tables are ESPN\'s order; the colored edge marks the zone named under each table. '
-              f'TV is shown where ESPN lists a U.S. broadcaster; Liga MX channels are added by hand from WorldSoccerTalk\'s listing (ESPN has none), so confirm before kickoff.</p>'
-              '')
+    footer = '<p>Source: ESPN; Liga MX TV, WorldSoccerTalk.</p>'
     print("club | games:", sum(counts.values()), "| leagues with games:", sum(1 for v in counts.values() if v),
           "| empty:", [k for k, v in counts.items() if not v], "| errors:", len(errs))
-    return dict(id="club", label="Club", dateline=TODAY.strftime("%A, %B %-d, %Y") + f" · results {BACK} days back, fixtures {AHEAD} ahead",
+    return dict(id="club", label="Club", dateline=TODAY.strftime("%A, %B %-d, %Y"),
                 sections=sections, footer=footer)
 
 # Both tabs are always rebuilt (one page). Club first = default tab.

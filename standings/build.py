@@ -157,13 +157,7 @@ def stand_section(key, title, intro):
     n = sum(len(r) for _, r in g)
     if not g:
         return None, ids
-    idle = any("Independent" not in c and not any(sum(wl(r[1])) for r in rows) for c, rows in g)
-    order = ("Sorted by conference record, then overall; official tiebreakers can differ." +
-             (" Conferences that have not begun league play are listed by overall record." if idle else "")) if started else \
-        "Conference play has not begun, so teams are listed by overall record."
-    confs = len({c.split(" · ")[0] for c, _ in g if "Independent" not in c})
-    return (f'<section><h2>{E(title)}</h2><p class="d">{n} teams in {confs} conferences{intro}. {order} '
-            f'{THROUGH}. Source: ESPN.</p><div class="ag">{stand_tables(g, started)}</div></section>'), ids
+    return (f'<section><h2>{E(title)}</h2><p class="d">{THROUGH}.</p><div class="ag">{stand_tables(g, started)}</div></section>'), ids
 
 
 fbs_html, _ = stand_section("st|FBS", "FBS standings", " plus independents")
@@ -207,9 +201,8 @@ def kenpom_live():
         f'<table><caption>{E(c)} · avg {round(sum(r[0] for r in t) / len(t))}</caption><tr><th>#</th><th></th><th>All</th></tr>'
         + "".join(f'<tr><td class="rk">{r[0]}</td><td class="nm">{E(r[1])}</td><td>{E(r[2])}</td></tr>' for r in t)
         + "</table>" for c, t in confs)
-    return (f'<section><h2>KenPom rankings by conference</h2><p class="d">All {len(rows)} Division I teams, ranked '
-            f'within each conference by KenPom (kenpom.com) rating. Conferences are ordered by average team rank, shown '
-            f'in each heading. Overall record. As of {longdate(TODAY)}.</p><div class="ag">{tables}</div></section>')
+    return (f'<section><h2>KenPom rankings by conference</h2><p class="d">As of {longdate(TODAY)}.</p>'
+            f'<div class="ag">{tables}</div></section>')
 
 
 def kenpom_carried():
@@ -317,19 +310,14 @@ if fbs_g or fcs_g:
     for lab, gs in (("FBS", fbs_g), ("FCS", fcs_g)):
         if gs:
             parts.append(f'<h3>{lab} &middot; {len(gs)} game{"s" * (len(gs) != 1)}</h3><div class="ag wide">{sched_tables(gs, True)}</div>')
-    fsched = (f'<section><h2>Football schedule</h2><p class="d">{span(fbs_g + fcs_g)}. Times Central; &ldquo;vs.&rdquo; '
-              f'marks a neutral site. TV listing is the first network ESPN shows. Rankings as listed by ESPN. '
-              f'Source: ESPN.</p>{"".join(parts)}</section>')
+    fsched = (f'<section><h2>Football schedule</h2><p class="d">{span(fbs_g + fcs_g)}.</p>{"".join(parts)}</section>')
 else:
-    fsched = ('<section><h2>Football schedule</h2><p class="d">No FBS or FCS games in the next seven days. '
-              'Source: ESPN.</p></section>')
+    fsched = ('<section><h2>Football schedule</h2><p class="d">No FBS or FCS games in the next seven days.</p></section>')
 
 bb_g = games("bb", d1_only=True)
-bsched = (f'<section><h2>Men’s basketball schedule</h2><p class="d">{span(bb_g)}. Division I vs. Division I games '
-          f'only; times Central; &ldquo;vs.&rdquo; marks a neutral site. TV listing is the first network ESPN shows. '
-          f'Rankings as listed by ESPN. Source: ESPN.</p><div class="ag wide">{sched_tables(bb_g)}</div></section>'
+bsched = (f'<section><h2>Men’s basketball schedule</h2><p class="d">{span(bb_g)}.</p><div class="ag wide">{sched_tables(bb_g)}</div></section>'
           if bb_g else '<section><h2>Men’s basketball schedule</h2><p class="d">No Division I games in the next '
-          'four days. Source: ESPN.</p></section>')
+          'four days.</p></section>')
 
 
 # ---------- page ----------
@@ -347,7 +335,7 @@ ON, HIDE = ' class="on"', ' style="display:none"'
 buttons = "".join(f'<button{ON if i == 0 else ""} data-t="{t}">{E(lab)}</button>' for i, (t, lab, _) in enumerate(tabs))
 pages = "".join(f'<div id="{t}" class="pg"{"" if i == 0 else HIDE}>{body}</div>\n'
                 for i, (t, _, body) in enumerate(tabs))
-page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>College Standings &amp; Schedule — {E(stamp)}</title><style>{css}</style></head><body><div class="w"><div class="mast"><h1>College Standings &amp; Schedule</h1><div>{E(stamp)} · Updated {upd} Central · FBS, FCS and men&#8217;s basketball</div></div><div class="tabs">{buttons}</div>{pages}</div><script>(function(){{var bs=document.querySelectorAll('.tabs button'),ps=document.querySelectorAll('.pg');function show(t,top){{bs.forEach(function(x){{x.classList.toggle('on',x.dataset.t===t)}});ps.forEach(function(p){{p.style.display=p.id===t?'':'none'}});if(top)window.scrollTo(0,0)}}bs.forEach(function(b){{b.onclick=function(){{show(b.dataset.t,1);history.replaceState(null,'','#'+b.dataset.t)}}}});var h=location.hash.slice(1);if(document.getElementById(h))show(h)}})();</script></body></html>"""
+page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>College Standings &amp; Schedule — {E(stamp)}</title><style>{css}</style></head><body><div class="w"><div class="mast"><h1>College Standings &amp; Schedule</h1><div>{E(stamp)} · Updated {upd} · Source: ESPN</div></div><div class="tabs">{buttons}</div>{pages}</div><script>(function(){{var bs=document.querySelectorAll('.tabs button'),ps=document.querySelectorAll('.pg');function show(t,top){{bs.forEach(function(x){{x.classList.toggle('on',x.dataset.t===t)}});ps.forEach(function(p){{p.style.display=p.id===t?'':'none'}});if(top)window.scrollTo(0,0)}}bs.forEach(function(b){{b.onclick=function(){{show(b.dataset.t,1);history.replaceState(null,'','#'+b.dataset.t)}}}});var h=location.hash.slice(1);if(document.getElementById(h))show(h)}})();</script></body></html>"""
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(page)
 print(f"Standings: wrote {OUT} ({len(page)//1024} KB); FBS/FCS games {len(fbs_g)}/{len(fcs_g)}, "

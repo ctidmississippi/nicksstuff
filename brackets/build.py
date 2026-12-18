@@ -65,7 +65,7 @@ def fmt_when(g):
         extra = f" · {g['pens'][0]} {g['pens'][1]} pens" if g.get("pens") else ""
         return d + " · Final" + extra
     if g["state"] == "in": return d + " · " + g["detail"] + " · live"
-    return d + " · " + fmt_time(w) + " CT"
+    return d + " · " + fmt_time(w)
 
 # ---------- tree ----------
 def mk(g=None, teams=None, kids=None, when=""):
@@ -189,10 +189,10 @@ def soccer(sp, order, final_when_default):
     sem_times = []
     root = top(roots, order, [fw], fw)
     return tree(root, ["First round", "Second round", "Third round", "Quarterfinals", "Semifinals", "Final"]), len(kn)
-mh, mn = soccer("soccer/usa.ncaa.m.1", [], "Mon, Dec. 14 · 6 p.m. CT")
+mh, mn = soccer("soccer/usa.ncaa.m.1", [], "Mon, Dec. 14 · 6 p.m.")
 wh, wn = soccer("soccer/usa.ncaa.w.1", [], "Sun, Dec. 13 · time TBA")
-secs.append(("msoc", "Men's Soccer", "NCAA DI tournament · 48 teams · semifinals Friday, Dec. 11; final Monday, Dec. 14. Numbers are the NCAA's seeds. Times Central. Scores update with each build.", mh))
-secs.append(("wsoc", "Women's Soccer", "NCAA DI tournament · 64 teams · semifinals Thursday, Dec. 10; final Sunday, Dec. 13. Numbers are the NCAA's seeds. Times Central.", wh))
+secs.append(("msoc", "Men's Soccer", "Semifinals Friday, Dec. 11; final Monday, Dec. 14.", mh))
+secs.append(("wsoc", "Women's Soccer", "Semifinals Thursday, Dec. 10; final Sunday, Dec. 13.", wh))
 
 # --- D2 / D3 / FCS football
 def football(name, order, slot_times, final_when, seeds=None, heads=None):
@@ -217,10 +217,10 @@ kn = [g for g in fcs_pool if known(g)]; ph = sorted([g for g in fcs_pool if not 
 roots = link(kn)
 fcs_times = [fmt_when(g) for g in ph if "Semifinal" in g["head"]] or ["Sat, Dec. 19", "Sat, Dec. 19"]
 fcs_h = tree(top(roots, ["Montana St.", "Mercer", "Stephen F. Austin", "Austin Peay", "South Dakota St.", "Youngstown", "Tarleton", "South Dakota"],
-                 fcs_times + [], "Mon, Jan. 11 · 6:30 p.m. CT · Nashville"), FH)
-secs.append(("d2", "Division II Football", "28-team playoff · semifinals Saturday, Dec. 12; championship Saturday, Dec. 19 in McKinney, Texas. Seeds are the NCAA's regional seeds. Times Central.", d2h))
-secs.append(("d3", "Division III Football", "32-team playoff · quarterfinals Saturday, Dec. 12; semifinals Dec. 19; Stagg Bowl Saturday, Jan. 3. The semifinal pairing follows the NCAA bracket quadrants. Times Central.", d3h))
-secs.append(("fcs", "FCS Football", "24-team playoff · quarterfinals Dec. 11–12; semifinals Saturday, Dec. 19; championship Monday, Jan. 11 in Nashville. Seeds 1–16 are the NCAA's. Semifinal pairings follow the standard bracket line (1/8 with 4/5, 2/7 with 3/6) and will be confirmed when the NCAA posts them.", fcs_h))
+                 fcs_times + [], "Mon, Jan. 11 · 6:30 p.m. · Nashville"), FH)
+secs.append(("d2", "Division II Football", "Semifinals Saturday, Dec. 12; championship Saturday, Dec. 19, McKinney, Texas.", d2h))
+secs.append(("d3", "Division III Football", "Quarterfinals Saturday, Dec. 12; semifinals Dec. 19; Stagg Bowl Saturday, Jan. 3, Salem, Va.", d3h))
+secs.append(("fcs", "FCS Football", "Quarterfinals Dec. 11–12; semifinals Saturday, Dec. 19; championship Monday, Jan. 11, Nashville.", fcs_h))
 
 # --- CFP
 cfp = pool(has_head("College Football Playoff"), None)
@@ -249,10 +249,10 @@ for g in sf + ch:
     bowl = re.search(r"at the (.+)$", g["head"]); label = bowl.group(1) if bowl else "National Championship"
     sfc += f'<div><div class="m" style="margin:0">{card(game_node(g))[len("<div class=\"m\">"):-len("</div>")]}</div><div class="key" style="margin:4px 0 0">{e(label)}</div></div>'
 cfp_html += '<h3>Semifinals &amp; national championship</h3><div style="display:flex;gap:18px;flex-wrap:wrap">' + sfc + "</div>"
-secs.append(("cfp", "College Football Playoff", "12-team field · first round Dec. 18–19 on campus; quarterfinals Dec. 30 and Jan. 1; semifinals Jan. 14–15; title game Jan. 25 in Las Vegas. Numbers are CFP seeds. The NCAA has not published which quarterfinal winners meet in which semifinal, so the semifinals are left open. Times Central.", cfp_html))
+secs.append(("cfp", "College Football Playoff", "First round Dec. 18–19; quarterfinals Dec. 30 and Jan. 1; semifinals Jan. 14–15; title game Jan. 25, Las Vegas.", cfp_html))
 
 # --- field hockey (finished; kept as published)
-secs.append(("fh","Field Hockey","NCAA DI tournament · Northwestern won the title Sunday, Nov. 22, at Trager Stadium, Louisville.",None))
+secs.append(("fh","Field Hockey","Northwestern won the title Sunday, Nov. 22.",None))
 
 # field hockey: reuse the existing section body verbatim
 fh = open(os.path.join(HERE, "fh.html")).read()
@@ -267,9 +267,8 @@ now = dt.datetime.now(CT).strftime("%-I:%M %p CT, %b. %-d")
 agnav = open(os.path.join(HERE, "agnav.html")).read()
 page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>College Brackets</title>
 <style>{open(os.path.join(HERE, "style.css")).read()}</style></head><body><div class="wrap">
-<h1>College Brackets</h1><div class="sub">Every bracket in play right now · all rounds · updated {now}</div>
+<h1>College Brackets</h1><div class="sub">Updated {now}</div>
 <nav><a href="/agates/">Hub</a>{navlinks}<a href="/football/">Football list</a></nav>{body}
-<div class="note"><b>Not yet set:</b> DII and DIII basketball brackets arrive in March. Tennis singles and doubles draws are left off because the ITA bars reuse of its draw data without permission. Sources: ESPN scoreboard (pairings, scores, times); NCAA.com (seeds, dates). Everything is Central time.</div>
-</div>{agnav}</body></html>'''
+<div class="note">Source: ESPN and NCAA.com.</div>{agnav}</body></html>'''
 open(os.path.join(HERE, "index.html"), "w").write(page)
 print("ok", len(page), "men", mn, "women", wn)

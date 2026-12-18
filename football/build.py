@@ -60,7 +60,7 @@ now = NOW.strftime("%-I:%M %p CT, %b. %-d")
 css = open(os.path.join(HERE, "style.css")).read()
 page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>This Week's Football</title>
 <style>{css}</style></head><body><div class="wrap">
-<h1>This Week's Football</h1><div class="sub">{total} games · yesterday through next week · all times Central · updated {now}</div>
+<h1>This Week's Football</h1><div class="sub">Updated {now}</div>
 <nav><a href="/agates/">Hub</a>{nav}<a href="/brackets/">Brackets</a><a href="/bowl/">Bowls</a></nav>
 <input id="q" type="search" placeholder="Find a school…" aria-label="Filter by school">
 {body}
