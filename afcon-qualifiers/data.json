@@ -1,0 +1,1571 @@
+{
+ "as_of": "2026-12-18",
+ "finals": {
+  "name": "2027 Africa Cup of Nations",
+  "start": "2027-06-19",
+  "end": "2027-07-17",
+  "hosts": "Kenya, Tanzania and Uganda",
+  "teams": 24
+ },
+ "tv_us": "beIN Sports",
+ "window": "March 24 and 28, 2027",
+ "groups": {
+  "A": {
+   "teams": [
+    "Morocco",
+    "Gabon",
+    "Niger",
+    "Lesotho"
+   ]
+  },
+  "B": {
+   "teams": [
+    "Egypt",
+    "Angola",
+    "Malawi",
+    "South Sudan"
+   ]
+  },
+  "C": {
+   "teams": [
+    "Ivory Coast",
+    "Ghana",
+    "Gambia",
+    "Somalia"
+   ]
+  },
+  "D": {
+   "teams": [
+    "South Africa",
+    "Guinea",
+    "Kenya",
+    "Eritrea"
+   ],
+   "host": "Kenya"
+  },
+  "E": {
+   "teams": [
+    "DR Congo",
+    "Equatorial Guinea",
+    "Sierra Leone",
+    "Zimbabwe"
+   ]
+  },
+  "F": {
+   "teams": [
+    "Burkina Faso",
+    "Benin",
+    "Mauritania",
+    "Central African Republic"
+   ]
+  },
+  "G": {
+   "teams": [
+    "Cameroon",
+    "Comoros",
+    "Namibia",
+    "Congo"
+   ]
+  },
+  "H": {
+   "teams": [
+    "Tunisia",
+    "Uganda",
+    "Libya",
+    "Botswana"
+   ],
+   "host": "Uganda"
+  },
+  "I": {
+   "teams": [
+    "Algeria",
+    "Zambia",
+    "Togo",
+    "Burundi"
+   ]
+  },
+  "J": {
+   "teams": [
+    "Senegal",
+    "Mozambique",
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  "K": {
+   "teams": [
+    "Mali",
+    "Cape Verde",
+    "Rwanda",
+    "Liberia"
+   ]
+  },
+  "L": {
+   "teams": [
+    "Nigeria",
+    "Madagascar",
+    "Tanzania",
+    "Guinea-Bissau"
+   ],
+   "host": "Tanzania"
+  }
+ },
+ "prelim_out": [
+  "Chad",
+  "Djibouti",
+  "Eswatini",
+  "Mauritius",
+  "Sao Tome and Principe",
+  "Seychelles"
+ ],
+ "matches": [
+  {
+   "group": "A",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "10:00",
+   "home": "Niger",
+   "away": "Lesotho",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "A",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "14:00",
+   "home": "Morocco",
+   "away": "Gabon",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "A",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "08:00",
+   "home": "Lesotho",
+   "away": "Morocco",
+   "hs": 0,
+   "as": 2
+  },
+  {
+   "group": "A",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "14:00",
+   "home": "Gabon",
+   "away": "Niger",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "A",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "10:00",
+   "home": "Gabon",
+   "away": "Lesotho",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "A",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "14:00",
+   "home": "Morocco",
+   "away": "Niger",
+   "hs": 5,
+   "as": 1
+  },
+  {
+   "group": "A",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "07:00",
+   "home": "Lesotho",
+   "away": "Gabon",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "A",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "14:00",
+   "home": "Niger",
+   "away": "Morocco",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "A",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Gabon",
+   "away": "Morocco",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "A",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Lesotho",
+   "away": "Niger",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "A",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Morocco",
+   "away": "Lesotho",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "A",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Niger",
+   "away": "Gabon",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "B",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "11:00",
+   "home": "Malawi",
+   "away": "South Sudan",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "B",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "14:00",
+   "home": "Egypt",
+   "away": "Angola",
+   "hs": 0,
+   "as": 0
+  },
+  {
+   "group": "B",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "08:00",
+   "home": "South Sudan",
+   "away": "Egypt",
+   "hs": 0,
+   "as": 5
+  },
+  {
+   "group": "B",
+   "md": 2,
+   "date": "2026-10-06",
+   "time": "14:00",
+   "home": "Angola",
+   "away": "Malawi",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "B",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "13:00",
+   "home": "Egypt",
+   "away": "Malawi",
+   "hs": 5,
+   "as": 0
+  },
+  {
+   "group": "B",
+   "md": 3,
+   "date": "2026-11-14",
+   "time": "13:00",
+   "home": "Angola",
+   "away": "South Sudan",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "B",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "07:00",
+   "home": "Malawi",
+   "away": "Egypt",
+   "hs": 0,
+   "as": 0
+  },
+  {
+   "group": "B",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "07:00",
+   "home": "South Sudan",
+   "away": "Angola",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "B",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Angola",
+   "away": "Egypt",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "B",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "South Sudan",
+   "away": "Malawi",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "B",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Egypt",
+   "away": "South Sudan",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "B",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Malawi",
+   "away": "Angola",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "C",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "14:00",
+   "home": "Ivory Coast",
+   "away": "Ghana",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "C",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "11:00",
+   "home": "Gambia",
+   "away": "Somalia",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "C",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "11:00",
+   "home": "Ghana",
+   "away": "Gambia",
+   "hs": 2,
+   "as": 4
+  },
+  {
+   "group": "C",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "14:00",
+   "home": "Somalia",
+   "away": "Ivory Coast",
+   "hs": 0,
+   "as": 2
+  },
+  {
+   "group": "C",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "09:00",
+   "home": "Ghana",
+   "away": "Somalia",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "C",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "13:00",
+   "home": "Ivory Coast",
+   "away": "Gambia",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "C",
+   "md": 4,
+   "date": "2026-11-16",
+   "time": "09:00",
+   "home": "Somalia",
+   "away": "Ghana",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "C",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "10:00",
+   "home": "Gambia",
+   "away": "Ivory Coast",
+   "hs": 2,
+   "as": 2
+  },
+  {
+   "group": "C",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Ghana",
+   "away": "Ivory Coast",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "C",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Somalia",
+   "away": "Gambia",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "C",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Gambia",
+   "away": "Ghana",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "C",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Ivory Coast",
+   "away": "Somalia",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "D",
+   "md": 1,
+   "date": "2026-09-26",
+   "time": "08:00",
+   "home": "Kenya",
+   "away": "Eritrea",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "D",
+   "md": 1,
+   "date": "2026-09-26",
+   "time": "08:00",
+   "home": "South Africa",
+   "away": "Guinea",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "D",
+   "md": 2,
+   "date": "2026-09-30",
+   "time": "11:00",
+   "home": "Eritrea",
+   "away": "South Africa",
+   "hs": 0,
+   "as": 5
+  },
+  {
+   "group": "D",
+   "md": 2,
+   "date": "2026-10-01",
+   "time": "11:00",
+   "home": "Guinea",
+   "away": "Kenya",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "D",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "11:00",
+   "home": "Guinea",
+   "away": "Eritrea",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "D",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "10:00",
+   "home": "South Africa",
+   "away": "Kenya",
+   "hs": 2,
+   "as": 2
+  },
+  {
+   "group": "D",
+   "md": 4,
+   "date": "2026-11-16",
+   "time": "10:00",
+   "home": "Eritrea",
+   "away": "Guinea",
+   "hs": 1,
+   "as": 3
+  },
+  {
+   "group": "D",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "10:00",
+   "home": "Kenya",
+   "away": "South Africa",
+   "hs": 1,
+   "as": 2
+  },
+  {
+   "group": "D",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Eritrea",
+   "away": "Kenya",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "D",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Guinea",
+   "away": "South Africa",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "D",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Kenya",
+   "away": "Guinea",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "D",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "South Africa",
+   "away": "Eritrea",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "E",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "11:00",
+   "home": "DR Congo",
+   "away": "Equatorial Guinea",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "E",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "14:00",
+   "home": "Sierra Leone",
+   "away": "Zimbabwe",
+   "hs": 2,
+   "as": 3
+  },
+  {
+   "group": "E",
+   "md": 2,
+   "date": "2026-09-28",
+   "time": "11:00",
+   "home": "Equatorial Guinea",
+   "away": "Sierra Leone",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "E",
+   "md": 2,
+   "date": "2026-09-28",
+   "time": "11:00",
+   "home": "Zimbabwe",
+   "away": "DR Congo",
+   "hs": 1,
+   "as": 2
+  },
+  {
+   "group": "E",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "10:00",
+   "home": "DR Congo",
+   "away": "Sierra Leone",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "E",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "10:00",
+   "home": "Equatorial Guinea",
+   "away": "Zimbabwe",
+   "hs": 0,
+   "as": 0
+  },
+  {
+   "group": "E",
+   "md": 4,
+   "date": "2026-11-16",
+   "time": "08:00",
+   "home": "Zimbabwe",
+   "away": "Equatorial Guinea",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "group": "E",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "10:00",
+   "home": "Sierra Leone",
+   "away": "DR Congo",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "E",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Equatorial Guinea",
+   "away": "DR Congo",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "E",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Zimbabwe",
+   "away": "Sierra Leone",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "E",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "DR Congo",
+   "away": "Zimbabwe",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "E",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Sierra Leone",
+   "away": "Equatorial Guinea",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "F",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "11:00",
+   "home": "Mauritania",
+   "away": "Central African Republic",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "F",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "14:00",
+   "home": "Burkina Faso",
+   "away": "Benin",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "F",
+   "md": 2,
+   "date": "2026-09-28",
+   "time": "11:00",
+   "home": "Central African Republic",
+   "away": "Burkina Faso",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "F",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "14:00",
+   "home": "Benin",
+   "away": "Mauritania",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "F",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "13:00",
+   "home": "Benin",
+   "away": "Central African Republic",
+   "hs": 4,
+   "as": 1
+  },
+  {
+   "group": "F",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "10:00",
+   "home": "Burkina Faso",
+   "away": "Mauritania",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "F",
+   "md": 4,
+   "date": "2026-11-16",
+   "time": "10:00",
+   "home": "Central African Republic",
+   "away": "Benin",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "F",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "13:00",
+   "home": "Mauritania",
+   "away": "Burkina Faso",
+   "hs": 1,
+   "as": 3
+  },
+  {
+   "group": "F",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Benin",
+   "away": "Burkina Faso",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "F",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Central African Republic",
+   "away": "Mauritania",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "F",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Burkina Faso",
+   "away": "Central African Republic",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "F",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Mauritania",
+   "away": "Benin",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "G",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "08:00",
+   "home": "Namibia",
+   "away": "Congo",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "G",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "14:00",
+   "home": "Cameroon",
+   "away": "Comoros",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "G",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "07:00",
+   "home": "Comoros",
+   "away": "Namibia",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "G",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "14:00",
+   "home": "Congo",
+   "away": "Cameroon",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "G",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "13:00",
+   "home": "Cameroon",
+   "away": "Namibia",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "G",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "07:00",
+   "home": "Comoros",
+   "away": "Congo",
+   "hs": 0,
+   "as": 0
+  },
+  {
+   "group": "G",
+   "md": 4,
+   "date": "2026-11-16",
+   "time": "07:00",
+   "home": "Namibia",
+   "away": "Cameroon",
+   "hs": 0,
+   "as": 3
+  },
+  {
+   "group": "G",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "13:00",
+   "home": "Congo",
+   "away": "Comoros",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "G",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Comoros",
+   "away": "Cameroon",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "G",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Congo",
+   "away": "Namibia",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "G",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Cameroon",
+   "away": "Congo",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "G",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Namibia",
+   "away": "Comoros",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "H",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "11:00",
+   "home": "Libya",
+   "away": "Botswana",
+   "hs": 2,
+   "as": 2
+  },
+  {
+   "group": "H",
+   "md": 1,
+   "date": "2026-09-24",
+   "time": "14:00",
+   "home": "Tunisia",
+   "away": "Uganda",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "H",
+   "md": 2,
+   "date": "2026-09-28",
+   "time": "14:00",
+   "home": "Botswana",
+   "away": "Tunisia",
+   "hs": 2,
+   "as": 2
+  },
+  {
+   "group": "H",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "11:00",
+   "home": "Uganda",
+   "away": "Libya",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "H",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "10:00",
+   "home": "Tunisia",
+   "away": "Libya",
+   "hs": 0,
+   "as": 2
+  },
+  {
+   "group": "H",
+   "md": 3,
+   "date": "2026-11-14",
+   "time": "10:00",
+   "home": "Uganda",
+   "away": "Botswana",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "H",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "10:00",
+   "home": "Libya",
+   "away": "Tunisia",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "H",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "13:00",
+   "home": "Botswana",
+   "away": "Uganda",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "H",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Botswana",
+   "away": "Libya",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "H",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Uganda",
+   "away": "Tunisia",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "H",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Libya",
+   "away": "Uganda",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "H",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Tunisia",
+   "away": "Botswana",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "I",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "11:00",
+   "home": "Togo",
+   "away": "Burundi",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "I",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "14:00",
+   "home": "Algeria",
+   "away": "Zambia",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "I",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "08:00",
+   "home": "Burundi",
+   "away": "Algeria",
+   "hs": 2,
+   "as": 2
+  },
+  {
+   "group": "I",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "11:00",
+   "home": "Zambia",
+   "away": "Togo",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "I",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "07:00",
+   "home": "Zambia",
+   "away": "Burundi",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "I",
+   "md": 3,
+   "date": "2026-11-14",
+   "time": "13:00",
+   "home": "Algeria",
+   "away": "Togo",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "I",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "07:00",
+   "home": "Burundi",
+   "away": "Zambia",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "I",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "10:00",
+   "home": "Togo",
+   "away": "Algeria",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "group": "I",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Burundi",
+   "away": "Togo",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "I",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Zambia",
+   "away": "Algeria",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "I",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Algeria",
+   "away": "Burundi",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "I",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Togo",
+   "away": "Zambia",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "J",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "08:00",
+   "home": "Mozambique",
+   "away": "Senegal",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "J",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "08:00",
+   "home": "Sudan",
+   "away": "Ethiopia",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "group": "J",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "08:00",
+   "home": "Ethiopia",
+   "away": "Senegal",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "J",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "08:00",
+   "home": "Mozambique",
+   "away": "Sudan",
+   "hs": 4,
+   "as": 1
+  },
+  {
+   "group": "J",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "13:00",
+   "home": "Senegal",
+   "away": "Sudan",
+   "hs": 4,
+   "as": 1
+  },
+  {
+   "group": "J",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "07:00",
+   "home": "Mozambique",
+   "away": "Ethiopia",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "J",
+   "md": 4,
+   "date": "2026-11-16",
+   "time": "07:00",
+   "home": "Sudan",
+   "away": "Senegal",
+   "hs": 2,
+   "as": 4
+  },
+  {
+   "group": "J",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "07:00",
+   "home": "Ethiopia",
+   "away": "Mozambique",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "J",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Ethiopia",
+   "away": "Sudan",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "J",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Senegal",
+   "away": "Mozambique",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "J",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Senegal",
+   "away": "Ethiopia",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "J",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Sudan",
+   "away": "Mozambique",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "K",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "11:00",
+   "home": "Rwanda",
+   "away": "Liberia",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "K",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "14:00",
+   "home": "Mali",
+   "away": "Cape Verde",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "K",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "11:00",
+   "home": "Cape Verde",
+   "away": "Rwanda",
+   "hs": 1,
+   "as": 2
+  },
+  {
+   "group": "K",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "14:00",
+   "home": "Liberia",
+   "away": "Mali",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "group": "K",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "10:00",
+   "home": "Cape Verde",
+   "away": "Liberia",
+   "hs": 4,
+   "as": 2
+  },
+  {
+   "group": "K",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "13:00",
+   "home": "Mali",
+   "away": "Rwanda",
+   "hs": 3,
+   "as": 2
+  },
+  {
+   "group": "K",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "13:00",
+   "home": "Liberia",
+   "away": "Cape Verde",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "K",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "13:00",
+   "home": "Rwanda",
+   "away": "Mali",
+   "hs": 0,
+   "as": 2
+  },
+  {
+   "group": "K",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Cape Verde",
+   "away": "Mali",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "K",
+   "md": 5,
+   "date": "2027-03-24",
+   "time": null,
+   "home": "Liberia",
+   "away": "Rwanda",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "K",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Mali",
+   "away": "Liberia",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "K",
+   "md": 6,
+   "date": "2027-03-28",
+   "time": null,
+   "home": "Rwanda",
+   "away": "Cape Verde",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "L",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "08:00",
+   "home": "Tanzania",
+   "away": "Guinea-Bissau",
+   "hs": 0,
+   "as": 2
+  },
+  {
+   "group": "L",
+   "md": 1,
+   "date": "2026-09-25",
+   "time": "11:00",
+   "home": "Nigeria",
+   "away": "Madagascar",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "group": "L",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "09:00",
+   "home": "Madagascar",
+   "away": "Tanzania",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "L",
+   "md": 2,
+   "date": "2026-09-29",
+   "time": "11:00",
+   "home": "Guinea-Bissau",
+   "away": "Nigeria",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "group": "L",
+   "md": 3,
+   "date": "2026-11-12",
+   "time": "10:00",
+   "home": "Madagascar",
+   "away": "Guinea-Bissau",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "group": "L",
+   "md": 3,
+   "date": "2026-11-13",
+   "time": "10:00",
+   "home": "Nigeria",
+   "away": "Tanzania",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "group": "L",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "07:00",
+   "home": "Tanzania",
+   "away": "Nigeria",
+   "hs": 0,
+   "as": 0
+  },
+  {
+   "group": "L",
+   "md": 4,
+   "date": "2026-11-17",
+   "time": "10:00",
+   "home": "Guinea-Bissau",
+   "away": "Madagascar",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "group": "L",
+   "md": 5,
+   "date": null,
+   "time": null,
+   "home": "Guinea-Bissau",
+   "away": "Tanzania",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "L",
+   "md": 5,
+   "date": null,
+   "time": null,
+   "home": "Madagascar",
+   "away": "Nigeria",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "L",
+   "md": 6,
+   "date": null,
+   "time": null,
+   "home": "Nigeria",
+   "away": "Guinea-Bissau",
+   "hs": null,
+   "as": null
+  },
+  {
+   "group": "L",
+   "md": 6,
+   "date": null,
+   "time": null,
+   "home": "Tanzania",
+   "away": "Madagascar",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "qualified": [
+  "Morocco",
+  "Senegal",
+  "Benin",
+  "Burkina Faso",
+  "Cameroon",
+  "Mali"
+ ]
+}
