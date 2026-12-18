@@ -1,5 +1,5 @@
 {
- "as_of": "Dec. 14, 2026",
+ "as_of": "Dec. 17, 2026",
  "heisman": "Jeremiah Smith, Ohio State (2026)",
  "notes": [
   [
@@ -205,7 +205,7 @@
    "St. Louis"
   ],
   [
-   "2027-03-21",
+   "2027-03-23",
    "",
    "Women's hockey final",
    "Duluth"
@@ -284,9 +284,9 @@
   ],
   [
    "2027-05-20",
-   "",
-   "Softball regionals begin",
-   ""
+   "2027-05-23",
+   "Softball regionals",
+   "Campus sites"
   ],
   [
    "2027-05-20",
@@ -305,6 +305,12 @@
    "2027-05-29",
    "Outdoor track first rounds",
    ""
+  ],
+  [
+   "2027-05-27",
+   "2027-05-30",
+   "Softball super regionals",
+   "Campus sites"
   ],
   [
    "2027-05-28",
@@ -361,7 +367,8 @@
   "Duke, UCLA and ACC releases for the women's soccer and men's water polo finals",
   "Stats Perform (FCS key dates); ESPN public data for polls, rankings and live games",
   "NCAA.com rankings pages (USCHO, NWCA and other polls), fetched each build and checked Dec. 14, 2026",
-  "CSCAA swimming poll (Dec. 10), College Gym News preseason poll, NCAA future championship dates and sites, school and conference schedules"
+  "CSCAA swimming poll (Dec. 10), College Gym News preseason poll, NCAA future championship dates and sites, school and conference schedules",
+  "Dec. 17, 2026: NCAA.org softball and men's ice hockey championship pages; NCAA.org news on the 2027 women's Frozen Four date change (Aug. 31) and the Hartford regional (Sept. 22); Baylor's 2027 schedule release (road-to-OKC dates); olemisssports.com 2027 softball schedule; Wikipedia champions lists and 2026 softball final polls"
  ],
  "sports": [
   [
@@ -499,13 +506,13 @@
        "2027-03-25",
        "2027-03-28",
        "NCAA regionals",
-       ""
+       "Fargo, Loveland, Springfield, Hartford"
       ],
       [
        "2027-04-08",
        "2027-04-10",
        "Frozen Four",
-       "Washington"
+       "Capital One Arena, Washington"
       ]
      ],
      "top": 20
@@ -517,10 +524,10 @@
      "label": "USCHO poll",
      "events": [
       [
-       "2027-03-19",
        "2027-03-21",
+       "2027-03-23",
        "Frozen Four",
-       "Duluth, Minn."
+       "AMSOIL Arena, Duluth, Minn."
       ]
      ],
      "top": 15
@@ -1347,15 +1354,21 @@
       ],
       [
        "2027-05-20",
-       "",
-       "Regionals begin",
-       ""
+       "2027-05-23",
+       "Regionals",
+       "Campus sites"
+      ],
+      [
+       "2027-05-27",
+       "2027-05-30",
+       "Super regionals",
+       "Campus sites"
       ],
       [
        "2027-06-03",
        "2027-06-11",
        "Women's College World Series",
-       "Oklahoma City"
+       "Devon Park, Oklahoma City"
       ]
      ],
      "top": 25
@@ -1594,5 +1607,143 @@
     }
    ]
   ]
- ]
+ ],
+ "vb_final_four": {
+  "semis_date": "2026-12-17",
+  "final_date": "2026-12-20",
+  "site": "Alamodome, San Antonio",
+  "semis": [
+   "Louisville vs. Penn State",
+   "Pitt vs. Wisconsin"
+  ],
+  "results": [],
+  "final": ""
+ },
+ "frozen_four": {
+  "men": {
+   "semis": "2027-04-08",
+   "final": "2027-04-10",
+   "site": "Capital One Arena, Washington",
+   "regionals": [
+    "2027-03-25",
+    "2027-03-28"
+   ],
+   "regional_sites": "Fargo, N.D.; Loveland, Colo.; Springfield, Mass.; Hartford, Conn. (PeoplesBank Arena, Sacred Heart host; moved from Bridgeport)",
+   "regional_note": "Each site's two days TBA",
+   "champ": "Denver (2026), 2-1 over Wisconsin, T-Mobile Arena, Las Vegas. Denver's 11th title.",
+   "next": "2028: United Center, Chicago",
+   "tv": "ESPN networks"
+  },
+  "women": {
+   "semis": "2027-03-21",
+   "final": "2027-03-23",
+   "site": "AMSOIL Arena, Duluth, Minn. (Minnesota Duluth host)",
+   "note": "Moved from March 19 and 21 so all three games air on ESPN's main channels",
+   "champ": "Wisconsin (2026), 3-2 over Ohio State, Pegula Ice Arena, University Park, Pa. Wisconsin's ninth title.",
+   "tv": "ESPN"
+  },
+  "poll_print_top": 10
+ },
+ "wcws": {
+  "start": "2027-06-03",
+  "end": "2027-06-11",
+  "site": "Devon Park, Oklahoma City",
+  "road": [
+   [
+    "2027-05-20",
+    "2027-05-23",
+    "Regionals (64 teams)",
+    "Campus sites"
+   ],
+   [
+    "2027-05-27",
+    "2027-05-30",
+    "Super regionals",
+    "Campus sites"
+   ],
+   [
+    "2027-06-03",
+    "2027-06-11",
+    "Women's College World Series (8 teams)",
+    "Devon Park, Oklahoma City"
+   ]
+  ],
+  "champ": "Texas (2026), 2-0 over Texas Tech in the finals (7-3, 4-1). Texas' second title in a row.",
+  "tv": "ESPN networks",
+  "poll": {
+   "label": "2026 final ESPN.com/USA Softball poll (June 9); no 2027 preseason poll yet",
+   "rows": [
+    [
+     "1",
+     "Texas",
+     "53-12"
+    ],
+    [
+     "2",
+     "Texas Tech",
+     "61-10"
+    ],
+    [
+     "3",
+     "Alabama",
+     "56-9"
+    ],
+    [
+     "4",
+     "Tennessee",
+     "49-12"
+    ],
+    [
+     "5",
+     "Nebraska",
+     "52-8"
+    ],
+    [
+     "6",
+     "UCLA",
+     "53-10"
+    ],
+    [
+     "7",
+     "Arkansas",
+     "47-13"
+    ],
+    [
+     "8",
+     "Mississippi State",
+     "43-21"
+    ],
+    [
+     "9",
+     "Oklahoma",
+     "52-10"
+    ],
+    [
+     "10",
+     "Florida",
+     "52-12"
+    ]
+   ]
+  },
+  "ole_miss": [
+   [
+    "2027-02-11",
+    "",
+    "Opener",
+    "at Georgia Tech, Buzz Classic, Atlanta (time TBA)"
+   ],
+   [
+    "2027-03-12",
+    "2027-03-14",
+    "SEC opener",
+    "vs. Auburn, Oxford"
+   ],
+   [
+    "2027-05-11",
+    "2027-05-15",
+    "SEC tournament",
+    "Madison, Ala."
+   ]
+  ]
+ }
 }

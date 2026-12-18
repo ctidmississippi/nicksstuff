@@ -51,6 +51,10 @@ for _, rows in D["seasons"]:
                 key = f"fin|{r[0]}"
                 PENDING[r[0]] = key
                 REQ[key] = f'{SITE}{p["path"]}/scoreboard?limit=500{"&groups=%d" % p["groups"] if p.get("groups") else ""}&dates={ymd(day)}'
+# Volleyball final four semifinals: once played, the results come from ESPN unless data.json already has them.
+_vb = D.get("vb_final_four") or {}
+if _vb.get("semis_date") and not _vb.get("results") and dt.date.fromisoformat(_vb["semis_date"]) <= TODAY:
+    REQ["vbsemi"] = f'{SITE}volleyball/womens-college-volleyball/scoreboard?limit=500&dates={_vb["semis_date"].replace("-", "")}'
 RES = fetch_all(REQ)
 
 # --- NCAA.com rankings pages (every sport's poll, as NCAA.com posts it). Server-rendered HTML:
@@ -359,10 +363,85 @@ def sport_line(sp):
     return f'<div class="fact g" data-t="{e_(sp["name"])}">{run_in(sp["name"])} {head}{nxt}</div>'
 
 
+# --- the two big spring events, each with its own section (expanded agate, Dec. 17, 2026)
+def d_(x):
+    return dt.date.fromisoformat(x)
+
+
+def wspan(a, b=""):
+    """Thurs., Feb. 11 / Fri.-Sun., March 12-14 / Thurs., June 3-Fri., June 11."""
+    a = d_(a); b = d_(b) if b else None
+    if not b: return wmd(a)
+    if b.month == a.month and (b - a).days < 7: return f"{WD[a.weekday()]}-{WD[b.weekday()]}, {md(a)}-{b.day}"
+    return f"{wmd(a)}-{wmd(b)}"
+
+
+def fact(k, v, om=False, t=""):
+    return f'<div class="fact g{" om" if om else ""}" data-t="{e_(t or k)}">{run_in(k)} {v}</div>'
+
+
+def snap_table(name, label, rows, om_pat=r"^(Ole Miss|Mississippi)\b(?! State| Valley)"):
+    th = "".join(f"<th>{c}</th>" for c in ["#", "Team", "Rec"])
+    tr = "".join(f'<tr class="g{" om" if re.match(om_pat, r[1]) else ""}" data-t="{e_(name)}">' + "".join(f"<td>{e_(c)}</td>" for c in r) + "</tr>"
+                 for r in rows)
+    return f'<div class="blk rank"><h3>{e_(name + ": " + label)}</h3><table class="st"><tr>{th}</tr>{tr}</table></div>'
+
+
+FF = D["frozen_four"]
+def frozen_four(printed=False, polls=True):
+    m, w = FF["men"], FF["women"]
+    hk = {s["name"]: s for _, rows in D["sports"] for s in rows}
+    men = [fact("Frozen Four", f'Semifinals {wmd(d_(m["semis"]))}, final {wmd(d_(m["final"]))}, {e_(m["site"])}', t="Frozen Four Washington"),
+           fact("Regionals", f'{span(*m["regionals"])} in {e_(m["regional_sites"])}. <span class="note">{e_(m["regional_note"])}.</span>', t="Regionals"),
+           fact("TV", e_(m["tv"])),
+           fact("Champion", e_(m["champ"]), t="Champion Denver"),
+           fact("Next", e_(m["next"]))]
+    women = [fact("Frozen Four", f'Semifinals {wmd(d_(w["semis"]))}, final {wmd(d_(w["final"]))}, {e_(w["site"])}', t="Women's Frozen Four Duluth"),
+             fact("Note", e_(w["note"]) + "."),
+             fact("TV", e_(w["tv"])),
+             fact("Champion", e_(w["champ"]), t="Champion Wisconsin")]
+    if printed:
+        men = men[:4]; women = [women[0], women[3]]
+    out = [blk("Men's Frozen Four", "".join(men)), blk("Women's Frozen Four", "".join(women))]
+    for nm, n in (("Ice hockey (M)", FF["poll_print_top"] if printed else 20), ("Ice hockey (W)", 5 if printed else 15)) if polls else ():
+        p = sport_poll(hk[nm]) if nm in hk else None
+        if p:
+            out.append(sport_poll_table(hk[nm], p, n))
+    return "".join(out)
+
+
+WC = D["wcws"]
+def wcws(printed=False, lean=False):
+    road = "".join(f'<div class="fact g" data-t="{e_(r[2])}"><span class="dt">{span(r[0], r[1])}</span> {e_(r[2])}, {e_(r[3])}</div>' for r in WC["road"])
+    head = [fact("Dates", f'{wspan(WC["start"], WC["end"])}, {e_(WC["site"])}', t="Women's College World Series Oklahoma City"),
+            fact("TV", e_(WC["tv"])),
+            fact("Champion", e_(WC["champ"]), t="Champion Texas")]
+    om = "".join(fact(r[2], f'{wspan(r[0], r[1])}, {e_(r[3])}', om=True, t="Ole Miss " + r[2] + " " + r[3]) for r in WC["ole_miss"])
+    out = [blk("Women's College World Series", "".join(head)), blk("Road to Oklahoma City", road), blk("Ole Miss softball, 2027", om)]
+    if lean:  # the shortest print version: dates and Ole Miss only
+        return out[0] + out[2]
+    sp = next((s for _, rows in D["sports"] for s in rows if s["name"] == "Softball"), None)
+    p = sport_poll(sp) if sp else None
+    if p:  # a poll from the last 50 days (the 2027 preseason poll, once posted) replaces last season's final
+        out.append(sport_poll_table(sp, p, 10 if printed else 25))
+    elif printed:
+        top = ", ".join(f"{r[0]}. {e_(r[1])}" for r in WC["poll"]["rows"])
+        out.append(blk("2026 final top 10", f'<div class="fact g" data-t="Softball poll">{top} <span class="note">(ESPN.com/USA Softball, June 9; no 2027 preseason poll yet)</span></div>'))
+    else:
+        out.append(snap_table("Softball", WC["poll"]["label"], WC["poll"]["rows"]))
+    return "".join(out)
+
+
 for grp, rows in D["sports"]:
     key = "winter" if grp.startswith("Winter") else "spring"
     SECTIONS.append((key, grp, "".join(sport_blocks(sp) for sp in rows)))
     PRINT.append((key, grp, blk(grp + (": polls and next dates" if key == "winter" else ": champions and next dates"), "".join(sport_line(sp) for sp in rows))))
+    if key == "winter":
+        SECTIONS.append(("frozen4", "Frozen Four", frozen_four()))
+        PRINT.append(("frozen4", "Frozen Four", frozen_four(True)))
+    else:
+        SECTIONS.append(("wcws", "Women's College World Series", wcws()))
+        PRINT.append(("wcws", "Women's College World Series", wcws(True)))
 
 
 # --- fall champions
@@ -371,8 +450,31 @@ def champ_line(r, with_next=True):
     nxt = "Season complete" if won and len(r) > 3 else r[2]
     tail = f' <span class="note">· {e_(nxt)}</span>' if with_next and nxt else ""
     return f'<div class="fact g" data-t="{e_(r[0] + " " + r[1])}">{run_in(r[0])} {won or e_(r[1])}{tail}</div>'
-SECTIONS.append(("champs", "Fall Champions", "".join(blk(season, "".join(champ_line(r) for r in rows)) for season, rows in D["seasons"])))
-PRINT.append(("champs", "Fall Champions", "".join(blk(season, "".join(champ_line(r, False) for r in rows)) for season, rows in D["seasons"])))
+VB = D["vb_final_four"]
+def vb_final_four():
+    """The volleyball final four: results once played (data.json, or ESPN's final through final_result), else the matchups."""
+    results = list(VB["results"])
+    if not results:  # ESPN: the two finished games that day at the final four site, winner first
+        arena = VB["site"].split(",")[0]
+        gs = [parse_game(ev) for ev in (RES.get("vbsemi") or {}).get("events", []) or []]
+        gs = [g for g in gs if g["state"] == "post" and len(g["teams"]) == 2 and arena in g["venue"]]
+        if len(gs) == 2:
+            for g in gs:
+                a, b = sorted(g["teams"], key=lambda t: not t.get("win"))
+                if a.get("win") and a.get("name") and b.get("name"):
+                    results.append(f'{a["name"]} {a.get("score")}, {b["name"]} {b.get("score")}')
+            if len(results) < 2: results = []
+    lines = [f'<div class="fact g" data-t="Volleyball {e_(r)}">{e_(r)}</div>' for r in results]
+    if len(results) < 2:
+        lines.append(fact("Semifinals", f'{wmd(d_(VB["semis_date"]))}: ' + ", ".join(e_(x) for x in VB["semis"]) + ' <span class="note">(results TBA)</span>', t="Volleyball semifinals " + " ".join(VB["semis"])))
+    won = final_result("Volleyball (W)") or e_(VB["final"])
+    status = "not yet played" if d_(VB["final_date"]) >= TODAY else "result TBA"
+    lines.append(fact("Final", won if won else f'{wmd(d_(VB["final_date"]))}, {e_(VB["site"])} <span class="note">({status})</span>', t="Volleyball final"))
+    return blk("Volleyball final four", "".join(lines))
+
+
+SECTIONS.append(("champs", "Fall Champions", "".join(blk(season, "".join(champ_line(r) for r in rows)) for season, rows in D["seasons"]) + vb_final_four()))
+PRINT.append(("champs", "Fall Champions", "".join(blk(season, "".join(champ_line(r, False) for r in rows)) for season, rows in D["seasons"]) + vb_final_four()))
 
 # --- the championship calendar
 later = [r for r in D["calendar"] if dt.date.fromisoformat(r[1] or r[0]) >= TODAY]
@@ -387,6 +489,19 @@ page(HERE, "The College Agate", "The Agate Page · NCAA sports, every season", S
      f"Champions and championship dates, as of {e_(D['as_of'])}: " + "; ".join(e_(s) for s in D["sources"]) + ". "
      "Other polls come from NCAA.com's rankings pages each build, with checked copies as a fallback; a poll older than 50 days is left off. "
      "Small numbers are ranks: AP Top 25 in basketball, the playoff committee in football, USCHO in hockey, ESPN in soccer. "
+     "Softball's top 10 is the 2026 final ESPN.com/USA Softball poll until a 2027 preseason poll is posted. "
      "Ole Miss is marked in yellow. Times Central.",
-     lede="Every NCAA sport: the polls, this week's games, the Top 25 matchups and bowls ahead, the big meets and duals coming up, each reigning champion, when each season starts and every 2026-27 championship date.",
-     filter_hint="Find a school or sport…", pdf="college-agate", pdf_sections=PRINT)
+     lede="Every NCAA sport: the polls, this week's games, the Top 25 matchups and bowls ahead, the big meets and duals coming up, each reigning champion, when each season starts and every 2026-27 championship date. Now with the Frozen Four and the Women's College World Series wrapped in.",
+     filter_hint="Find a school or sport…")
+
+# The one-page PDF. If a busy week of live games and polls pushes it past one page, print it again with the
+# Frozen Four and softball sections cut to their dates (no polls, no road to Oklahoma City).
+import pdf as pdfmod  # noqa: E402  (the kit's PDF maker, on the path set above)
+LEAN = {"frozen4": frozen_four(True, polls=False), "wcws": wcws(True, lean=True)}
+for secs in (PRINT, [(k, t, LEAN.get(k, h)) for k, t, h in PRINT]):
+    try:
+        n = pdfmod.make(HERE, "college-agate", "The College Agate", "The Agate Page · NCAA sports, every season", secs, "nicholasncarr.com/college/")
+    except Exception as ex:
+        print("  PDF failed:", str(ex)[:200]); break
+    if not n or n <= 1:
+        break
