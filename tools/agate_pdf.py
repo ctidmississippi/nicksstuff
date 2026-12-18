@@ -29,6 +29,8 @@ NAMES = {
     "tennis": "tennis-agate", "madness": "bracket-agate", "worldcup": "world-cup-agate",
     "nfl": "nfl-agate", "nba": "nba-agate", "nhl": "nhl-agate", "golf": "golf-agate", "racing": "racing-agate",
     "fights": "fight-agate", "olympics": "olympic-agate", "offseason": "offseason-agate", "college": "college-agate",
+    "cycling": "cycling-agate", "minors": "minor-league-agate", "summer-cups": "summer-cups-agate",
+    "prep": "mississippi-prep-agate", "on-this-date": "on-this-date", "preview-2027": "preview-2027",
 }
 # Pages whose printable version lives at another address. The Bowl Agate's own page is drawn by
 # script in tabs; its ledger is the full table of every game, with live scores.
@@ -36,7 +38,10 @@ SOURCE = {"bowl": "bowl/ledger/"}
 QUERY = {}
 # Agates that build their own one-page PDF (agatekit/pdf.py, 8 pt landscape). Keep that file; just link it.
 OWN_PDF = ("playoffs", "sec", "tennis", "madness", "worldcup",
-           "nfl", "nba", "nhl", "golf", "racing", "fights", "olympics", "offseason", "college")
+           "nfl", "nba", "nhl", "golf", "racing", "fights", "olympics", "offseason", "college",
+           "cycling", "minors", "summer-cups", "prep", "on-this-date", "preview-2027")
+# Agate pages that are not printed: Agate Specials is a list of print pages, each with its own PDF.
+NO_PDF = ("specials",)
 
 PRINT_CSS = """<style id="agate-pdf-css">
 @media print{
@@ -153,7 +158,7 @@ def main():
             failed.append(f"{d}: out of time")
             continue
         name = d.strip("/")
-        if name in OWN_PDF:
+        if name in OWN_PDF or name in NO_PDF:
             continue
         index = os.path.join(site, d, "index.html")
         src_dir = SOURCE.get(name, d)

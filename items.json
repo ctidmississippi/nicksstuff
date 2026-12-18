@@ -202,7 +202,7 @@
     {
      "n": "The Racing Agate",
      "u": "/racing/",
-     "d": "F1, IndyCar and NASCAR, 2027 calendars",
+     "d": "F1, IndyCar, NASCAR and endurance, 2027 dates",
      "live": "Hourly"
     },
     {
@@ -222,6 +222,42 @@
      "u": "/offseason/",
      "d": "MLB lockout, WNBA, MLS, college dates",
      "live": "Hourly"
+    },
+    {
+     "n": "On This Date",
+     "u": "/on-this-date/",
+     "d": "Today in sports history, Ole Miss first",
+     "live": "Daily"
+    },
+    {
+     "n": "The Cycling Agate",
+     "u": "/cycling/",
+     "d": "Cyclocross now, the 2027 road races, TV"
+    },
+    {
+     "n": "The Minor League Agate",
+     "u": "/minors/",
+     "d": "Nearby clubs, 2027 openers, 2026 champions"
+    },
+    {
+     "n": "The Summer Cups Agate",
+     "u": "/summer-cups/",
+     "d": "Gold Cup, AFCON, Asian Cup and the youth cups"
+    },
+    {
+     "n": "The Mississippi Prep Agate",
+     "u": "/prep/",
+     "d": "MHSAA champions and state rankings"
+    },
+    {
+     "n": "The 2027 Preview Agate",
+     "u": "/preview-2027/",
+     "d": "The year ahead, month by month, with TV"
+    },
+    {
+     "n": "Agate Specials",
+     "u": "/specials/",
+     "d": "Print pages for the big nights, and fun sheets"
     },
     {
      "n": "The Agate Page",
