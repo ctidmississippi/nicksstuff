@@ -92,7 +92,7 @@ def leaderboard(key, tour):
     if state == "pre" or not rows or all(not r["score"] for r in rows):
         if state != "pre":
             return None, None  # nothing to show yet from a finished event
-        return head, note(head, e_(when) + (f". {e_(status)}" if status else "") + ". Tee times and the field post here once the event starts.")
+        return head, note(head, e_(when))
     n = 12 if state == "post" else 20
     lines = []
     for r in rows[:n]:
@@ -124,9 +124,11 @@ def ev_lines(items, show_winner=True, future_only=False, n=40):
         ev = e_(it.get("event", ""))
         where = ", ".join(x for x in (it.get("course"), it.get("place")) if x)
         w = it.get("winner") if show_winner else ""
-        extra = f" <b>Won:</b> {e_(w)}" if w else (f' <span class="note">{e_(it.get("note"))}</span>' if it.get("note") else "")
+        # A finished event shows its winner, not its course; one still to come shows where it is.
+        main = f"{ev}: {e_(w)}" if w else (ev + (", <span class=tv>" + e_(where.rstrip(".")) + "</span>" if where and not done else "")
+                                          + (f' <span class="note">({e_(it.get("note"))})</span>' if it.get("note") else ""))
         out.append(f'<div class="fact g" data-t="{e_(it.get("event", "") + " " + where)}"><span class="dt">{e_(span(it.get("start"), it.get("end")))}</span> '
-                   f'{ev}{", <span class=tv>" + e_(where.rstrip(".")) + "</span>" if where else ""}.{extra}</div>')
+                   f'{main}</div>')
         if len(out) >= n:
             break
     return "".join(out)
@@ -183,16 +185,11 @@ if dec:
 SECTIONS.append(("rank", "World Rankings", ranking("owgr_top20", "Official World Golf Ranking") + ranking("rolex_top10", "Rolex Women's World Ranking")))
 SECTIONS.append(("majors", "The 2027 Majors", blk("Majors and team events", majors())))
 SECTIONS.append(("sched", "2027 Schedules", blk("PGA Tour, January to the Masters", sched_lines(DATA.get("pga_2027_early")))
-                 + blk("LPGA, to the Chevron", sched_lines(DATA.get("lpga_2027_early")))
-                 + note("No Hawaii swing", "The PGA Tour dropped its two Hawaii events for 2027, so the season starts at La Quinta; "
-                        "the Sony Open at Waialae is now a PGA Tour Champions stop and the Sentry moved to Torrey Pines.")))
+                 + blk("LPGA, to the Chevron", sched_lines(DATA.get("lpga_2027_early")))))
 rev = DATA.get("season_2026") or []
 if rev:
     SECTIONS.append(("review", "2026 in Review", blk("Champions", "".join(f'<div class="fact g" data-t="{e_(x)}">{e_(x)}</div>' for x in rev))))
 
 page(HERE, "The Golf Agate", "The Agate Page · Golf, every tour", SECTIONS,
-     "<b>Sources.</b> Leaderboards: ESPN public data, rebuilt every hour. Schedules, majors, rankings and the 2026 review: "
-     f"PGA Tour, LPGA, DP World Tour, OWGR and Rolex Rankings sites, checked as of {DATA.get('as_of', '')}. "
-     "Bold events are still to come. Times Central.",
-     lede="The latest leaderboard on every major tour, the rest of December, the world rankings, the 2027 majors with countdowns and the early-season schedules.",
+     "Source: ESPN, the tours, OWGR and Rolex Rankings.",
      filter_hint="Find a player, event or course…", pdf="golf-agate", extra_css=ONE_CSS)

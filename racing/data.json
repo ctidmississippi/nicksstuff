@@ -3,8 +3,7 @@
  "champions_2026": [
   {
    "series": "F1 drivers",
-   "champion": "Kimi Antonelli (Mercedes)",
-   "note": "Clinched Nov. 1 in Mexico City; youngest champion at 20"
+   "champion": "Kimi Antonelli (Mercedes)"
   },
   {
    "series": "F1 constructors",
@@ -12,53 +11,43 @@
   },
   {
    "series": "IndyCar",
-   "champion": "Alex Palou (Chip Ganassi Racing)",
-   "note": "4th straight, 5th overall; clinched Aug. 30 Milwaukee"
+   "champion": "Alex Palou (Chip Ganassi Racing)"
   },
   {
    "series": "Indianapolis 500",
-   "champion": "Felix Rosenqvist (Meyer Shank Racing)",
-   "note": "May 24; beat David Malukas by 0.0233 sec, closest ever"
+   "champion": "Felix Rosenqvist (Meyer Shank Racing)"
   },
   {
    "series": "NASCAR Cup",
-   "champion": "Kyle Larson (Hendrick Motorsports)",
-   "note": "3rd title; Ryan Blaney won Homestead finale Nov. 8"
+   "champion": "Kyle Larson (Hendrick Motorsports)"
   },
   {
    "series": "Daytona 500",
-   "champion": "Tyler Reddick (23XI Racing)",
-   "note": "Feb. 15, 2026"
+   "champion": "Tyler Reddick (23XI Racing)"
   },
   {
    "series": "NASCAR O'Reilly Auto Parts Series",
-   "champion": "Justin Allgaier (JR Motorsports)",
-   "note": "2nd title; by 14 pts over Jesse Love"
+   "champion": "Justin Allgaier (JR Motorsports)"
   },
   {
    "series": "NASCAR Craftsman Truck",
-   "champion": "Kaden Honeycutt (Tricon Garage)",
-   "note": "Won Homestead finale too"
+   "champion": "Kaden Honeycutt (Tricon Garage)"
   },
   {
    "series": "MotoGP",
-   "champion": "Marc Marquez (Ducati Lenovo)",
-   "note": "Clinched in Portugal; 8th premier-class title"
+   "champion": "Marc Marquez (Ducati Lenovo)"
   },
   {
    "series": "WEC Hypercar drivers",
-   "champion": "S. Buemi/B. Hartley/R. Hirakawa (Toyota No. 8)",
-   "note": "Toyota also won manufacturers' title"
+   "champion": "S. Buemi/B. Hartley/R. Hirakawa (Toyota No. 8)"
   },
   {
    "series": "IMSA GTP",
-   "champion": "Jack Aitken (Cadillac Whelen/Action Express)",
-   "note": "Cadillac won the manufacturers' title"
+   "champion": "Jack Aitken (Cadillac Whelen/Action Express)"
   },
   {
    "series": "Supercross 450",
-   "champion": "Ken Roczen (Progressive Cycle Gear Suzuki)",
-   "note": "By 3 pts over Hunter Lawrence"
+   "champion": "Ken Roczen (Progressive Cycle Gear Suzuki)"
   },
   {
    "series": "Pro Motocross 450",
@@ -66,8 +55,7 @@
   },
   {
    "series": "Formula E 2025-26",
-   "champion": "Pascal Wehrlein (Porsche)",
-   "note": "2nd title; Jaguar won teams' title"
+   "champion": "Pascal Wehrlein (Porsche)"
   }
  ],
  "f1_2027": [
@@ -611,8 +599,7 @@
    "series": "Formula E",
    "name": "Mexico City E-Prix (season opener)",
    "start": "2027-01-16",
-   "end": "2027-01-16",
-   "note": "Jeddah Dec. 18-19 opener postponed to Apr. 16-17"
+   "end": "2027-01-16"
   },
   {
    "series": "Formula E",
@@ -648,12 +635,11 @@
    "series": "Dakar",
    "name": "Dakar Rally (Loule-Faro, Portugal to Marrakech, Morocco)",
    "start": "2027-01-09",
-   "end": "2027-01-23",
-   "note": "Moved from Saudi Arabia"
+   "end": "2027-01-23"
   },
   {
    "series": "Supercross",
-   "name": "Anaheim 1 opener (Angel Stadium)",
+   "name": "Anaheim 1 (season opener)",
    "start": "2027-01-09",
    "end": "2027-01-09"
   },
@@ -667,8 +653,7 @@
    "series": "IMSA",
    "name": "Rolex 24 at Daytona",
    "start": "2027-01-28",
-   "end": "2027-01-31",
-   "note": "race weekend; 65th running"
+   "end": "2027-01-31"
   },
   {
    "series": "IGTC",
@@ -708,16 +693,15 @@
   },
   {
    "series": "F1",
-   "name": "Monaco Grand Prix (first Monaco sprint)",
+   "name": "Monaco Grand Prix",
    "start": "2027-06-04",
    "end": "2027-06-06"
   },
   {
    "series": "WEC",
-   "name": "24 Hours of Le Mans (95th)",
+   "name": "24 Hours of Le Mans",
    "start": "2027-06-12",
-   "end": "2027-06-13",
-   "note": "race week June 9-13"
+   "end": "2027-06-13"
   },
   {
    "series": "IMSA",
@@ -792,14 +776,14 @@
     "start": "2027-01-30",
     "name": "Pegasus World Cup Invitational (G1)",
     "place": "Gulfstream Park",
-    "note": "With the Pegasus Turf (G1); 13 races, $4.5 million"
+    "note": "With the Pegasus Turf (G1)"
    },
    {
     "start": "2027-02-05",
     "end": "2027-02-06",
     "name": "Saudi Cup (G1)",
     "place": "Riyadh",
-    "note": "Cup on Sat., Feb. 6; Saudi Derby the same day"
+    "note": "Cup Sat., Feb. 6"
    },
    {
     "start": "2027-03-27",
@@ -816,22 +800,19 @@
     "start": "2027-05-01",
     "name": "Kentucky Derby (G1)",
     "place": "Churchill Downs",
-    "tv": "NBC",
-    "note": "153rd running"
+    "tv": "NBC"
    },
    {
     "start": "2027-05-23",
     "name": "Preakness Stakes (G1)",
     "place": "Pimlico",
-    "tv": "NBC",
-    "note": "Sunday, 22 days after the Derby"
+    "tv": "NBC"
    },
    {
     "start": "2027-06-05",
     "name": "Belmont Stakes (G1)",
     "place": "Belmont Park",
-    "tv": "FOX",
-    "note": "Belmont Stakes Racing Festival June 3-5"
+    "tv": "FOX"
    },
    {
     "start": "2027-07-09",
@@ -842,8 +823,7 @@
    {
     "start": "2027-08-07",
     "name": "Whitney (G1)",
-    "place": "Saratoga",
-    "note": "100th running"
+    "place": "Saratoga"
    },
    {
     "start": "2027-08-28",
@@ -1068,23 +1048,23 @@
   "recent": [
    [
     "2026-12-05",
-    "Cigar Mile (G2), Belmont Park",
+    "Cigar Mile (G2)",
     "Disco Time",
     "Manny Franco",
     "Brad Cox",
-    "by two lengths"
+    ""
    ],
    [
     "2026-06-06",
-    "Belmont Stakes (G1), Saratoga",
+    "Belmont Stakes (G1)",
     "Golden Tempo",
     "",
     "",
-    "also won the Derby"
+    ""
    ],
    [
     "2026-05-16",
-    "Preakness Stakes (G1), Pimlico",
+    "Preakness Stakes (G1)",
     "Napoleon Solo",
     "",
     "",
@@ -1092,7 +1072,7 @@
    ],
    [
     "2026-05-02",
-    "Kentucky Derby (G1), Churchill Downs",
+    "Kentucky Derby (G1)",
     "Golden Tempo",
     "",
     "",
@@ -1100,7 +1080,7 @@
    ],
    [
     "2026-01-24",
-    "Pegasus World Cup (G1), Gulfstream",
+    "Pegasus World Cup (G1)",
     "Skippylongstocking",
     "",
     "",
@@ -1108,7 +1088,7 @@
    ]
   ],
   "bc_2026": {
-   "where": "Keeneland, Oct. 30-31",
+   "where": "Oct. 30-31",
    "rows": [
     [
      "Classic",

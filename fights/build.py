@@ -100,21 +100,21 @@ def ufc_sched():
         d = dparse(it.get("date"))
         if not d or d < TODAY:
             continue
-        bits = [f'<b>{e_(it.get("event", ""))}</b>', f'<span class="tv">{e_(it.get("place", ""))}</span>' if it.get("place") else ""]
+        bits = [e_(it.get("event", "")), f'<span class="tv">{e_(it.get("place", ""))}</span>' if it.get("place") else ""]
         main = it.get("main") or ""
         co = it.get("co_main") or ""
-        line = f'<span class="dt">{e_(md(d))}</span> ' + ", ".join(b for b in bits if b) + "."
-        if main and main != "TBA":
-            line += f" {STAR if world_ufc(main) else ''}{e_(main)}."
-        if co and co not in ("TBA", "not announced"):
-            line += f' <span class="note">Co-main: {STAR if world_ufc(co) else ""}{e_(co)}.</span>'
-        out.append(f'<div class="fact g" data-t="{e_(it.get("event", "") + " " + main + " " + co)}">{line}</div>')
+        key = e_(it.get("event", "") + " " + main + " " + co)
+        out.append(f'<div class="fact g" data-t="{key}"><span class="dt">{e_(md(d))}</span> ' + ", ".join(b for b in bits if b) + "</div>")
+        # the main event, then the co-main, each on its own line under the card
+        for b in (main, co):
+            if b:
+                out.append(f'<div class="fact g" style="padding-left:1.4em" data-t="{key}">{STAR if world_ufc(b) else ""}{e_(b)}</div>')
     return "".join(out)
 
 
 def ufc_recent():
     return "".join(f'<div class="fact g" data-t="{e_(it.get("result", ""))}"><span class="dt">{e_(md(dparse(it.get("date"))))}</span> '
-                   f'<span class="note">{e_(it.get("event", ""))}:</span> {STAR if world_ufc(it.get("result")) else ""}{e_(it.get("result", ""))}</div>'
+                   f'{e_(it.get("event", ""))}: {STAR if world_ufc(it.get("result")) else ""}{e_(it.get("result", ""))}</div>'
                    for it in DATA.get("ufc_recent") or [] if dparse(it.get("date")))
 
 
@@ -122,22 +122,37 @@ def ufc_champs():
     rows = []
     for c in DATA.get("ufc_champions") or []:
         nt = clean(c.get("note"))
-        rows.append(f'<div class="fact g" data-t="{e_(c.get("division", "") + " " + c.get("champion", ""))}"><b>{e_(c.get("division", ""))}:</b> '
+        rows.append(f'<div class="fact g" data-t="{e_(c.get("division", "") + " " + c.get("champion", ""))}">{run_in(c.get("division", ""))} '
                     f'{e_(c.get("champion", ""))}{" (" + e_(c.get("record")) + ")" if c.get("record") else ""}'
                     f'{". <span class=note>" + e_(nt) + "</span>" if nt else ""}</div>')
     return "".join(rows)
 
 
 def box_champs():
+    """One line per division: each holder by last name with the belts held, so a column never overflows."""
+    champs = DATA.get("boxing_champions") or []
+    full = {c.get(k) for c in champs for k in ("wba", "wbc", "ibf", "wbo") if c.get(k)}
+    last = {}
+    for n in full:
+        last.setdefault(n.split()[-1], set()).add(n)
+
+    def short(n):
+        if len(n.split()) == 1:
+            return n
+        ln = n.split()[-1]
+        return ln if len(last[ln]) == 1 else f"{n[0]}. {ln}"
     rows = []
-    for c in DATA.get("boxing_champions") or []:
-        parts = []
+    for c in champs:
+        held = {}
         for k in ("wba", "wbc", "ibf", "wbo"):
-            v = c.get(k)
-            if v:
-                parts.append(f"<b>{k.upper()}</b> {e_(v)}")
-        rows.append(f'<div class="fact g" data-t="{e_(json.dumps(c))}">{e_(c.get("division", "").upper())}: ' + "; ".join(parts) + "</div>")
-    return "".join(rows)
+            n = c.get(k)
+            if n:
+                held.setdefault(n, []).append(k.upper())
+        bits = [f"{e_(short(n))} ({', '.join(ks)})" for n, ks in held.items() if n != "Vacant"]
+        if "Vacant" in held:
+            bits.append(f"{', '.join(held['Vacant'])} vacant")
+        rows.append(f'<div class="fact g" data-t="{e_(c.get("division", "") + " " + " ".join(held))}">{run_in(c.get("division", ""))} {"; ".join(bits)}</div>')
+    return blk("Champions", "".join(rows)) if rows else ""
 
 
 def box_sched():
@@ -161,17 +176,13 @@ def box_recent():
                    for x in DATA.get("boxing_recent") or [])
 
 
-KEY = note("\u2605", "A world title fight: a WBA, WBC, IBF or WBO belt, or an undisputed UFC title. Interim, regular and BMF belts are not marked.")
 SECTIONS = [
-    ("boxing", "Boxing", (blk("Fights through February", box_sched()) if box_sched() else "") + blk("Recent results", box_recent()) + KEY),
-    ("belts", "Boxing Champions", blk("The four sanctioning bodies", box_champs())
-     + note("As of", "Belt holders as listed by ESPN, checked through Dec. 13; a fight on any card can change them.")),
+    ("boxing", "Boxing", (blk("Fights through February", box_sched()) if box_sched() else "") + blk("Recent results", box_recent())),
+    ("belts", "Boxing Champions", box_champs()),
     ("ufc", "UFC", "".join(live_blocks) + (blk("UFC schedule", ufc_sched()) if ufc_sched() else "") + blk("Recent main events", ufc_recent())),
     ("ufcchamps", "UFC Champions", blk("Title holders", ufc_champs())),
 ]
 
 page(HERE, "The Fight Agate", "The Agate Page · Boxing and UFC", SECTIONS,
-     "<b>Sources.</b> UFC cards and results: ESPN public data, rebuilt every hour. Schedules, champions and boxing results: "
-     f"UFC.com, ESPN and fight-news reports as of {DATA.get('as_of', '')}. Dates are U.S. dates of the main card.",
-     lede="Every big boxing and UFC date into 2027, the latest UFC results and who holds every belt. \u2605 marks a world title fight.",
+     "Source: ESPN and UFC.com.",
      filter_hint="Find a fighter or division…", pdf="fight-agate")

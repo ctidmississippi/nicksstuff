@@ -38,7 +38,7 @@ def final_points(key, title, n=10):
     return out
 
 
-champs = "".join(f'<div class="fact g" data-t="{e_(c.get("series", "") + " " + c.get("champion", ""))}"><b>{e_(c.get("series", ""))}:</b> '
+champs = "".join(f'<div class="fact g" data-t="{e_(c.get("series", "") + " " + c.get("champion", ""))}">{run_in(c.get("series", ""))} '
                  f'{e_(c.get("champion", ""))}{". <span class=note>" + e_(clean(c.get("note"))) + "</span>" if clean(c.get("note")) else ""}</div>'
                  for c in DATA.get("champions_2026") or [])
 pts_blocks = []
@@ -95,7 +95,7 @@ def horse_sections(print_=False):
     for it in HR.get("big_races") or []:
         if print_ and not it.get("tv") and "(G1)" not in it.get("name", ""):
             continue
-        tv = f'. <span class="tv">TV: {e_(it["tv"])}</span>' if it.get("tv") else ""
+        tv = f' <span class="tv">{e_(it["tv"])}</span>' if it.get("tv") else ""
         nt = f' <span class="note">{e_(clean(it.get("note")))}</span>' if clean(it.get("note")) and not print_ else ""
         big.append(dated_line(it.get("start"), it.get("end"), f'{e_(it.get("name", ""))}, {e_(it.get("place", ""))}', tv + nt,
                               f'horse racing {it.get("name", "")} {it.get("place", "")}'))
@@ -204,7 +204,7 @@ if news:
 # Endurance dates and champions sit in their own print block too, so the general lists leave them out.
 EN_SER = ("IMSA", "WEC", "IGTC") if EN else ()
 soon_p = [x for x in soon if not any(f"{s_}:" in x for s_ in ("Horse racing",) + EN_SER)]
-champs_p = "".join(f'<div class="fact g"><b>{e_(c.get("series", ""))}:</b> {e_(c.get("champion", ""))}'
+champs_p = "".join(f'<div class="fact g">{run_in(c.get("series", ""))} {e_(c.get("champion", ""))}'
                    f'{". <span class=note>" + e_(clean(c.get("note"))) + "</span>" if clean(c.get("note")) else ""}</div>'
                    for c in DATA.get("champions_2026") or [] if not (EN_SER and c.get("series", "").startswith(EN_SER)))
 # With the endurance block on the sheet, the printed points tables keep the top five (the web page keeps 10).
@@ -216,11 +216,5 @@ PRINT = {"horse": horse_sections(print_=True),
 PDF_SECTIONS = [(sid, t, PRINT.get(sid, h)) for sid, t, h in SECTIONS]
 
 page(HERE, "The Racing Agate", "The Agate Page · Motor sports and horse racing", SECTIONS,
-     "<b>Sources.</b> Points tables: ESPN public data, rebuilt every hour. Champions, calendars and offseason notes: "
-     f"Formula1.com, IndyCar.com, NASCAR.com, IMSA, Dakar and series sites, checked as of {DATA.get('as_of', '')}. "
-     "Horse racing: NYRA, Gulfstream Park, Churchill Downs (Road to the Kentucky Derby), the Breeders' Cup, Saudi Cup and Dubai Racing Club, "
-     f"checked as of {HR.get('as_of', '')}; TV shown where the network holds the rights, and 2027 post times are not yet announced. "
-     "Endurance racing: IMSA, FIAWEC, 24h-rennen.de, Bathurst12Hour.com.au. "
-     "Dates are race weekends; small numbers are round numbers, or first-place Derby points on the Derby trail. Past items are in gray.",
-     lede="Where every major series stands: the 2026 champions, the next 90 days of racing from the Dakar to Daytona, the full 2027 F1, IndyCar and NASCAR Cup calendars, and horse racing's road from the Pegasus to the Triple Crown and the Breeders' Cup.",
+     "Source: ESPN and the series and tracks.",
      filter_hint="Find a race, track, driver or horse…", pdf="racing-agate", pdf_sections=PDF_SECTIONS)

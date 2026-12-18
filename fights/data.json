@@ -4,8 +4,7 @@
   {
    "division": "Heavyweight",
    "champion": "Ciryl Gane",
-   "record": "14-2",
-   "note": "Defended vs. Josh Hokit, UFC 334, Nov. 14"
+   "record": "14-2"
   },
   {
    "division": "Light heavyweight",
@@ -20,8 +19,7 @@
   {
    "division": "Welterweight",
    "champion": "Islam Makhachev",
-   "record": "29-1",
-   "note": "Interim title at stake Jan. 30 (Prates-Morales)"
+   "record": "29-1"
   },
   {
    "division": "Lightweight",
@@ -46,8 +44,7 @@
   {
    "division": "Women's bantamweight",
    "champion": "Kayla Harrison",
-   "record": "19-1",
-   "note": "Submitted Amanda Nunes, UFC 334"
+   "record": "19-1"
   },
   {
    "division": "Women's flyweight",
@@ -60,31 +57,29 @@
    "record": "17-5"
   },
   {
-   "division": "BMF (symbolic)",
+   "division": "BMF",
    "champion": "Diego Lopes",
-   "record": "29-8",
-   "note": "KO'd Charles Oliveira, UFC 335, Dec. 12"
+   "record": "29-8"
   }
  ],
  "ufc_upcoming": [
   {
    "date": "2027-01-16",
    "event": "UFC Fight Night: Rodriguez vs. Garcia",
-   "place": "Dallas (American Airlines Center)",
+   "place": "Dallas",
    "main": "Yair Rodriguez vs. Steve Garcia (featherweight)",
    "co_main": "Daniel Rodriguez vs. Roberto Soldic (welterweight)"
   },
   {
    "date": "2027-01-23",
    "event": "UFC Fight Night: Brady vs. Bonfim",
-   "place": "Las Vegas (Meta Apex)",
-   "main": "Sean Brady vs. Gabriel Bonfim (welterweight)",
-   "co_main": "not announced"
+   "place": "Las Vegas",
+   "main": "Sean Brady vs. Gabriel Bonfim (welterweight)"
   },
   {
    "date": "2027-01-30",
    "event": "UFC 336",
-   "place": "Toronto (Scotiabank Arena)",
+   "place": "Toronto",
    "main": "Joshua Van vs. Manel Kape (flyweight title)",
    "co_main": "Carlos Prates vs. Michael Morales (interim welterweight title)"
   },
@@ -93,61 +88,56 @@
    "event": "UFC Fight Night Sydney",
    "place": "Sydney",
    "main": "Quillan Salkilld vs. Benoit Saint Denis (lightweight)",
-   "co_main": "Robert Whittaker vs. Bogdan Guskov (light heavyweight)",
-   "note": "Feb. 7 local time"
+   "co_main": "Robert Whittaker vs. Bogdan Guskov (light heavyweight)"
   },
   {
    "date": "2027-02-13",
    "event": "UFC Fight Night: Pyfer vs. Nickal",
-   "place": "Cleveland (Rocket Arena)",
+   "place": "Cleveland",
    "main": "Joe Pyfer vs. Bo Nickal (middleweight)",
    "co_main": "Cody Garbrandt vs. Carlos Vera"
   },
   {
    "date": "2027-02-20",
    "event": "UFC 337",
-   "place": "Orlando (Kia Center)",
-   "main": "TBA",
-   "co_main": "TBA"
+   "place": "Orlando"
   },
   {
    "date": "2027-03-13",
    "event": "UFC 338",
    "place": "Anaheim, Calif.",
-   "main": "Mackenzie Dern vs. Denise Gomes (women's strawweight title)",
-   "co_main": "second title fight TBA",
-   "note": "billing order not announced"
+   "main": "Mackenzie Dern vs. Denise Gomes (women's strawweight title)"
   }
  ],
  "ufc_recent": [
   {
    "date": "2026-12-12",
-   "event": "UFC 335, Las Vegas",
+   "event": "UFC 335",
    "result": "Diego Lopes def. Charles Oliveira, KO, R1 0:58 (wins BMF title)"
   },
   {
    "date": "2026-12-12",
-   "event": "UFC 335 co-main",
+   "event": "UFC 335",
    "result": "Alex Pereira def. Sergei Pavlovich, KO, R2 (heavyweight)"
   },
   {
    "date": "2026-12-05",
-   "event": "UFC Fight Night, Riyadh",
+   "event": "UFC Riyadh",
    "result": "Roman Kopylov def. Israel Adesanya, unanimous decision (5 rds)"
   },
   {
    "date": "2026-12-05",
-   "event": "UFC Riyadh co-main",
+   "event": "UFC Riyadh",
    "result": "Ian Machado Garry def. Yaroslav Amosov, TKO, R4 3:48"
   },
   {
    "date": "2026-11-21",
-   "event": "UFC Fight Night, Doha",
+   "event": "UFC Doha",
    "result": "Navajo Stirling def. Jiri Prochazka, KO, R2 4:58"
   },
   {
    "date": "2026-11-21",
-   "event": "UFC Doha co-main",
+   "event": "UFC Doha",
    "result": "Kevin Vallejos def. Aljamain Sterling, unanimous decision"
   }
  ],
@@ -155,7 +145,7 @@
  "boxing_champions": [
   {
    "division": "Heavyweight",
-   "wba": "Anthony Joshua (Murat Gassiev regular)",
+   "wba": "Anthony Joshua",
    "wbc": "Agit Kabayel",
    "ibf": "Filip Hrgovic",
    "wbo": "Daniel Dubois",
@@ -163,7 +153,7 @@
   },
   {
    "division": "Cruiserweight",
-   "wba": "David Benavidez (Jai Opetaia regular)",
+   "wba": "David Benavidez",
    "wbc": "David Benavidez",
    "ibf": "Vacant",
    "wbo": "David Benavidez",
@@ -203,7 +193,7 @@
   },
   {
    "division": "Welterweight",
-   "wba": "Teofimo Lopez (Jack Catterall regular)",
+   "wba": "Teofimo Lopez",
    "wbc": "Ryan Garcia",
    "ibf": "Liam Paro",
    "wbo": "Devin Haney",
@@ -251,7 +241,7 @@
   },
   {
    "division": "Bantamweight",
-   "wba": "Jesse Rodriguez (Riku Masuda regular)",
+   "wba": "Jesse Rodriguez",
    "wbc": "Takuma Inoue",
    "ibf": "Jose Salas Reyes",
    "wbo": "Christian Medina",
@@ -295,7 +285,7 @@
    "date": "2026-12-19",
    "fight": "Devin Haney vs. Liam Paro",
    "titles": "Haney's WBO, Paro's IBF welterweight",
-   "place": "San Francisco (Chase Center)",
+   "place": "San Francisco",
    "tv": "DAZN PPV"
   },
   {
@@ -315,21 +305,21 @@
   {
    "date": "2026-12-20",
    "fight": "Jarrell Miller vs. Tony Yoka",
-   "titles": "none (heavyweight, 10 rds)",
+   "titles": "none heavyweight",
    "place": "Accra, Ghana",
    "tv": "DAZN"
   },
   {
    "date": "2026-12-24",
    "fight": "Jake Paul vs. Cedric Doumbe",
-   "titles": "none (cruiserweight, 8 rds)",
+   "titles": "none cruiserweight",
    "place": "Dubai",
    "tv": "Prime Video, DAZN"
   },
   {
    "date": "2026-12-24",
    "fight": "Chantelle Cameron vs. Mikaela Mayer",
-   "titles": "Cameron's WBA, WBO women's 154 (giving up WBC)",
+   "titles": "Cameron's WBA, WBO women's 154",
    "place": "Dubai",
    "tv": "Prime Video, DAZN"
   },
@@ -351,20 +341,18 @@
    "date": "2027-01-11",
    "fight": "Shokichi Iwata vs. Rene Santiago",
    "titles": "WBC, WBA, WBO junior flyweight",
-   "place": "Tokyo",
-   "tv": "not listed"
+   "place": "Tokyo"
   },
   {
    "date": "2027-01-23",
    "fight": "Jacob Bank vs. Zhanibek Alimkhanuly",
    "titles": "vacant WBO super middleweight",
-   "place": "Horsens, Denmark",
-   "tv": "not listed"
+   "place": "Horsens, Denmark"
   },
   {
    "date": "2027-01-23",
    "fight": "Arnold Barboza Jr. vs. Oscar Duarte",
-   "titles": "none (welterweight, 12 rds)",
+   "titles": "none welterweight",
    "place": "Anaheim, Calif.",
    "tv": "DAZN"
   },
@@ -379,15 +367,14 @@
    "date": "2027-02-06",
    "fight": "Ryan Garcia vs. Teofimo Lopez",
    "titles": "Garcia's WBC welterweight",
-   "place": "Las Vegas (MGM Grand)",
+   "place": "Las Vegas",
    "tv": "DAZN"
   },
   {
    "date": "2027-02-14",
    "fight": "Junto Nakatani vs. Ramon Cardenas",
    "titles": "vacant WBC interim junior featherweight",
-   "place": "Tokyo",
-   "tv": "not listed"
+   "place": "Tokyo"
   },
   {
    "date": "2027-02-20",
@@ -405,10 +392,9 @@
   }
  ],
  "boxing_recent": [
-  "Dec. 11: Anthony Joshua dec. Tyson Fury (majority, 116-112, 116-112, 114-114), Cardiff, wins WBA heavyweight",
+  "Dec. 11: Anthony Joshua dec. Tyson Fury (majority, 116-112, 116-112, 114-114), wins WBA heavyweight",
   "Dec. 5: David Benavidez TKO3 Michal Cieslak, wins WBC cruiser",
-  "Dec. 5: Benavidez now holds WBA, WBC, WBO cruiserweight belts",
-  "Dec. 5: Nikita Tszyu dec. Roberto Valenzuela Jr. (8 rds), Glendale",
+  "Dec. 5: Nikita Tszyu dec. Roberto Valenzuela Jr.",
   "Nov. 20: Gabriela Fundora dec. Jasmina Zapotoczna, keeps undisputed 112",
   "Oct. 31: Canelo Alvarez dec. Christian Mbilli, regains WBC 168"
  ],

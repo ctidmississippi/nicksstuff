@@ -270,7 +270,7 @@ for k in ("mbb", "wbb"):
     big = [g for g in gs if (g["when"].date() - TODAY).days > 2 and (all(t["seed"] for t in g["teams"]) or is_om(g))]
     parts = [poll_table(k, "AP Top 25")] + day_blocks("Ranked games", soon)
     if not soon and not OFFLINE:
-        parts.append(note("Ranked games", "No games involving AP Top 25 teams from yesterday through the next two days."))
+        parts.append(note("Ranked games", "None through the next two days."))
     if big:
         parts.append(blk("Top 25 vs. Top 25, next two weeks", "".join(game_line(g) for g in big)))
     SECTIONS.append((k, title, "".join(parts)))
@@ -299,7 +299,7 @@ if fbs_post:
     fb.append(blk("Bowls and playoff (FBS)", "".join(game_line(g, extra=short_head(g["head"])) for g in fbs_post)))
 if fcs_post:
     fb.append(blk("FCS playoffs", "".join(game_line(g, extra=short_head(g["head"])) for g in fcs_post)))
-fb.append(facts("Postseason", [(n, e_(t)) for n, t in D["notes"] if n in ("Football playoff", "Heisman")]))
+fb.append(facts("Postseason", [(n, e_(t)) for n, t in D["notes"] if n == "Heisman"]))
 SECTIONS.append(("fb", "Football", "".join(fb)))
 
 
@@ -477,19 +477,11 @@ PRINT.append(("champs", "Fall Champions", "".join(blk(season, "".join(champ_line
 
 # --- the championship calendar
 later = [r for r in D["calendar"] if dt.date.fromisoformat(r[1] or r[0]) >= TODAY]
-SECTIONS.append(("cal", "Championship Calendar", "".join([
-    blk("2026-27 championships", "".join(cal_line(r) for r in later)),
-    facts("Worth knowing", [(n, e_(t)) for n, t in D["notes"]]),
-])))
+SECTIONS.append(("cal", "Championship Calendar", blk("2026-27 championships", "".join(cal_line(r) for r in later))))
 PRINT.append(("cal", "Championship Calendar", blk("Coming up", "".join(cal_line(r) for r in later[:22]))))
 
 page(HERE, "The College Agate", "The Agate Page · NCAA sports, every season", SECTIONS,
-     "<b>Sources.</b> Polls, rankings, scores, schedules and TV: ESPN public data, rebuilt every hour. "
-     f"Champions and championship dates, as of {e_(D['as_of'])}: " + "; ".join(e_(s) for s in D["sources"]) + ". "
-     "Other polls come from NCAA.com's rankings pages each build, with checked copies as a fallback; a poll older than 50 days is left off. "
-     "Small numbers are ranks: AP Top 25 in basketball, the playoff committee in football, USCHO in hockey, ESPN in soccer. "
-     "Ole Miss is marked in yellow. Times Central.",
-     lede="Every NCAA sport: the polls, this week's games, the Top 25 matchups and bowls ahead, the big meets and duals coming up, each reigning champion, when each season starts and every 2026-27 championship date.",
+     "Source: ESPN and NCAA.com.",
      filter_hint="Find a school or sport…")
 
 # The one-page PDF. If a busy week of live games and polls pushes it past one page, print it again with the

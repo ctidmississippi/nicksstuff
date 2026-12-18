@@ -75,7 +75,7 @@
   },
   {
    "tour": "Men",
-   "event": "Tour Championship (FedEx Cup finale)",
+   "event": "Tour Championship",
    "course": "East Lake GC",
    "place": "Atlanta",
    "start": "2027-08-26",
@@ -83,7 +83,7 @@
   },
   {
    "tour": "Women",
-   "event": "International Crown (team)",
+   "event": "International Crown",
    "course": "Lake Merced GC",
    "place": "Daly City, Calif.",
    "start": "2027-09-09",
@@ -91,7 +91,7 @@
   },
   {
    "tour": "Men",
-   "event": "Ryder Cup (team)",
+   "event": "Ryder Cup",
    "course": "Adare Manor",
    "place": "Co. Limerick, Ireland",
    "start": "2027-09-17",
@@ -112,7 +112,7 @@
    "place": "San Diego",
    "start": "2027-01-27",
    "end": "2027-01-30",
-   "note": "moved from Kapalua; Wed-Sat"
+   "note": "Wed.-Sat."
   },
   {
    "event": "AT&T Pebble Beach Pro-Am",
@@ -133,8 +133,7 @@
    "course": "Riviera CC",
    "place": "Pacific Palisades, Calif.",
    "start": "2027-02-18",
-   "end": "2027-02-21",
-   "note": "opposite-field event TBD"
+   "end": "2027-02-21"
   },
   {
    "event": "Cognizant Classic",
@@ -213,16 +212,14 @@
    "course": "Clearwater Bay G&CC",
    "place": "Hong Kong",
    "start": "2027-03-04",
-   "end": "2027-03-07",
-   "note": "new event"
+   "end": "2027-03-07"
   },
   {
    "event": "Nanea Cup",
    "course": "Nanea GC",
    "place": "Kailua-Kona, Hawaii",
    "start": "2027-03-11",
-   "end": "2027-03-14",
-   "note": "new event"
+   "end": "2027-03-14"
   },
   {
    "event": "Lotte Championship",
@@ -253,7 +250,7 @@
    "end": "2027-04-18"
   },
   {
-   "event": "Chevron Championship (major)",
+   "event": "Chevron Championship",
    "course": "Memorial Park GC",
    "place": "Houston",
    "start": "2027-04-22",
@@ -267,7 +264,7 @@
    "place": "Ponte Vedra Beach, Fla.",
    "start": "2026-12-10",
    "end": "2026-12-13",
-   "winner": "Rico Hoey (-14); cards: Dumont de Chassart, Watkins, Ponder, Sigg"
+   "winner": "Rico Hoey (-14)"
   },
   {
    "event": "AfrAsia Bank Mauritius Open (DP World)",
@@ -299,7 +296,7 @@
    "place": "Orlando, Fla.",
    "start": "2026-12-19",
    "end": "2026-12-20",
-   "note": "Defending: Matt and Cameron Kuchar; Tiger Woods not playing"
+   "note": "Defending: Matt and Cameron Kuchar"
   }
  ],
  "owgr_top20": {
@@ -463,22 +460,25 @@
   ]
  },
  "season_2026": [
-  "Masters: Rory McIlroy (repeat), Augusta National",
-  "PGA Championship: Aaron Rai, Aronimink",
-  "U.S. Open: Wyndham Clark, Shinnecock Hills (2nd U.S. Open)",
-  "British Open: Ryan Fox, Royal Birkdale",
-  "Chevron: Nelly Korda (-18), Memorial Park, by 5",
-  "U.S. Women's Open: Nelly Korda (-8), Riviera",
+  "Masters: Rory McIlroy",
+  "PGA Championship: Aaron Rai",
+  "U.S. Open: Wyndham Clark",
+  "British Open: Ryan Fox",
+  "Chevron: Nelly Korda",
+  "U.S. Women's Open: Nelly Korda",
   "KPMG Women's PGA: Haeran Ryu",
-  "Evian: Haeran Ryu, playoff over Brooke Henderson",
-  "AIG Women's Open: Shiho Kuwaki, playoff over Esther Henseleit, Lytham",
-  "FedEx Cup: Scottie Scheffler (2nd), won Tour Champ. at -16",
-  "Race to Dubai: Rory McIlroy (8th, ties record); Hatton won finale",
-  "LIV individual: Jon Rahm (3rd straight)",
-  "LPGA Player of Year: Nelly Korda; Rookie: Erika Hara",
-  "CME Tour Champ.: Jeeno Thitikul (3rd straight, $4M)",
-  "LPGA money: Thitikul $6,923,458; Korda $6,863,058",
-  "Hero World Challenge: Scottie Scheffler; Nedbank: David Puig"
+  "Evian: Haeran Ryu",
+  "AIG Women's Open: Shiho Kuwaki",
+  "FedEx Cup: Scottie Scheffler",
+  "Race to Dubai: Rory McIlroy",
+  "DP World Tour Championship: Tyrrell Hatton",
+  "LIV individual: Jon Rahm",
+  "LPGA Player of the Year: Nelly Korda",
+  "LPGA Rookie of the Year: Erika Hara",
+  "CME Group Tour Championship: Jeeno Thitikul",
+  "LPGA money leader: Jeeno Thitikul",
+  "Hero World Challenge: Scottie Scheffler",
+  "Nedbank Golf Challenge: David Puig"
  ],
  "sources": [
   "https://www.golfchannel.com/pga-tour/news/pga-tour-2027-schedule-36-events-two-at-pebble-more-signature-spacing",

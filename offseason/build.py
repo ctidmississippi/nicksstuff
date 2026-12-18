@@ -61,7 +61,7 @@ def headlines(league, n=6):
             break
     if not out:
         return "" if not OFFLINE else note(f"{league} headlines", "ESPN's latest headlines fill in when the page is rebuilt.")
-    return blk(f"{league} headlines from ESPN", "".join(out))
+    return blk(f"{league} headlines", "".join(out))
 
 
 def mls_cup():
@@ -88,18 +88,17 @@ def mls_cup():
 
 
 cup = mls_cup()
-mlb_note = "MLB's 2027 calendar holds only if the lockout ends in time."
 SECTIONS = [
     ("mlb", "MLB: The Lockout Winter",
      blk("Where it stands", lines(MLB.get("status")))
-     + note("2026 World Series", e_(MLB.get("champions_2026", "")))
+     + blk("2026 World Series", kv(MLB.get("champions_2026")))
      + blk("2026 awards", kv(MLB.get("awards_2026")))
-     + dates(MLB.get("key_dates"), "Key dates", 14, mlb_note)
+     + dates(MLB.get("key_dates"), "Key dates", 14)
      + blk("Moves before the lockout", lines(MLB.get("moves")))
-     + note("Hall of Fame", e_(MLB.get("hof", "")))
+     + blk("Hall of Fame", kv(MLB.get("hof")))
      + headlines("MLB")),
     ("wnba", "WNBA",
-     note("2026 champion", e_(WNBA.get("champion_2026", "")))
+     blk("2026 champion", kv(WNBA.get("champion_2026")))
      + blk("2026 awards", kv(WNBA.get("awards_2026")))
      + blk("The offseason", lines((WNBA.get("status") or []) + (WNBA.get("news") or [])))
      + dates(WNBA.get("key_dates"), "Key dates")
@@ -110,26 +109,22 @@ SECTIONS = [
      + blk("MLS 2026 awards", kv(MLS.get("awards_2026")))
      + dates(MLS.get("key_dates"), "MLS key dates")
      + headlines("MLS", 5)
-     + note("NWSL 2026 champion", e_(NWSL.get("champion_2026", "")))
+     + blk("NWSL 2026 champion", lines([NWSL.get("champion_2026", "")]))
      + dates(NWSL.get("key_dates"), "NWSL 2027")),
     ("college", "College",
-     note("Heisman Trophy", e_(COL.get("heisman_2026", "")))
-     + dates(COL.get("key_dates"), "The college calendar", 16,
-             'Bracket and bowl results are on <a href="/playoffs/">the Playoff Agate</a> and <a href="/bowl/">the Bowl page</a>.')),
+     blk("Heisman Trophy", lines(COL.get("heisman_2026")))
+     + dates(COL.get("key_dates"), "The college calendar", 16)),
     ("world", "Around the World",
-     dates(OTHER.get("key_dates"), "Darts, cricket, hockey, tennis, rugby, rally and marathons", 24)),
+     dates(OTHER.get("key_dates"), "Key dates", 24)),
 ]
 PRINT = [
     ("mlb", "MLB: The Lockout Winter",
-     blk("Where it stands", lines(MLB.get("status"))) + note("2026 World Series", e_(MLB.get("champions_2026", "")))
-     + blk("2026 awards", kv(MLB.get("awards_2026"))) + dates(MLB.get("key_dates"), "Key dates", 10, mlb_note)
+     blk("Where it stands", lines(MLB.get("status"))) + blk("2026 World Series", kv(MLB.get("champions_2026")))
+     + blk("2026 awards", kv(MLB.get("awards_2026"))) + dates(MLB.get("key_dates"), "Key dates", 10)
      + blk("Moves before the lockout", lines((MLB.get("moves") or [])[:7])) + headlines("MLB", 4)),
     SECTIONS[1], SECTIONS[2], SECTIONS[3], SECTIONS[4],
 ]
 
 page(HERE, "The Offseason Agate", "The Agate Page · Between seasons", SECTIONS,
-     "<b>Sources.</b> MLB, MLBPA, WNBA, MLS, NWSL, NCAA and league sites, with AP and ESPN reporting, checked as of "
-     f"{DATA.get('as_of', '')}. Headlines and the MLS Cup score come from ESPN and update every hour; past dates drop off. "
-     "Tentative dates are marked.",
-     lede="The leagues between seasons: baseball's lockout, the WNBA and MLS winters, the college calendar and the rest of the world's sport into spring.",
+     "Source: the leagues, AP and ESPN.",
      filter_hint="Find a team, player or event…", pdf="offseason-agate", pdf_sections=PRINT)

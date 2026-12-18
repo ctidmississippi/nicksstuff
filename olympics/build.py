@@ -66,18 +66,14 @@ def worlds(season, notes=True):
     rows, undated = [], []
     for w in sorted([w for w in DATA.get("worlds_2027") or [] if w.get("season") == season], key=lambda w: w.get("start") or "9"):
         place = ", ".join(x for x in (w.get("city"), w.get("country")) if x)
-        q = ' <span class="seed">Q</span>' if w.get("la28_qualifier") else ""
         nt = clean(w.get("note")) if notes else ""
         if not w.get("start"):
             undated.append(f'{e_(w.get("sport", ""))} ({e_(w.get("city") or place)})')
             continue
         rows.append(dated_line(w.get("start"), w.get("end"), e_(w.get("sport", "")),
-                               f'{q}, <span class="tv">{e_(place)}</span>' + tent(w) + (f' <span class="note">{e_(nt)}</span>' if nt else ""),
+                               f', <span class="tv">{e_(place)}</span>' + tent(w) + (f' <span class="note">{e_(nt)}</span>' if nt else ""),
                                f'{w.get("sport", "")} {w.get("event", "")} {place}'))
-    out = "".join(rows)
-    if undated:
-        out += f'<div class="note">Dates still to be set: {"; ".join(undated)}.</div>'
-    return out
+    return "".join(rows)
 
 
 def games_blocks(limit=None):
@@ -111,23 +107,19 @@ road = road[:30]
 SECTIONS = [
     ("now", "Now and Next", countdown + (blk("The next 90 days", "".join(soon)) if soon else "")),
     ("winter", "2027 Winter Worlds", blk("Winter world championships", worlds("winter"))),
-    ("summer", "2027 Summer Worlds", blk("Summer world championships", worlds("summer"))
-     + note("Q", "Q marks a championship that hands out LA28 places or ranking points toward them.")),
+    ("summer", "2027 Summer Worlds", blk("Summer world championships", worlds("summer"))),
     ("games", "The Games Ahead", games_blocks()),
     ("road", "The Road to LA28", facts("Key dates", road) if road else ""),
     ("medals", "Medal Tables", medals("medals_2026", "Milano Cortina 2026 (top 15)")
-     + (note("Team USA, 2026", e_(DATA["usa_2026"])) if DATA.get("usa_2026") else "") + medals("medals_2024", "Paris 2024 (top 15)")),
+     + medals("medals_2024", "Paris 2024 (top 15)")),
 ]
 PRINT = [("now", "Now and Next", countdown + (blk("The next 90 days", "".join(soon[:28])) if soon else "")),
          ("winter", "2027 Winter Worlds", blk("Winter world championships", worlds("winter", False))),
-         ("summer", "2027 Summer Worlds", blk("Summer world championships (Q: LA28 qualifier)", worlds("summer", False))),
+         ("summer", "2027 Summer Worlds", blk("Summer world championships", worlds("summer", False))),
          ("games", "The Games Ahead", games_blocks(3)),
          ("road", "The Road to LA28", facts("Key dates", road[:14]) if road else ""),
          ("medals", "Medal Tables", medals("medals_2026", "Milano Cortina 2026", 10) + medals("medals_2024", "Paris 2024", 10))]
 
 page(HERE, "The Olympic Agate", "The Agate Page · The road to LA28 and the French Alps", SECTIONS,
-     "<b>Sources.</b> IOC, LA28, Milano Cortina and international federation sites (World Aquatics, World Athletics, FIS, IBU, ISU, "
-     f"IBSF, FIL, World Curling, UCI, BWF, IJF and others), checked as of {DATA.get('as_of', '')}. Countdowns and the "
-     "next-90-days list update every hour; finished events lose their bold. Dates are local to the host.",
-     lede="Every world championship in every Olympic sport in 2027, what's on in the next 90 days, the countdowns to LA28 and the 2030 Winter Games, and the last two medal tables.",
+     "Source: the IOC, LA28 and the federations.",
      filter_hint="Find a sport, city or nation…", pdf="olympic-agate", pdf_sections=PRINT)
