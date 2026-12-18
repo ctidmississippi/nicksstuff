@@ -1,0 +1,900 @@
+{
+ "as_of": "2026-12-17",
+ "event": {
+  "name": "2027 IIHF World Junior Championship",
+  "start": "2026-12-26",
+  "end": "2027-01-05",
+  "hosts": "Edmonton and Red Deer, Alberta",
+  "tv_us": "NHL Network",
+  "tv_can": "TSN, RDS",
+  "format": [
+   "Top four in each group advance to the quarterfinals; semifinals are reseeded.",
+   "Fifth-place teams meet Jan. 2; the loser is relegated."
+  ]
+ },
+ "groups": {
+  "A": {
+   "venue": "Red Deer",
+   "teams": [
+    "Sweden",
+    "Finland",
+    "United States",
+    "Slovakia",
+    "Germany"
+   ]
+  },
+  "B": {
+   "venue": "Edmonton",
+   "teams": [
+    "Czechia",
+    "Canada",
+    "Switzerland",
+    "Latvia",
+    "Norway"
+   ]
+  }
+ },
+ "short": {
+  "United States": "U.S.",
+  "Switzerland": "Switz."
+ },
+ "games": [
+  {
+   "n": 1,
+   "date": "2026-12-26",
+   "mt": "12:00",
+   "round": "B",
+   "t1": "Czechia",
+   "t2": "Norway",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 2,
+   "date": "2026-12-26",
+   "mt": "14:30",
+   "round": "A",
+   "t1": "Sweden",
+   "t2": "Finland",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 3,
+   "date": "2026-12-26",
+   "mt": "17:00",
+   "round": "B",
+   "t1": "Canada",
+   "t2": "Switzerland",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 4,
+   "date": "2026-12-26",
+   "mt": "19:30",
+   "round": "A",
+   "t1": "United States",
+   "t2": "Germany",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 5,
+   "date": "2026-12-27",
+   "mt": "12:00",
+   "round": "B",
+   "t1": "Latvia",
+   "t2": "Czechia",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 6,
+   "date": "2026-12-27",
+   "mt": "14:30",
+   "round": "A",
+   "t1": "Slovakia",
+   "t2": "Sweden",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 7,
+   "date": "2026-12-27",
+   "mt": "17:00",
+   "round": "B",
+   "t1": "Switzerland",
+   "t2": "Norway",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 8,
+   "date": "2026-12-27",
+   "mt": "19:30",
+   "round": "A",
+   "t1": "Germany",
+   "t2": "Finland",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 9,
+   "date": "2026-12-28",
+   "mt": "14:30",
+   "round": "A",
+   "t1": "Slovakia",
+   "t2": "United States",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 10,
+   "date": "2026-12-28",
+   "mt": "17:00",
+   "round": "B",
+   "t1": "Canada",
+   "t2": "Latvia",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 11,
+   "date": "2026-12-29",
+   "mt": "12:00",
+   "round": "B",
+   "t1": "Switzerland",
+   "t2": "Czechia",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 12,
+   "date": "2026-12-29",
+   "mt": "14:30",
+   "round": "A",
+   "t1": "Finland",
+   "t2": "United States",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 13,
+   "date": "2026-12-29",
+   "mt": "17:00",
+   "round": "B",
+   "t1": "Norway",
+   "t2": "Canada",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 14,
+   "date": "2026-12-29",
+   "mt": "19:30",
+   "round": "A",
+   "t1": "Sweden",
+   "t2": "Germany",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 15,
+   "date": "2026-12-30",
+   "mt": "13:00",
+   "round": "B",
+   "t1": "Norway",
+   "t2": "Latvia",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 16,
+   "date": "2026-12-30",
+   "mt": "16:30",
+   "round": "A",
+   "t1": "Germany",
+   "t2": "Slovakia",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 17,
+   "date": "2026-12-31",
+   "mt": "12:00",
+   "round": "B",
+   "t1": "Latvia",
+   "t2": "Switzerland",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 18,
+   "date": "2026-12-31",
+   "mt": "14:30",
+   "round": "A",
+   "t1": "Finland",
+   "t2": "Slovakia",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 19,
+   "date": "2026-12-31",
+   "mt": "17:00",
+   "round": "B",
+   "t1": "Czechia",
+   "t2": "Canada",
+   "venue": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 20,
+   "date": "2026-12-31",
+   "mt": "19:30",
+   "round": "A",
+   "t1": "United States",
+   "t2": "Sweden",
+   "venue": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "n": 21,
+   "date": "2027-01-02",
+   "mt": "10:00",
+   "round": "REL",
+   "label": "Relegation (A5 vs. B5)",
+   "venue": "Edmonton",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": ""
+  },
+  {
+   "n": 22,
+   "date": "2027-01-02",
+   "mt": "12:00",
+   "round": "QF",
+   "label": "Quarterfinal",
+   "venue": "Red Deer",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": ""
+  },
+  {
+   "n": 23,
+   "date": "2027-01-02",
+   "mt": "14:30",
+   "round": "QF",
+   "label": "Quarterfinal",
+   "venue": "Edmonton",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": ""
+  },
+  {
+   "n": 24,
+   "date": "2027-01-02",
+   "mt": "17:00",
+   "round": "QF",
+   "label": "Quarterfinal",
+   "venue": "Red Deer",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": ""
+  },
+  {
+   "n": 25,
+   "date": "2027-01-02",
+   "mt": "19:30",
+   "round": "QF",
+   "label": "Quarterfinal",
+   "venue": "Edmonton",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": "Canada if it advances"
+  },
+  {
+   "n": 26,
+   "date": "2027-01-04",
+   "mt": "15:30",
+   "round": "SF",
+   "label": "Semifinal",
+   "venue": "Edmonton",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": ""
+  },
+  {
+   "n": 27,
+   "date": "2027-01-04",
+   "mt": "19:30",
+   "round": "SF",
+   "label": "Semifinal",
+   "venue": "Edmonton",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": "Canada if it advances"
+  },
+  {
+   "n": 28,
+   "date": "2027-01-05",
+   "mt": "15:30",
+   "round": "BRZ",
+   "label": "Bronze medal game",
+   "venue": "Edmonton",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": ""
+  },
+  {
+   "n": 29,
+   "date": "2027-01-05",
+   "mt": "19:30",
+   "round": "GOLD",
+   "label": "Gold medal game",
+   "venue": "Edmonton",
+   "t1": null,
+   "t2": null,
+   "pair": null,
+   "s1": null,
+   "s2": null,
+   "dec": "",
+   "note": ""
+  }
+ ],
+ "exhibitions": [
+  {
+   "date": "2026-12-17",
+   "mt": "19:00",
+   "t1": "Germany",
+   "t2": "Switzerland",
+   "place": "Cold Lake",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-18",
+   "mt": "19:30",
+   "t1": "Canada",
+   "t2": "Finland",
+   "place": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-19",
+   "mt": "13:00",
+   "t1": "Switzerland",
+   "t2": "Slovakia",
+   "place": "Camrose",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-19",
+   "mt": "19:00",
+   "t1": "Latvia",
+   "t2": "Germany",
+   "place": "Lloydminster",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-20",
+   "mt": "17:00",
+   "t1": "Canada",
+   "t2": "Sweden",
+   "place": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-20",
+   "mt": "19:30",
+   "t1": "Slovakia",
+   "t2": "Czechia",
+   "place": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-21",
+   "mt": "19:00",
+   "t1": "Norway",
+   "t2": "Germany",
+   "place": "Blackfalds",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-21",
+   "mt": "19:00",
+   "t1": "United States",
+   "t2": "Latvia",
+   "place": "Red Deer",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-22",
+   "mt": "17:00",
+   "t1": "Canada",
+   "t2": "Sweden",
+   "place": "Edmonton",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-22",
+   "mt": "19:00",
+   "t1": "Switzerland",
+   "t2": "Finland",
+   "place": "Camrose",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-23",
+   "mt": "13:00",
+   "t1": "Norway",
+   "t2": "Slovakia",
+   "place": "Blackfalds",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  },
+  {
+   "date": "2026-12-23",
+   "mt": "19:00",
+   "t1": "Czechia",
+   "t2": "United States",
+   "place": "Blackfalds",
+   "s1": null,
+   "s2": null,
+   "dec": ""
+  }
+ ],
+ "defending": {
+  "team": "Sweden",
+  "line": "2026 final: Sweden 4, Czechia 2."
+ },
+ "medalists": [
+  [
+   2026,
+   "Sweden",
+   "Czechia",
+   "Canada"
+  ],
+  [
+   2025,
+   "United States",
+   "Finland",
+   "Czechia"
+  ],
+  [
+   2024,
+   "United States",
+   "Sweden",
+   "Czechia"
+  ],
+  [
+   2023,
+   "Canada",
+   "Czechia",
+   "United States"
+  ],
+  [
+   2022,
+   "Canada",
+   "Finland",
+   "Sweden"
+  ],
+  [
+   2021,
+   "United States",
+   "Canada",
+   "Finland"
+  ],
+  [
+   2020,
+   "Canada",
+   "Russia",
+   "Sweden"
+  ],
+  [
+   2019,
+   "Finland",
+   "United States",
+   "Russia"
+  ],
+  [
+   2018,
+   "Canada",
+   "Sweden",
+   "United States"
+  ],
+  [
+   2017,
+   "United States",
+   "Canada",
+   "Russia"
+  ]
+ ],
+ "canada": {
+  "G": [
+   [
+    "1",
+    "Jack Ivankovic",
+    "Michigan",
+    "NSH '25, 2-58"
+   ],
+   [
+    "31",
+    "William Lacelle",
+    "Nebraska Omaha",
+    "2027 eligible"
+   ]
+  ],
+  "D": [
+   [
+    "4",
+    "Ryan Lin",
+    "Denver",
+    "SJ '26, 1-21"
+   ],
+   [
+    "5",
+    "Carson Carels",
+    "North Dakota",
+    "CGY '26, 1-6"
+   ],
+   [
+    "6",
+    "Daxon Rudolph",
+    "Denver",
+    "BUF '26, 1-4"
+   ],
+   [
+    "9",
+    "Landon DuPont",
+    "Michigan",
+    "2027 eligible"
+   ],
+   [
+    "10",
+    "Cameron Reid",
+    "Michigan",
+    "NSH '25, 1-21"
+   ],
+   [
+    "20",
+    "Keaton Verhoeff",
+    "North Dakota",
+    "SJ '26, 1-9"
+   ],
+   [
+    "24",
+    "Brek Liske",
+    "Everett (WHL)",
+    "PHI '26, 2-53"
+   ]
+  ],
+  "F": [
+   [
+    "7",
+    "Jack Nesbitt",
+    "Michigan",
+    "PHI '25, 1-12"
+   ],
+   [
+    "8",
+    "Braeden Cootes",
+    "Abbotsford (AHL)",
+    "VAN '25, 1-15"
+   ],
+   [
+    "11",
+    "Tynan Lawrence",
+    "Boston U.",
+    "STL '26, 1-11"
+   ],
+   [
+    "12",
+    "Beckett Hamilton",
+    "Red Deer (WHL)",
+    "COL '26, 3-74"
+   ],
+   [
+    "14",
+    "Mathis Preston",
+    "Vancouver (WHL)",
+    "ANA '26, 2-50"
+   ],
+   [
+    "16",
+    "Tommy Lafreniere",
+    "Western Michigan",
+    "EDM '25, 3-83"
+   ],
+   [
+    "17",
+    "Cole Reschny",
+    "North Dakota",
+    "CGY '25, 1-18"
+   ],
+   [
+    "18",
+    "Caleb Desnoyers",
+    "Tucson (AHL)",
+    "UTA '25, 1-4"
+   ],
+   [
+    "19",
+    "Maddox Schultz",
+    "Regina (WHL)",
+    "2028 eligible"
+   ],
+   [
+    "21",
+    "Dima Zhilkin",
+    "Saginaw (OHL)",
+    "2027 eligible"
+   ],
+   [
+    "26",
+    "Maddox Dagenais",
+    "Quebec (QMJHL)",
+    "UTA '26, 1-17"
+   ],
+   [
+    "27",
+    "Caleb Malhotra",
+    "Boston U.",
+    "VAN '26, 1-3"
+   ],
+   [
+    "28",
+    "Brady Martin",
+    "Milwaukee (AHL)",
+    "NSH '25, 1-5"
+   ]
+  ]
+ },
+ "usa": {
+  "G": [
+   [
+    "Ryder Fetterolf",
+    "Penn State",
+    "CAR"
+   ],
+   [
+    "Brady Knowling",
+    "Saginaw (OHL)",
+    "SJ"
+   ],
+   [
+    "Patrick Quinlan",
+    "Notre Dame",
+    "2027 eligible"
+   ]
+  ],
+  "D": [
+   [
+    "Carter Amico",
+    "Boston U.",
+    "PHI"
+   ],
+   [
+    "Asher Barnett",
+    "Michigan",
+    "EDM"
+   ],
+   [
+    "Sean Barnhill",
+    "Michigan State",
+    "NYR"
+   ],
+   [
+    "Tommy Bleyl",
+    "Michigan State",
+    "NSH '26, No. 31"
+   ],
+   [
+    "Henry Brzustewicz",
+    "Ontario (AHL)",
+    "LA '25, No. 31"
+   ],
+   [
+    "Blake Fiddler",
+    "Denver",
+    "SEA"
+   ],
+   [
+    "Chase Reid",
+    "Michigan State",
+    "SEA '26, No. 7"
+   ],
+   [
+    "Jacob Rombach",
+    "Minnesota",
+    "NSH"
+   ],
+   [
+    "Drew Schock",
+    "Michigan",
+    "ANA"
+   ],
+   [
+    "Charlie Trethewey",
+    "Boston U.",
+    "PIT"
+   ]
+  ],
+  "F": [
+   [
+    "Mikey Berchild",
+    "Denver",
+    "CAR"
+   ],
+   [
+    "Wyatt Cullen",
+    "Minnesota",
+    "NSH '26, No. 10"
+   ],
+   [
+    "Jack Hextall",
+    "Michigan State",
+    "CGY"
+   ],
+   [
+    "Will Horcoff",
+    "Michigan",
+    "PIT"
+   ],
+   [
+    "JP Hurlbert",
+    "Michigan",
+    "DET"
+   ],
+   [
+    "Jacob Kvasnicka",
+    "Minnesota",
+    "NYI"
+   ],
+   [
+    "Cole McKinney",
+    "Michigan",
+    "SJ"
+   ],
+   [
+    "L.J. Mooney",
+    "Minnesota",
+    "MTL"
+   ],
+   [
+    "Teddy Mutryn",
+    "Boston College",
+    "SJ"
+   ],
+   [
+    "Sammy Nelson",
+    "Notre Dame",
+    "2027 eligible"
+   ],
+   [
+    "Victor Plante",
+    "Minnesota Duluth",
+    "DET"
+   ],
+   [
+    "Cullen Potter",
+    "Michigan State",
+    "CGY"
+   ],
+   [
+    "Brooks Rogowski",
+    "Oshawa (OHL)",
+    "VAN"
+   ],
+   [
+    "Carter Sanderson",
+    "Calgary (WHL)",
+    "PIT"
+   ],
+   [
+    "Mason West",
+    "Michigan State",
+    "CHI"
+   ],
+   [
+    "Ethan Wyttenbach",
+    "Quinnipiac",
+    "CGY"
+   ]
+  ],
+  "tag": "camp roster"
+ }
+}

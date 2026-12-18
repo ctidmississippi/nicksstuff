@@ -116,7 +116,7 @@ jobs:
           # Cycling, Minor League, Summer Cups, Mississippi Prep, On This Date and 2027 Preview agates and the Agate Specials
           # page (Dec. 17) build the same way, from their own data.json; On This Date turns to the new date each day.
           for a in playoffs sec tennis madness worldcup nfl nba nhl golf racing fights olympics offseason college \
-                   cycling minors summer-cups prep on-this-date preview-2027 specials; do
+                   cycling minors summer-cups prep on-this-date preview-2027 specials wjc; do
             if (cd hub && python3 $a/build.py) && test -s hub/$a/index.html; then
               cp hub/$a/index.html hub/$a/*.pdf site/$a/
             else
