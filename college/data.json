@@ -1628,18 +1628,20 @@
     "2027-03-25",
     "2027-03-28"
    ],
-   "regional_sites": "Fargo, N.D.; Loveland, Colo.; Springfield, Mass.; Hartford, Conn. (PeoplesBank Arena, Sacred Heart host; moved from Bridgeport)",
-   "regional_note": "Each site's two days TBA",
-   "champ": "Denver (2026), 2-1 over Wisconsin, T-Mobile Arena, Las Vegas. Denver's 11th title.",
-   "next": "2028: United Center, Chicago",
-   "tv": "ESPN networks"
+   "regional_sites": [
+    "Fargo, N.D.",
+    "Loveland, Colo.",
+    "Springfield, Mass.",
+    "Hartford, Conn."
+   ],
+   "champ": "Denver, 2-1 over Wisconsin",
+   "tv": "ESPN"
   },
   "women": {
    "semis": "2027-03-21",
    "final": "2027-03-23",
-   "site": "AMSOIL Arena, Duluth, Minn. (Minnesota Duluth host)",
-   "note": "Moved from March 19 and 21 so all three games air on ESPN's main channels",
-   "champ": "Wisconsin (2026), 3-2 over Ohio State, Pegula Ice Arena, University Park, Pa. Wisconsin's ninth title.",
+   "site": "AMSOIL Arena, Duluth, Minn.",
+   "champ": "Wisconsin, 3-2 over Ohio State",
    "tv": "ESPN"
   },
   "poll_print_top": 10
@@ -1652,26 +1654,18 @@
    [
     "2027-05-20",
     "2027-05-23",
-    "Regionals (64 teams)",
-    "Campus sites"
+    "Regionals"
    ],
    [
     "2027-05-27",
     "2027-05-30",
-    "Super regionals",
-    "Campus sites"
-   ],
-   [
-    "2027-06-03",
-    "2027-06-11",
-    "Women's College World Series (8 teams)",
-    "Devon Park, Oklahoma City"
+    "Super regionals"
    ]
   ],
-  "champ": "Texas (2026), 2-0 over Texas Tech in the finals (7-3, 4-1). Texas' second title in a row.",
-  "tv": "ESPN networks",
+  "champ": "Texas, 2-0 over Texas Tech (7-3, 4-1)",
+  "tv": "ESPN",
   "poll": {
-   "label": "2026 final ESPN.com/USA Softball poll (June 9); no 2027 preseason poll yet",
+   "label": "2026 final poll",
    "rows": [
     [
      "1",
@@ -1730,7 +1724,7 @@
     "2027-02-11",
     "",
     "Opener",
-    "at Georgia Tech, Buzz Classic, Atlanta (time TBA)"
+    "at Georgia Tech, Buzz Classic, Atlanta"
    ],
    [
     "2027-03-12",

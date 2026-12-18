@@ -388,21 +388,24 @@ def snap_table(name, label, rows, om_pat=r"^(Ole Miss|Mississippi)\b(?! State| V
 
 
 FF = D["frozen_four"]
+def dline(a, b, text, om=False, t=""):
+    """A dated line: the date (span), then the item."""
+    return f'<div class="fact g{" om" if om else ""}" data-t="{e_(t or text)}"><span class="dt">{e_(span(a, b) if b else wmd(d_(a)))}</span> {text}</div>'
+
+
+SUBL = 'style="padding-left:1.4em"'  # an indented follow-on line
+
+
 def frozen_four(printed=False, polls=True):
     m, w = FF["men"], FF["women"]
     hk = {s["name"]: s for _, rows in D["sports"] for s in rows}
-    men = [fact("Frozen Four", f'Semifinals {wmd(d_(m["semis"]))}, final {wmd(d_(m["final"]))}, {e_(m["site"])}', t="Frozen Four Washington"),
-           fact("Regionals", f'{span(*m["regionals"])} in {e_(m["regional_sites"])}. <span class="note">{e_(m["regional_note"])}.</span>', t="Regionals"),
-           fact("TV", e_(m["tv"])),
-           fact("Champion", e_(m["champ"]), t="Champion Denver"),
-           fact("Next", e_(m["next"]))]
-    women = [fact("Frozen Four", f'Semifinals {wmd(d_(w["semis"]))}, final {wmd(d_(w["final"]))}, {e_(w["site"])}', t="Women's Frozen Four Duluth"),
-             fact("Note", e_(w["note"]) + "."),
-             fact("TV", e_(w["tv"])),
-             fact("Champion", e_(w["champ"]), t="Champion Wisconsin")]
-    if printed:
-        men = men[:4]; women = [women[0], women[3]]
-    out = [blk("Men's Frozen Four", "".join(men)), blk("Women's Frozen Four", "".join(women))]
+    men = (dline(m["semis"], "", f'Semifinals, {e_(m["site"])}', t="Frozen Four Washington") + dline(m["final"], "", "Final", t="Frozen Four final")
+           + dline(*m["regionals"], "Regionals", t="Regionals")
+           + "".join(f'<div class="fact g" {SUBL} data-t="Regional {e_(x)}">{e_(x)}</div>' for x in m["regional_sites"])
+           + fact("TV", e_(m["tv"])) + fact("Champion", e_(m["champ"]), t="Champion Denver"))
+    women = (dline(w["semis"], "", f'Semifinals, {e_(w["site"])}', t="Women's Frozen Four Duluth") + dline(w["final"], "", "Final", t="Women's Frozen Four final")
+             + fact("TV", e_(w["tv"])) + fact("Champion", e_(w["champ"]), t="Champion Wisconsin"))
+    out = [blk("Men's Frozen Four", men), blk("Women's Frozen Four", women)]
     for nm, n in (("Ice hockey (M)", FF["poll_print_top"] if printed else 20), ("Ice hockey (W)", 5 if printed else 15)) if polls else ():
         p = sport_poll(hk[nm]) if nm in hk else None
         if p:
@@ -412,21 +415,17 @@ def frozen_four(printed=False, polls=True):
 
 WC = D["wcws"]
 def wcws(printed=False, lean=False):
-    road = "".join(f'<div class="fact g" data-t="{e_(r[2])}"><span class="dt">{span(r[0], r[1])}</span> {e_(r[2])}, {e_(r[3])}</div>' for r in WC["road"])
-    head = [fact("Dates", f'{wspan(WC["start"], WC["end"])}, {e_(WC["site"])}', t="Women's College World Series Oklahoma City"),
-            fact("TV", e_(WC["tv"])),
-            fact("Champion", e_(WC["champ"]), t="Champion Texas")]
+    road = "".join(dline(r[0], r[1], e_(r[2])) for r in WC["road"])
+    head = (f'<div class="fact g" data-t="Women\'s College World Series Oklahoma City">{e_(WC["site"])}</div>'
+            + fact("TV", e_(WC["tv"])) + fact("Champion", e_(WC["champ"]), t="Champion Texas"))
     om = "".join(fact(r[2], f'{wspan(r[0], r[1])}, {e_(r[3])}', om=True, t="Ole Miss " + r[2] + " " + r[3]) for r in WC["ole_miss"])
-    out = [blk("Women's College World Series", "".join(head)), blk("Road to Oklahoma City", road), blk("Ole Miss softball, 2027", om)]
+    out = [blk(wspan(WC["start"], WC["end"]), head), blk("Road to Oklahoma City", road), blk("Ole Miss softball, 2027", om)]
     if lean:  # the shortest print version: dates and Ole Miss only
         return out[0] + out[2]
     sp = next((s for _, rows in D["sports"] for s in rows if s["name"] == "Softball"), None)
     p = sport_poll(sp) if sp else None
     if p:  # a poll from the last 50 days (the 2027 preseason poll, once posted) replaces last season's final
         out.append(sport_poll_table(sp, p, 10 if printed else 25))
-    elif printed:
-        top = ", ".join(f"{r[0]}. {e_(r[1])}" for r in WC["poll"]["rows"])
-        out.append(blk("2026 final top 10", f'<div class="fact g" data-t="Softball poll">{top} <span class="note">(ESPN.com/USA Softball, June 9; no 2027 preseason poll yet)</span></div>'))
     else:
         out.append(snap_table("Softball", WC["poll"]["label"], WC["poll"]["rows"]))
     return "".join(out)
@@ -466,10 +465,10 @@ def vb_final_four():
             if len(results) < 2: results = []
     lines = [f'<div class="fact g" data-t="Volleyball {e_(r)}">{e_(r)}</div>' for r in results]
     if len(results) < 2:
-        lines.append(fact("Semifinals", f'{wmd(d_(VB["semis_date"]))}: ' + ", ".join(e_(x) for x in VB["semis"]) + ' <span class="note">(results TBA)</span>', t="Volleyball semifinals " + " ".join(VB["semis"])))
+        lines.append(dline(VB["semis_date"], "", "Semifinals", t="Volleyball semifinals"))
+        lines += [f'<div class="fact g" {SUBL} data-t="Volleyball {e_(x)}">{e_(x)}</div>' for x in VB["semis"]]
     won = final_result("Volleyball (W)") or e_(VB["final"])
-    status = "not yet played" if d_(VB["final_date"]) >= TODAY else "result TBA"
-    lines.append(fact("Final", won if won else f'{wmd(d_(VB["final_date"]))}, {e_(VB["site"])} <span class="note">({status})</span>', t="Volleyball final"))
+    lines.append(fact("Final", won) if won else dline(VB["final_date"], "", f'Final, {e_(VB["site"])}', t="Volleyball final"))
     return blk("Volleyball final four", "".join(lines))
 
 
@@ -489,9 +488,8 @@ page(HERE, "The College Agate", "The Agate Page · NCAA sports, every season", S
      f"Champions and championship dates, as of {e_(D['as_of'])}: " + "; ".join(e_(s) for s in D["sources"]) + ". "
      "Other polls come from NCAA.com's rankings pages each build, with checked copies as a fallback; a poll older than 50 days is left off. "
      "Small numbers are ranks: AP Top 25 in basketball, the playoff committee in football, USCHO in hockey, ESPN in soccer. "
-     "Softball's top 10 is the 2026 final ESPN.com/USA Softball poll until a 2027 preseason poll is posted. "
      "Ole Miss is marked in yellow. Times Central.",
-     lede="Every NCAA sport: the polls, this week's games, the Top 25 matchups and bowls ahead, the big meets and duals coming up, each reigning champion, when each season starts and every 2026-27 championship date. Now with the Frozen Four and the Women's College World Series wrapped in.",
+     lede="Every NCAA sport: the polls, this week's games, the Top 25 matchups and bowls ahead, the big meets and duals coming up, each reigning champion, when each season starts and every 2026-27 championship date.",
      filter_hint="Find a school or sport…")
 
 # The one-page PDF. If a busy week of live games and polls pushes it past one page, print it again with the

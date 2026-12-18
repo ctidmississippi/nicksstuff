@@ -1202,9 +1202,14 @@
   "champions_2026": [
    {
     "series": "IMSA GTP",
-    "champion": "Jack Aitken, No. 31 Cadillac Whelen (Cadillac V-Series.R)",
-    "short": "Aitken (Cadillac Whelen); Cadillac makers' title",
-    "note": "Cadillac won the manufacturers' title"
+    "champion": "Jack Aitken, No. 31 Cadillac Whelen",
+    "short": "Aitken (Cadillac Whelen)"
+   },
+   {
+    "series": "IMSA GTP manufacturers",
+    "champion": "Cadillac",
+    "short": "Cadillac",
+    "web_only": true
    },
    {
     "series": "IMSA LMP2",
@@ -1214,8 +1219,13 @@
    {
     "series": "IMSA GTD Pro",
     "champion": "Connor De Phillippi/Neil Verhagen, No. 1 Paul Miller Racing (BMW M4)",
-    "short": "De Phillippi/Verhagen (Paul Miller BMW)",
-    "note": "Chevrolet won the GTD Pro manufacturers' title"
+    "short": "De Phillippi/Verhagen (Paul Miller BMW)"
+   },
+   {
+    "series": "IMSA GTD Pro manufacturers",
+    "champion": "Chevrolet",
+    "short": "Chevrolet",
+    "web_only": true
    },
    {
     "series": "IMSA GTD",
@@ -1235,8 +1245,13 @@
    {
     "series": "WEC LMGT3",
     "champion": "Jonny Edgar, No. 33 TF Sport (Corvette)",
-    "short": "Edgar (TF Sport Corvette)",
-    "note": "TF Sport won the LMGT3 teams' title"
+    "short": "Edgar (TF Sport Corvette)"
+   },
+   {
+    "series": "WEC LMGT3 teams",
+    "champion": "TF Sport",
+    "short": "TF Sport",
+    "web_only": true
    }
   ],
   "big_races_2026": [
@@ -1246,14 +1261,22 @@
     "race": "Rolex 24 at Daytona",
     "winner": "No. 7 Porsche Penske Porsche 963 (Julien Andlauer, Laurin Heinrich, Felipe Nasr)",
     "short": "Porsche Penske No. 7 (Andlauer/Heinrich/Nasr)",
-    "classes": "LMP2: No. 04 CrowdStrike by APR. GTD Pro: No. 1 Paul Miller BMW. GTD: No. 57 Winward Mercedes."
+    "classes": [
+     "LMP2: No. 04 CrowdStrike by APR",
+     "GTD Pro: No. 1 Paul Miller BMW",
+     "GTD: No. 57 Winward Mercedes"
+    ]
    },
    {
     "start": "2026-03-21",
     "race": "Twelve Hours of Sebring",
     "winner": "No. 7 Porsche Penske Porsche 963 (Andlauer, Heinrich, Nasr)",
     "short": "Porsche Penske No. 7 (Andlauer/Heinrich/Nasr)",
-    "classes": "LMP2: No. 2 United Autosports. GTD Pro: No. 911 Manthey Porsche. GTD: No. 21 AF Corse Ferrari."
+    "classes": [
+     "LMP2: No. 2 United Autosports",
+     "GTD Pro: No. 911 Manthey Porsche",
+     "GTD: No. 21 AF Corse Ferrari"
+    ]
    },
    {
     "start": "2026-06-13",
@@ -1261,14 +1284,22 @@
     "race": "24 Hours of Le Mans",
     "winner": "No. 7 Toyota TR010 (Mike Conway, Kamui Kobayashi, Nyck de Vries)",
     "short": "Toyota No. 7 (Conway/Kobayashi/de Vries)",
-    "classes": "LMP2: No. 43 Inter Europol (Dillmann, Smiechowski, Yelloly). LMP2 Pro-Am: No. 4 CrowdStrike by APR (Heinrich, Kurtz, Quinn). LMGT3: No. 33 TF Sport Corvette (Catsburg, Edgar, Keating)."
+    "classes": [
+     "LMP2: No. 43 Inter Europol (Dillmann, Smiechowski, Yelloly)",
+     "LMP2 Pro-Am: No. 4 CrowdStrike by APR (Heinrich, Kurtz, Quinn)",
+     "LMGT3: No. 33 TF Sport Corvette (Catsburg, Edgar, Keating)"
+    ]
    },
    {
     "start": "2026-10-03",
     "race": "Petit Le Mans",
     "winner": "No. 6 Porsche Penske Porsche 963 (Matt Campbell, Kevin Estre, Laurens Vanthoor)",
     "short": "Porsche Penske No. 6 (Campbell/Estre/Vanthoor)",
-    "classes": "LMP2: No. 04 CrowdStrike by APR. GTD Pro: No. 68 Car Blanche. GTD: No. 57 Winward Mercedes."
+    "classes": [
+     "LMP2: No. 04 CrowdStrike by APR",
+     "GTD Pro: No. 68 Car Blanche",
+     "GTD: No. 57 Winward Mercedes"
+    ]
    },
    {
     "race": "Nurburgring 24 Hours",
@@ -1283,7 +1314,7 @@
     "place": "Daytona Beach, Fla.",
     "start": "2027-01-28",
     "end": "2027-01-31",
-    "race": "Race Jan. 30-31; 65th running"
+    "race": "race Jan. 30-31"
    },
    {
     "round": 2,
@@ -1291,7 +1322,7 @@
     "place": "Sebring, Fla.",
     "start": "2027-03-17",
     "end": "2027-03-20",
-    "race": "Race Sat., March 20; 75th running"
+    "race": "race March 20"
    },
    {
     "round": 3,
@@ -1299,7 +1330,7 @@
     "place": "Long Beach, Calif.",
     "start": "2027-04-16",
     "end": "2027-04-17",
-    "race": "100 minutes; GTP, GTD"
+    "race": "GTP, GTD"
    },
    {
     "round": 4,
@@ -1336,8 +1367,7 @@
     "name": "Road America (6 hours)",
     "place": "Elkhart Lake, Wis.",
     "start": "2027-08-05",
-    "end": "2027-08-08",
-    "race": "Moved a week later, to Aug. 8"
+    "end": "2027-08-08"
    },
    {
     "round": 9,
@@ -1359,8 +1389,7 @@
     "name": "Petit Le Mans (10 hours)",
     "place": "Braselton, Ga.",
     "start": "2027-10-06",
-    "end": "2027-10-09",
-    "race": "30th running; finale"
+    "end": "2027-10-09"
    }
   ],
   "wec_2027": [
@@ -1405,7 +1434,7 @@
     "place": "Le Mans, France",
     "start": "2027-06-09",
     "end": "2027-06-13",
-    "race": "Race June 12-13; 95th running"
+    "race": "race June 12-13"
    },
    {
     "round": 6,
@@ -1433,8 +1462,7 @@
     "name": "8 Hours of Bahrain",
     "place": "Sakhir, Bahrain",
     "start": "2027-11-04",
-    "end": "2027-11-06",
-    "race": "Finale"
+    "end": "2027-11-06"
    }
   ],
   "other_2027": [
@@ -1470,19 +1498,9 @@
   "tv": [
    [
     "IMSA",
-    "NBC Sports; which races air on NBC, USA Network or Peacock, and start times, TBA"
-   ],
-   [
-    "WEC and Le Mans",
-    "U.S. TV for 2027 TBA; FIAWEC+ is the series' own streaming service"
+    "NBC Sports"
    ]
   ],
-  "next_up": {
-   "roar": "Fri., Jan. 22 to Sun., Jan. 24: three days of testing, required for every Rolex 24 team",
-   "race": "Weekend Thurs., Jan. 28 to Sun., Jan. 31; the 24 hours run Sat., Jan. 30 to Sun., Jan. 31 (start time TBA)",
-   "entry": "Entry list of 61 cars published Dec. 9. Full-season GTP entries: Porsche (Penske Nos. 6 and 7, JDC-Miller No. 5), Cadillac (Wayne Taylor Nos. 10 and 40, Whelen No. 31), BMW (WRT Nos. 24 and 25), Aston Martin (THOR Team No. 23)",
-   "entry_short": "61 cars entered. GTP makes: Porsche, Cadillac, BMW, Aston Martin"
-  },
   "sources": [
    "https://imsa.com/news/2026/03/19/2027-schedules-revealed-for-imsa-weathertech-sportscar-championship-imsa-michelin-pilot-challenge/",
    "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
@@ -1495,6 +1513,12 @@
    "https://www.24h-rennen.de/en/",
    "https://www.bathurst12hour.com.au/events/2027-bathurst-12-hour",
    "https://en.wikipedia.org/wiki/IMSA_SportsCar_Championship"
+  ],
+  "gtp_entries": [
+   "Porsche: Penske Nos. 6 and 7, JDC-Miller No. 5",
+   "Cadillac: Wayne Taylor Nos. 10 and 40, Whelen No. 31",
+   "BMW: WRT Nos. 24 and 25",
+   "Aston Martin: THOR Team No. 23"
   ]
  }
 }
