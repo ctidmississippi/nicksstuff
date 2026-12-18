@@ -1,0 +1,567 @@
+{
+ "as_of": "2026-12-17",
+ "cx": {
+  "rounds": [
+   {
+    "date": "2026-11-27",
+    "place": "Ostrava, Czechia",
+    "men": "Thibau Nys; 2. Tibor Del Grosso, 3. Michael Vanthourenhout",
+    "women": "Marie Schreiber; 2. Aniek van Alphen, 3. Manon Bakker"
+   },
+   {
+    "date": "2026-11-29",
+    "place": "Tábor, Czechia",
+    "men": "Thibau Nys; 2. Joran Wyseure, 3. Michael Vanthourenhout",
+    "women": "Sara Casasola; 2. Marie Schreiber, 3. Zoe Bäckstedt"
+   },
+   {
+    "date": "2026-12-13",
+    "place": "Glasgow, Scotland",
+    "men": "Michael Vanthourenhout",
+    "women": "Sara Casasola"
+   },
+   {
+    "date": "2026-12-19",
+    "place": "Antwerp, Belgium"
+   },
+   {
+    "date": "2026-12-20",
+    "place": "Koksijde, Belgium"
+   },
+   {
+    "date": "2026-12-26",
+    "place": "Gavere, Belgium"
+   },
+   {
+    "date": "2026-12-27",
+    "place": "Namur, Belgium"
+   },
+   {
+    "date": "2026-12-29",
+    "place": "Besançon, France"
+   },
+   {
+    "date": "2027-01-03",
+    "place": "Zonhoven, Belgium"
+   },
+   {
+    "date": "2027-01-17",
+    "place": "Benidorm, Spain"
+   },
+   {
+    "date": "2027-01-23",
+    "place": "Hamme, Belgium"
+   },
+   {
+    "date": "2027-01-24",
+    "place": "Hoogerheide, Netherlands",
+    "note": "final round"
+   }
+  ],
+  "standings_after": "Glasgow (3 of 12 rounds)",
+  "standings_men": [
+   [
+    "1",
+    "Michael Vanthourenhout, Belgium",
+    "90"
+   ],
+   [
+    "2",
+    "Thibau Nys, Belgium",
+    "80"
+   ],
+   [
+    "3",
+    "Cameron Mason, Britain",
+    "69"
+   ]
+  ],
+  "standings_women_note": "Sara Casasola, Italy, leads after winning at Tábor and Glasgow; after Tábor it was Marie Schreiber, Luxembourg, 70, Casasola 55, Zoe Bäckstedt, Britain, 47.",
+  "worlds": {
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "place": "Ostend, Belgium",
+   "note": "Elite race days and start times TBA"
+  },
+  "tv": "FloBikes and HBO Max split the World Cup rounds this season; check each before race day. Worlds: TBA."
+ },
+ "grand_tours_2027": [
+  {
+   "name": "Giro d'Italia",
+   "start": "2027-05-08",
+   "end": "2027-05-30",
+   "route": "Starts Trieste, ends Rome",
+   "key": [
+    "Stage 16: Mortirolo twice, plus the Gavia",
+    "Stage 20: Monte Zoncolan finish"
+   ]
+  },
+  {
+   "name": "Tour de France",
+   "start": "2027-07-02",
+   "end": "2027-07-25",
+   "route": "Starts Edinburgh (first Grand Départ in Scotland), ends Paris",
+   "key": [
+    "Stages 1-3: Edinburgh-Carlisle, Keswick-Liverpool, Welshpool-Cardiff",
+    "Stage 7 (July 9): Blois-Chambord time trial, 38 km",
+    "Stage 9 (July 11): Grand Colombier finish",
+    "Stage 11 (July 14): Cluses-Les Saisies",
+    "Stage 16 (July 20): Toulouse time trial, 33 km",
+    "Stage 18 (July 22): Pau-Col du Portet",
+    "Stage 21 (July 25): Saint-Quentin-en-Yvelines-Paris"
+   ]
+  },
+  {
+   "name": "Vuelta a España",
+   "start": "2027-09-04",
+   "end": "2027-09-26",
+   "route": "Starts Santiago de Compostela, ends Madrid",
+   "key": [
+    "Stage details TBA"
+   ]
+  },
+  {
+   "name": "Giro d'Italia Women",
+   "start": "2027-05-29",
+   "end": "2027-06-06",
+   "route": "Route TBA",
+   "key": []
+  },
+  {
+   "name": "Tour de France Femmes",
+   "start": "2027-07-30",
+   "end": "2027-08-07",
+   "route": "Starts Leeds; stages to Manchester, Sheffield and London; ends atop the Puy de Dôme",
+   "key": []
+  },
+  {
+   "name": "La Vuelta Femenina",
+   "start": "2027-10-03",
+   "end": "2027-10-10",
+   "route": "Route TBA",
+   "key": [],
+   "confirmed": false
+  }
+ ],
+ "worlds_2027": {
+  "name": "UCI Cycling World Championships, Haute-Savoie Mont-Blanc, France",
+  "start": "2027-08-24",
+  "end": "2027-09-05",
+  "items": [
+   [
+    "2027-08-29",
+    "Men's elite road race, Sallanches"
+   ],
+   [
+    "2027-09-01",
+    "Elite time trials, Lake Annecy"
+   ],
+   [
+    "2027-09-05",
+    "Women's elite road race, Sallanches"
+   ]
+  ],
+  "note": "All cycling disciplines in one championships"
+ },
+ "road_2027": [
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "name": "Tour Down Under, Australia",
+   "who": "M"
+  },
+  {
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "name": "Tour Down Under, Australia",
+   "who": "W"
+  },
+  {
+   "start": "2027-02-03",
+   "end": "2027-02-06",
+   "name": "UAE Tour",
+   "who": "W"
+  },
+  {
+   "start": "2027-02-15",
+   "end": "2027-02-21",
+   "name": "UAE Tour",
+   "who": "M"
+  },
+  {
+   "start": "2027-02-27",
+   "name": "Omloop Nieuwsblad, Belgium",
+   "who": "M, W"
+  },
+  {
+   "start": "2027-03-06",
+   "name": "Strade Bianche, Italy",
+   "who": "M, W"
+  },
+  {
+   "start": "2027-03-07",
+   "end": "2027-03-14",
+   "name": "Paris-Nice",
+   "who": "M"
+  },
+  {
+   "start": "2027-03-08",
+   "end": "2027-03-14",
+   "name": "Tirreno-Adriatico, Italy",
+   "who": "M"
+  },
+  {
+   "start": "2027-03-20",
+   "name": "Milan-San Remo",
+   "who": "M, W",
+   "monument": true
+  },
+  {
+   "start": "2027-04-04",
+   "name": "Tour of Flanders, Belgium",
+   "who": "M, W",
+   "monument": true
+  },
+  {
+   "start": "2027-04-11",
+   "name": "Paris-Roubaix",
+   "who": "M, W",
+   "monument": true
+  },
+  {
+   "start": "2027-04-18",
+   "name": "Amstel Gold Race, Netherlands",
+   "who": "M, W"
+  },
+  {
+   "start": "2027-04-21",
+   "name": "La Flèche Wallonne, Belgium",
+   "who": "M, W"
+  },
+  {
+   "start": "2027-04-25",
+   "name": "Liège-Bastogne-Liège, Belgium",
+   "who": "M, W",
+   "monument": true
+  },
+  {
+   "start": "2027-05-02",
+   "name": "Eschborn-Frankfurt, Germany",
+   "who": "M"
+  },
+  {
+   "start": "2027-05-08",
+   "end": "2027-05-30",
+   "name": "Giro d'Italia",
+   "who": "M",
+   "gt": true
+  },
+  {
+   "start": "2027-05-29",
+   "end": "2027-06-06",
+   "name": "Giro d'Italia Women",
+   "who": "W",
+   "gt": true
+  },
+  {
+   "start": "2027-06-06",
+   "end": "2027-06-13",
+   "name": "Tour Auvergne-Rhône-Alpes (formerly the Dauphiné)",
+   "who": "M"
+  },
+  {
+   "start": "2027-06-16",
+   "end": "2027-06-20",
+   "name": "Tour de Suisse",
+   "who": "M, W"
+  },
+  {
+   "start": "2027-07-02",
+   "end": "2027-07-25",
+   "name": "Tour de France",
+   "who": "M",
+   "gt": true
+  },
+  {
+   "start": "2027-07-30",
+   "end": "2027-08-07",
+   "name": "Tour de France Femmes",
+   "who": "W",
+   "gt": true
+  },
+  {
+   "start": "2027-08-24",
+   "end": "2027-09-05",
+   "name": "World Championships, Haute-Savoie, France",
+   "who": "M, W"
+  },
+  {
+   "start": "2027-09-04",
+   "end": "2027-09-26",
+   "name": "Vuelta a España",
+   "who": "M",
+   "gt": true
+  },
+  {
+   "start": "2027-09-10",
+   "name": "GP de Québec, Canada",
+   "who": "M"
+  },
+  {
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "name": "Tour de Romandie Féminin, Switzerland",
+   "who": "W"
+  },
+  {
+   "start": "2027-09-12",
+   "name": "GP de Montréal, Canada",
+   "who": "M"
+  },
+  {
+   "start": "2027-10-03",
+   "end": "2027-10-10",
+   "name": "La Vuelta Femenina, Spain",
+   "who": "W",
+   "gt": true,
+   "confirmed": false
+  },
+  {
+   "start": "2027-10-09",
+   "name": "Il Lombardia, Italy",
+   "who": "M",
+   "monument": true
+  }
+ ],
+ "champions_2026": {
+  "grand_tours": [
+   {
+    "race": "Giro d'Italia (May 8-31)",
+    "line": "Jonas Vingegaard, Denmark; 2. Felix Gall, Austria, 5:22 back; 3. Jai Hindley, Australia, 6:25",
+    "jerseys": "Points: Paul Magnier. Mountains: Giulio Ciccone. Youth: Afonso Eulálio.",
+    "note": "Vingegaard has now won all three Grand Tours."
+   },
+   {
+    "race": "Tour de France (July 4-26)",
+    "line": "Tadej Pogačar, Slovenia; 2. Remco Evenepoel, Belgium, 6:26 back; 3. Isaac del Toro, Mexico, 9:42",
+    "jerseys": "Points: Mads Pedersen. Mountains: Richard Carapaz. Youth: del Toro.",
+    "note": "Pogačar's fifth Tour, tying the record."
+   },
+   {
+    "race": "Vuelta a España (Aug. 22-Sept. 13)",
+    "line": "Enric Mas, Spain; 2. Primož Roglič, Slovenia; 3. Felix Gall, Austria",
+    "jerseys": "Points: Wout van Aert. Mountains: Santiago Buitrago. Youth: Oscar Onley.",
+    "note": ""
+   },
+   {
+    "race": "La Vuelta Femenina (May 3-9)",
+    "line": "Paula Blasi, Spain",
+    "jerseys": "",
+    "note": ""
+   },
+   {
+    "race": "Giro d'Italia Women (May 30-June 7)",
+    "line": "Demi Vollering, Netherlands",
+    "jerseys": "",
+    "note": ""
+   },
+   {
+    "race": "Tour de France Femmes (Aug. 1-9)",
+    "line": "Demi Vollering, Netherlands; 2. Kasia Niewiadoma-Phinney, Poland",
+    "jerseys": "",
+    "note": "Vollering's second Tour."
+   }
+  ],
+  "monuments": [
+   {
+    "race": "Milan-San Remo (March 21)",
+    "men": "Tadej Pogačar; 2. Tom Pidcock, 3. Wout van Aert",
+    "women": "Lotte Kopecky"
+   },
+   {
+    "race": "Tour of Flanders (April 5)",
+    "men": "Tadej Pogačar; 2. Mathieu van der Poel, 3. Remco Evenepoel",
+    "women": "Demi Vollering",
+    "note": "Pogačar's record-tying third"
+   },
+   {
+    "race": "Paris-Roubaix (April 12)",
+    "men": "Wout van Aert; 2. Tadej Pogačar, 3. Jasper Stuyven",
+    "women": "Franziska Koch"
+   },
+   {
+    "race": "Liège-Bastogne-Liège (April 26)",
+    "men": "Tadej Pogačar; 2. Paul Seixas, 3. Remco Evenepoel",
+    "women": "Demi Vollering"
+   },
+   {
+    "race": "Il Lombardia (Oct. 10)",
+    "men": "Paul Seixas; 2. Enric Mas",
+    "women": "",
+    "note": "Seixas, 20, youngest winner ever; no women's race"
+   }
+  ],
+  "worlds": {
+   "place": "Montréal",
+   "items": [
+    [
+     "Men's road race (Sept. 27)",
+     "Brandon McNulty, United States; 2. Michael Matthews, 3. Mathieu van der Poel",
+     "First U.S. elite men's title in 33 years"
+    ],
+    [
+     "Women's road race (Sept. 26)",
+     "Demi Vollering; 2. Kasia Niewiadoma-Phinney, 3. Elisa Longo Borghini",
+     ""
+    ],
+    [
+     "Men's time trial",
+     "Remco Evenepoel; 2. Filippo Ganna",
+     "Fourth straight"
+    ],
+    [
+     "Women's time trial",
+     "Marlen Reusser",
+     "Second straight"
+    ]
+   ]
+  }
+ },
+ "rankings_2026": {
+  "men": [
+   [
+    "Tadej Pogačar",
+    "SLO",
+    "9,331.75"
+   ],
+   [
+    "Remco Evenepoel",
+    "BEL",
+    "7,191.61"
+   ],
+   [
+    "Isaac del Toro",
+    "MEX",
+    "5,606"
+   ],
+   [
+    "Paul Seixas",
+    "FRA",
+    "5,580"
+   ],
+   [
+    "Tom Pidcock",
+    "GBR",
+    "4,411.5"
+   ],
+   [
+    "Jonas Vingegaard",
+    "DEN",
+    "4,160.8"
+   ],
+   [
+    "Wout van Aert",
+    "BEL",
+    "3,758.6"
+   ],
+   [
+    "Jasper Philipsen",
+    "BEL",
+    "3,665.6"
+   ],
+   [
+    "Felix Gall",
+    "AUT",
+    "3,425"
+   ],
+   [
+    "Mathieu van der Poel",
+    "NED",
+    "3,404.6"
+   ]
+  ],
+  "women": [
+   [
+    "Demi Vollering",
+    "NED",
+    "9,330"
+   ],
+   [
+    "Kasia Niewiadoma-Phinney",
+    "POL",
+    "5,660"
+   ],
+   [
+    "Paula Blasi",
+    "ESP",
+    "5,201.3"
+   ],
+   [
+    "Elisa Longo Borghini",
+    "ITA",
+    "5,109.3"
+   ],
+   [
+    "Lorena Wiebes",
+    "NED",
+    "4,935"
+   ],
+   [
+    "Anna van der Breggen",
+    "NED",
+    "4,054"
+   ],
+   [
+    "Lotte Kopecky",
+    "BEL",
+    "3,690"
+   ],
+   [
+    "Marlen Reusser",
+    "SUI",
+    "3,669.7"
+   ],
+   [
+    "Puck Pieterse",
+    "NED",
+    "3,424"
+   ],
+   [
+    "Franziska Koch",
+    "GER",
+    "3,278.7"
+   ]
+  ],
+  "teams": "Top teams: UAE Team Emirates-XRG (men), FDJ United-SUEZ (women)."
+ },
+ "tv": [
+  [
+   "Tour de France, Tour de France Femmes",
+   "Peacock, with some stages on NBC; deal runs through 2029"
+  ],
+  [
+   "Vuelta a España, Liège-Bastogne-Liège",
+   "Peacock in 2026; 2027 TBA"
+  ],
+  [
+   "Giro d'Italia",
+   "HBO Max, some stages on truTV; through at least 2029"
+  ],
+  [
+   "Strade Bianche, Il Lombardia",
+   "HBO Max"
+  ],
+  [
+   "Tour of Flanders and other Flanders Classics",
+   "FloBikes in 2026; 2027 TBA"
+  ],
+  [
+   "Cyclocross World Cup",
+   "FloBikes and HBO Max, split by round"
+  ],
+  [
+   "Cyclocross Worlds, road Worlds",
+   "TBA"
+  ]
+ ]
+}
