@@ -219,28 +219,27 @@
       "y": 2011,
       "t": "Southern Miss 86, Ole Miss 82",
       "src": "wp-mbb1112",
-      "n": "at Hattiesburg; Ole Miss 9-2",
+      "n": "at Hattiesburg",
       "res": "L"
      },
      {
       "y": 2022,
       "t": "Ole Miss 63, Temple 55",
       "src": "wp-mbb2223",
-      "n": "at Oxford; 8-3",
       "res": "W"
      },
      {
       "y": 2024,
       "t": "Ole Miss 74, Southern 61",
       "src": "wp-mbb2425",
-      "n": "at Oxford; Jaylen Murray 18 pts; 10-1",
+      "n": "Jaylen Murray 18 pts",
       "res": "W"
      },
      {
       "y": 2025,
       "t": "Ole Miss 80, Alabama A&M 66",
       "src": "wp-mbb2526",
-      "n": "at Cadence Bank Arena, Tupelo; 7-4",
+      "n": "at Tupelo",
       "res": "W"
      }
     ]
@@ -249,102 +248,102 @@
     [
      1892,
      "Sam Barry",
-     "American basketball player and coach"
+     "basketball"
     ],
     [
      1935,
      "Cal Ripken Sr.",
-     "American baseball player, coach and manager"
+     "baseball"
     ],
     [
      1938,
      "Peter Snell",
-     "New Zealand runner"
+     "track"
     ],
     [
      1951,
      "Ken Hitchcock",
-     "Canadian ice hockey player and coach"
+     "hockey"
     ],
     [
      1955,
      "Brad Davis",
-     "American basketball player, coach and sportscaster"
+     "basketball"
     ],
     [
      1957,
      "Bob Ojeda",
-     "American baseball player and coach"
+     "baseball"
     ],
     [
      1962,
      "Rocco Mediate",
-     "American golfer and journalist"
+     "golf"
     ],
     [
      1965,
      "Craig Berube",
-     "Canadian ice hockey player and coach"
+     "hockey"
     ],
     [
      1967,
      "Vincent Damphousse",
-     "Canadian ice hockey player and sportscaster"
+     "hockey"
     ],
     [
      1968,
      "Paul Tracy",
-     "Canadian race car driver and sportscaster"
+     "auto racing"
     ],
     [
      1969,
      "Chuck Liddell",
-     "American mixed martial artist and kickboxer"
+     "MMA"
     ],
     [
      1973,
      "Paula Radcliffe",
-     "English runner"
+     "track"
     ],
     [
      1976,
      "Takeo Spikes",
-     "American football player and sportscaster"
+     "football"
     ],
     [
      1978,
      "Manny Pacquiao",
-     "Filipino boxer and politician"
+     "boxing"
     ],
     [
      1978,
      "Chase Utley",
-     "American baseball player"
+     "baseball"
     ],
     [
      1980,
      "Ryan Hunter-Reay",
-     "American race car driver"
+     "auto racing"
     ],
     [
      1983,
      "Sébastien Ogier",
-     "French race car driver"
+     "auto racing"
     ],
     [
      1988,
      "David Rudisha",
-     "Kenyan runner"
+     "track"
     ],
     [
      1992,
      "Buddy Hield",
-     "Bahamian basketball player"
+     "basketball"
     ],
     [
      1998,
      "Martin Ødegaard",
-     "Norwegian footballer"
+     "soccer"
     ]
    ],
    "born_src": "wp-d17",
@@ -356,31 +355,29 @@
        "y": 1933,
        "t": "Bears 23, Giants 21",
        "src": "wp-1933nfl",
-       "n": "first NFL Championship Game, Wrigley Field, Chicago; Bill Karr scores on Bill Hewitt's lateral with under two minutes left"
+       "n": "first NFL Championship Game"
       },
       {
        "y": 2001,
        "t": "Rams 34, Saints 21",
-       "src": "espn-nfl-20011217",
-       "n": "at New Orleans"
+       "src": "espn-nfl-20011217"
       },
       {
        "y": 2016,
        "t": "Dolphins 34, Jets 13",
        "src": "espn-nfl-20161217",
-       "n": "Moore throws a career-high four TD passes"
+       "n": "Matt Moore 4 TD passes"
       },
       {
        "y": 2022,
        "t": "Vikings 39, Colts 36, OT",
        "src": "espn-nfl-20221217",
-       "n": "Minnesota sets the NFL record for a comeback"
+       "n": "NFL-record comeback"
       },
       {
        "y": 2022,
        "t": "Bills 32, Dolphins 29",
-       "src": "espn-nfl-20221217",
-       "n": "Buffalo clinches a fourth straight playoff berth"
+       "src": "espn-nfl-20221217"
       }
      ]
     ],
@@ -455,26 +452,11 @@
        "y": 1896,
        "t": "Pittsburgh's Schenley Park Casino burns",
        "src": "wp-d17",
-       "n": "described as North America's first multipurpose arena able to make an artificial ice surface"
+       "n": "an early artificial-ice arena"
       }
      ]
     ]
    ],
-   "strip": {
-    "1966": [
-     "Texas 19, Ole Miss 0 in the Bluebonnet Bowl.",
-     "wp-bluebonnet",
-     true
-    ],
-    "2001": [
-     "Rams 34, Saints 21 in New Orleans. Allen Iverson scores 37 as the 76ers beat the Celtics 99-83.",
-     "espn-nfl-20011217"
-    ],
-    "2016": [
-     "Southern Miss beats Louisiana 28-21 in the New Orleans Bowl. Moore throws four TD passes as the Dolphins rout the Jets 34-13.",
-     "espn-cfb-20161217"
-    ]
-   },
    "box": {
     "title": "1933 NFL Championship Game",
     "sub": "Sunday, Dec. 17, 1933, Wrigley Field, Chicago",
@@ -502,8 +484,7 @@
      "Chi: Jack Manders field goals in the first and second quarters.",
      "NY: Ken Strong scores on a pass from Harry Newman; Strong's kick makes it 21-16 Giants.",
      "Chi: Bill Hewitt laterals to Bill Karr, who runs 31 yards for the winning TD with under two minutes left.",
-     "Red Grange's tackle of Red Badgro stops the Giants' last lateral on the final play.",
-     "Att.: 25,000 (other counts run from 21,000 to 26,000). The first scheduled NFL title game."
+     "Att.: 25,000."
     ],
     "src": "wp-1933nfl"
    }
@@ -515,7 +496,7 @@
       "y": 1997,
       "t": "Ole Miss 34, Marshall 31",
       "src": "wp-motorcity",
-      "n": "first Motor City Bowl, Pontiac Silverdome; QB Stewart Patridge MVP; att. 43,340",
+      "n": "first Motor City Bowl; Stewart Patridge MVP",
       "res": "W"
      }
     ],
@@ -525,92 +506,92 @@
     [
      1924,
      "Frank Broyles",
-     "American football player, coach and sportscaster"
+     "football"
     ],
     [
      1927,
      "Stu Miller",
-     "American baseball player"
+     "baseball"
     ],
     [
      1935,
      "Norm Ullman",
-     "Canadian ice hockey player"
+     "hockey"
     ],
     [
      1935,
      "Rohan Kanhai",
-     "Guyanese cricketer"
+     "cricket"
     ],
     [
      1940,
      "Ray Sadecki",
-     "American baseball player"
+     "baseball"
     ],
     [
      1947,
      "Carlton Fisk",
-     "American baseball player"
+     "baseball"
     ],
     [
      1950,
      "Mario Mendoza",
-     "Mexican baseball player and manager"
+     "baseball"
     ],
     [
      1954,
      "Ozzie Smith",
-     "American baseball player and sportscaster"
+     "baseball"
     ],
     [
      1966,
      "Tim Legler",
-     "American basketball player and sportscaster"
+     "basketball"
     ],
     [
      1975,
      "Marcelo Ríos",
-     "Chilean tennis player"
+     "tennis"
     ],
     [
      1982,
      "Kenneth Darby",
-     "American football player"
+     "football"
     ],
     [
      1982,
      "Aksel Lund Svindal",
-     "Norwegian skier"
+     "skiing"
     ],
     [
      1986,
      "Hugo Lloris",
-     "French footballer"
+     "soccer"
     ],
     [
      1989,
      "Yohan Blake",
-     "Jamaican sprinter"
+     "track"
     ],
     [
      1990,
      "Aaron Ramsey",
-     "Welsh footballer"
+     "soccer"
     ],
     [
      1991,
      "Brandon Scherff",
-     "American football player"
+     "football"
     ],
     [
      1991,
      "Trevor Siemian",
-     "American football player"
+     "football"
     ],
     [
      2001,
      "Aleksej Pokuševski",
-     "Serbian basketball player"
+     "basketball"
     ]
    ],
    "born_src": "wp-d26",
@@ -622,25 +603,25 @@
        "y": 1960,
        "t": "Eagles 17, Packers 13",
        "src": "wp-1960nfl",
-       "n": "NFL Championship Game, Franklin Field; Vince Lombardi's only playoff loss"
+       "n": "NFL Championship Game; Lombardi's only playoff loss"
       },
       {
        "y": 1976,
        "t": "Raiders 24, Steelers 7",
        "src": "wp-7677nfl",
-       "n": "AFC Championship, Oakland"
+       "n": "AFC Championship"
       },
       {
        "y": 1976,
        "t": "Vikings 24, Rams 13",
        "src": "wp-7677nfl",
-       "n": "NFC Championship, Bloomington, Minn."
+       "n": "NFC Championship"
       },
       {
        "y": 2016,
        "t": "Cowboys 42, Lions 21",
        "src": "espn-nfl-20161226",
-       "n": "Dez Bryant throws his first career TD pass; Ezekiel Elliott runs for two"
+       "n": "Dez Bryant throws a TD pass"
       }
      ]
     ],
@@ -704,13 +685,13 @@
        "y": 1976,
        "t": "Larry Kenon, Spurs, 11 steals",
        "src": "wp-dec1976",
-       "n": "an NBA single-game record"
+       "n": "NBA record"
       },
       {
        "y": 2001,
        "t": "Mavericks 126, Spurs 123, OT",
        "src": "espn-nba-20011226",
-       "n": "Tim Duncan 53 pts, 11 reb in the loss"
+       "n": "Tim Duncan 53 pts"
       },
       {
        "y": 2001,
@@ -722,7 +703,7 @@
        "y": 2001,
        "t": "Warriors 101, Lakers 90",
        "src": "espn-nba-20011226",
-       "n": "Kobe Bryant 39 in the loss"
+       "n": "Kobe Bryant 39 pts"
       }
      ]
     ],
@@ -743,7 +724,7 @@
        "y": 1860,
        "t": "Sheffield F.C. vs. Hallam F.C.",
        "src": "wp-d26",
-       "n": "the first Rules derby, called the oldest football fixture in the world"
+       "n": "first Rules derby"
       }
      ]
     ],
@@ -758,20 +739,6 @@
      ]
     ]
    ],
-   "strip": {
-    "1976": [
-     "Raiders 24, Steelers 7 and Vikings 24, Rams 13 set up Super Bowl XI. Larry Kenon of the Spurs makes an NBA-record 11 steals.",
-     "wp-7677nfl"
-    ],
-    "2001": [
-     "Tim Duncan scores 53, but Dallas beats San Antonio 126-123 in OT. Pau Gasol has 27 and 14 as the Grizzlies beat the Bulls 107-85.",
-     "espn-nba-20011226"
-    ],
-    "2016": [
-     "Dez Bryant throws a TD pass in Dallas' 42-21 win over Detroit. Mississippi State edges Miami (Ohio) 17-16 in the St. Petersburg Bowl.",
-     "espn-nfl-20161226"
-    ]
-   },
    "box": {
     "title": "1960 NFL Championship Game",
     "sub": "Monday, Dec. 26, 1960, Franklin Field, Philadelphia",
@@ -800,7 +767,7 @@
      "Phi: Tommy McDonald TD pass from Norm Van Brocklin (Bobby Walston kick). Phi: field goal.",
      "GB: Max McGee 7-yard pass from Bart Starr (Hornung kick).",
      "Phi: Ted Dean 5-yard run, 5:21 left.",
-     "MVP: Van Brocklin, 9 of 20, 204 yards. Chuck Bednarik makes the last tackle at the Eagles' 9 as time runs out. Green Bay outgains Philadelphia 401-296.",
+     "MVP: Van Brocklin, 9 of 20, 204 yards.",
      "Att.: 67,325."
     ],
     "src": "wp-1960nfl"
@@ -914,97 +881,97 @@
     [
      1857,
      "Tim Keefe",
-     "American baseball player"
+     "baseball"
     ],
     [
      1863,
      "Pierre de Coubertin",
-     "French historian and educator, founded the International Olympic Committee"
+     "IOC founder"
     ],
     [
      1911,
      "Hank Greenberg",
-     "American baseball player"
+     "baseball"
     ],
     [
      1919,
      "Rocky Graziano",
-     "American boxer and actor"
+     "boxing"
     ],
     [
      1919,
      "Bones McKinney",
-     "American basketball player"
+     "basketball"
     ],
     [
      1927,
      "Doak Walker",
-     "American football player and businessman"
+     "football"
     ],
     [
      1945,
      "Jacky Ickx",
-     "Belgian racing driver"
+     "auto racing"
     ],
     [
      1946,
      "Rivellino",
-     "Brazilian footballer and manager"
+     "soccer"
     ],
     [
      1955,
      "LaMarr Hoyt",
-     "American baseball player"
+     "baseball"
     ],
     [
      1968,
      "Davor Šuker",
-     "Croatian footballer"
+     "soccer"
     ],
     [
      1971,
      "Bobby Holík",
-     "Czech-American ice hockey player and coach"
+     "hockey"
     ],
     [
      1972,
      "Lilian Thuram",
-     "French footballer"
+     "soccer"
     ],
     [
      1982,
      "David Nalbandian",
-     "Argentine tennis player"
+     "tennis"
     ],
     [
      1985,
      "Jeff Carter",
-     "Canadian ice hockey player"
+     "hockey"
     ],
     [
      1986,
      "Glen Davis",
-     "American basketball player"
+     "basketball"
     ],
     [
      1988,
      "Dallas Keuchel",
-     "American baseball player"
+     "baseball"
     ],
     [
      1989,
      "Jason Pierre-Paul",
-     "American football player"
+     "football"
     ],
     [
      1991,
      "Darius Slay",
-     "American football player"
+     "football"
     ],
     [
      1993,
      "Larry Nance Jr.",
-     "American basketball player"
+     "basketball"
     ]
    ],
    "born_src": "wp-j1",
@@ -1016,13 +983,13 @@
        "y": 1902,
        "t": "Michigan 49, Stanford 0",
        "src": "wp-rose",
-       "n": "the first Rose Bowl and first college bowl game"
+       "n": "first Rose Bowl"
       },
       {
        "y": 1929,
        "t": "Georgia Tech 8, California 7",
        "src": "wp-1929rose",
-       "n": "Rose Bowl; Roy Riegels' 65-yard wrong-way run sets up the deciding safety"
+       "n": "Rose Bowl; Roy Riegels' wrong-way run"
       },
       {
        "y": 1936,
@@ -1034,7 +1001,7 @@
        "y": 1977,
        "t": "Pittsburgh 27, Georgia 3",
        "src": "wp-sugar",
-       "n": "Sugar Bowl; Pitt stays unbeaten"
+       "n": "Sugar Bowl"
       },
       {
        "y": 1977,
@@ -1116,8 +1083,7 @@
       {
        "y": 2017,
        "t": "Falcons 38, Saints 32",
-       "src": "espn-nfl-20170101",
-       "n": "Matt Ryan bolsters his MVP bid"
+       "src": "espn-nfl-20170101"
       },
       {
        "y": 2017,
@@ -1127,8 +1093,7 @@
       {
        "y": 2017,
        "t": "Patriots 35, Dolphins 14",
-       "src": "espn-nfl-20170101",
-       "n": "Brady throws three TD passes"
+       "src": "espn-nfl-20170101"
       }
      ]
     ],
@@ -1139,25 +1104,11 @@
        "y": 2008,
        "t": "Penguins 2, Sabres 1, SO",
        "src": "wp-2008wc",
-       "n": "first Winter Classic, Orchard Park, N.Y.; Sidney Crosby wins it in the shootout; att. 71,217"
+       "n": "first Winter Classic"
       }
      ]
     ]
    ],
-   "strip": {
-    "1977": [
-     "Pittsburgh beats Georgia 27-3 in the Sugar Bowl to stay unbeaten. USC 14, Michigan 6 in the Rose Bowl.",
-     "wp-sugar"
-    ],
-    "2002": [
-     "LSU outscores Illinois 47-34 in the Sugar Bowl. Oklahoma 10, Arkansas 3 in the Cotton Bowl.",
-     "wp-sugar"
-    ],
-    "2017": [
-     "Matt Ryan's Falcons beat the Saints 38-32. The Steelers beat the Browns 27-24 in overtime.",
-     "espn-nfl-20170101"
-    ]
-   },
    "box": {
     "title": "2026 Sugar Bowl (CFP quarterfinal)",
     "sub": "Thursday, Jan. 1, 2026, Caesars Superdome, New Orleans",

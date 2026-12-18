@@ -1,79 +1,465 @@
 {
  "as_of": "2026-12-17",
  "football_champs": [
-  {"cls": "7A", "date": "2026-12-04", "w": "Tupelo", "ws": 45, "l": "Brandon", "ls": 0, "note": "Tupelo 15-0"},
-  {"cls": "6A", "date": "2026-12-03", "w": "South Panola", "ws": 34, "l": "Picayune", "ls": 3},
-  {"cls": "5A", "date": "2026-12-05", "w": "Brookhaven", "ws": 38, "l": "West Point", "ls": 14, "note": "Brookhaven 14-0"},
-  {"cls": "4A", "date": "2026-12-03", "w": "Louisville", "ws": 36, "l": "Poplarville", "ls": 7},
-  {"cls": "3A", "date": "2026-12-05", "w": "Winona", "ws": 42, "l": "Seminary", "ls": 7},
-  {"cls": "2A", "date": "2026-12-04", "w": "Heidelberg", "ws": 44, "l": "East Webster", "ls": 15},
-  {"cls": "1A", "date": "2026-12-05", "w": "Simmons", "ws": 16, "l": "Calhoun City", "ls": 12}
+  {
+   "cls": "7A",
+   "date": "2026-12-04",
+   "w": "Tupelo",
+   "ws": 45,
+   "l": "Brandon",
+   "ls": 0
+  },
+  {
+   "cls": "6A",
+   "date": "2026-12-03",
+   "w": "South Panola",
+   "ws": 34,
+   "l": "Picayune",
+   "ls": 3
+  },
+  {
+   "cls": "5A",
+   "date": "2026-12-05",
+   "w": "Brookhaven",
+   "ws": 38,
+   "l": "West Point",
+   "ls": 14
+  },
+  {
+   "cls": "4A",
+   "date": "2026-12-03",
+   "w": "Louisville",
+   "ws": 36,
+   "l": "Poplarville",
+   "ls": 7
+  },
+  {
+   "cls": "3A",
+   "date": "2026-12-05",
+   "w": "Winona",
+   "ws": 42,
+   "l": "Seminary",
+   "ls": 7
+  },
+  {
+   "cls": "2A",
+   "date": "2026-12-04",
+   "w": "Heidelberg",
+   "ws": 44,
+   "l": "East Webster",
+   "ls": 15
+  },
+  {
+   "cls": "1A",
+   "date": "2026-12-05",
+   "w": "Simmons",
+   "ws": 16,
+   "l": "Calhoun City",
+   "ls": 12
+  }
  ],
  "title_stars": [
-  ["7A", "Kylin Bobo, Tupelo: 3 rushing TDs, 84-yard TD catch"],
-  ["6A", "Jaylan Porter, South Panola: 19-192, 3 TDs"],
-  ["5A", "Jaden Allen, Brookhaven: 9-of-12, 157 yards, 4 TD passes"],
-  ["4A", "Zaiden Jernigan, Louisville: 23-160, 2 TDs"],
-  ["3A", "Yoshawn Hudson, Winona: 163 rushing yards, 3 TDs"],
-  ["2A", "Chase Craft, Heidelberg: 94 rushing, 2 TDs, 52-yard fumble return TD"],
-  ["1A", "Deundra Gatson, Simmons: 20-192, 2 TDs"]
+  [
+   "7A",
+   "Kylin Bobo, Tupelo: 3 rushing TDs, 84-yard TD catch"
+  ],
+  [
+   "6A",
+   "Jaylan Porter, South Panola: 19-192, 3 TDs"
+  ],
+  [
+   "5A",
+   "Jaden Allen, Brookhaven: 9-of-12, 157 yards, 4 TD passes"
+  ],
+  [
+   "4A",
+   "Zaiden Jernigan, Louisville: 23-160, 2 TDs"
+  ],
+  [
+   "3A",
+   "Yoshawn Hudson, Winona: 163 rushing yards, 3 TDs"
+  ],
+  [
+   "2A",
+   "Chase Craft, Heidelberg: 94 rushing, 2 TDs, 52-yard fumble return TD"
+  ],
+  [
+   "1A",
+   "Deundra Gatson, Simmons: 20-192, 2 TDs"
+  ]
  ],
- "fb_rank": {"src": "MaxPreps", "updated": "2026-12-17", "rows": [
-  [1, "Tupelo", "15-0"], [2, "Brandon", "10-4"], [3, "Gulfport", "9-2"], [4, "Starkville", "7-4"], [5, "Oak Grove", "10-3"],
-  [6, "Jackson Prep", "12-1"], [7, "Germantown", "8-5"], [8, "Louisville", "13-2"], [9, "Oxford", "9-3"], [10, "Jackson Academy", "8-3"]
- ]},
- "bb_boys": {"updated": "2026-12-17", "rows": [
-  [1, "Columbus", "12-1"], [2, "Madison Central", "12-0"], [3, "Gulfport", "9-2"], [4, "Meridian", "10-2"], [5, "DeSoto Central", "10-3"],
-  [6, "Christ Covenant", "14-0"], [7, "Madison-Ridgeland Academy", "9-4"], [8, "Vicksburg", "11-1"], [9, "Raymond", "13-1"], [10, "Canton", "10-0"]
- ]},
- "bb_girls": {"updated": "2026-12-17", "rows": [
-  [1, "Biloxi", "13-0"], [2, "Harrison Central", "11-0"], [3, "Olive Branch", "9-0"], [4, "Simpson Academy", "12-1"], [5, "Pillow Academy", "13-1"],
-  [6, "Starkville", "9-2"], [7, "Tishomingo County", "11-1"], [8, "Madison-Ridgeland Academy", "15-1"], [9, "Brandon", "10-2"], [10, "Hancock", "11-1"]
- ]},
+ "fb_rank": {
+  "src": "MaxPreps",
+  "updated": "2026-12-17",
+  "rows": [
+   [
+    1,
+    "Tupelo",
+    "15-0"
+   ],
+   [
+    2,
+    "Brandon",
+    "10-4"
+   ],
+   [
+    3,
+    "Gulfport",
+    "9-2"
+   ],
+   [
+    4,
+    "Starkville",
+    "7-4"
+   ],
+   [
+    5,
+    "Oak Grove",
+    "10-3"
+   ],
+   [
+    6,
+    "Jackson Prep",
+    "12-1"
+   ],
+   [
+    7,
+    "Germantown",
+    "8-5"
+   ],
+   [
+    8,
+    "Louisville",
+    "13-2"
+   ],
+   [
+    9,
+    "Oxford",
+    "9-3"
+   ],
+   [
+    10,
+    "Jackson Academy",
+    "8-3"
+   ]
+  ]
+ },
+ "bb_boys": {
+  "updated": "2026-12-17",
+  "rows": [
+   [
+    1,
+    "Columbus",
+    "12-1"
+   ],
+   [
+    2,
+    "Madison Central",
+    "12-0"
+   ],
+   [
+    3,
+    "Gulfport",
+    "9-2"
+   ],
+   [
+    4,
+    "Meridian",
+    "10-2"
+   ],
+   [
+    5,
+    "DeSoto Central",
+    "10-3"
+   ],
+   [
+    6,
+    "Christ Covenant",
+    "14-0"
+   ],
+   [
+    7,
+    "Madison-Ridgeland Academy",
+    "9-4"
+   ],
+   [
+    8,
+    "Vicksburg",
+    "11-1"
+   ],
+   [
+    9,
+    "Raymond",
+    "13-1"
+   ],
+   [
+    10,
+    "Canton",
+    "10-0"
+   ]
+  ]
+ },
+ "bb_girls": {
+  "updated": "2026-12-17",
+  "rows": [
+   [
+    1,
+    "Biloxi",
+    "13-0"
+   ],
+   [
+    2,
+    "Harrison Central",
+    "11-0"
+   ],
+   [
+    3,
+    "Olive Branch",
+    "9-0"
+   ],
+   [
+    4,
+    "Simpson Academy",
+    "12-1"
+   ],
+   [
+    5,
+    "Pillow Academy",
+    "13-1"
+   ],
+   [
+    6,
+    "Starkville",
+    "9-2"
+   ],
+   [
+    7,
+    "Tishomingo County",
+    "11-1"
+   ],
+   [
+    8,
+    "Madison-Ridgeland Academy",
+    "15-1"
+   ],
+   [
+    9,
+    "Brandon",
+    "10-2"
+   ],
+   [
+    10,
+    "Hancock",
+    "11-1"
+   ]
+  ]
+ },
  "bb_champs_2026": [
-  ["7A", "Starkville 40, Germantown 36", "Starkville 39, Harrison Central 22"],
-  ["6A", "", "Olive Branch 58, Neshoba Central 57"],
-  ["5A", "Columbus 52, Holmes County Central 38", "Laurel 52, Holmes County Central 26"],
-  ["4A", "Morton 67, Leake Central 55", "Tishomingo County 64, Louisville 49"],
-  ["3A", "St. Stanislaus 49, Quitman 36", "Booneville 54, Belmont 31"],
-  ["2A", "", "East Union 57, New Site 38"],
-  ["1A", "Calhoun City 65, Leflore County 59", "Ingomar"]
+  [
+   "7A",
+   "Starkville 40, Germantown 36",
+   "Starkville 39, Harrison Central 22"
+  ],
+  [
+   "6A",
+   "",
+   "Olive Branch 58, Neshoba Central 57"
+  ],
+  [
+   "5A",
+   "Columbus 52, Holmes County Central 38",
+   "Laurel 52, Holmes County Central 26"
+  ],
+  [
+   "4A",
+   "Morton 67, Leake Central 55",
+   "Tishomingo County 64, Louisville 49"
+  ],
+  [
+   "3A",
+   "St. Stanislaus 49, Quitman 36",
+   "Booneville 54, Belmont 31"
+  ],
+  [
+   "2A",
+   "",
+   "East Union 57, New Site 38"
+  ],
+  [
+   "1A",
+   "Calhoun City 65, Leflore County 59",
+   "Ingomar"
+  ]
  ],
  "soccer_champs_2026": [
-  ["7A", "Madison Central", "Tupelo"],
-  ["6A", "Center Hill", "Saltillo"],
-  ["5A", "Sumrall", "Florence"],
-  ["4A", "New Albany", "West Lauderdale"],
-  ["Class I", "St. Patrick", "St. Patrick"]
+  [
+   "7A",
+   "Madison Central",
+   "Tupelo"
+  ],
+  [
+   "6A",
+   "Center Hill",
+   "Saltillo"
+  ],
+  [
+   "5A",
+   "Sumrall",
+   "Florence"
+  ],
+  [
+   "4A",
+   "New Albany",
+   "West Lauderdale"
+  ],
+  [
+   "Class I",
+   "St. Patrick",
+   "St. Patrick"
+  ]
  ],
  "area": [
-  {"team": "Oxford", "items": ["Football: 9-3, No. 9 in MaxPreps' final state rankings", "Ole Miss signee: OL Ford Wade"]},
-  {"team": "Lafayette", "items": ["Football: 8-4 (MaxPreps No. 98)", "Won 2025 Class 5A boys and girls soccer titles"]},
-  {"team": "Tupelo", "items": ["Football: 15-0, Class 7A champion; outscored foes 634-81", "MaxPreps No. 1 in football", "Boys soccer: 9-2 (Daily Journal, Dec. 16)", "Defending 7A girls soccer champion", "Signees: OL Antonio Berry, DE Lennox White (Ole Miss); LB Devontray Brewer (Miss. State)"]},
-  {"team": "Starkville", "items": ["Football: 7-4, MaxPreps No. 4", "Defending 7A boys and girls basketball champion", "Girls basketball: 9-2, MaxPreps No. 6"]},
-  {"team": "Water Valley", "items": ["2026 football record: TBA"]}
+  {
+   "team": "Oxford",
+   "items": [
+    "Football: 9-3, MaxPreps No. 9",
+    "Ole Miss signee: OL Ford Wade"
+   ]
+  },
+  {
+   "team": "Lafayette",
+   "items": [
+    "Football: 8-4",
+    "Won 2025 Class 5A boys and girls soccer titles"
+   ]
+  },
+  {
+   "team": "Tupelo",
+   "items": [
+    "Football: 15-0, Class 7A champion; outscored foes 634-81",
+    "Boys soccer: 9-2",
+    "Defending 7A girls soccer champion"
+   ]
+  },
+  {
+   "team": "Starkville",
+   "items": [
+    "Football: 7-4, MaxPreps No. 4",
+    "Defending 7A boys and girls basketball champion",
+    "Girls basketball: 9-2, MaxPreps No. 6"
+   ]
+  }
  ],
  "dates": [
-  {"start": "2026-12-02", "what": "Early signing day (football)"},
-  {"start": "2027-01-08", "what": "MHSAA powerlifting region tournaments"},
-  {"start": "2027-01-18", "end": "2027-01-22", "what": "MHSAA bowling region tournaments"},
-  {"start": "2027-01-21", "what": "MHSAA powerlifting Round 1"},
-  {"start": "2027-01-27", "what": "MHSAA bowling championship"},
-  {"start": "2027-02-06", "what": "Last regular-season wrestling date"}
+  {
+   "start": "2026-12-02",
+   "what": "Early signing day (football)"
+  },
+  {
+   "start": "2027-01-08",
+   "what": "MHSAA powerlifting region tournaments"
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "what": "MHSAA bowling region tournaments"
+  },
+  {
+   "start": "2027-01-21",
+   "what": "MHSAA powerlifting Round 1"
+  },
+  {
+   "start": "2027-01-27",
+   "what": "MHSAA bowling championship"
+  },
+  {
+   "start": "2027-02-06",
+   "what": "Last regular-season wrestling date"
+  }
  ],
  "dates_tba": [
-  ["Feb.", "MHSAA soccer finals, 2027 dates and sites TBA (2026 finals: Feb. 20-21, Ridgeland and Germantown high schools)"],
-  ["Feb.", "Traditional February signing day: 2027 date TBA"],
-  ["March", "MHSAA basketball state tournament, 2027 dates and site TBA (2026: semifinals from March 2, finals March 5-7)"]
+  [
+   "Feb.",
+   "MHSAA soccer finals"
+  ],
+  [
+   "Feb.",
+   "February signing day"
+  ],
+  [
+   "March",
+   "MHSAA basketball state tournament"
+  ]
  ],
  "signees_om": [
-  ["Antonio Berry", "OL", "Tupelo"], ["Lennox White", "DE", "Tupelo"], ["Ford Wade", "OL", "Oxford"],
-  ["Mitchell Turner", "DT", "Louisville"], ["Ben'Jarvius Shumaker", "DT", "Choctaw County"], ["Dallas Williams", "S", "Center Hill"]
+  [
+   "Antonio Berry",
+   "OL",
+   "Tupelo"
+  ],
+  [
+   "Lennox White",
+   "DE",
+   "Tupelo"
+  ],
+  [
+   "Ford Wade",
+   "OL",
+   "Oxford"
+  ],
+  [
+   "Mitchell Turner",
+   "DT",
+   "Louisville"
+  ],
+  [
+   "Ben'Jarvius Shumaker",
+   "DT",
+   "Choctaw County"
+  ],
+  [
+   "Dallas Williams",
+   "S",
+   "Center Hill"
+  ]
  ],
- "om_class": "26 signees Dec. 2; No. 11 Rivals, No. 12 ESPN, No. 14 247Sports (per Ole Miss)",
+ "om_class": "Class: 26 signees; No. 11 Rivals, No. 12 ESPN, No. 14 247Sports",
  "signees_msu": [
-  ["Devontray Brewer", "LB", "Tupelo"], ["Ayden Coleman", "LB", "Louisville"], ["Christian Alexander", "RB", "Rosa Fort"],
-  ["Trae Collins", "DL", "Terry"], ["Javarious Griffin Jr.", "WR", "Cleveland Central"], ["Nash Morgan", "DB", "Warren Central"]
+  [
+   "Devontray Brewer",
+   "LB",
+   "Tupelo"
+  ],
+  [
+   "Ayden Coleman",
+   "LB",
+   "Louisville"
+  ],
+  [
+   "Christian Alexander",
+   "RB",
+   "Rosa Fort"
+  ],
+  [
+   "Trae Collins",
+   "DL",
+   "Terry"
+  ],
+  [
+   "Javarious Griffin Jr.",
+   "WR",
+   "Cleveland Central"
+  ],
+  [
+   "Nash Morgan",
+   "DB",
+   "Warren Central"
+  ],
+  [
+   "Noah Gillon",
+   "QB",
+   "Northwest Mississippi CC (Belden)"
+  ]
  ],
- "msu_class": "14 signees Dec. 2; also QB Noah Gillon of Belden (Northwest Mississippi CC)"
+ "msu_class": "Class: 14 signees"
 }

@@ -49,29 +49,31 @@ def strip(print_=False):
 
 
 # ---- Gold Cup
+LAB = 'style="text-transform:uppercase;font-size:.86em;letter-spacing:.04em;padding-top:2pt"'  # a small sub-head
 G = D["gold_cup"]
-CITY = lambda v: v.split(" (")[0]
+
+
+def one(items, key=""):
+    """One name or item per line."""
+    return "".join(f'<div class="fact g" data-t="{e_(key + " " + re.sub("<[^>]+>", "", x))}">{x}</div>' for x in items)
+
+
+def sub(text, key=""):
+    return f'<div class="fact g" {LAB} data-t="{e_(key or text)}">{e_(text)}</div>'
+
+
+def where(vs, key):
+    return one([f"{e_(c)}: {e_(v)}" for c, v in vs], key)
 
 
 def gold(p=False):
-    q = G["qualified"]
-    by = {}
-    for t, w in q:
-        by.setdefault(w, []).append(t)
-    out = [facts("Tournament", [
-        ("Dates", e_(G["dates"])), ("Final", e_(G["final"])), ("Hosts", e_(G["hosts"])), ("Format", e_(G["format"])),
-        ("Groups and fixtures", e_(G["draw"])), ("Defending champion", e_(G["defending"])), ("U.S. TV", e_(G["tv"]))])]
-    if p:
-        out.append(blk(f"Qualified ({len(q)} of 16)", "".join(fact(w[0].upper() + w[1:], e_(", ".join(ts)), " ".join(ts)) for w, ts in by.items())))
-    else:
-        out.append(blk(f"Qualified ({len(q)} of 16)", "".join(f'<div class="ln g" data-t="{e_(t)}"><span>{e_(t)}</span><span class="note">{e_(w)}</span></div>' for t, w in q)))
-    out.append(blk("Prelims, March 2027 (7 spots)", "".join(f'<div class="ln g" data-t="{e_(a + " " + b)}"><span>{e_(b)} vs. {e_(a)}</span><span>TBA</span></div>' for a, b in G["prelims"])
-                   + f'<div class="note">{e_(G["prelims_note"].replace("first-named team", "second-named team"))}</div>'))
-    if p:
-        out.append(blk("Stadiums (18)", fact("Cities", e_(", ".join(CITY(v) for v in G["venues"])) + ". Houston has two.", "gold cup venues")))
-    else:
-        out.append(lines("Stadiums", [e_(v) for v in G["venues"]], "gold cup venue"))
-    return "".join(out)
+    return "".join([
+        blk(f"Gold Cup, {G['dates']}", "".join(fact(k, e_(v), "gold cup " + v) for k, v in G["schedule"])
+            + fact("Defending champion", e_(G["defending"])) + fact("TV", e_(G["tv"]))),
+        blk(f"Qualified ({len(G['qualified'])} of 16)", one([e_(t) for t in G["qualified"]], "gold cup")),
+        blk("Prelims, March", one([f"{e_(b)} vs. {e_(a)}" for a, b in G["prelims"]], "gold cup prelims")),
+        blk("Stadiums", where(G["venues"], "gold cup venue")),
+    ])
 
 
 # ---- Nations League Finals, Concacaf and UEFA
@@ -80,17 +82,17 @@ U = D["unl"]
 
 
 def nl(p=False):
-    days_ = []
+    days_ = ""
     for d0 in sorted({g[0] for g in C["games"]}):
-        gs = [g for g in C["games"] if g[0] == d0]
-        days_.append(fact(wmd(d_(d0)), "; ".join(f"{e_(t)} ({e_(r.lower())}), {e_(tm)}" for _, tm, t, r in gs), " ".join(g[2] for g in gs)))
+        days_ += sub(wmd(d_(d0)))
+        for _, tm, t, r in [g for g in C["games"] if g[0] == d0]:
+            t = t if r == "Semifinal" else r
+            days_ += f'<div class="fact g" data-t="{e_(t)}">{e_(t)}, {e_(tm)}</div>'
     return "".join([
-        blk("Concacaf Finals", "".join(days_) + fact("Venue", e_(C["venue"])) + fact("Defending champion", e_(C["defending"]))
-            + fact("U.S. TV", e_(C["tv"]))),
-        lines("Concacaf quarterfinals (November)", [e_(x) for x in C["qf"]], "concacaf nations league"),
-        blk("UEFA quarterfinals, March 25-30", "".join(f'<div class="fact g" data-t="{e_(a + " " + b)}">{e_(a)} vs. {e_(b)}</div>' for a, b in U["qf"])
-            + f'<div class="note">{e_(U["qf_note"])}</div>'),
-        facts("UEFA Finals", [("Dates", e_(U["finals"])), ("Host", e_(U["host"])), ("Defending champion", e_(U["defending"])), ("U.S. TV", e_(U["tv"]))]),
+        blk(f"Concacaf Finals, {C['venue'].split(',')[0]}", days_ + fact("Defending champion", e_(C["defending"])) + fact("TV", e_(C["tv"]))),
+        blk("Concacaf quarterfinals", one([e_(x) for x in C["qf"]], "concacaf nations league")),
+        blk("UEFA quarterfinals, March 25-30", one([f"{e_(a)} vs. {e_(b)}" for a, b in U["qf"]], "uefa nations league")),
+        blk("UEFA Finals, June 9-13", "".join(fact(k, e_(v), "uefa " + v) for k, v in U["schedule"]) + fact("Defending champion", e_(U["defending"]))),
     ])
 
 
@@ -99,14 +101,9 @@ A = D["afcon"]
 
 
 def afcon(p=False):
-    out = [facts("Tournament", [
-        ("Dates", e_(A["dates"]) + ("" if A.get("dates_confirmed", True) else TENT)), ("Hosts", e_(A["hosts"])), ("Format", e_(A["format"])),
-        ("Qualifying", e_(A["qualifying"])), ("Groups and fixtures", "Not drawn"), ("Defending champion", e_(A["defending"])), ("U.S. TV", e_(A["tv"]))])]
-    if p:
-        out.append(blk("Stadiums (" + A["venues_note"] + ")", fact("Cities", e_(", ".join(CITY(v) for v in A["venues"])), "afcon venues")))
-    else:
-        out.append(lines("Stadiums (" + A["venues_note"] + ")", [e_(v) for v in A["venues"]], "afcon venue"))
-    return "".join(out)
+    return (blk(f"AFCON, {A['dates']}", ("" if A.get("dates_confirmed", True) else f'<div class="fact g" data-t="afcon">{TENT.strip()}</div>')
+                + "".join(fact(k, e_(v), "afcon " + v) for k, v in A["lines"]))
+            + blk("Stadiums", where(A["venues"], "afcon venue")))
 
 
 # ---- Asian Cup
@@ -114,15 +111,10 @@ S = D["asian_cup"]
 
 
 def asia(p=False):
-    out = [facts("Tournament", [
-        ("Dates", e_(S["dates"]) + TENT), ("Change", e_(S["dates_note"])), ("Host", e_(S["hosts"])), ("Format", e_(S["format"])),
-        ("Fixtures", e_(S["fixtures"])), ("Defending champion", e_(S["defending"])), ("U.S. TV", e_(S["tv"]))]),
-        blk("Groups", "".join(fact(g, e_(", ".join(t)), "asian cup group " + " ".join(t)) for g, t in S["groups"].items()))]
-    if p:
-        out.append(blk("Stadiums", fact("Cities", "Riyadh (5), Jeddah (2), Khobar (1)", "asian cup venues")))
-    else:
-        out.append(lines("Stadiums", [e_(v) for v in S["venues"]], "asian cup venue"))
-    return "".join(out)
+    return (blk(f"Asian Cup, {S['dates']}", f'<div class="fact g" data-t="asian cup">{TENT.strip()}</div>'
+                + "".join(fact(k, e_(v), "asian cup " + v) for k, v in S["lines"]))
+            + blk("Groups", "".join(fact(g, e_(", ".join(t)), "asian cup group " + " ".join(t)) for g, t in S["groups"].items()))
+            + blk("Stadiums", where(S["venues"], "asian cup venue")))
 
 
 # ---- Youth: U-20, U-17, U-21 Euro, Pan Am
@@ -131,28 +123,26 @@ u21_fix = []
 for d0 in sorted({f[0] for f in E21["fixtures"]}):
     rows = [f for f in E21["fixtures"] if f[0] == d0]
     u21_fix.append(blk(f"U-21 Euro: {wmd(d_(d0))}", "".join(
-        f'<div class="ln g" data-t="{e_(t)}"><span><span class="seed">{e_(g)}</span>{e_(t)} <span class="tv">{e_(c)}</span></span><span>{e_(tm)}</span></div>' for _, tm, g, t, c in rows)))
+        f'<div class="ln g" data-t="{e_(t)}"><span>{e_(t)} <span class="tv">{e_(c)}</span></span><span>{e_(tm)}</span></div>' for _, tm, g, t, c in rows)))
 
 
 def youth(print_=False):
     out = [
-        facts("FIFA U-20 World Cup", [("Dates", e_(Y20["dates"])), ("Hosts", e_(Y20["hosts"])), ("Format", e_(Y20["format"])),
-                                      ("Qualified (11)", e_(", ".join(Y20["qualified"]))), ("Still to come", e_(Y20["pending"])),
-                                      ("Defending champion", e_(Y20["defending"])), ("U.S. TV", e_(Y20["tv"]))]),
-        facts("FIFA U-17 World Cup", [("Dates", e_(Y17["dates"])), ("Host", e_(Y17["hosts"])), ("Format", e_(Y17["format"])),
-                                      ("Field", e_(Y17["pending"])), ("Defending champion", e_(Y17["defending"])), ("U.S. TV", e_(Y17["tv"]))]),
-        facts("European U-21 Championship", [("Dates", e_(E21["dates"])), ("Hosts", e_(E21["hosts"])), ("Olympics", e_(E21["olympic"])),
-                                             ("Knockouts", e_(E21["knockouts"])), ("Defending champion", e_(E21["defending"])), ("U.S. TV", e_(E21["tv"]))]
-              + [(f"Group {g}", e_(", ".join(t))) for g, t in E21["groups"].items()]),
+        blk(f"U-20 World Cup, {Y20['dates']}", sub(Y20["hosts"]) + fact("Defending champion", e_(Y20["defending"]))
+            + sub(f"Qualified ({len(Y20['qualified'])} of 24)") + one([e_(t) for t in Y20["qualified"]], "u-20")),
+        blk(f"U-17 World Cup, {Y17['hosts']}", fact("Defending champion", e_(Y17["defending"]))),
+        blk(f"U-21 Euro, {E21['dates']}", sub(E21["hosts"]) + "".join(fact(f"Group {g}", e_(", ".join(t)), "u-21 " + " ".join(t)) for g, t in E21["groups"].items())
+            + "".join(fact(k, e_(v), "u-21 " + v) for k, v in E21["knockouts"]) + fact("Defending champion", e_(E21["defending"]))),
     ]
     if not print_:
         out += u21_fix
-    out.append(facts("Pan American Games soccer", [("Dates", e_(PA["dates"])), ("Where", e_(PA["where"])), ("Men", e_(PA["men"])),
-                                                   ("Women", e_(PA["women"])), ("U.S. TV", e_(PA["tv"]))]))
+    out.append(blk(f"Pan Am Games, {PA['dates']}", sub(PA["where"]) + sub("Men") + one([e_(t) for t in PA["men"]], "pan am men")
+                   + sub("Women") + one([e_(t) for t in PA["women"]], "pan am women")))
     return "".join(out)
 
 
-status = blk("Where the rest stand", "".join(fact(k, e_(v), k + " " + v) for k, v in D["status"]))
+status = "".join(blk(k, f'<div class="fact g" data-t="{e_(k + " " + v)}">{e_(v)}</div>' + (fact("Defending champion", e_(dc), k) if dc else ""))
+                 for k, v, dc in D["status"])
 
 SECTIONS = [
     ("cal", "2027 at a Glance", strip()),
@@ -160,21 +150,14 @@ SECTIONS = [
     ("nl", "Nations League Finals", nl()),
     ("afcon", "Africa Cup of Nations", afcon()),
     ("asia", "AFC Asian Cup", asia()),
-    ("youth", "Youth and Olympic Cups", youth()),
+    ("youth", "Youth Cups and Pan Am Games", youth()),
     ("rest", "Copa America and the Rest", status),
 ]
 
 TITLE, KICK = "The Summer Cups Agate", "The Agate Page · International soccer, 2027"
-FOOT = ("<b>Sources.</b> Concacaf.com (Gold Cup format, dates, stadiums, final venue, qualified teams, Prelims, Nations League Finals "
-        "schedule, TV partners), UEFA.com (Nations League and U-21 Euro), the-AFC.com (Asian Cup date change), ESPN public data "
-        "(U-17 World Cup final, Nations League semifinals) and Wikipedia (AFCON, Asian Cup groups and venues, U-20 World Cup, Pan Am "
-        f"Games), checked as of {D['as_of']}. Times Central; group-stage times for the Gold Cup, AFCON and Asian Cup are not yet set. "
-        "TBA where not announced; tentative where not confirmed by the organizer. The Women's World Cup has its own World Cup Agate.")
-LEDE = ("Every international tournament of 2027 apart from the Women's World Cup: the Gold Cup's new two-group format and its "
-        "Copa America stakes, both Nations League finals, AFCON in East Africa, the Asian Cup's move to December, and the youth "
-        "World Cups and the Olympic qualifier in Albania and Serbia.")
+FOOT = "Sources: Concacaf, UEFA, the AFC, CAF, FIFA, ESPN."
 
-page(MINE, TITLE, KICK, SECTIONS, FOOT, lede=LEDE, filter_hint="Find a team, city or cup…",
+page(MINE, TITLE, KICK, SECTIONS, FOOT, filter_hint="Find a team, city or cup…", tz=False,
      extra_css="#cal .cols{column-width:auto;column-count:1}#cal td{font-size:12px}")
 
 
@@ -195,7 +178,7 @@ def make_pdf(slug):
     for fs, nc in pdfmod.FITS:
         h = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>{e_(TITLE)}</title><style>{pdfmod.css(fs, nc, foot)}
 .strip{{margin-top:3pt;border-bottom:1.5pt solid #161616}}</style></head><body>
-<div class="mast"><div class="top"><span>{e_(KICK)}</span><span>All times Central</span></div><h1>{e_(TITLE)}</h1>
+<div class="mast"><div class="top"><span>{e_(KICK)}</span></div><h1>{e_(TITLE)}</h1>
 <div class="dl">{e_(stamp)}</div></div><div class="strip">{strip(True)}</div><div class="cols">{body}</div></body></html>"""
         doc = HTML(string=h, base_url=KIT + "/").render()
         if len(doc.pages) == 1:

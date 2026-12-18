@@ -3,52 +3,44 @@
  "watch": [
   [
    "Super Bowl LXI",
-   "Sun., Feb. 14, SoFi Stadium, Inglewood, Calif. (ESPN/ABC). Seattle is the defending champion."
+   "Feb. 14"
   ],
   [
    "CFP title game",
-   "Mon., Jan. 25, Allegiant Stadium, Las Vegas, 6:30 p.m. (ABC). Last 12-team bracket."
+   "Jan. 25"
   ],
   [
-   "March Madness at 76",
-   "First 76-team fields. Men's Final Four April 3 and 5 in Detroit; women's April 2 and 4 in Columbus."
+   "First 76-team NCAA tournaments",
+   "March 16-April 5"
   ],
   [
    "The Masters",
-   "April 8-11, Augusta National. Then the PGA at Frisco, the U.S. Open at Pebble Beach and the Open at St Andrews."
+   "April 8-11"
   ],
   [
    "Kentucky Derby",
-   "Sat., May 1, Churchill Downs (NBC). The Preakness runs on a Sunday, May 23, back at Pimlico."
+   "May 1"
   ],
   [
-   "Women's World Cup",
-   "June 24-July 25 in Brazil, the first in South America. Every match on Netflix; final at the Maracanã."
+   "Women's World Cup, Brazil",
+   "June 24-July 25"
   ],
   [
    "Tour de France",
-   "Starts Fri., July 2, in Edinburgh, with three stages in Britain; Paris finish July 25 (NBC/Peacock)."
+   "July 2-25"
   ],
   [
    "Ryder Cup",
-   "Sept. 17-19, Adare Manor, Ireland (NBC). The centenary edition."
+   "Sept. 17-19"
   ],
   [
    "Rugby World Cup",
-   "Oct. 1-Nov. 13 in Australia, first with 24 teams; final in Sydney."
+   "Oct. 1-Nov. 13"
   ],
   [
    "MLB lockout",
-   "Owners locked out players Dec. 2. Spring games Feb. 19 and Opening Day March 25 are at risk."
+   "began Dec. 2"
   ]
- ],
- "storylines": [
-  "Baseball's labor fight: owners want a salary cap; the union refuses one. Every MLB date on this page depends on a deal.",
-  "College football's last 12-team playoff ends Jan. 25; the field grows to 24 in December, and reports say the power-conference title games, the SEC's included, go away.",
-  "Soccer summer: Gold Cup (June 17-July 11, with guest Saudi Arabia, a Copa América 2028 qualifier) runs into the Women's World Cup.",
-  "F1 lists 24 races, but the Bahrain, Saudi, Qatar and Abu Dhabi rounds are flagged as uncertain over Middle East security.",
-  "Pan Am Games in Lima (July 23-Aug. 8), swimming worlds in Budapest (July) and track worlds in Beijing (Sept.) set up the LA28 run-in.",
-  "Defending champions: Seattle (NFL), Knicks (NBA), Hurricanes (NHL), Brewers (MLB), Kimi Antonelli (F1), Kyle Larson (NASCAR)."
  ],
  "months": [
   {
@@ -147,7 +139,7 @@
     },
     {
      "d": "2027-02-19",
-     "t": "MLB spring games begin, if lockout ends",
+     "t": "MLB spring games begin",
      "x": true
     },
     {
@@ -195,7 +187,7 @@
     {
      "d": "2027-03-16",
      "e": "2027-03-17",
-     "t": "Men's Opening Round, 12 games, Dayton and TBA"
+     "t": "Men's Opening Round, Dayton"
     },
     {
      "d": "2027-03-18",
@@ -204,7 +196,7 @@
     },
     {
      "d": "2027-03-24",
-     "t": "MLB Opening Night (Netflix); Opening Day, 14 games, March 25",
+     "t": "MLB Opening Night (Netflix); Opening Day March 25",
      "x": true
     },
     {
@@ -250,7 +242,7 @@
     },
     {
      "d": "2027-04-10",
-     "t": "NHL regular season ends; Stanley Cup playoffs follow (dates TBA)"
+     "t": "NHL regular season ends"
     },
     {
      "d": "2027-04-11",
@@ -295,7 +287,7 @@
     },
     {
      "d": "2027-05-23",
-     "t": "Preakness Stakes, Pimlico, run on a Sunday for the first time"
+     "t": "Preakness Stakes, Pimlico"
     },
     {
      "d": "2027-05-23",
@@ -306,7 +298,7 @@
     {
      "d": "2027-05-29",
      "e": "2027-05-31",
-     "t": "MLS Cup, Memorial Day weekend, day TBA",
+     "t": "MLS Cup",
      "x": true
     },
     {
@@ -366,11 +358,11 @@
      "tv": "ESPN"
     },
     {
-     "t": "NBA Finals (ABC) and Stanley Cup Final (TNT), dates TBA",
+     "t": "NBA Finals (ABC) and Stanley Cup Final (TNT)",
      "x": true
     },
     {
-     "t": "NBA Draft, late June, dates TBA",
+     "t": "NBA Draft",
      "x": true
     }
    ]
@@ -436,7 +428,7 @@
    "rows": [
     {
      "d": "2027-08-01",
-     "t": "Hungarian Grand Prix, last race before F1's break"
+     "t": "Hungarian Grand Prix"
     },
     {
      "d": "2027-08-12",
@@ -446,7 +438,7 @@
     {
      "d": "2027-08-24",
      "e": "2027-09-05",
-     "t": "Cycling 'Super Worlds,' Haute-Savoie, France",
+     "t": "Cycling Worlds, Haute-Savoie, France",
      "x": true
     },
     {
@@ -498,7 +490,7 @@
      "x": true
     },
     {
-     "t": "NFL season kickoff, date TBA",
+     "t": "NFL season kickoff",
      "x": true
     }
    ]
@@ -527,7 +519,7 @@
      "t": "Rugby World Cup quarterfinals, Brisbane and Sydney"
     },
     {
-     "t": "MLB World Series, late October (Fox), dates TBA",
+     "t": "MLB World Series (Fox)",
      "x": true
     }
    ]
@@ -556,11 +548,11 @@
     },
     {
      "d": "2027-11-20",
-     "t": "Las Vegas Grand Prix (Saturday)"
+     "t": "Las Vegas Grand Prix"
     },
     {
      "d": "2027-11-28",
-     "t": "CFP selection day for the 24-team field (reported)",
+     "t": "CFP selection day",
      "x": true
     }
    ]
@@ -571,7 +563,7 @@
     {
      "d": "2027-12-09",
      "e": "2027-12-11",
-     "t": "24-team CFP first round, campus sites (est.)",
+     "t": "CFP first round, campus sites",
      "x": true
     },
     {
@@ -659,7 +651,7 @@
     {
      "d": "2027-07-12",
      "e": "2027-07-15",
-     "t": "SEC Media Days, Nashville (day TBA)"
+     "t": "SEC Media Days, Nashville"
     },
     {
      "d": "2027-08-28",
@@ -674,9 +666,38 @@
      "t": "Vs. Oregon State, Oxford"
     },
     {
-     "t": "SEC home: Alabama, Kentucky, Oklahoma, South Carolina. SEC road: Arkansas, LSU, Mississippi State, Tennessee, Texas A&M. SEC dates released Dec. 16; not yet checked here."
+     "t": "SEC home: Alabama, Kentucky, Oklahoma, South Carolina"
+    },
+    {
+     "t": "SEC road: Arkansas, LSU, Mississippi State, Tennessee, Texas A&M"
     }
    ]
   }
+ ],
+ "champions": [
+  [
+   "NFL",
+   "Seattle"
+  ],
+  [
+   "NBA",
+   "Knicks"
+  ],
+  [
+   "NHL",
+   "Hurricanes"
+  ],
+  [
+   "MLB",
+   "Brewers"
+  ],
+  [
+   "F1",
+   "Kimi Antonelli"
+  ],
+  [
+   "NASCAR",
+   "Kyle Larson"
+  ]
  ]
 }

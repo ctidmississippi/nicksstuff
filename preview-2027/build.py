@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The 2027 Preview Agate: the year ahead in sports, month by month, with the big events, dates, places and U.S. TV,
-a "Ten to watch" box, storylines and an Ole Miss 2027 box. Researched Thu., Dec. 17, 2026 (nicholasncarr.com/preview-2027/).
+a "Ten to watch" box, defending champions and an Ole Miss 2027 box. Researched Thu., Dec. 17, 2026 (nicholasncarr.com/preview-2027/).
 All facts live in data.json. Nothing is fetched. Rebuilt hourly by site.yml, so dates already past turn gray.
 Run: python3 preview-2027/build.py
 """
@@ -29,28 +29,19 @@ def row(r, om=False):
 
 
 def sections():
-    w = "".join(f'<div class="fact g" data-t="{e_(k + " " + v)}"><span class="bb">{i}. {e_(k)}.</span> {e_(v)}</div>'
+    w = "".join(f'<div class="fact g" data-t="{e_(k + " " + v)}"><span class="bb">{i}. {e_(k)},</span> {e_(v)}</div>'
                 for i, (k, v) in enumerate(DATA["watch"], 1))
-    st = "".join(f'<div class="fact g" data-t="{e_(s)}">{e_(s)}</div>' for s in DATA["storylines"])
-    out = [("watch", "Ten to Watch", BB + blk("Best bets for 2027", w) + blk("Storylines", st))]
+    ch = "".join(f'<div class="fact g" data-t="{e_(k + " " + v)}">{run_in(k)} {e_(v)}</div>' for k, v in DATA.get("champions") or [])
+    out = [("watch", "Ten to Watch", BB + blk("Best bets", w) + (blk("Defending champions", ch) if ch else ""))]
     half = [m for m in DATA["months"]]
     out.append(("jan-jun", "January to June", "".join(blk(m["m"], "".join(row(r) for r in m["rows"])) for m in half[:6])))
     out.append(("jul-dec", "July to December", "".join(blk(m["m"], "".join(row(r) for r in m["rows"])) for m in half[6:])))
     om = "".join(blk(b["h"], "".join(row(r, om=True) for r in b["rows"])) for b in DATA["olemiss"])
-    key = note("Key", f"Times Central; TV is U.S. {DAG} Tentative: date, place or TV not yet set by the organizer, "
-                      "an estimate, or not rechecked against an official source on Dec. 17, 2026. Golf dates are the four rounds.")
-    out.append(("olemiss", "Ole Miss in 2027", om + key))
+    out.append(("olemiss", "Ole Miss in 2027", om))
     return out
 
 
 SECTIONS = sections()
 page(ME, "The 2027 Preview Agate", "The Agate Page · The year ahead", SECTIONS,
-     "<b>Sources.</b> League, event and school sites (NFL operations, NFL.com, NBA.com, NHL.com, MLB.com, NCAA.org, NCAA.com, "
-     "PGATour.com, RyderCup.com, NASCAR.com, Formula1.com, Concacaf, FIFA and Netflix, World Rugby, World Aquatics, olemisssports.com) "
-     "and news reports (AP via OPB, AJC, Racer, Cycling Weekly, Bleacher Report, PlanetF1, Tennis Majors, FBSchedules, WSMV), "
-     "read Dec. 16-17, 2026; earlier research in the site's calendar files. Dates already past are in gray. "
-     f"Times Central; TV is U.S. {DAG} marks a tentative or unconfirmed item. Ole Miss items in bold.",
-     lede="The year ahead in sports, month by month: from the College Football Playoff title game in Las Vegas and Super Bowl LXI "
-          "to the Women's World Cup in Brazil, the Ryder Cup in Ireland and the Rugby World Cup in Australia, with U.S. TV, "
-          "ten best bets, the year's storylines and Ole Miss's 2027 dates.",
-     filter_hint="Find an event, place or network…", pdf="preview-2027")
+     f"{DAG} Tentative. Sources: league, event and school sites and news reports.",
+     filter_hint="Find an event, place or network…", pdf="preview-2027", tz=False)

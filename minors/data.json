@@ -172,7 +172,7 @@
    "league": "Southern League South",
    "park": "Synovus Park",
    "city": "Columbus, Ga.",
-   "was": "formerly the Mississippi Braves of Pearl",
+   "was": "ex-Mississippi Braves",
    "rec2026": "64-68, 4th in SL South",
    "opener": {
     "date": "2027-04-02",
@@ -193,7 +193,6 @@
    "league": "Southern League North",
    "park": "Covenant Health Park",
    "city": "Knoxville",
-   "was": "formerly Tennessee Smokies",
    "rec2026": "73-64, won SL North; lost to Rocket City in playoffs",
    "opener": {
     "date": "2027-04-02",
@@ -207,7 +206,7 @@
  "champions_2026": [
   [
    "Triple-A National Championship",
-   "Oklahoma City 5, Rochester 3 (Sat., Sept. 26, Las Vegas Ballpark). MVP: Alek Thomas, OKC"
+   "Oklahoma City 5, Rochester 3 (Sept. 26)"
   ],
   [
    "International League",
@@ -1270,47 +1269,75 @@
  "awards_2026": [
   [
    "International League",
-   "MVP: Cooper Ingle, C, Columbus (Guardians). Pitcher: Brendan Beck, Scranton/W-B (Yankees)"
+   [
+    "MVP: Cooper Ingle, C, Columbus (Guardians)",
+    "Pitcher: Brendan Beck, Scranton/W-B (Yankees)"
+   ]
   ],
   [
    "Pacific Coast League",
-   "MVP: Zac Veen, OF, Albuquerque (Rockies). Pitcher: Carson Seymour, Sacramento (Giants)"
+   [
+    "MVP: Zac Veen, OF, Albuquerque (Rockies)",
+    "Pitcher: Carson Seymour, Sacramento (Giants)"
+   ]
   ],
   [
    "Eastern League",
-   "MVP: Franklin Arias, SS. Pitcher: Anthony Eyanson, Chesapeake (Orioles)"
+   [
+    "MVP: Franklin Arias, SS",
+    "Pitcher: Anthony Eyanson, Chesapeake (Orioles)"
+   ]
   ],
   [
    "Southern League",
-   "MVP: Blake Burke, 1B, Biloxi (Brewers). Pitcher: Eliazar Dishmey, Pensacola (Marlins). Top prospect: Jesús Made, SS, Biloxi"
+   [
+    "MVP: Blake Burke, 1B, Biloxi (Brewers)",
+    "Pitcher: Eliazar Dishmey, Pensacola (Marlins)",
+    "Top prospect: Jesús Made, SS, Biloxi"
+   ]
   ],
   [
    "Texas League",
-   "MVP: Josue De Paula, OF, Tulsa (Dodgers). Pitcher: Kade Anderson, Arkansas (Mariners)"
+   [
+    "MVP: Josue De Paula, OF, Tulsa (Dodgers)",
+    "Pitcher: Kade Anderson, Arkansas (Mariners)"
+   ]
   ],
   [
    "Midwest League",
-   "MVP: Charles Davalan, OF, Great Lakes (Dodgers)"
+   [
+    "MVP: Charles Davalan, OF, Great Lakes (Dodgers)"
+   ]
   ],
   [
    "South Atlantic League",
-   "MVP: Theo Gillen, OF, Bowling Green (Rays)"
+   [
+    "MVP: Theo Gillen, OF, Bowling Green (Rays)"
+   ]
   ],
   [
    "Northwest League",
-   "MVP: Felnin Celesten, SS, Everett (Mariners)"
+   [
+    "MVP: Felnin Celesten, SS, Everett (Mariners)"
+   ]
   ],
   [
    "California League",
-   "MVP: Easton Shelton, 1B, Ontario (Dodgers)"
+   [
+    "MVP: Easton Shelton, 1B, Ontario (Dodgers)"
+   ]
   ],
   [
    "Carolina League",
-   "MVP: Cooper Flemming, SS, Charleston (Rays)"
+   [
+    "MVP: Cooper Flemming, SS, Charleston (Rays)"
+   ]
   ],
   [
    "Florida State League",
-   "MVP: Echedry Vargas, 3B, Jupiter (Marlins)"
+   [
+    "MVP: Echedry Vargas, 3B, Jupiter (Marlins)"
+   ]
   ]
  ],
  "leaders_aaa_2026": {
@@ -1388,16 +1415,12 @@
  ],
  "key_dates_2027": [
   {
-   "date": "2026-12-17",
-   "what": "MLB-MLBPA bargaining session scheduled (lockout talks)"
-  },
-  {
    "date": "2027-03-26",
-   "what": "Triple-A Opening Day, all 30 teams (Memphis home vs. Gwinnett)"
+   "what": "Triple-A Opening Day"
   },
   {
    "date": "2027-04-02",
-   "what": "Opening Day for Double-A, High-A and Single-A (Biloxi home vs. Pensacola)"
+   "what": "Opening Day for Double-A, High-A and Single-A"
   },
   {
    "date": "2027-06-18",
@@ -1410,7 +1433,7 @@
   {
    "date": "2027-07-12",
    "end": "2027-07-13",
-   "what": "MLB Home Run Derby and All-Star Game, Wrigley Field; Futures Game date TBA"
+   "what": "MLB Home Run Derby and All-Star Game, Wrigley Field"
   },
   {
    "date": "2027-09-06",
@@ -1422,17 +1445,35 @@
   },
   {
    "date": "2027-09-19",
-   "what": "Triple-A's last scheduled regular-season games"
+   "what": "Triple-A regular season ends"
   },
   {
    "date": "2027-09-22",
    "end": "2027-09-27",
-   "what": "Triple-A postseason window; Triple-A National Championship date and site TBA"
+   "what": "Triple-A playoffs"
   }
  ],
  "new_for_2027": [
-  "Springfield Cardinals (Texas League) become the Ozarks Springbirds; park listed as Route 66 Stadium",
-  "Scranton/Wilkes-Barre RailRiders (Yankees, Triple-A) become the Scranton/Wilkes-Barre Highlanders"
+  "Springfield Cardinals (Texas League) become the Ozarks Springbirds, Route 66 Stadium",
+  "Scranton/Wilkes-Barre RailRiders (Triple-A) become the Scranton/Wilkes-Barre Highlanders"
  ],
- "labor": "MLB owners locked out the players Dec. 2 after the CBA expired Dec. 1; the first talks, Dec. 10, lasted less than an hour. Players on 40-man rosters are locked out until it ends, so they can't take part in minor league camps or games. The 2027 MiLB schedules are out and unchanged so far."
+ "champions_2026_mvp": "MVP: Alek Thomas, Oklahoma City",
+ "lockout": [
+  [
+   "2026-12-01",
+   "CBA expired"
+  ],
+  [
+   "2026-12-02",
+   "Owners locked out the players"
+  ],
+  [
+   "2026-12-10",
+   "First talks"
+  ],
+  [
+   "2026-12-17",
+   "Bargaining session"
+  ]
+ ]
 }

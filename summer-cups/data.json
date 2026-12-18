@@ -1,144 +1,788 @@
 {
  "as_of": "2026-12-17",
  "calendar": [
-  {"m": 1, "items": [["Jan. 22-Feb. 7", "South American U-20 Championship, Colombia (U-20 World Cup qualifying)"]]},
-  {"m": 2, "items": []},
-  {"m": 3, "items": [["March 25-28", "Concacaf Nations League Finals, SoFi Stadium"], ["March 25-30", "UEFA Nations League quarterfinals"], ["March", "Gold Cup Prelims (7 ties); AFCON qualifying ends"]]},
-  {"m": 4, "items": [["April 8", "Gold Cup draw"]]},
-  {"m": 5, "items": []},
-  {"m": 6, "items": [["June 9-13", "UEFA Nations League Finals"], ["June 16-July 3", "European U-21 Championship, Albania and Serbia"], ["June 17-July 11", "Concacaf Gold Cup, U.S. and Canada"], ["June 19-July 17", "Africa Cup of Nations, Kenya, Tanzania, Uganda", false]]},
-  {"m": 7, "items": [["July 25-Aug. 7", "Pan American Games soccer, Lima"]]},
-  {"m": 8, "items": []},
-  {"m": 9, "items": [["Sept. 17-Oct. 9", "FIFA U-20 World Cup, Azerbaijan and Uzbekistan"]]},
-  {"m": 10, "items": []},
-  {"m": 11, "items": [["TBA", "FIFA U-17 World Cup, Qatar (dates not set)"]]},
-  {"m": 12, "items": [["Dec. 23-Jan. 21", "AFC Asian Cup, Saudi Arabia (moved; needs FIFA approval)", false]]}
+  {
+   "m": 1,
+   "items": [
+    [
+     "Jan. 22-Feb. 7",
+     "South American U-20 Championship, Colombia"
+    ]
+   ]
+  },
+  {
+   "m": 2,
+   "items": []
+  },
+  {
+   "m": 3,
+   "items": [
+    [
+     "March 25-28",
+     "Concacaf Nations League Finals, SoFi Stadium"
+    ],
+    [
+     "March 25-30",
+     "UEFA Nations League quarterfinals"
+    ],
+    [
+     "March",
+     "Gold Cup Prelims; AFCON qualifying ends"
+    ]
+   ]
+  },
+  {
+   "m": 4,
+   "items": [
+    [
+     "April 8",
+     "Gold Cup draw"
+    ]
+   ]
+  },
+  {
+   "m": 5,
+   "items": []
+  },
+  {
+   "m": 6,
+   "items": [
+    [
+     "June 9-13",
+     "UEFA Nations League Finals"
+    ],
+    [
+     "June 16-July 3",
+     "European U-21 Championship, Albania and Serbia"
+    ],
+    [
+     "June 17-July 11",
+     "Concacaf Gold Cup, U.S. and Canada"
+    ],
+    [
+     "June 19-July 17",
+     "Africa Cup of Nations, Kenya, Tanzania, Uganda",
+     false
+    ]
+   ]
+  },
+  {
+   "m": 7,
+   "items": [
+    [
+     "July 25-Aug. 7",
+     "Pan American Games soccer, Lima"
+    ]
+   ]
+  },
+  {
+   "m": 8,
+   "items": []
+  },
+  {
+   "m": 9,
+   "items": [
+    [
+     "Sept. 17-Oct. 9",
+     "FIFA U-20 World Cup, Azerbaijan and Uzbekistan"
+    ]
+   ]
+  },
+  {
+   "m": 10,
+   "items": []
+  },
+  {
+   "m": 11,
+   "items": [
+    [
+     "TBA",
+     "FIFA U-17 World Cup, Qatar"
+    ]
+   ]
+  },
+  {
+   "m": 12,
+   "items": [
+    [
+     "Dec. 23-Jan. 21",
+     "AFC Asian Cup, Saudi Arabia",
+     false
+    ]
+   ]
+  }
  ],
  "gold_cup": {
-  "dates": "June 17-July 11, 2027 (group stage June 17-30; quarterfinals July 3-4; semifinals July 7-8)",
-  "final": "Sun., July 11, AT&T Stadium, Arlington, Texas",
-  "hosts": "United States and Canada; 18 stadiums in 15 metro areas",
-  "venues": ["San Diego (Snapdragon Stadium)", "Carson, Calif. (Dignity Health Sports Park)", "Santa Clara, Calif. (Levi's Stadium)", "Las Vegas (Allegiant Stadium)", "Glendale, Ariz. (State Farm Stadium)", "Denver (Empower Field at Mile High)", "Arlington, Texas (AT&T Stadium, final)", "Mansfield, Texas (Texas Health Mansfield Stadium)", "Houston (Shell Energy Stadium; NRG Stadium)", "St. Louis (Energizer Park)", "Cincinnati (TQL Stadium)", "Columbus, Ohio (ScottsMiracle-Gro Field)", "Toronto (BMO Field)", "Chester, Pa. (Subaru Park)", "Baltimore (M&T Bank Stadium)", "Harrison, N.J. (Sports Illustrated Stadium)", "New York (Etihad Park)"],
-  "format": "16 teams in two groups of eight. Each team plays four group games against four different opponents; top four in each group reach single-game quarterfinals. Semifinalists, plus the best quarterfinal losers, earn Concacaf's six spots in Copa America 2028.",
-  "draw": "Thurs., April 8, 2027. Match venues set after the draw.",
-  "qualified": [["United States", "Nations League A"], ["Mexico", "Nations League A"], ["Canada", "Nations League A"], ["Panama", "Nations League A"], ["Cuba", "Nations League B"], ["Guyana", "Nations League B"], ["St. Lucia", "Nations League B"], ["St. Vincent & Grenadines", "Nations League B"], ["Saudi Arabia", "invited guest"]],
-  "prelims": [["Jamaica", "Aruba"], ["Costa Rica", "Puerto Rico"], ["Haiti", "Nicaragua"], ["Honduras", "French Guiana"], ["Guatemala", "Dominican Republic"], ["Curaçao", "El Salvador"], ["Suriname", "Trinidad & Tobago"]],
-  "prelims_note": "Home-and-away in March 2027, dates TBA; first-named team hosts the second leg. Seven winners qualify.",
-  "defending": "Mexico (beat United States 2-1 in 2025 final, Houston)",
-  "tv": "Fox Sports (English), TelevisaUnivision (Spanish)"
+  "dates": "June 17-July 11",
+  "schedule": [
+   [
+    "Draw",
+    "Thurs., April 8"
+   ],
+   [
+    "Group stage",
+    "June 17-30"
+   ],
+   [
+    "Quarterfinals",
+    "July 3-4"
+   ],
+   [
+    "Semifinals",
+    "July 7-8"
+   ],
+   [
+    "Final",
+    "Sun., July 11, AT&T Stadium, Arlington, Texas"
+   ]
+  ],
+  "defending": "Mexico",
+  "tv": "Fox, TelevisaUnivision",
+  "qualified": [
+   "United States",
+   "Mexico",
+   "Canada",
+   "Panama",
+   "Cuba",
+   "Guyana",
+   "St. Lucia",
+   "St. Vincent & Grenadines",
+   "Saudi Arabia (guest)"
+  ],
+  "prelims": [
+   [
+    "Jamaica",
+    "Aruba"
+   ],
+   [
+    "Costa Rica",
+    "Puerto Rico"
+   ],
+   [
+    "Haiti",
+    "Nicaragua"
+   ],
+   [
+    "Honduras",
+    "French Guiana"
+   ],
+   [
+    "Guatemala",
+    "Dominican Republic"
+   ],
+   [
+    "Curaçao",
+    "El Salvador"
+   ],
+   [
+    "Suriname",
+    "Trinidad & Tobago"
+   ]
+  ],
+  "venues": [
+   [
+    "San Diego",
+    "Snapdragon Stadium"
+   ],
+   [
+    "Carson, Calif.",
+    "Dignity Health Sports Park"
+   ],
+   [
+    "Santa Clara, Calif.",
+    "Levi's Stadium"
+   ],
+   [
+    "Las Vegas",
+    "Allegiant Stadium"
+   ],
+   [
+    "Glendale, Ariz.",
+    "State Farm Stadium"
+   ],
+   [
+    "Denver",
+    "Empower Field at Mile High"
+   ],
+   [
+    "Arlington, Texas",
+    "AT&T Stadium"
+   ],
+   [
+    "Mansfield, Texas",
+    "Texas Health Mansfield Stadium"
+   ],
+   [
+    "Houston",
+    "Shell Energy Stadium; NRG Stadium"
+   ],
+   [
+    "St. Louis",
+    "Energizer Park"
+   ],
+   [
+    "Cincinnati",
+    "TQL Stadium"
+   ],
+   [
+    "Columbus, Ohio",
+    "ScottsMiracle-Gro Field"
+   ],
+   [
+    "Toronto",
+    "BMO Field"
+   ],
+   [
+    "Chester, Pa.",
+    "Subaru Park"
+   ],
+   [
+    "Baltimore",
+    "M&T Bank Stadium"
+   ],
+   [
+    "Harrison, N.J.",
+    "Sports Illustrated Stadium"
+   ],
+   [
+    "New York",
+    "Etihad Park"
+   ]
+  ]
  },
  "cnl": {
   "venue": "SoFi Stadium, Inglewood, Calif.",
-  "games": [["2027-03-25", "6 p.m.", "Canada vs. Panama", "Semifinal"], ["2027-03-25", "9:15 p.m.", "United States vs. Mexico", "Semifinal"], ["2027-03-28", "4:15 p.m.", "Semifinal losers", "Third place"], ["2027-03-28", "7:30 p.m.", "Semifinal winners", "Final"]],
-  "qf": ["United States 8, Haiti 0 (agg.)", "Canada 7, Guatemala 3 (agg.)", "Mexico 3, Jamaica 3 (agg.; Mexico advanced)", "Panama 2, Curaçao 0 (agg.)"],
-  "defending": "Mexico (2025)",
-  "tv": "Fox Sports (English), TelevisaUnivision (Spanish)"
+  "games": [
+   [
+    "2027-03-25",
+    "6 p.m.",
+    "Canada vs. Panama",
+    "Semifinal"
+   ],
+   [
+    "2027-03-25",
+    "9:15 p.m.",
+    "United States vs. Mexico",
+    "Semifinal"
+   ],
+   [
+    "2027-03-28",
+    "4:15 p.m.",
+    "Semifinal losers",
+    "Third place"
+   ],
+   [
+    "2027-03-28",
+    "7:30 p.m.",
+    "Semifinal winners",
+    "Final"
+   ]
+  ],
+  "qf": [
+   "United States 8, Haiti 0 (agg.)",
+   "Canada 7, Guatemala 3 (agg.)",
+   "Mexico 3, Jamaica 3 (agg.; Mexico advanced)",
+   "Panama 2, Curaçao 0 (agg.)"
+  ],
+  "defending": "Mexico",
+  "tv": "Fox, TelevisaUnivision"
  },
  "afcon": {
-  "dates": "June 19-July 17, 2027",
+  "dates": "June 19-July 17",
   "dates_confirmed": false,
-  "hosts": "Kenya, Tanzania and Uganda, the first three-nation host",
-  "venues": ["Nairobi (Raila Odinga International Stadium, Moi International Sports Centre, Nyayo National Stadium)", "Dar es Salaam (Benjamin Mkapa Stadium)", "Arusha (Samia Suluhu Hassan Stadium)", "Zanzibar (Amaan Stadium, Fumba Stadium)", "Kampala (Mandela National Stadium)", "Hoima (Hoima City Stadium)", "Lira (Akii Bua Stadium)"],
-  "venues_note": "candidate venues",
-  "format": "24 teams. Still every two years: CAF's December 2025 plan to go to every four years from 2028 was reversed in October 2026.",
-  "qualifying": "Kenya, Tanzania and Uganda in as hosts. 48 teams in 12 groups of four; final two matchdays March 2027. Draw date TBA.",
-  "defending": "Morocco. Senegal won the 2025 final 1-0 in extra time, Jan. 18, 2026, in Rabat; CAF's Appeal Board awarded the title to Morocco on March 17, 2026, after Senegal left the field. Senegal appealed to CAS; no ruling found.",
-  "tv": "TBA"
+  "lines": [
+   [
+    "Hosts",
+    "Kenya, Tanzania, Uganda"
+   ],
+   [
+    "Qualifying ends",
+    "March"
+   ],
+   [
+    "Defending champion",
+    "Morocco (awarded after Senegal left the 2025 final; Senegal's appeal pending)"
+   ]
+  ],
+  "venues": [
+   [
+    "Nairobi",
+    "Raila Odinga International Stadium"
+   ],
+   [
+    "Nairobi",
+    "Moi International Sports Centre"
+   ],
+   [
+    "Nairobi",
+    "Nyayo National Stadium"
+   ],
+   [
+    "Dar es Salaam",
+    "Benjamin Mkapa Stadium"
+   ],
+   [
+    "Arusha",
+    "Samia Suluhu Hassan Stadium"
+   ],
+   [
+    "Zanzibar",
+    "Amaan Stadium"
+   ],
+   [
+    "Zanzibar",
+    "Fumba Stadium"
+   ],
+   [
+    "Kampala",
+    "Mandela National Stadium"
+   ],
+   [
+    "Hoima",
+    "Hoima City Stadium"
+   ],
+   [
+    "Lira",
+    "Akii Bua Stadium"
+   ]
+  ]
  },
  "asian_cup": {
-  "dates": "Dec. 23, 2027-Jan. 21, 2028",
-  "dates_note": "Moved Nov. 3 from Jan. 7-Feb. 5, 2027, over travel and security problems in the region; the new dates need FIFA approval.",
-  "hosts": "Saudi Arabia (first time)",
-  "venues": ["Riyadh: King Fahd Sports City Stadium (70,000), King Saud University Stadium, Kingdom Arena, Imam Mohammad Ibn Saud University Stadium, Al Shabab Stadium", "Jeddah: King Abdullah Sports City Stadium (60,000), Prince Abdullah Al Faisal Sports City Stadium", "Khobar: Aramco Stadium (45,000)"],
-  "format": "24 teams, six groups of four. Top two plus the four best third-place teams reach the round of 16.",
-  "groups": {"A": ["Saudi Arabia", "Kuwait", "Oman", "Palestine"], "B": ["Uzbekistan", "Bahrain", "North Korea", "Jordan"], "C": ["Iran", "Syria", "Kyrgyzstan", "China"], "D": ["Australia", "Tajikistan", "Iraq", "Singapore"], "E": ["South Korea", "UAE", "Vietnam", "Yemen"], "F": ["Japan", "Qatar", "Thailand", "Indonesia"]},
-  "fixtures": "Drawn May 9, 2026, in Diriyah. A new match schedule for the December dates has not been published.",
-  "defending": "Qatar (2019, 2023)",
-  "tv": "TBA (Paramount+ listed for the original dates)"
+  "dates": "Dec. 23-Jan. 21",
+  "lines": [
+   [
+    "Moved from",
+    "Jan. 7-Feb. 5, 2027"
+   ],
+   [
+    "Host",
+    "Saudi Arabia"
+   ],
+   [
+    "Defending champion",
+    "Qatar"
+   ]
+  ],
+  "groups": {
+   "A": [
+    "Saudi Arabia",
+    "Kuwait",
+    "Oman",
+    "Palestine"
+   ],
+   "B": [
+    "Uzbekistan",
+    "Bahrain",
+    "North Korea",
+    "Jordan"
+   ],
+   "C": [
+    "Iran",
+    "Syria",
+    "Kyrgyzstan",
+    "China"
+   ],
+   "D": [
+    "Australia",
+    "Tajikistan",
+    "Iraq",
+    "Singapore"
+   ],
+   "E": [
+    "South Korea",
+    "UAE",
+    "Vietnam",
+    "Yemen"
+   ],
+   "F": [
+    "Japan",
+    "Qatar",
+    "Thailand",
+    "Indonesia"
+   ]
+  },
+  "venues": [
+   [
+    "Riyadh",
+    "King Fahd Sports City Stadium"
+   ],
+   [
+    "Riyadh",
+    "King Saud University Stadium"
+   ],
+   [
+    "Riyadh",
+    "Kingdom Arena"
+   ],
+   [
+    "Riyadh",
+    "Imam Mohammad Ibn Saud University Stadium"
+   ],
+   [
+    "Riyadh",
+    "Al Shabab Stadium"
+   ],
+   [
+    "Jeddah",
+    "King Abdullah Sports City Stadium"
+   ],
+   [
+    "Jeddah",
+    "Prince Abdullah Al Faisal Sports City Stadium"
+   ],
+   [
+    "Khobar",
+    "Aramco Stadium"
+   ]
+  ]
  },
  "unl": {
-  "qf": [["Spain", "France"], ["Norway", "England"], ["Netherlands", "Portugal"], ["Belgium", "Germany"]],
-  "qf_note": "Home and away, March 25-30; second-named team hosts the second leg. England plays March 27 and 30.",
-  "finals": "June 9-13, 2027: semifinals Wed., June 9 and Thurs., June 10; third place and final Sun., June 13.",
-  "host": "England (Old Trafford, Manchester; Everton Stadium, Liverpool) if England beats Norway; otherwise the Spain-France winner (France: Lyon and Saint-Etienne; Spain: Madrid's Bernabeu and Valladolid).",
-  "defending": "Portugal (2025)",
-  "tv": "TBA"
+  "qf": [
+   [
+    "Spain",
+    "France"
+   ],
+   [
+    "Norway",
+    "England"
+   ],
+   [
+    "Netherlands",
+    "Portugal"
+   ],
+   [
+    "Belgium",
+    "Germany"
+   ]
+  ],
+  "schedule": [
+   [
+    "Semifinals",
+    "Wed., June 9 and Thurs., June 10"
+   ],
+   [
+    "Third place and final",
+    "Sun., June 13"
+   ],
+   [
+    "Host",
+    "England (Manchester, Liverpool) if it beats Norway; otherwise the Spain-France winner"
+   ]
+  ],
+  "defending": "Portugal"
  },
  "u21": {
-  "dates": "June 16-July 3, 2027",
+  "dates": "June 16-July 3",
   "hosts": "Albania and Serbia",
-  "groups": {"A": ["Serbia", "Poland", "England", "France"], "B": ["Albania", "Spain", "Italy", "Finland"], "C": ["Czechia", "Portugal", "Greece", "Croatia"], "D": ["Norway", "Belgium", "Germany", "Netherlands"]},
-  "olympic": "Also Europe's qualifier for the 2028 Los Angeles Olympics: three spots. An Olympic playoff (semifinal losers) is set for July 3 if needed.",
+  "groups": {
+   "A": [
+    "Serbia",
+    "Poland",
+    "England",
+    "France"
+   ],
+   "B": [
+    "Albania",
+    "Spain",
+    "Italy",
+    "Finland"
+   ],
+   "C": [
+    "Czechia",
+    "Portugal",
+    "Greece",
+    "Croatia"
+   ],
+   "D": [
+    "Norway",
+    "Belgium",
+    "Germany",
+    "Netherlands"
+   ]
+  },
   "fixtures": [
-   ["2027-06-16", "11 a.m.", "B", "Italy vs. Finland", "Elbasan"],
-   ["2027-06-16", "2 p.m.", "A", "Serbia vs. Poland", "Belgrade"],
-   ["2027-06-16", "2 p.m.", "A", "England vs. France", "Leskovac"],
-   ["2027-06-16", "2 p.m.", "B", "Albania vs. Spain", "Tirana"],
-   ["2027-06-17", "11 a.m.", "C", "Greece vs. Croatia", "Backa Topola"],
-   ["2027-06-17", "11 a.m.", "D", "Norway vs. Belgium", "Shkoder"],
-   ["2027-06-17", "2 p.m.", "C", "Czechia vs. Portugal", "Loznica"],
-   ["2027-06-17", "2 p.m.", "D", "Germany vs. Netherlands", "Tirana"],
-   ["2027-06-19", "11 a.m.", "A", "Serbia vs. England", "Belgrade"],
-   ["2027-06-19", "2 p.m.", "A", "Poland vs. France", "Leskovac"],
-   ["2027-06-19", "2 p.m.", "B", "Albania vs. Italy", "Tirana"],
-   ["2027-06-19", "2 p.m.", "B", "Spain vs. Finland", "Elbasan"],
-   ["2027-06-20", "11 a.m.", "C", "Portugal vs. Croatia", "Backa Topola"],
-   ["2027-06-20", "11 a.m.", "D", "Belgium vs. Netherlands", "Tirana"],
-   ["2027-06-20", "2 p.m.", "C", "Czechia vs. Greece", "Loznica"],
-   ["2027-06-20", "2 p.m.", "D", "Norway vs. Germany", "Shkoder"],
-   ["2027-06-22", "11 a.m.", "A", "Poland vs. England", "Belgrade"],
-   ["2027-06-22", "11 a.m.", "A", "France vs. Serbia", "Leskovac"],
-   ["2027-06-22", "2 p.m.", "B", "Spain vs. Italy", "Tirana"],
-   ["2027-06-22", "2 p.m.", "B", "Finland vs. Albania", "Elbasan"],
-   ["2027-06-23", "11 a.m.", "C", "Portugal vs. Greece", "Backa Topola"],
-   ["2027-06-23", "11 a.m.", "C", "Croatia vs. Czechia", "Loznica"],
-   ["2027-06-23", "2 p.m.", "D", "Netherlands vs. Norway", "Shkoder"],
-   ["2027-06-23", "2 p.m.", "D", "Belgium vs. Germany", "Tirana"]
+   [
+    "2027-06-16",
+    "11 a.m.",
+    "B",
+    "Italy vs. Finland",
+    "Elbasan"
+   ],
+   [
+    "2027-06-16",
+    "2 p.m.",
+    "A",
+    "Serbia vs. Poland",
+    "Belgrade"
+   ],
+   [
+    "2027-06-16",
+    "2 p.m.",
+    "A",
+    "England vs. France",
+    "Leskovac"
+   ],
+   [
+    "2027-06-16",
+    "2 p.m.",
+    "B",
+    "Albania vs. Spain",
+    "Tirana"
+   ],
+   [
+    "2027-06-17",
+    "11 a.m.",
+    "C",
+    "Greece vs. Croatia",
+    "Backa Topola"
+   ],
+   [
+    "2027-06-17",
+    "11 a.m.",
+    "D",
+    "Norway vs. Belgium",
+    "Shkoder"
+   ],
+   [
+    "2027-06-17",
+    "2 p.m.",
+    "C",
+    "Czechia vs. Portugal",
+    "Loznica"
+   ],
+   [
+    "2027-06-17",
+    "2 p.m.",
+    "D",
+    "Germany vs. Netherlands",
+    "Tirana"
+   ],
+   [
+    "2027-06-19",
+    "11 a.m.",
+    "A",
+    "Serbia vs. England",
+    "Belgrade"
+   ],
+   [
+    "2027-06-19",
+    "2 p.m.",
+    "A",
+    "Poland vs. France",
+    "Leskovac"
+   ],
+   [
+    "2027-06-19",
+    "2 p.m.",
+    "B",
+    "Albania vs. Italy",
+    "Tirana"
+   ],
+   [
+    "2027-06-19",
+    "2 p.m.",
+    "B",
+    "Spain vs. Finland",
+    "Elbasan"
+   ],
+   [
+    "2027-06-20",
+    "11 a.m.",
+    "C",
+    "Portugal vs. Croatia",
+    "Backa Topola"
+   ],
+   [
+    "2027-06-20",
+    "11 a.m.",
+    "D",
+    "Belgium vs. Netherlands",
+    "Tirana"
+   ],
+   [
+    "2027-06-20",
+    "2 p.m.",
+    "C",
+    "Czechia vs. Greece",
+    "Loznica"
+   ],
+   [
+    "2027-06-20",
+    "2 p.m.",
+    "D",
+    "Norway vs. Germany",
+    "Shkoder"
+   ],
+   [
+    "2027-06-22",
+    "11 a.m.",
+    "A",
+    "Poland vs. England",
+    "Belgrade"
+   ],
+   [
+    "2027-06-22",
+    "11 a.m.",
+    "A",
+    "France vs. Serbia",
+    "Leskovac"
+   ],
+   [
+    "2027-06-22",
+    "2 p.m.",
+    "B",
+    "Spain vs. Italy",
+    "Tirana"
+   ],
+   [
+    "2027-06-22",
+    "2 p.m.",
+    "B",
+    "Finland vs. Albania",
+    "Elbasan"
+   ],
+   [
+    "2027-06-23",
+    "11 a.m.",
+    "C",
+    "Portugal vs. Greece",
+    "Backa Topola"
+   ],
+   [
+    "2027-06-23",
+    "11 a.m.",
+    "C",
+    "Croatia vs. Czechia",
+    "Loznica"
+   ],
+   [
+    "2027-06-23",
+    "2 p.m.",
+    "D",
+    "Netherlands vs. Norway",
+    "Shkoder"
+   ],
+   [
+    "2027-06-23",
+    "2 p.m.",
+    "D",
+    "Belgium vs. Germany",
+    "Tirana"
+   ]
   ],
-  "knockouts": "Quarterfinals June 26-27, semifinals June 30, final Sat., July 3, 2 p.m., Tirana.",
-  "defending": "England (beat Germany in 2025 final)",
-  "tv": "TBA"
+  "knockouts": [
+   [
+    "Quarterfinals",
+    "June 26-27"
+   ],
+   [
+    "Semifinals",
+    "June 30"
+   ],
+   [
+    "Final",
+    "Sat., July 3, 2 p.m., Tirana"
+   ]
+  ],
+  "defending": "England"
  },
  "u20": {
-  "dates": "Sept. 17-Oct. 9, 2027",
-  "hosts": "Azerbaijan and Uzbekistan; six stadiums, three in each country (New Tashkent Stadium the only one named so far)",
-  "format": "24 teams",
-  "qualified": ["Azerbaijan (host)", "Uzbekistan (host)", "Germany", "Spain", "Ukraine", "Croatia", "United States", "Mexico", "Canada", "Costa Rica", "New Zealand"],
-  "pending": "13 spots left: South American U-20 Championship (Colombia, Jan. 22-Feb. 7, 2027), Asia and Africa qualifiers (dates TBA), and one intercontinental playoff. Draw TBA.",
-  "defending": "Morocco (2025)",
-  "tv": "TBA"
+  "dates": "Sept. 17-Oct. 9",
+  "hosts": "Azerbaijan and Uzbekistan",
+  "qualified": [
+   "Azerbaijan (host)",
+   "Uzbekistan (host)",
+   "Germany",
+   "Spain",
+   "Ukraine",
+   "Croatia",
+   "United States",
+   "Mexico",
+   "Canada",
+   "Costa Rica",
+   "New Zealand"
+  ],
+  "defending": "Morocco"
  },
  "u17": {
-  "dates": "TBA (2026 edition ran Nov. 19-Dec. 13)",
-  "hosts": "Qatar (Aspire Zone, Al Rayyan), the host every year 2025-29",
-  "format": "48 teams, 12 groups of four",
-  "pending": "Qualifying under way in Asia (AFC U-17 Asian Cup qualifiers played in November 2026); field and draw TBA.",
-  "defending": "Italy (beat Spain 3-1 in the final, Dec. 13, 2026; Senegal beat France 1-0 for third)",
-  "tv": "TBA"
+  "hosts": "Qatar",
+  "dates": "",
+  "defending": "Italy"
  },
  "panam": {
-  "dates": "July 25-Aug. 7, 2027",
-  "where": "Estadio Universidad San Marcos, Lima, Peru",
-  "men": "Under-23, 8 teams. In: Peru (host), Mexico, Haiti, Costa Rica, United States; three spots from the South American U-20 Championship.",
-  "women": "No age limit, 8 teams. In: Peru (host), Argentina, Uruguay, Paraguay; four Concacaf spots from the 2026 W Championship (Nov. 27-Dec. 5).",
-  "tv": "TBA"
+  "dates": "July 25-Aug. 7",
+  "where": "Lima, Peru",
+  "men": [
+   "Peru",
+   "Mexico",
+   "Haiti",
+   "Costa Rica",
+   "United States"
+  ],
+  "women": [
+   "Peru",
+   "Argentina",
+   "Uruguay",
+   "Paraguay"
+  ]
  },
  "status": [
-  ["Copa America", "Next is 2028, June 9-July 9, in North America (CONMEBOL and Concacaf co-hosting; host countries not named). 16 teams: all 10 CONMEBOL nations and six Concacaf teams, chosen by the 2027 Gold Cup. Defending champion: Argentina (2024)."],
-  ["FIFA Club World Cup", "None in 2027. Next edition 2029; host TBA. Defending champion: Chelsea (beat Paris Saint-Germain 3-0 in 2025 final)."],
-  ["FIFA Intercontinental Cup", "Played every year since 2024; 2027 dates and host TBA."],
-  ["Concacaf W Gold Cup", "No 2027 edition announced. United States won the first one, 2024."],
-  ["Men's Olympic qualifying (LA 2028)", "Europe: the U-21 Euro above (3 spots). United States in as host. Other confederations' qualifying dates TBA."],
-  ["Women's World Cup", "Brazil, June 24-July 25. See the World Cup Agate."]
+  [
+   "Women's World Cup",
+   "June 24-July 25, 2027, Brazil",
+   ""
+  ],
+  [
+   "Copa America",
+   "June 9-July 9, 2028, North America",
+   "Argentina"
+  ],
+  [
+   "FIFA Club World Cup",
+   "2029, host TBA",
+   "Chelsea"
+  ]
  ],
  "espn": [
-  ["concacaf.gold", "Gold Cup", "confirmed; season 2025 still showing"],
-  ["concacaf.nations.league", "Concacaf Nations League", "confirmed; 2027 semifinals listed"],
-  ["caf.nations", "Africa Cup of Nations", "confirmed; season 2025 still showing"],
-  ["caf.nations_qual", "AFCON qualifying", "confirmed; 2027 qualifying"],
-  ["afc.asian.cup", "AFC Asian Cup", "confirmed; season 2027"],
-  ["uefa.nations", "UEFA Nations League", "confirmed; season 2026-27"],
-  ["fifa.world.u20", "FIFA U-20 World Cup", "confirmed; season 2025 still showing"],
-  ["fifa.world.u17", "FIFA U-17 World Cup", "confirmed; 2026 final listed"]
+  [
+   "concacaf.gold",
+   "Gold Cup",
+   "confirmed; season 2025 still showing"
+  ],
+  [
+   "concacaf.nations.league",
+   "Concacaf Nations League",
+   "confirmed; 2027 semifinals listed"
+  ],
+  [
+   "caf.nations",
+   "Africa Cup of Nations",
+   "confirmed; season 2025 still showing"
+  ],
+  [
+   "caf.nations_qual",
+   "AFCON qualifying",
+   "confirmed; 2027 qualifying"
+  ],
+  [
+   "afc.asian.cup",
+   "AFC Asian Cup",
+   "confirmed; season 2027"
+  ],
+  [
+   "uefa.nations",
+   "UEFA Nations League",
+   "confirmed; season 2026-27"
+  ],
+  [
+   "fifa.world.u20",
+   "FIFA U-20 World Cup",
+   "confirmed; season 2025 still showing"
+  ],
+  [
+   "fifa.world.u17",
+   "FIFA U-17 World Cup",
+   "confirmed; 2026 final listed"
+  ]
  ]
 }

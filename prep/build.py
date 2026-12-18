@@ -21,63 +21,54 @@ def line(txt, key=None, cls=""):
 
 
 # --- Football champions
-fb = "".join(line(f'{CL.format(e_(c["cls"]))} {e_(c["w"])} {c["ws"]}, {e_(c["l"])} {c["ls"]}'
-                  f' <span class="note">({e_(wmd(dparse(c["date"])))}{"; " + e_(c["note"]) if c.get("note") else ""})</span>',
+fb = "".join(line(f'{CL.format(e_(c["cls"]))} {e_(c["w"])} {c["ws"]}, {e_(c["l"])} {c["ls"]} <span class="note">({e_(wmd(dparse(c["date"])))})</span>',
                   f'{c["cls"]} {c["w"]} {c["l"]}') for c in D["football_champs"])
-champs = blk("MHSAA title games, Davis Wade Stadium, Starkville", fb)
+champs = blk("MHSAA title games", fb)
 stars = blk("Title-game standouts", "".join(line(f'{CL.format(e_(k))} {e_(v)}', v) for k, v in D["title_stars"]))
-mais = blk("MAIS (private schools)", line('<span class="note">2026 MAIS champions not yet confirmed for this page.</span>', "MAIS"))
 
 
 def rank_table(title, d):
     return table(title, ["#", "Team", "Rec"], [[f"{r[0]}.", e_(r[1]), r[2]] for r in d["rows"]], cls="rank")
 
 
-fbr = D["fb_rank"]
-rank_fb = rank_table(f"MaxPreps final, {md(dparse(fbr['updated']))}", fbr)
+rank_fb = rank_table("MaxPreps final", D["fb_rank"])
 
 # --- Area teams
 area = "".join(blk(a["team"], "".join(line(e_(x), a["team"] + " " + x) for x in a["items"])) for a in D["area"])
 
-# --- Winter
-bbb = rank_table(f"Boys basketball, MaxPreps {md(dparse(D['bb_boys']['updated']))}", D["bb_boys"])
-bbg = rank_table(f"Girls basketball, MaxPreps {md(dparse(D['bb_girls']['updated']))}", D["bb_girls"])
-bbc = blk("Defending basketball champions (2026)", "".join(
-    line(f'{CL.format(e_(c))} Boys: {e_(b) if b else "TBA"}. Girls: {e_(g) + (" (score TBA)" if g and "," not in g else "")}', f"{c} {b} {g}")
-    for c, b, g in D["bb_champs_2026"]))
-soc = blk("Soccer", line('<span class="note">MaxPreps has posted no 2026-27 Mississippi soccer rankings yet.</span>', "soccer rankings")
-          + line("Tupelo boys 9-2 (Daily Journal, Dec. 16)", "Tupelo soccer"))
-socc = blk("Defending soccer champions (2026)", "".join(
-    line(f'{CL.format(e_(c))} Boys: {e_(b)}. Girls: {e_(g)}', f"{c} {b} {g}") for c, b, g in D["soccer_champs_2026"]))
+
+# --- Winter: rankings, then last season's champions, boys and girls in their own lists (unconfirmed rows left off)
+def champ_list(title, rows, i):
+    return blk(title, "".join(line(f'{CL.format(e_(r[0]))} {e_(r[i])}', f"{r[0]} {r[i]}") for r in rows if r[i]))
+
+
+bbb = rank_table("Boys basketball (MaxPreps)", D["bb_boys"])
+bbg = rank_table("Girls basketball (MaxPreps)", D["bb_girls"])
+bbc = champ_list("2026 boys basketball champions", D["bb_champs_2026"], 1) + champ_list("2026 girls basketball champions", D["bb_champs_2026"], 2)
+socc = champ_list("2026 boys soccer champions", D["soccer_champs_2026"], 1) + champ_list("2026 girls soccer champions", D["soccer_champs_2026"], 2)
 
 # --- Key dates
 dl = "".join(dated_line(x["start"], x.get("end"), e_(x["what"]), "", x["what"]) for x in D["dates"])
 dl += "".join(f'<div class="fact g" data-t="{e_(w)}"><span class="dt">{e_(m)}</span> {e_(w)}</div>' for m, w in D["dates_tba"])
-dates = blk("Key dates", dl)
+dates = blk("Calendar", dl)
 
 # --- Signees (Ole Miss in bold)
-om = blk("Ole Miss: in-state signees", "".join(
+om = blk("Ole Miss", "".join(
     f'<div class="fact g om" data-t="{e_(n + " " + s)}">{e_(n)}, {e_(p)}, {e_(s)}</div>' for n, p, s in D["signees_om"])
-    + line(f'<span class="note">{e_(D["om_class"])}</span>', "Ole Miss class"))
-msu = blk("Mississippi State: in-state signees", "".join(
+    + line(e_(D["om_class"]), "Ole Miss class"))
+msu = blk("Mississippi State", "".join(
     line(f"{e_(n)}, {e_(p)}, {e_(s)}", n + " " + s) for n, p, s in D["signees_msu"])
-    + line(f'<span class="note">{e_(D["msu_class"])}</span>', "MSU class"))
+    + line(e_(D["msu_class"]), "MSU class"))
 
 SECTIONS = [
-    ("champs", "2026 Football Champions", champs + stars + mais),
+    ("champs", "2026 Football Champions", champs + stars),
     ("rank", "Final Football Rankings", rank_fb),
     ("area", "Area Teams", area),
-    ("winter", "Winter Sports Now", bbb + bbg + bbc + soc + socc),
+    ("winter", "Winter Sports Now", bbb + bbg + bbc + socc),
     ("dates", "Key Dates", dates),
     ("signees", "In-State Signees", om + msu),
 ]
 
 page(HERE, "The Mississippi Prep Agate", "The Agate Page · Mississippi high school sports", SECTIONS,
-     "<b>Sources.</b> Football champions and scores: MHSAA (misshsaa.com) game stories, Dec. 3-5, 2026. Rankings: MaxPreps "
-     "computer rankings, updated Dec. 17, 2026. Defending basketball and soccer champions and the 2026-27 calendar: MHSAA. "
-     "Signees: Ole Miss (olemisssports.com) and Mississippi State (hailstate.com) signing-day releases, Dec. 2, 2026. "
-     "Tupelo's season totals: Mississippi Today, Dec. 7. Checked Dec. 17, 2026. TBA means not yet confirmed.",
-     lede="Mississippi high school sports at a glance: the seven MHSAA football champions, the final rankings, "
-          "Oxford-area and North Mississippi teams, the winter basketball and soccer races, the dates ahead and the "
-          "state's signees bound for Oxford and Starkville.",
-     filter_hint="Find a school…", pdf="mississippi-prep-agate")
+     "Sources: MHSAA, MaxPreps, Ole Miss, Mississippi State.",
+     filter_hint="Find a school…", pdf="mississippi-prep-agate", tz=False)
