@@ -1,221 +1,221 @@
 {
- "generated": "2026-12-19T07:50:45.820008+00:00",
- "raw_items": 15582,
- "raw_women": 432,
- "after_filters": 7354,
- "women_after_filters": 306,
- "clusters": 3442,
- "women_clusters": 151,
- "women_n2": 26,
- "all_n2": 463,
- "women_n5": 7,
- "all_n5": 101,
+ "generated": "2026-12-19T08:44:08.162162+00:00",
+ "raw_items": 15623,
+ "raw_women": 444,
+ "after_filters": 7364,
+ "women_after_filters": 311,
+ "clusters": 3417,
+ "women_clusters": 157,
+ "women_n2": 28,
+ "all_n2": 473,
+ "women_n5": 6,
+ "all_n5": 97,
  "top_women_clusters": [
   {
    "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions",
    "sport": "soccer",
    "outlets": 6,
    "rank_in_sport": 1,
-   "score": 23.3
+   "score": 22.5
   },
   {
-   "title": "Ted Cruz blocks Valkyries WNBA championship resolution",
+   "title": "Sen. Ted Cruz objects to honoring WNBA champions",
    "sport": "nba",
-   "outlets": 11,
+   "outlets": 13,
    "rank_in_sport": 1,
-   "score": 17.1
+   "score": 18.3
+  },
+  {
+   "title": "Wisconsin Volleyball Falls to Pitt in 2026 NCAA Final Four",
+   "sport": "other",
+   "outlets": 10,
+   "rank_in_sport": 1,
+   "score": 16.0
   },
   {
    "title": "Pitt volleyball gets over semifinal hump, advances to first national championship",
    "sport": "other",
    "outlets": 6,
    "rank_in_sport": 1,
-   "score": 14.9
+   "score": 14.4
   },
   {
-   "title": "Harper Murray and Bergen Reilly Back Olivia Babcock as Pitt Volleyball Star Speaks Out Against Online Abuse During NCAA ",
-   "sport": "other",
+   "title": "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title",
+   "sport": "nba",
    "outlets": 7,
    "rank_in_sport": 1,
-   "score": 14.5
-  },
-  {
-   "title": "Wisconsin Volleyball Falls to Pitt in 2026 NCAA Final Four",
-   "sport": "other",
-   "outlets": 8,
-   "rank_in_sport": 1,
-   "score": 12.9
-  },
-  {
-   "title": "Cruz blocks Senate resolution honoring WNBA champion Golden State Valkyries",
-   "sport": "nba",
-   "outlets": 4,
-   "rank_in_sport": 1,
-   "score": 10.5
+   "score": 14.2
   },
   {
    "title": "A\u2019ja Wilson Embraces Sharing WNBA Spotlight with Caitlin Clark",
    "sport": "nba",
    "outlets": 6,
    "rank_in_sport": 1,
-   "score": 9.6
-  },
-  {
-   "title": "Sen. Ted Cruz objects to honoring WNBA champions",
-   "sport": "nba",
-   "outlets": 6,
-   "rank_in_sport": 1,
-   "score": 9.2
+   "score": 9.3
   },
   {
    "title": "Penn State Volleyball Swept by Louisville in 2026 NCAA Final Four",
    "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 8.8
+   "score": 8.5
   },
   {
    "title": "College Basketball News: Rankings, Scores, Stats & More",
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 8.1
+   "score": 7.8
   },
   {
    "title": "Brian Gerwig Named 8th Houston Volleyball Head Coach",
    "sport": "other",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 7.9
+   "score": 7.7
   },
   {
    "title": "World Women\u2019s Curling Championship in limbo after UAE pulls out of hosting",
    "sport": "other",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 7.9
+   "score": 7.6
+  },
+  {
+   "title": "Colorado Buffaloes Women's College Basketball Roster",
+   "sport": "cbb",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 7.1
   },
   {
    "title": "Third wave of Women's World Cup ticket sales to start Monday",
    "sport": "soccer",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 7.2
+   "score": 7.0
+  },
+  {
+   "title": "Pitt's Babcock earns 3rd straight women's volleyball player of the year honor",
+   "sport": "other",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 6.7
   },
   {
    "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash",
    "sport": "soccer",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 6.8
-  },
-  {
-   "title": "Top WNBA prospects Watkins, Hidalgo face off in USC-Notre Dame showdown on TSN",
-   "sport": "nba",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.4
-  },
-  {
-   "title": "Wisconsin volleyball's 2026 Final Four run offered excitement for future",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.3
-  },
-  {
-   "title": "\u201cLast One Who Should Talk\u201d \u2013 WNBA Fans Shade Sophie Cunningham Doubting Fever\u2019s Chances to Score Against an NBA Team",
-   "sport": "nba",
-   "outlets": 3,
-   "rank_in_sport": 1,
-   "score": 6.1
-  },
-  {
-   "title": "Hillard Victories for Wrestling at No. 19 Lehigh",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 6.1
+   "score": 6.6
   },
   {
    "title": "Lady Vols stun No. 24 Baylor 88-86 on Moore's buzzer-beater",
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
+   "score": 6.5
+  },
+  {
+   "title": "Harsch Shines as Women's Wrestling Battles at Music City Duals",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.4
+  },
+  {
+   "title": "Peterson inducted into Special Olympics Hall of Fame",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.3
+  },
+  {
+   "title": "Top WNBA prospects Watkins, Hidalgo face off in USC-Notre Dame showdown on TSN",
+   "sport": "nba",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.2
+  },
+  {
+   "title": "\u201cLast One Who Should Talk\u201d \u2013 WNBA Fans Shade Sophie Cunningham Doubting Fever\u2019s Chances to Score Against an NBA Team",
+   "sport": "nba",
+   "outlets": 3,
+   "rank_in_sport": 1,
    "score": 5.9
+  },
+  {
+   "title": "Jeff Walz praises Louisville WBB's offense in win over Northern Kentucky",
+   "sport": "cbb",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 5.8
   },
   {
    "title": "WSU loses another key offensive piece to transfer portal",
    "sport": "cfb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.6
+   "score": 5.4
   },
   {
    "title": "Grace Lopez enters transfer portal after 2 years with Wisconsin volleyball",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.4
+   "score": 5.3
   },
   {
    "title": "2027 UCF Football Transfer Portal Tracker: Additions, Departures and Roster Retention",
    "sport": "cfb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.2
+   "score": 5.0
   },
   {
    "title": "WNBA\u2019s embarrassing trophy blunder: Kiah Stokes receives All-Defensive honor with wrong name",
    "sport": "nba",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.1
+   "score": 4.9
   },
   {
    "title": "Everything Kelly Sheffield said after Badgers loss to Pitt in Final Four",
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.7
+   "score": 4.6
+  },
+  {
+   "title": "Corpay strengthens WTA ties with expanded sponsorship role at WTA Finals",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.5
+  },
+  {
+   "title": "Asking Eric: Football vs. WNBA splits friend group",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.4
   },
   {
    "title": "2026 FCS Football Central All-American Team",
    "sport": "cfb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.4
+   "score": 4.3
   },
   {
    "title": "Men's and Women's Swimming Sweep Friday's Meets",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.4
-  },
-  {
-   "title": "County volleyball star plays for a national title",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.4
-  },
-  {
-   "title": "Watch Louisville volleyball press conference at championship media day",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
-  },
-  {
-   "title": "Oklahoma State Cowboys LogoFit White Apollo Womens Headband - 6599634",
-   "sport": "cbb",
-   "outlets": 1,
-   "rank_in_sport": 1,
    "score": 4.2
   },
   {
-   "title": "Joanna Garland vs Greet Minnen \u00b7 Semifinal \u00b7 WTA 125K Limoges, France",
+   "title": "County volleyball star plays for a national title",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
@@ -223,13 +223,13 @@
   }
  ],
  "women_dropped_by_filters": [
-  "South Carolina vs. UCLA women's basketball channel, time, TV schedule, live stream to watch Players Era game",
-  "Where to watch Players Era Women's Showcase: Schedule, times, channels, live streams for Las Vegas tournament",
+  "Where to watch USC vs. Notre Dame women's basketball: Channel, time, TV schedule, live stream for Saturday game",
   "South Carolina vs. UCLA women's basketball channel, time, TV schedule, live stream to watch Players Era game",
   "Where to watch Players Era Women's Showcase: Schedule, times, channels, live streams for Las Vegas tournament",
   "How to watch Belmont vs. Vanderbilt women's basketball: TV channel and streaming options for December 18",
   "\u2018Vile and Disgusting,\u2019 \u2018It\u2019s a Clown Show\u2019 \u2014 ESPN Legend Linda Cohn Tears Into WNBA Podcast Over \u2018Character Assassinatio",
   "Syracuse.com\u2019s weekly winter girls volleyball rankings (through Dec. 17): One new team in, another team out",
+  "Latvia 2027 Season UEFA Women's Nations League Scoring Stats",
   "Does the LPGA need more rivalries? Annika Sorenstam weighs in",
   "WTA Tour sets new records in 2026, sets ambitious growth strategy for 2027",
   "What channel is Louisville women's basketball vs. N. Kentucky on today?",
@@ -239,20 +239,20 @@
   "OSSAA approves expansion to nine Oklahoma high school softball classifications in 2027-28",
   "What channel is Tennessee Lady Vols basketball vs Baylor on today? Time, TV schedule",
   "Womens West Virginia Mountaineers Navy Blue Gameday Social Patched Up Crew Sweatshirt",
-  "USWNT & USMNT",
   "Rookie Roll Call: Meet 2027 LPGA Tour Rookie Shannon Tan | News | LPGA | Ladies Professional Golf Association",
+  "FIFA Women's World Cup News, Scores, & Standings",
   "Fans ready for Pitt Volleyball's National Championship matchup",
   "Does the LPGA need more rivalries? Annika S\u00f6renstam weighs in",
   "Cobblestones to feature on Women's Tour de France for the first time in 2028",
-  "2028 Women's Tour de France course details include cobblestones in Stage 2",
   "A\u2019ja Wilson insists Caitlin Clark WNBA attention \u201cdoesn\u2019t irk me at all\u201d",
+  "Two-Time WNBA All-Star Chiney Ogwumike Honors Her Nigerian Roots With Historic Basketball Facility for Young Girls",
   "\u2018We Got You, Colin (Clark), Let It Rip,\u2019 \u2018Fry Them\u2019 \u2013 WNBA Fans Back Caitlin Clark\u2019s Brother After His Scathing Rebuttal",
-  "Indiana Fever's Raven Johnson Shares Holiday Move Amid WNBA Offseason",
   "Hometown brands igniting NWSL\u2019s jersey sponsor market",
   "A\u2019ja Wilson Embraces Sharing WNBA Spotlight with Caitlin Clark",
-  "Updated WNBA Mock Draft as WBB Conference play begins: Hannah Hidalgo surging",
   "Georgia Amoore's 'Rough' WNBA Return Looks Set to Change in 2027",
   "Best and worst 2027 WNBA and NWSL schedule videos, from Portland\u2019s hit to San Diego\u2019s flop",
+  "Updated WNBA Mock Draft as WBB Conference play begins: Hannah Hidalgo surging",
+  "Indiana Fever's Raven Johnson Shares Personal Move Amid WNBA Offseason",
   "Ted Cruz proves he cares more about culture wars than women's sports | Opinion",
   "Caitlin Clark Has Never Shot in a 3-Point Contest After Declining the WNBA and NBA",
   "WNBA AND VALKYRIES UNVEIL BAY AREA-INSPIRED AT&T WNBA ALL-STAR LOGO",
@@ -261,8 +261,8 @@
   "Kiah Stokes takes to social media as WNBA make award blunder",
   "Las Vegas Aces' A\u2019ja Wilson stresses trust, transparency needed in WNBA\u2019s next commissioner",
   "Longhorns women\u2019s sports news: Texas volleyball\u2019s Torrey Stafford earns fourth career All-America honor",
-  "Two-Time WNBA All-Star Chiney Ogwumike Honors Her Nigerian Roots With Historic Basketball Facility for Young Girls",
-  "WNBA under fire over 'wild' Kiah Stokes award typo"
+  "WNBA under fire over 'wild' Kiah Stokes award typo",
+  "A\u2019ja Wilson was asked if Caitlin Clark being called the WNBA\u2019s face bothers her, and she said she has no reason to be bo"
  ],
  "tone_dropped": [],
  "women_page": [
@@ -280,21 +280,41 @@
    ]
   },
   {
-   "title": "Ted Cruz blocks Valkyries WNBA championship resolution",
+   "title": "Sen. Ted Cruz objects to honoring WNBA champions",
    "sport": "nba",
-   "n": 11,
+   "n": 13,
    "sources": [
     "ABC7 Bay Area",
+    "Advocate.com",
     "CNN",
     "NBC News",
-    "People.com",
     "Revolt TV",
+    "San Antonio Current",
     "San Antonio Express-News",
+    "The Hill",
     "The San Francisco Standard",
-    "The South Shore Press",
     "USA Today",
     "Variety",
     "Yahoo Sports"
+   ]
+  },
+  {
+   "title": "Wisconsin Volleyball Falls to Pitt in 2026 NCAA Final Four",
+   "sport": "other",
+   "n": 10,
+   "sources": [
+    "247Sports",
+    "Atlantic Coast Conference",
+    "Channel 3000",
+    "Fort Worth Star-Telegram",
+    "Just Women's Sports",
+    "Lexington Herald Leader",
+    "Orange County Register",
+    "PennLive",
+    "Raleigh News & Observer",
+    "STLtoday.com",
+    "Sacramento Bee",
+    "Sports Business Journal"
    ]
   },
   {
@@ -311,46 +331,17 @@
    ]
   },
   {
-   "title": "Harper Murray and Bergen Reilly Back Olivia Babcock as Pitt Volleyball Star Speaks Out Against Online Abuse During NCAA ",
-   "sport": "other",
-   "n": 7,
-   "sources": [
-    "Altoona Mirror",
-    "Audacy",
-    "College Football Network",
-    "ESPN",
-    "Omaha World-Herald",
-    "Pittsburgh Post-Gazette",
-    "STLtoday.com"
-   ]
-  },
-  {
-   "title": "Wisconsin Volleyball Falls to Pitt in 2026 NCAA Final Four",
-   "sport": "other",
-   "n": 8,
-   "sources": [
-    "247Sports",
-    "Atlantic Coast Conference",
-    "Fort Worth Star-Telegram",
-    "Just Women's Sports",
-    "Lexington Herald Leader",
-    "Orange County Register",
-    "PennLive",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "Sports Business Journal",
-    "The Courier-Journal"
-   ]
-  },
-  {
-   "title": "Cruz blocks Senate resolution honoring WNBA champion Golden State Valkyries",
+   "title": "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title",
    "sport": "nba",
-   "n": 4,
+   "n": 7,
    "sources": [
     "CBS News",
     "Click2Houston",
     "ESPN",
-    "PinkNews"
+    "Fox News",
+    "People.com",
+    "PinkNews",
+    "Sports Business Journal"
    ]
   },
   {
@@ -364,19 +355,6 @@
     "IndyStar",
     "Just Women's Sports",
     "MARCA"
-   ]
-  },
-  {
-   "title": "Sen. Ted Cruz objects to honoring WNBA champions",
-   "sport": "nba",
-   "n": 6,
-   "sources": [
-    "Advocate.com",
-    "Fox News",
-    "San Antonio Current",
-    "Sports Business Journal",
-    "The Hill",
-    "kcentv.com"
    ]
   },
   {
@@ -412,6 +390,16 @@
    ]
   },
   {
+   "title": "Pitt's Babcock earns 3rd straight women's volleyball player of the year honor",
+   "sport": "other",
+   "n": 3,
+   "sources": [
+    "ESPN",
+    "Omaha World-Herald",
+    "Pittsburgh Post-Gazette"
+   ]
+  },
+  {
    "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash",
    "sport": "soccer",
    "n": 3,
@@ -419,15 +407,6 @@
     "BBC",
     "Reuters",
     "The Washington Post"
-   ]
-  },
-  {
-   "title": "Wisconsin volleyball's 2026 Final Four run offered excitement for future",
-   "sport": "other",
-   "n": 2,
-   "sources": [
-    "Channel 3000",
-    "Milwaukee Journal Sentinel"
    ]
   },
   {
@@ -455,7 +434,7 @@
    "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
    "sport": "cfb",
    "n": 20,
-   "score": 35.1,
+   "score": 33.9,
    "sources": [
     "AL.com",
     "AP News",
@@ -562,118 +541,10 @@
    ]
   },
   {
-   "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
-   "sport": "soccer",
-   "n": 20,
-   "score": 33.7,
-   "sources": [
-    "Boston Globe Sports",
-    "Boston.com",
-    "CBS Sports",
-    "Diario AS",
-    "Front Office Sports",
-    "Globe and Mail",
-    "Goal.com",
-    "MLSsoccer.com",
-    "Orange County Register",
-    "OregonLive.com",
-    "Sportsnet",
-    "Sportsnet.ca",
-    "TSN",
-    "The Athletic",
-    "The Athletic Soccer",
-    "The Guardian US Sport",
-    "The New York Times",
-    "The Seattle Times",
-    "The Washington Post",
-    "Toronto Star",
-    "Yahoo Soccer",
-    "Yahoo Sports",
-    "theScore"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "soccer",
-     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing"
-    ],
-    [
-     "Yahoo Sports",
-     "soccer",
-     "Muller helps Vancouver Whitecaps win first MLS Cup"
-    ],
-    [
-     "Yahoo Sports",
-     "soccer",
-     "Trophy #36: Thomas M\u00fcller helps Vancouver Whitecaps win MLS Cup for first time"
-    ],
-    [
-     "The Athletic Soccer",
-     "soccer",
-     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
-    ],
-    [
-     "The Guardian US Sport",
-     "soccer",
-     "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup"
-    ],
-    [
-     "The Washington Post",
-     "soccer",
-     "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
-    ]
-   ]
-  },
-  {
-   "title": "Trevor Lawrence ruled out of Jaguars' game Sunday vs. Texans due to concussion",
+   "title": "Jaguars' Trevor Lawrence out; Quinn Ewers to start vs. Texans",
    "sport": "nfl",
    "n": 19,
-   "score": 33.1,
+   "score": 31.9,
    "sources": [
     "AP News",
     "Biloxi Sun Herald",
@@ -782,13 +653,14 @@
   {
    "title": "Steph Curry Reacts to 2 Late-Game Calls That Went Against Warriors in Raptors Loss",
    "sport": "nba",
-   "n": 16,
-   "score": 29.9,
+   "n": 17,
+   "score": 30.0,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
     "ESPN",
     "Globe and Mail",
+    "HoopsHype",
     "Newsday",
     "Reuters",
     "Sacramento Bee",
@@ -807,6 +679,11 @@
      "ESPN",
      "nba",
      "Quickley scores season-high 30 points as Raptors snap 3-game skid, beat Warriors 115-112"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "Raptors overcome injuries to beat Warriors behind Immanuel Quickley's best game of the season"
     ],
     [
      "TSN",
@@ -872,11 +749,6 @@
      "San Francisco Chronicle",
      "nba",
      "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Steph Curry Injured, Latest Rumors on Warriors Star's Status and Earliest Date for Return"
     ]
    ]
   },
@@ -884,7 +756,7 @@
    "title": "Studs and Duds from Wizards Crucial Win over the Knicks",
    "sport": "nba",
    "n": 14,
-   "score": 28.8,
+   "score": 28.4,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
@@ -902,6 +774,11 @@
     "theScore"
    ],
    "members": [
+    [
+     "ESPN",
+     "nba",
+     "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards"
+    ],
     [
      "ESPN",
      "nba",
@@ -971,107 +848,309 @@
      "ClutchPoints",
      "nba",
      "Wizards\u2019 Anthony Davis ruled out for Knicks clash after upper back spasm"
-    ],
-    [
-     "DAZN",
-     "nba",
-     "Wizards' narrow win over Knicks shows what life after Anthony Davis could look like"
     ]
    ]
   },
   {
-   "title": "Wake Forest nearing deal to hire Fresno State's Matt Entz as next football coach: Sources",
-   "sport": "cfb",
-   "n": 9,
-   "score": 28.1,
+   "title": "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing",
+   "sport": "soccer",
+   "n": 15,
+   "score": 27.9,
    "sources": [
-    "AL.com",
-    "CBS College Football",
+    "BBC Sport",
+    "Boston Globe Sports",
+    "Boston.com",
     "CBS Sports",
+    "Front Office Sports",
+    "Goal.com",
+    "MLSsoccer.com",
+    "Orange County Register",
+    "OregonLive.com",
+    "Sportsnet",
+    "Sportsnet.ca",
+    "TSN",
+    "The Athletic",
+    "The Athletic Soccer",
+    "The Guardian US Sport",
+    "The New York Times",
+    "Yahoo Soccer"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing"
+    ],
+    [
+     "The Athletic Soccer",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
+    ],
+    [
+     "The Guardian US Sport",
+     "soccer",
+     "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup"
+    ],
+    [
+     "BBC Sport",
+     "soccer",
+     "Muller helps Vancouver Whitecaps win first MLS Cup"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic"
+    ],
+    [
+     "Front Office Sports",
+     "media",
+     "\u2018Last in Revenue,\u2019 First in League: Vancouver Wins First MLS Cup"
+    ],
+    [
+     "Yahoo Soccer",
+     "soccer",
+     "\ud83c\udfc6 Vancouver Whitecaps crowned 2026 MLS champions"
+    ],
+    [
+     "CBS Sports",
+     "soccer",
+     "Whitecaps' MLS Cup win serves as powerful argument to keep club in Vancouver"
+    ],
+    [
+     "CBS Sports",
+     "soccer",
+     "Whitecaps edge Revolution 1-0 to win first MLS Cup"
+    ],
+    [
+     "Sportsnet",
+     "soccer",
+     "Whitecaps stymie late Revolution corner to win first MLS Cup title"
+    ]
+   ]
+  },
+  {
+   "title": "Vancouver Whitecaps v New England",
+   "sport": "soccer",
+   "n": 15,
+   "score": 27.0,
+   "sources": [
+    "Athlon Sports",
+    "BBC",
+    "Boston.com",
+    "CBS Sports",
+    "CNN",
+    "Diario AS",
+    "MLSsoccer.com",
+    "Orange County Register",
+    "Orlando Sentinel",
+    "Soccer America",
+    "Sports Business Journal",
+    "Sportsnet",
+    "TSN",
+    "Yahoo Soccer",
+    "theScore"
+   ],
+   "members": [
+    [
+     "Yahoo Soccer",
+     "soccer",
+     "Vancouver Whitecaps v New England"
+    ],
+    [
+     "Sports Business Journal",
+     "media",
+     "MLS Cup final set as Vancouver Whitecaps, New England Revolution look to change fortunes"
+    ],
+    [
+     "CBS Sports",
+     "soccer",
+     "Vancouver Whitecaps defeat New England Revolution 1-0 to win MLS Cup"
+    ],
+    [
+     "BBC",
+     "soccer",
+     "MLS Cup: Vancouver Whitecaps beat New England Revolution to final"
+    ],
+    [
+     "BBC",
+     "other",
+     "Vancouver Whitecaps vs New England: Major League Soccer stats & head-to-head"
+    ],
+    [
+     "BBC",
+     "soccer",
+     "MLS Cup: Vancouver Whitecaps beat New England Revolution to final"
+    ],
+    [
+     "BBC",
+     "other",
+     "Vancouver Whitecaps vs New England: Major League Soccer stats & head-to-head"
+    ],
+    [
+     "BBC",
+     "soccer",
+     "MLS Cup: Vancouver Whitecaps beat New England Revolution to final"
+    ],
+    [
+     "BBC",
+     "other",
+     "Vancouver Whitecaps vs New England: Major League Soccer stats & head-to-head"
+    ],
+    [
+     "Sportsnet",
+     "soccer",
+     "Vancouver\u2019s Laborda taps home tally to open scoring in MLS Cup final"
+    ],
+    [
+     "MLSsoccer.com",
+     "soccer",
+     "Carles Gil has New England Revolution on verge of historic MLS Cup"
+    ],
+    [
+     "MLSsoccer.com",
+     "soccer",
+     "USMNT future & European stars: Inside New England Revolution's MLS Cup journey"
+    ],
+    [
+     "MLSsoccer.com",
+     "soccer",
+     "New England Revolution see bright future despite MLS Cup heartbreak"
+    ],
+    [
+     "MLSsoccer.com",
+     "soccer",
+     "MLS Cup 2026 Lineups: Vancouver Whitecaps vs. New England Revolution"
+    ],
+    [
+     "MLSsoccer.com",
+     "soccer",
+     "How New England Revolution reached MLS Cup: 5 biggest factors"
+    ]
+   ]
+  },
+  {
+   "title": "Thunder's Ajay Mitchell carried off the court after injury",
+   "sport": "nba",
+   "n": 13,
+   "score": 26.6,
+   "sources": [
+    "Biloxi Sun Herald",
+    "ClutchPoints",
     "ESPN",
-    "Football Scoop",
-    "On3",
-    "Sports Illustrated",
+    "Hoops Rumors",
+    "Lexington Herald Leader",
+    "Raleigh News & Observer",
+    "Sportando",
+    "Sportsnet",
+    "TSN",
     "The Athletic",
     "The New York Times",
-    "Yahoo Sports",
+    "The Oklahoman",
+    "The Washington Post",
+    "Yahoo NBA",
+    "Yardbarker",
     "theScore"
    ],
    "members": [
     [
      "The Athletic",
-     "cfb",
-     "Wake Forest nearing deal to hire Fresno State's Matt Entz as next football coach: Sources"
+     "nba",
+     "Thunder's Ajay Mitchell carried off the court after injury"
     ],
     [
      "ESPN",
+     "nba",
+     "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "Thunder\u2019s Ajay Mitchell carried off the court after injury - The Athletic"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury"
+    ],
+    [
+     "The Washington Post",
+     "nba",
+     "Thunder guard Ajay Mitchell carried off court vs. Charlotte with apparent left leg injury"
+    ],
+    [
+     "The New York Times",
      "other",
-     "Sources: Wake Forest expected to hire Fresno State's Matt Entz as next coach"
-    ],
-    [
-     "Yahoo Sports",
-     "cfb",
-     "Fresno State head coach Matt Entz leaving for Wake Forest, ESPN sources say"
-    ],
-    [
-     "CBS Sports",
-     "cfb",
-     "Wake Forest to hire Fresno State coach Matt Entz as next coach to replace outgoing Jake Dickert"
+     "Thunder\u2019s Ajay Mitchell carried off the court after injury - The Athletic"
     ],
     [
      "The New York Times",
-     "cfb",
-     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
+     "nba",
+     "Thunder\u2019s Ajay Mitchell carried off the court after injury - The Athletic"
+    ],
+    [
+     "Hoops Rumors",
+     "nba",
+     "Thunder\u2019s Ajay Mitchell Suffers Apparent Left Knee Injury"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Thunder\u2019s Ajay Mitchell carried to locker room after apparent knee injury in nightmare"
     ],
     [
      "The New York Times",
-     "cfb",
-     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "Wake Forest Set to Hire Fresno State's Matt Entz as Head Football Coach"
-    ],
-    [
-     "CBS College Football",
-     "cfb",
-     "Wake Forest to hire Fresno State coach Matt Entz as next coach to replace outgoing Jake Dickert"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "Wake Forest Set to Hire Fresno State's Matt Entz as Head Football Coach"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Wake Forest set to hire Fresno State's Matt Entz as program's next head football coach"
-    ],
-    [
-     "AL.com",
      "other",
-     "Wake Forest set to hire Pac-12 football coach, reports say"
+     "Thunder\u2019s Ajay Mitchell carried off the court after injury - The Athletic"
+    ],
+    [
+     "Sportsnet",
+     "nba",
+     "Thunder\u2019s Mitchell carried off court vs. Charlotte with apparent leg injury"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Thunder guard Mitchell carried off court vs. Charlotte with apparent left leg injury"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Mark Daigneault drops \u2018tough\u2019 update on Ajay Mitchell as Thunder injuries stack up"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Thunder\u2019s Ajay Mitchell carried to locker room after ugly collision vs. Hornets"
+    ],
+    [
+     "Raleigh News & Observer",
+     "nba",
+     "Player grades: Ajay Mitchell's injury shadows Thunder's 121-109 loss to Hornets"
     ]
    ]
   },
@@ -1079,7 +1158,7 @@
    "title": "ULM working to hire Missouri OC Chip Lindsey as next head coach",
    "sport": "cfb",
    "n": 11,
-   "score": 27.5,
+   "score": 26.5,
    "sources": [
     "ClutchPoints",
     "ESPN",
@@ -1163,111 +1242,10 @@
    ]
   },
   {
-   "title": "Vancouver Whitecaps v New England",
-   "sport": "soccer",
-   "n": 15,
-   "score": 27.1,
-   "sources": [
-    "Athlon Sports",
-    "BBC",
-    "Boston.com",
-    "CBS Sports",
-    "CNN",
-    "Diario AS",
-    "MLSsoccer.com",
-    "Orange County Register",
-    "Orlando Sentinel",
-    "RealGM",
-    "Soccer America",
-    "Sports Business Journal",
-    "Sportsnet",
-    "TSN",
-    "Yahoo Soccer",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "other",
-     "Vancouver Whitecaps v New England"
-    ],
-    [
-     "Yahoo Soccer",
-     "soccer",
-     "Vancouver Whitecaps v New England"
-    ],
-    [
-     "Sports Business Journal",
-     "media",
-     "MLS Cup final set as Vancouver Whitecaps, New England Revolution look to change fortunes"
-    ],
-    [
-     "CBS Sports",
-     "soccer",
-     "Vancouver Whitecaps defeat New England Revolution 1-0 to win MLS Cup"
-    ],
-    [
-     "BBC",
-     "other",
-     "Vancouver Whitecaps vs New England: Major League Soccer stats & head-to-head"
-    ],
-    [
-     "BBC",
-     "other",
-     "Vancouver Whitecaps vs New England: Major League Soccer stats & head-to-head"
-    ],
-    [
-     "BBC",
-     "other",
-     "Vancouver Whitecaps vs New England: Major League Soccer stats & head-to-head"
-    ],
-    [
-     "BBC",
-     "soccer",
-     "MLS Cup: Vancouver Whitecaps beat New England Revolution to final"
-    ],
-    [
-     "Sportsnet",
-     "soccer",
-     "Vancouver\u2019s Laborda taps home tally to open scoring in MLS Cup final"
-    ],
-    [
-     "MLSsoccer.com",
-     "soccer",
-     "Carles Gil has New England Revolution on verge of historic MLS Cup"
-    ],
-    [
-     "MLSsoccer.com",
-     "soccer",
-     "USMNT future & European stars: Inside New England Revolution's MLS Cup journey"
-    ],
-    [
-     "MLSsoccer.com",
-     "soccer",
-     "New England Revolution see bright future despite MLS Cup heartbreak"
-    ],
-    [
-     "MLSsoccer.com",
-     "soccer",
-     "MLS Cup 2026 Lineups: Vancouver Whitecaps vs. New England Revolution"
-    ],
-    [
-     "MLSsoccer.com",
-     "soccer",
-     "How New England Revolution reached MLS Cup: 5 biggest factors"
-    ],
-    [
-     "MLSsoccer.com",
-     "soccer",
-     "USMNT future & European stars: Inside New England Revolution's MLS Cup journey"
-    ]
-   ]
-  },
-  {
    "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
    "sport": "soccer",
    "n": 9,
-   "score": 26.2,
+   "score": 25.3,
    "sources": [
     "CBS Sports",
     "ESPN",
@@ -1328,214 +1306,10 @@
    ]
   },
   {
-   "title": "Brock Purdy boosts MVP resume as 49ers beat Chargers, maintain NFC's top seed",
-   "sport": "nfl",
-   "n": 18,
-   "score": 25.9,
-   "sources": [
-    "AP News",
-    "BBC Sport",
-    "College Football Network",
-    "DAZN",
-    "Fox News",
-    "LA Times Sports",
-    "NFL.com",
-    "OregonLive.com",
-    "Pro Football Network",
-    "Sacramento Bee",
-    "San Diego Union-Tribune",
-    "San Francisco Chronicle",
-    "Sports Illustrated",
-    "The Athletic NFL",
-    "The Guardian",
-    "The Mercury News",
-    "Yardbarker",
-    "theScore"
-   ],
-   "members": [
-    [
-     "AP News",
-     "nfl",
-     "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Brock Purdy boosts MVP resume as 49ers beat Chargers, maintain NFC's top seed"
-    ],
-    [
-     "College Football Network",
-     "nfl",
-     "\u201cDemon Mode Activated,\u201d \u201c5 TDs Minimum\u201d: NFL Fans Lose It As Brock Purdy Debuts New Hairstyle for 49"
-    ],
-    [
-     "San Diego Union-Tribune",
-     "nfl",
-     "Chargers no match for Brock Purdy, 49ers in one-sided defeat"
-    ],
-    [
-     "DAZN",
-     "nfl",
-     "Thursday Night Football: 49ers beat Chargers (31-21) to move to 13-1"
-    ],
-    [
-     "BBC Sport",
-     "nfl",
-     "Purdy powers 49ers past Chargers for seventh straight win"
-    ],
-    [
-     "The Guardian",
-     "nfl",
-     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
-    ],
-    [
-     "The Guardian",
-     "nfl",
-     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
-    ],
-    [
-     "The Guardian",
-     "nfl",
-     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
-    ],
-    [
-     "The Guardian",
-     "nfl",
-     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
-    ],
-    [
-     "The Mercury News",
-     "nfl",
-     "Studs and Duds: McCaffrey, Purdy and 49ers coast past Chargers in mismatch"
-    ],
-    [
-     "theScore",
-     "nfl",
-     "49ers' Brock Purdy: Another surgical performance in win"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Overlooked Part of Chargers' 49ers Loss Means Firing Jim Harbaugh Still on Table"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Overlooked Part of Chargers' 49ers Loss Means Firing Jim Harbaugh Still on Table"
-    ]
-   ]
-  },
-  {
-   "title": "Thunder's Ajay Mitchell carried off the court after injury",
-   "sport": "nba",
-   "n": 12,
-   "score": 25.6,
-   "sources": [
-    "Biloxi Sun Herald",
-    "ClutchPoints",
-    "ESPN",
-    "Hoops Rumors",
-    "Lexington Herald Leader",
-    "Raleigh News & Observer",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The New York Times",
-    "The Oklahoman",
-    "The Washington Post",
-    "Yahoo NBA",
-    "Yahoo Sports",
-    "Yardbarker",
-    "theScore"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nba",
-     "Thunder's Ajay Mitchell carried off the court after injury"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Mark Daigneault drops \u2018tough\u2019 update on Ajay Mitchell as Thunder injuries stack up"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "OKC\u2019s Ajay Mitchell helped off the court after injury - The Athletic"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury"
-    ],
-    [
-     "The Washington Post",
-     "nba",
-     "Thunder guard Ajay Mitchell carried off court vs. Charlotte with apparent left leg injury"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "OKC\u2019s Ajay Mitchell helped off the court after injury - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "OKC\u2019s Ajay Mitchell helped off the court after injury - The Athletic"
-    ],
-    [
-     "Hoops Rumors",
-     "nba",
-     "Thunder\u2019s Ajay Mitchell Suffers Apparent Left Knee Injury"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Thunder\u2019s Ajay Mitchell carried to locker room after apparent knee injury in nightmare"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "OKC\u2019s Ajay Mitchell helped off the court after injury - The Athletic"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Thunder\u2019s Mitchell carried off court vs. Charlotte with apparent leg injury"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Thunder guard Mitchell carried off court vs. Charlotte with apparent left leg injury"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Thunder\u2019s Ajay Mitchell carried to locker room after ugly collision vs. Hornets"
-    ],
-    [
-     "Raleigh News & Observer",
-     "nba",
-     "Player grades: Ajay Mitchell's injury shadows Thunder's 121-109 loss to Hornets"
-    ]
-   ]
-  },
-  {
    "title": "Report: Roberto Martinez to be named USMNT coach",
    "sport": "soccer",
    "n": 10,
-   "score": 25.4,
+   "score": 24.6,
    "sources": [
     "Bleacher Report",
     "CBS Sports",
@@ -1627,206 +1401,359 @@
    ]
   },
   {
-   "title": "Matisse Thybulle exits Lakers-Timberwolves game with knee injury",
-   "sport": "nba",
-   "n": 11,
-   "score": 25.1,
+   "title": "Brock Purdy boosts MVP resume as 49ers beat Chargers, maintain NFC's top seed",
+   "sport": "nfl",
+   "n": 17,
+   "score": 24.2,
    "sources": [
+    "AP News",
+    "BBC Sport",
+    "College Football Network",
+    "DAZN",
+    "Fox News",
+    "LA Times Sports",
+    "NFL.com",
+    "OregonLive.com",
+    "Pro Football Network",
+    "Sacramento Bee",
+    "San Diego Union-Tribune",
+    "Sports Illustrated",
+    "The Athletic NFL",
+    "The Guardian",
+    "The Mercury News",
+    "Yardbarker",
+    "theScore"
+   ],
+   "members": [
+    [
+     "AP News",
+     "nfl",
+     "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start"
+    ],
+    [
+     "The Athletic NFL",
+     "nfl",
+     "Brock Purdy boosts MVP resume as 49ers beat Chargers, maintain NFC's top seed"
+    ],
+    [
+     "College Football Network",
+     "nfl",
+     "\u201cDemon Mode Activated,\u201d \u201c5 TDs Minimum\u201d: NFL Fans Lose It As Brock Purdy Debuts New Hairstyle for 49"
+    ],
+    [
+     "San Diego Union-Tribune",
+     "nfl",
+     "Chargers no match for Brock Purdy, 49ers in one-sided defeat"
+    ],
+    [
+     "DAZN",
+     "nfl",
+     "Thursday Night Football: 49ers beat Chargers (31-21) to move to 13-1"
+    ],
+    [
+     "BBC Sport",
+     "nfl",
+     "Purdy powers 49ers past Chargers for seventh straight win"
+    ],
+    [
+     "The Guardian",
+     "nfl",
+     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
+    ],
+    [
+     "The Guardian",
+     "nfl",
+     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
+    ],
+    [
+     "The Guardian",
+     "nfl",
+     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
+    ],
+    [
+     "The Guardian",
+     "nfl",
+     "Brock Purdy and 49ers overpower Chargers in seventh straight win"
+    ],
+    [
+     "The Mercury News",
+     "nfl",
+     "Studs and Duds: McCaffrey, Purdy and 49ers coast past Chargers in mismatch"
+    ],
+    [
+     "theScore",
+     "nfl",
+     "49ers' Brock Purdy: Another surgical performance in win"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Overlooked Part of Chargers' 49ers Loss Means Firing Jim Harbaugh Still on Table"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Overlooked Part of Chargers' 49ers Loss Means Firing Jim Harbaugh Still on Table"
+    ]
+   ]
+  },
+  {
+   "title": "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs",
+   "sport": "cfb",
+   "n": 11,
+   "score": 23.7,
+   "sources": [
+    "247Sports",
+    "AL.com",
     "Bleacher Report",
-    "ClutchPoints",
-    "ESPN",
-    "HoopsHype",
-    "Houston Chronicle",
-    "RealGM",
-    "San Francisco Chronicle",
-    "TSN",
+    "CBS College Football",
+    "CBS Sports",
+    "Fort Worth Star-Telegram",
+    "Southeastern Conference",
+    "Sporting News",
+    "Sports Illustrated",
     "The Athletic",
     "The New York Times",
-    "The Washington Post",
-    "Yahoo NBA",
+    "Yahoo College Football",
     "Yahoo Sports",
     "theScore"
    ],
    "members": [
     [
-     "ESPN",
-     "nba",
-     "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion"
-    ],
-    [
-     "The Washington Post",
-     "nba",
-     "Lakers F Matisse Thybulle injures knee leaves game vs Minnesota in 1st half"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Matisse Thybulle exits Lakers-Timberwolves game with knee injury"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Matisse Thybulle Injured, Latest on Lakers Forward's Knee and Earliest Date to Return"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Lakers F Thybulle injures knee, ruled out of Friday\u2019s game"
-    ],
-    [
-     "San Francisco Chronicle",
-     "nba",
-     "Lakers F Matisse Thybulle injures knee, ruled out of Friday's game"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Matisse Thybulle Injured, Latest on Lakers Forward's Knee and Earliest Date to Return"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Lakers\u2019 Matisse Thybulle won\u2019t return to Timberwolves clash after knee injury"
-    ],
-    [
-     "Houston Chronicle",
-     "nba",
-     "Lakers F Matisse Thybulle injures knee, ruled out of Friday's game"
-    ],
-    [
-     "RealGM",
-     "nba",
-     "Matisse Thybulle Leaves Lakers' Win With Right Knee Contusion"
-    ],
-    [
      "The Athletic",
-     "other",
-     "Luka Don\u010di\u0107, Austin Reaves combine for 77 points \u2014 again \u2014 to beat Wolves: 'Nice number'"
+     "cfb",
+     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs"
     ],
     [
-     "The Washington Post",
-     "nba",
-     "Doncic, Reaves combine for 77 points again in Lakers' 131-116 win over Timberwolves"
+     "Yahoo Sports",
+     "cfb",
+     "Indiana\u2019s Curt Cignetti Makes Strong Statement After CFP Loss to BYU"
     ],
     [
-     "HoopsHype",
-     "nba",
-     "Luka Doncic, Austin Reaves can't be stopped as Lakers beat Minnesota again"
+     "CBS Sports",
+     "cfb",
+     "What's next for Indiana after devastating CFP loss to BYU? Curt Cignetti faces rebuilding golden gen"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
     ],
     [
      "The New York Times",
      "other",
-     "\u2018Nice number\u2019: Don\u010di\u0107 and Reaves combine for 77 points \u2014 again \u2014 to beat Wolves - The Athletic"
+     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "Indiana Couldn\u2019t Live Up to Curt Cignetti\u2019s Boastful Billing in CFP Loss to BYU"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "What's next for Indiana after devastating CFP loss to BYU? Curt Cignetti faces rebuilding golden gen"
+    ],
+    [
+     "Sporting News",
+     "cfb",
+     "Home cooked: Curt Cignetti, Indiana out of arguments after first-round CFP loss to BYU"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Indiana\u2019s Curt Cignetti Goes Viral for What He Did After CFP Loss to BYU"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "What Curt Cignetti said after BYU defeated Indiana in the College Football Playoff"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Big 12 claps back at Curt Cignetti after BYU takes down Indiana in CFP"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Analysis: BYU levels up to eliminate defending champion Indiana and Curt Cignetti from the College F"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "BYU makes Big 12 history with CFP win over Indiana"
     ]
    ]
   },
   {
-   "title": "Roberto Mart\u00ednez to the USMNT: Is it the right coaching hire?",
+   "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions",
    "sport": "soccer",
-   "n": 9,
-   "score": 24.2,
+   "n": 6,
+   "score": 22.5,
    "sources": [
-    "Bleacher Report",
-    "Diario AS",
     "ESPN",
-    "Fox News",
-    "Fox Sports",
-    "Goal.com",
-    "LA Times Sports",
-    "The Athletic",
-    "The Athletic Soccer",
-    "The Guardian US Sport",
-    "The New York Times",
-    "Yahoo Soccer"
+    "Newsday",
+    "Reuters",
+    "Swimming World",
+    "The Independent",
+    "World Aquatics"
    ],
    "members": [
     [
-     "The Athletic",
+     "Reuters",
      "soccer",
-     "Roberto Mart\u00ednez to the USMNT: Is it the right coaching hire?"
+     "Water polo-Russia thrown out of women's World Cup event after EU sanctions"
     ],
     [
-     "The Athletic",
-     "soccer",
-     "Tim Howard's endorsement of Roberto Mart\u00ednez for USMNT coach: The 'most brilliant football mind'"
-    ],
-    [
-     "The Athletic",
-     "soccer",
-     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "Sources: Mart\u00ednez nears deal to replace Pochettino as USMNT coach"
-    ],
-    [
-     "The Athletic Soccer",
-     "soccer",
-     "Roberto Mart\u00ednez to the USMNT: Is it the right coaching hire?"
-    ],
-    [
-     "The Athletic Soccer",
-     "soccer",
-     "Tim Howard's endorsement of Roberto Mart\u00ednez for USMNT coach: The 'most brilliant football mind'"
-    ],
-    [
-     "The Athletic Soccer",
-     "soccer",
-     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "Sources: Mart\u00ednez nears deal to replace Pochettino as USMNT coach"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "Tim Howard\u2019s endorsement of Roberto Mart\u00ednez for USMNT coach: The \u2018most brilliant football mind\u2019"
-    ],
-    [
-     "The New York Times",
-     "soccer",
-     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm - The Athletic"
-    ],
-    [
-     "Fox Sports",
+     "World Aquatics",
      "other",
-     "Right Man, Right Time. Roberto Mart\u00ednez Is USA's Best Choice For Manager."
+     "World Aquatics statement on Women\u2019s Water Polo World Cup 2027 Division 1 in Coimbra, Portugal"
     ],
     [
-     "The Guardian US Sport",
-     "soccer",
-     "Roberto Mart\u00ednez is polite, pleasant and an uninspiring choice to lead the USMNT"
+     "World Aquatics",
+     "other",
+     "Women's Water Polo World Cup 2027, Division 1"
     ],
     [
-     "The Guardian US Sport",
-     "soccer",
-     "USMNT in final stages of hiring Roberto Mart\u00ednez as next coach"
+     "Swimming World",
+     "other",
+     "U.S. Women Reach World Cup Final Despite Matches Cancelled by Russia Sanctions"
     ],
     [
-     "The New York Times",
+     "ESPN",
      "soccer",
-     "Tim Howard\u2019s endorsement of Roberto Mart\u00ednez for USMNT coach: The \u2018most brilliant football mind\u2019"
+     "Russia's games at women's water polo World Cup canceled over EU sanctions"
     ],
     [
-     "The New York Times",
+     "The Independent",
      "soccer",
-     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm - The Athletic"
+     "Russia thrown out of women\u2019s World Cup tournament over new EU sanctions"
+    ],
+    [
+     "Newsday",
+     "soccer",
+     "Russia's games at women's water polo World Cup in Portugal canceled over EU sanctions"
+    ]
+   ]
+  },
+  {
+   "title": "Georgia Gets Good College Football Playoff News Immediately After BYU Win",
+   "sport": "cfb",
+   "n": 10,
+   "score": 22.4,
+   "sources": [
+    "Biloxi Sun Herald",
+    "DAZN",
+    "Detroit Free Press",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "NBC Sports",
+    "NCAA.com",
+    "Orange County Register",
+    "Sacramento Bee",
+    "Sporting News",
+    "Sports Illustrated",
+    "Yahoo College Football"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "cfb",
+     "College Football Playoff 2026: Quarterfinal first look"
+    ],
+    [
+     "ESPN",
+     "cfb",
+     "College Football Playoff 2026: Quarterfinal first look"
+    ],
+    [
+     "ESPN",
+     "cfb",
+     "College Football Playoff 2026: Quarterfinal first look"
+    ],
+    [
+     "NBC Sports",
+     "cfb",
+     "College Football"
+    ],
+    [
+     "Sporting News",
+     "cfb",
+     "Who will Georgia play next? Updated schedule, opponent for 2026 College Football Playoff bracket"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Georgia Gets Good College Football Playoff News Immediately After BYU Win"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Breakout UCLA Star Dropped 3-Word Message Before 2026 College Football Playoff"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Indiana's Season Comes To An End With 31-21 Loss To BYU In College Football Playoff"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "4 Texans Players Have Ties to the 2026 College Football Playoff"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "9 Patriots Players Have Ties to 2026 College Football Playoff"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "Steve Sarkisian Reveals Why Texas is Built For Another College Football Playoff Run"
+    ],
+    [
+     "NCAA.com",
+     "cfb",
+     "We're tracking perfect brackets for the College Football Playoff"
+    ],
+    [
+     "Detroit Free Press",
+     "cfb",
+     "Is making College Football Playoff 80% of time realistic for Michigan?"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "cfb",
+     "Texas Longhorns College Football Playoff tickets, current prices"
+    ],
+    [
+     "Orange County Register",
+     "cfb",
+     "College Football Playoff: Bachmeier, BYU oust defending champ Indiana"
     ]
    ]
   },
   {
    "title": "Rams' Sean McVay downplays speculation about leaving coaching: 'There's no news there'",
    "sport": "nfl",
-   "n": 12,
-   "score": 23.9,
+   "n": 11,
+   "score": 22.1,
    "sources": [
     "Bleacher Report",
     "Charlotte Observer",
@@ -1843,8 +1770,7 @@
     "The Athletic NFL",
     "The New York Times",
     "The Washington Post",
-    "Yahoo NFL",
-    "theScore"
+    "Yahoo NFL"
    ],
    "members": [
     [
@@ -1925,348 +1851,98 @@
    ]
   },
   {
-   "title": "BYU Beats Indiana to Advance in College Football Playoff",
-   "sport": "cfb",
-   "n": 11,
-   "score": 23.6,
-   "sources": [
-    "247Sports",
-    "DAZN",
-    "Detroit Free Press",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "NBC Sports",
-    "NCAA.com",
-    "Orange County Register",
-    "Sacramento Bee",
-    "Sporting News",
-    "Sports Illustrated",
-    "Yahoo College Football"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "cfb",
-     "College Football Playoff 2026: Quarterfinal first look"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "College Football Playoff 2026: Quarterfinal first look"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "College Football Playoff 2026: Quarterfinal first look"
-    ],
-    [
-     "NBC Sports",
-     "cfb",
-     "College Football"
-    ],
-    [
-     "Sporting News",
-     "cfb",
-     "Who will Georgia play next? Updated schedule, opponent for 2026 College Football Playoff bracket"
-    ],
-    [
-     "Sporting News",
-     "cfb",
-     "College Football Playoff bracket: Updated scores, results, schedule for 2026 CFP games"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "Breakout UCLA Star Dropped 3-Word Message Before 2026 College Football Playoff"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "Indiana's Season Comes To An End With 31-21 Loss To BYU In College Football Playoff"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "BYU Beats Indiana to Advance in College Football Playoff"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "4 Texans Players Have Ties to the 2026 College Football Playoff"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "9 Patriots Players Have Ties to 2026 College Football Playoff"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "Steve Sarkisian Reveals Why Texas is Built For Another College Football Playoff Run"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "How Indiana Will Beat BYU in the College Football Playoff"
-    ],
-    [
-     "247Sports",
-     "cfb",
-     "How the College Football Playoff helps participating teams with expenses"
-    ],
-    [
-     "NCAA.com",
-     "cfb",
-     "We're tracking perfect brackets for the College Football Playoff"
-    ]
-   ]
-  },
-  {
-   "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions",
+   "title": "Roberto Mart\u00ednez to the USMNT: Is it the right coaching hire?",
    "sport": "soccer",
-   "n": 6,
-   "score": 23.3,
+   "n": 8,
+   "score": 21.8,
    "sources": [
-    "ESPN",
-    "Newsday",
-    "Reuters",
-    "Swimming World",
-    "The Independent",
-    "World Aquatics"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "soccer",
-     "Water polo-Russia thrown out of women's World Cup event after EU sanctions"
-    ],
-    [
-     "World Aquatics",
-     "other",
-     "World Aquatics statement on Women\u2019s Water Polo World Cup 2027 Division 1 in Coimbra, Portugal"
-    ],
-    [
-     "World Aquatics",
-     "other",
-     "Women's Water Polo World Cup 2027, Division 1"
-    ],
-    [
-     "Swimming World",
-     "other",
-     "U.S. Women Reach World Cup Final Despite Matches Cancelled by Russia Sanctions"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "Russia's games at women's water polo World Cup canceled over EU sanctions"
-    ],
-    [
-     "The Independent",
-     "soccer",
-     "Russia thrown out of women\u2019s World Cup tournament over new EU sanctions"
-    ],
-    [
-     "Newsday",
-     "soccer",
-     "Russia's games at women's water polo World Cup in Portugal canceled over EU sanctions"
-    ]
-   ]
-  },
-  {
-   "title": "Tabb sets records, but Cincinnati falls to Alabama in Gasparilla Bowl, 37-27",
-   "sport": "cfb",
-   "n": 11,
-   "score": 23.2,
-   "sources": [
-    "AL.com",
-    "Biloxi Sun Herald",
-    "CBS College Football",
-    "Charlotte Observer",
-    "ClutchPoints",
+    "Bleacher Report",
+    "Diario AS",
     "ESPN",
     "Fox News",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "Sacramento Bee",
-    "Saturday Down South",
-    "Sports Illustrated",
-    "TSN",
-    "The Washington Post",
-    "Yahoo College Football"
+    "Fox Sports",
+    "Goal.com",
+    "LA Times Sports",
+    "The Athletic",
+    "The Athletic Soccer",
+    "The Guardian US Sport",
+    "The New York Times"
    ],
    "members": [
+    [
+     "The Athletic",
+     "soccer",
+     "Roberto Mart\u00ednez to the USMNT: Is it the right coaching hire?"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Tim Howard's endorsement of Roberto Mart\u00ednez for USMNT coach: The 'most brilliant football mind'"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm"
+    ],
     [
      "ESPN",
+     "soccer",
+     "Sources: Mart\u00ednez nears deal to replace Pochettino as USMNT coach"
+    ],
+    [
+     "The Athletic Soccer",
+     "soccer",
+     "Roberto Mart\u00ednez to the USMNT: Is it the right coaching hire?"
+    ],
+    [
+     "The Athletic Soccer",
+     "soccer",
+     "Tim Howard's endorsement of Roberto Mart\u00ednez for USMNT coach: The 'most brilliant football mind'"
+    ],
+    [
+     "The Athletic Soccer",
+     "soccer",
+     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm"
+    ],
+    [
+     "ESPN",
+     "soccer",
+     "Sources: Mart\u00ednez nears deal to replace Pochettino as USMNT coach"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Tim Howard\u2019s endorsement of Roberto Mart\u00ednez for USMNT coach: The \u2018most brilliant football mind\u2019"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm - The Athletic"
+    ],
+    [
+     "Fox Sports",
      "other",
-     "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl"
+     "Right Man, Right Time. Roberto Mart\u00ednez Is USA's Best Choice For Manager."
     ],
     [
-     "The Washington Post",
-     "cfb",
-     "Russell throws 4 TD passes in No. 13 Alabama's Gasparilla Bowl win over Cincinnati"
+     "The Guardian US Sport",
+     "soccer",
+     "Roberto Mart\u00ednez is polite, pleasant and an uninspiring choice to lead the USMNT"
     ],
     [
-     "Sports Illustrated",
-     "other",
-     "Alabama Teammate Believes Keelon Russell Will Be 'The Best Player in the Country'"
+     "The Guardian US Sport",
+     "soccer",
+     "USMNT in final stages of hiring Roberto Mart\u00ednez as next coach"
     ],
     [
-     "CBS College Football",
-     "cfb",
-     "Why Alabama is playing in Gasparilla Bowl vs. Cincinnati with sizable expectations, changes ahead of"
+     "The New York Times",
+     "soccer",
+     "Tim Howard\u2019s endorsement of Roberto Mart\u00ednez for USMNT coach: The \u2018most brilliant football mind\u2019"
     ],
     [
-     "Yahoo College Football",
-     "cfb",
-     "Tabb sets records, but Cincinnati falls to Alabama in Gasparilla Bowl, 37-27"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Alabama-Cincinnati Gasparilla Bowl: Which NFL Draft Prospects Are Actually Playing?"
-    ],
-    [
-     "TSN",
-     "cfb",
-     "Russell throws four TD passes in No. 13 Alabama\u2019s Gasparilla Bowl win over Cincinnati"
-    ],
-    [
-     "Miami Herald",
-     "cfb",
-     "Keelon Russell throws 4 TDs, No. 13 Alabama defeats Cincinnati in Gasparilla Bowl"
-    ],
-    [
-     "AL.com",
-     "other",
-     "3 takeaways from Alabama\u2019s season-ending win over Cincinnati in Gasparilla Bowl"
-    ],
-    [
-     "AL.com",
-     "other",
-     "How Alabama beat Cincinnati in the Gasparilla Bowl to end 2026 season"
-    ],
-    [
-     "AL.com",
-     "other",
-     "How good can Alabama\u2019s Keelon Russell be in 2027?"
-    ],
-    [
-     "Kansas City Star",
-     "cfb",
-     "Keelon Russell throws 4 TDs, No. 13 Alabama defeats Cincinnati in Gasparilla Bowl"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Why Alabama is a 2027 CFP contender after Gasparilla Bowl win"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Kalen DeBoer shares special \u2018Roll Tide\u2019 moment with Alabama fans after Gasparilla Bowl win"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Alabama QB Keelon Russell wins Gasparilla Bowl MVP for record-setting performance"
-    ]
-   ]
-  },
-  {
-   "title": "Antetokounmpo scores 30, Heat ease past banged-up Clippers",
-   "sport": "nba",
-   "n": 12,
-   "score": 22.8,
-   "sources": [
-    "HoopsHype",
-    "Miami Herald",
-    "NBA.com",
-    "Orange County Register",
-    "Reuters",
-    "Sportando",
-    "Sports Illustrated",
-    "Sportsnet",
-    "Sun Sentinel",
-    "TSN",
-    "The Washington Post",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "The Washington Post",
-     "nba",
-     "Antetokounmpo scores 30, Heat ease past banged-up Clippers 117-106"
-    ],
-    [
-     "HoopsHype",
-     "nba",
-     "Giannis Antetokounmpo goes off for 30 as Heat beat Clippers"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "The Miami Heat Players Fitting Best with Giannis Antetokounmpo"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Antetokounmpo scores 30, Heat ease past banged-up Clippers"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Antetokounmpo scores 30 as Heat ease past banged-up Clippers"
-    ],
-    [
-     "Sun Sentinel",
-     "nba",
-     "Heat, Giannis bounce back, with home win streak at 11 with 117-106 decision over Clippers"
-    ],
-    [
-     "Orange County Register",
-     "nba",
-     "Banged-up Clippers lose to Antetokounmpo, Heat"
-    ],
-    [
-     "Sportando",
-     "nba",
-     "Miami supera i Clippers 117-106 trascinata da Giannis Antetokounmpo"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Heat\u2019s Erik Spoelstra talks deploying \u2018electric\u2019 Tim Hardaway Jr. in comeback win over Clippers"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Dominant Giannis, Surprising Contributor Help Miami Heat Beat Clippers"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Dominant Giannis, Surprising Contributor Help Miami Heat Beat Clippers"
-    ],
-    [
-     "Reuters",
-     "nba",
-     "Heat extend hot streak, Clippers\u2019 long skid with victory"
-    ],
-    [
-     "Miami Herald",
-     "nba",
-     "Heat blows past Clippers to win 11th straight at home. Takeaways and details"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "LA Clippers vs Miami Heat Dec 18, 2026 Play-by-Play"
-    ],
-    [
-     "Sun Sentinel",
-     "nba",
-     "Max Strus chronicles whirlwind from Heat heights to Clippers calamity; Wiggins, Mitchell out Friday"
+     "The New York Times",
+     "soccer",
+     "USMNT finalizing deal to hire Roberto Mart\u00ednez as next head coach, sources confirm - The Athletic"
     ]
    ]
   },
@@ -2274,7 +1950,7 @@
    "title": "Ravens\u2019 Trey Hendrickson out for season with elbow injury, ending disappointing Year 1 in Baltimore",
    "sport": "nfl",
    "n": 11,
-   "score": 22.5,
+   "score": 21.8,
    "sources": [
     "Baltimore Sun",
     "CBS NFL",
@@ -2368,285 +2044,291 @@
    ]
   },
   {
-   "title": "3 key stats from Indiana football\u2019s 31-21 loss at BYU in the CFP",
+   "title": "Wake Forest nearing deal to hire Fresno State's Matt Entz as next football coach: Sources",
    "sport": "cfb",
-   "n": 10,
-   "score": 22.1,
+   "n": 8,
+   "score": 21.7,
    "sources": [
-    "AP News",
-    "Biloxi Sun Herald",
-    "Boston Globe Sports",
-    "Charlotte Observer",
-    "Fox Sports",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "NY Post Sports",
-    "Orange County Register",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "Sports Illustrated",
-    "TSN",
-    "The Salt Lake Tribune",
-    "Yahoo College Football"
-   ],
-   "members": [
-    [
-     "AP News",
-     "cfb",
-     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
-    ],
-    [
-     "AP News",
-     "cfb",
-     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
-    ],
-    [
-     "AP News",
-     "cfb",
-     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
-    ],
-    [
-     "AP News",
-     "cfb",
-     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
-    ],
-    [
-     "Fox Sports",
-     "cfb",
-     "3 Takeaways From BYU's CFP Win Over Defending National Champion Indiana"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "Analysis: BYU levels up to eliminate defending champion Indiana and Curt Cignetti from the College F"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "3 key stats from Indiana football\u2019s 31-21 loss at BYU in the CFP"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "BYU Stuns Indiana 31-21 in College Football Playoff as Bear Bachmeier Scores Three Touchdowns"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "No. 8 BYU 31, No. 9 Indiana 21: How Cougars Match Up Against Georgia in College Football Playoff Qua"
-    ],
-    [
-     "NY Post Sports",
-     "cfb",
-     "BYU knocks out defending national champion Indiana for CFP first-round win"
-    ],
-    [
-     "TSN",
-     "cfb",
-     "Bachmeier leads No. 10 BYU to CFP win over defending champion Indiana"
-    ],
-    [
-     "TSN",
-     "cfb",
-     "Bachmeier brothers help push No. 10 BYU into CFP opener against Indiana on TSN"
-    ],
-    [
-     "Miami Herald",
-     "cfb",
-     "Bear Bachmeier (3 TDs), No. 8 BYU beat No. 9 Indiana in CFP debut"
-    ],
-    [
-     "Boston Globe Sports",
-     "cfb",
-     "Bear Bachmeier leads BYU to CFP win over defending champion Indiana"
-    ],
-    [
-     "Boston Globe Sports",
-     "cfb",
-     "Bear Bachmeier leads BYU to CFP win over defending champion Indiana"
-    ]
-   ]
-  },
-  {
-   "title": "Oregon State quarterback Braden Atkinson plans to enter transfer portal: Source",
-   "sport": "cfb",
-   "n": 11,
-   "score": 21.5,
-   "sources": [
-    "247Sports",
-    "ClutchPoints",
+    "AL.com",
+    "CBS College Football",
+    "CBS Sports",
     "ESPN",
-    "IndyStar",
-    "Kansas City Star",
-    "Milwaukee Journal Sentinel",
+    "Football Scoop",
     "On3",
-    "OregonLive.com",
-    "Sacramento Bee",
-    "Saturday Down South",
+    "Sports Illustrated",
     "The Athletic",
     "The New York Times",
-    "Yahoo College Football",
-    "Yardbarker"
+    "theScore"
    ],
    "members": [
     [
      "The Athletic",
      "cfb",
-     "Oregon State quarterback Braden Atkinson plans to enter transfer portal: Source"
+     "Wake Forest nearing deal to hire Fresno State's Matt Entz as next football coach: Sources"
     ],
     [
      "ESPN",
-     "cfb",
-     "Oregon State QB Braden Atkinson plans to enter transfer portal, agent says"
+     "other",
+     "Sources: Wake Forest expected to hire Fresno State's Matt Entz as next coach"
     ],
     [
-     "ESPN",
+     "CBS Sports",
      "cfb",
-     "Oregon State QB Braden Atkinson plans to enter transfer portal, agent says"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "Miami Gets Major Transfer Portal Update on Oregon State QB"
+     "Wake Forest to hire Fresno State coach Matt Entz as next coach to replace outgoing Jake Dickert"
     ],
     [
      "The New York Times",
      "cfb",
-     "Oregon State quarterback Braden Atkinson plans to enter transfer portal: Source - The Athletic"
+     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Wake Forest nearing deal to hire Fresno State\u2019s Matt Entz as next football coach: Sources - The Athl"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "Wake Forest Set to Hire Fresno State's Matt Entz as Head Football Coach"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "Wake Forest to hire Fresno State coach Matt Entz as next coach to replace outgoing Jake Dickert"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "Wake Forest Set to Hire Fresno State's Matt Entz as Head Football Coach"
     ],
     [
      "On3",
      "cfb",
-     "Oregon State quarterback Braden Atkinson plans to enter NCAA transfer portal"
+     "Wake Forest set to hire Fresno State's Matt Entz as program's next head football coach"
     ],
     [
-     "On3",
-     "cfb",
-     "NC State quarterback CJ Bailey plans to enter NCAA transfer portal"
+     "AL.com",
+     "other",
+     "Wake Forest set to hire Pac-12 football coach, reports say"
     ],
     [
-     "On3",
+     "Football Scoop",
      "cfb",
-     "Purdue QB Ryan Browne plans to enter NCAA transfer portal"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Florida State DB Nehemiah Chandler plans to enter NCAA Transfer Portal"
-    ],
-    [
-     "247Sports",
-     "cfb",
-     "Oregon State star QB Braden Atkinson enters transfer portal"
-    ],
-    [
-     "247Sports",
-     "cfb",
-     "NC State QB CJ Bailey to enter the Transfer Portal"
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "cfb",
-     "Wisconsin QB Carter Smith will enter transfer portal, says report"
-    ],
-    [
-     "Kansas City Star",
-     "cfb",
-     "Colorado defensive back Drew Molinari plans to enter transfer portal"
-    ],
-    [
-     "Kansas City Star",
-     "cfb",
-     "Colorado football DL Sedrick Smith plans to enter transfer portal"
-    ],
-    [
-     "ClutchPoints",
-     "cfb",
-     "Oregon State star QB Braden Atkinson enters transfer portal but there\u2019s a catch"
+     "Sources: Wake Forest planning to hire Fresno State's Matt Entz as head coach"
     ]
    ]
   },
   {
-   "title": "Rob Manfred sends memo to clubs that Pride Night uniforms no longer allowed",
-   "sport": "mlb",
+   "title": "Matisse Thybulle exits Lakers-Timberwolves game with knee injury",
+   "sport": "nba",
    "n": 9,
-   "score": 21.2,
+   "score": 21.7,
    "sources": [
-    "AP News",
+    "ClutchPoints",
     "ESPN",
-    "Sacramento Bee",
-    "Sportsnet",
+    "HoopsHype",
+    "Houston Chronicle",
+    "San Francisco Chronicle",
     "TSN",
-    "Tampa Bay Times",
-    "The Mercury News",
-    "The Seattle Times",
-    "Yahoo MLB"
+    "The Athletic",
+    "The New York Times",
+    "The Washington Post",
+    "Yahoo NBA",
+    "Yahoo Sports",
+    "theScore"
    ],
    "members": [
     [
-     "AP News",
-     "mlb",
-     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+     "ESPN",
+     "nba",
+     "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion"
     ],
     [
      "ESPN",
-     "mlb",
-     "MLB, in memo to teams, says Pride Night uniforms no longer allowed"
+     "nba",
+     "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion"
     ],
     [
-     "AP News",
-     "mlb",
-     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+     "The Washington Post",
+     "nba",
+     "Lakers F Matisse Thybulle injures knee leaves game vs Minnesota in 1st half"
     ],
     [
-     "ESPN",
-     "mlb",
-     "MLB, in memo to teams, says Pride Night uniforms no longer allowed"
-    ],
-    [
-     "AP News",
-     "mlb",
-     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
-    ],
-    [
-     "AP News",
-     "mlb",
-     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
-    ],
-    [
-     "Yahoo MLB",
-     "mlb",
-     "MLB does away with Pride Night uniforms after multiple incidents in recent years, per report"
-    ],
-    [
-     "Sportsnet",
-     "mlb",
-     "Rob Manfred sends memo to clubs that Pride Night uniforms no longer allowed"
+     "Yahoo NBA",
+     "nba",
+     "Matisse Thybulle exits Lakers-Timberwolves game with knee injury"
     ],
     [
      "TSN",
-     "mlb",
-     "MLB Commissioner Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+     "nba",
+     "Lakers F Thybulle injures knee, ruled out of Friday\u2019s game"
     ],
     [
-     "Tampa Bay Times",
-     "mlb",
-     "MLB stopping all teams from wearing modified uniforms for Pride Night"
+     "San Francisco Chronicle",
+     "nba",
+     "Lakers F Matisse Thybulle injures knee, ruled out of Friday's game"
     ],
     [
-     "The Mercury News",
-     "mlb",
-     "SF Giants, Dodgers no longer allowed to modify uniforms for Pride Night"
+     "ClutchPoints",
+     "nba",
+     "Lakers\u2019 Matisse Thybulle won\u2019t return to Timberwolves clash after knee injury"
     ],
     [
-     "The Seattle Times",
-     "mlb",
-     "Pride Night uniforms no longer allowed by MLB"
+     "Houston Chronicle",
+     "nba",
+     "Lakers F Matisse Thybulle injures knee, ruled out of Friday's game"
     ],
     [
-     "Sacramento Bee",
-     "mlb",
-     "MLB bars California teams from wearing Pride Night uniforms after controversy"
+     "The Athletic",
+     "other",
+     "Luka Don\u010di\u0107, Austin Reaves combine for 77 points \u2014 again \u2014 to beat Wolves: 'Nice number'"
+    ],
+    [
+     "The Washington Post",
+     "nba",
+     "Doncic, Reaves combine for 77 points again in Lakers' 131-116 win over Timberwolves"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "Luka Doncic, Austin Reaves can't be stopped as Lakers beat Minnesota again"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "\u2018Nice number\u2019: Don\u010di\u0107 and Reaves combine for 77 points \u2014 again \u2014 to beat Wolves - The Athletic"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Doncic, Reaves combine for 77 points in Lakers\u2019 win over Timberwolves"
+    ],
+    [
+     "theScore",
+     "nba",
+     "Doncic, Reaves combine for 77 points in Lakers' win over T-Wolves"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Timberwolves' Bones Hyland accidentally shoves ref amid battle with Lakers' Ziaire Williams"
+    ]
+   ]
+  },
+  {
+   "title": "Antetokounmpo scores 30, Heat ease past banged-up Clippers",
+   "sport": "nba",
+   "n": 12,
+   "score": 21.6,
+   "sources": [
+    "ClutchPoints",
+    "HoopsHype",
+    "Miami Herald",
+    "NBA.com",
+    "Orange County Register",
+    "Reuters",
+    "Sportando",
+    "Sports Illustrated",
+    "Sportsnet",
+    "Sun Sentinel",
+    "TSN",
+    "The Washington Post"
+   ],
+   "members": [
+    [
+     "The Washington Post",
+     "nba",
+     "Antetokounmpo scores 30, Heat ease past banged-up Clippers 117-106"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "Giannis Antetokounmpo goes off for 30 as Heat beat Clippers"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "The Miami Heat Players Fitting Best with Giannis Antetokounmpo"
+    ],
+    [
+     "Sportsnet",
+     "nba",
+     "Antetokounmpo scores 30, Heat ease past banged-up Clippers"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Antetokounmpo scores 30 as Heat ease past banged-up Clippers"
+    ],
+    [
+     "Sun Sentinel",
+     "nba",
+     "Heat, Giannis bounce back, with home win streak at 11 with 117-106 decision over Clippers"
+    ],
+    [
+     "Orange County Register",
+     "nba",
+     "Banged-up Clippers lose to Antetokounmpo, Heat"
+    ],
+    [
+     "Sportando",
+     "nba",
+     "Miami supera i Clippers 117-106 trascinata da Giannis Antetokounmpo"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Dominant Giannis, Surprising Contributor Help Miami Heat Beat Clippers"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Dominant Giannis, Surprising Contributor Help Miami Heat Beat Clippers"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Heat extend hot streak, Clippers\u2019 long skid with victory"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Heat\u2019s Erik Spoelstra talks deploying \u2018electric\u2019 Tim Hardaway Jr. in comeback win over Clippers"
+    ],
+    [
+     "Miami Herald",
+     "nba",
+     "Heat blows past Clippers to win 11th straight at home. Takeaways and details"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "LA Clippers vs Miami Heat Dec 18, 2026 Play-by-Play"
+    ],
+    [
+     "Sun Sentinel",
+     "nba",
+     "Max Strus chronicles whirlwind from Heat heights to Clippers calamity; Wiggins, Mitchell out Friday"
     ]
    ]
   },
@@ -2740,17 +2422,300 @@
      "Suns\u2019 Dillon Brooks exits Bucks game with leg injury"
     ],
     [
-     "Milwaukee Journal Sentinel",
+     "Sacramento Bee",
      "nba",
-     "Kyle Kuzma speaks on Bucks' loss of focus in key second quarter vs. Suns"
+     "Dillon Brooks doesn't blame Bucks guard stepping on him for his injury"
+    ]
+   ]
+  },
+  {
+   "title": "Rob Manfred sends memo to clubs that Pride Night uniforms no longer allowed",
+   "sport": "mlb",
+   "n": 9,
+   "score": 20.5,
+   "sources": [
+    "AP News",
+    "ESPN",
+    "Sacramento Bee",
+    "Sportsnet",
+    "TSN",
+    "Tampa Bay Times",
+    "The Mercury News",
+    "The Seattle Times",
+    "Yahoo MLB"
+   ],
+   "members": [
+    [
+     "AP News",
+     "mlb",
+     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+    ],
+    [
+     "ESPN",
+     "mlb",
+     "MLB, in memo to teams, says Pride Night uniforms no longer allowed"
+    ],
+    [
+     "AP News",
+     "mlb",
+     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+    ],
+    [
+     "ESPN",
+     "mlb",
+     "MLB, in memo to teams, says Pride Night uniforms no longer allowed"
+    ],
+    [
+     "AP News",
+     "mlb",
+     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+    ],
+    [
+     "AP News",
+     "mlb",
+     "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+    ],
+    [
+     "Yahoo MLB",
+     "mlb",
+     "MLB does away with Pride Night uniforms after multiple incidents in recent years, per report"
+    ],
+    [
+     "Sportsnet",
+     "mlb",
+     "Rob Manfred sends memo to clubs that Pride Night uniforms no longer allowed"
+    ],
+    [
+     "TSN",
+     "mlb",
+     "MLB Commissioner Manfred sends memo to clubs that special Pride Night uniforms no longer allowed"
+    ],
+    [
+     "Tampa Bay Times",
+     "mlb",
+     "MLB stopping all teams from wearing modified uniforms for Pride Night"
+    ],
+    [
+     "The Mercury News",
+     "mlb",
+     "SF Giants, Dodgers no longer allowed to modify uniforms for Pride Night"
+    ],
+    [
+     "The Seattle Times",
+     "mlb",
+     "Pride Night uniforms no longer allowed by MLB"
+    ],
+    [
+     "Sacramento Bee",
+     "mlb",
+     "MLB bars California teams from wearing Pride Night uniforms after controversy"
+    ]
+   ]
+  },
+  {
+   "title": "3 key stats from Indiana football\u2019s 31-21 loss at BYU in the CFP",
+   "sport": "cfb",
+   "n": 8,
+   "score": 19.7,
+   "sources": [
+    "AP News",
+    "Biloxi Sun Herald",
+    "Boston Globe Sports",
+    "Charlotte Observer",
+    "Fox Sports",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "NY Post Sports",
+    "Raleigh News & Observer",
+    "Sacramento Bee",
+    "Sports Illustrated",
+    "TSN",
+    "Yahoo College Football"
+   ],
+   "members": [
+    [
+     "AP News",
+     "cfb",
+     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
+    ],
+    [
+     "AP News",
+     "cfb",
+     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
+    ],
+    [
+     "AP News",
+     "cfb",
+     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
+    ],
+    [
+     "AP News",
+     "cfb",
+     "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana"
+    ],
+    [
+     "Fox Sports",
+     "cfb",
+     "3 Takeaways From BYU's CFP Win Over Defending National Champion Indiana"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "BYU Hits This Uncanny History in Takedown of Defending National Champion Indiana"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "3 key stats from Indiana football\u2019s 31-21 loss at BYU in the CFP"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "No. 8 BYU 31, No. 9 Indiana 21: How Cougars Match Up Against Georgia in College Football Playoff Qua"
+    ],
+    [
+     "NY Post Sports",
+     "cfb",
+     "BYU knocks out defending national champion Indiana for CFP first-round win"
+    ],
+    [
+     "TSN",
+     "cfb",
+     "Bachmeier leads No. 10 BYU to CFP win over defending champion Indiana"
+    ],
+    [
+     "TSN",
+     "cfb",
+     "Bachmeier brothers help push No. 10 BYU into CFP opener against Indiana on TSN"
+    ],
+    [
+     "Miami Herald",
+     "cfb",
+     "Bear Bachmeier (3 TDs), No. 8 BYU beat No. 9 Indiana in CFP debut"
+    ],
+    [
+     "Kansas City Star",
+     "cfb",
+     "Bear Bachmeier (3 TDs), No. 8 BYU beat No. 9 Indiana in CFP debut"
+    ],
+    [
+     "Boston Globe Sports",
+     "cfb",
+     "Bear Bachmeier leads BYU to CFP win over defending champion Indiana"
+    ],
+    [
+     "Boston Globe Sports",
+     "cfb",
+     "Bear Bachmeier leads BYU to CFP win over defending champion Indiana"
+    ]
+   ]
+  },
+  {
+   "title": "Why Alabama is playing in Gasparilla Bowl vs. Cincinnati with sizable expectations, changes ahead of 2027",
+   "sport": "cfb",
+   "n": 10,
+   "score": 19.1,
+   "sources": [
+    "AL.com",
+    "CBS College Football",
+    "Charlotte Observer",
+    "ClutchPoints",
+    "ESPN",
+    "Fox News",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "Sacramento Bee",
+    "Saturday Down South",
+    "Sports Illustrated",
+    "Sun Herald",
+    "TSN",
+    "The Washington Post"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "other",
+     "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl"
+    ],
+    [
+     "The Washington Post",
+     "cfb",
+     "Russell throws 4 TD passes in No. 13 Alabama's Gasparilla Bowl win over Cincinnati"
+    ],
+    [
+     "Sports Illustrated",
+     "other",
+     "Alabama Teammate Believes Keelon Russell Will Be 'The Best Player in the Country'"
+    ],
+    [
+     "CBS College Football",
+     "cfb",
+     "Why Alabama is playing in Gasparilla Bowl vs. Cincinnati with sizable expectations, changes ahead of"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Alabama-Cincinnati Gasparilla Bowl: Which NFL Draft Prospects Are Actually Playing?"
+    ],
+    [
+     "TSN",
+     "cfb",
+     "Russell throws four TD passes in No. 13 Alabama\u2019s Gasparilla Bowl win over Cincinnati"
+    ],
+    [
+     "Miami Herald",
+     "cfb",
+     "Keelon Russell throws 4 TDs, No. 13 Alabama defeats Cincinnati in Gasparilla Bowl"
+    ],
+    [
+     "AL.com",
+     "other",
+     "3 takeaways from Alabama\u2019s season-ending win over Cincinnati in Gasparilla Bowl"
+    ],
+    [
+     "AL.com",
+     "other",
+     "How Alabama beat Cincinnati in the Gasparilla Bowl to end 2026 season"
+    ],
+    [
+     "AL.com",
+     "other",
+     "How good can Alabama\u2019s Keelon Russell be in 2027?"
+    ],
+    [
+     "Kansas City Star",
+     "cfb",
+     "Keelon Russell throws 4 TDs, No. 13 Alabama defeats Cincinnati in Gasparilla Bowl"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Why Alabama is a 2027 CFP contender after Gasparilla Bowl win"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Kalen DeBoer shares special \u2018Roll Tide\u2019 moment with Alabama fans after Gasparilla Bowl win"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Alabama QB Keelon Russell wins Gasparilla Bowl MVP for record-setting performance"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Alabama\u2019s Keelon Russell leads Crimson Tide to Gasparilla Bowl win over Cincinnati"
     ]
    ]
   },
   {
    "title": "Former Alabama OC Ryan Grubb Lands New Job With Big 12 Program",
    "sport": "cfb",
-   "n": 9,
-   "score": 21.0,
+   "n": 8,
+   "score": 18.9,
    "sources": [
     "AL.com",
     "Football Scoop",
@@ -2758,9 +2723,7 @@
     "Fox Sports",
     "On3",
     "Saturday Down South",
-    "Sporting News",
     "The Athletic",
-    "The New York Times",
     "Yahoo College Football"
    ],
    "members": [
@@ -2775,19 +2738,9 @@
      "College Football Coaching Carousel Tracker: Former Bama OC Ryan Grubb Joins TCU"
     ],
     [
-     "Sporting News",
-     "cfb",
-     "College football coaching carousel: Tracker for every FBS coach change in 2026"
-    ],
-    [
      "Yahoo College Football",
      "cfb",
      "Former Alabama OC Ryan Grubb Lands New Job With Big 12 Program"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "TCU hiring former Alabama OC Ryan Grubb as offensive coordinator: Source - The Athletic"
     ],
     [
      "On3",
@@ -2822,10 +2775,79 @@
    ]
   },
   {
+   "title": "Russell leads Bath to record away win at Newcastle",
+   "sport": "other",
+   "n": 9,
+   "score": 18.9,
+   "sources": [
+    "BBC",
+    "BBC Sport",
+    "Newcastle Red Bulls",
+    "Planet Rugby",
+    "Sky Sports",
+    "TNT Sports",
+    "The Times",
+    "Yahoo",
+    "cwibc.co.id"
+   ],
+   "members": [
+    [
+     "BBC Sport",
+     "other",
+     "Russell leads Bath to record away win at Newcastle"
+    ],
+    [
+     "Sky Sports",
+     "other",
+     "Gallagher Prem - Newcastle 17-77 Bath: Finn Russell scores twice as visitors run riot vs Red Bulls t"
+    ],
+    [
+     "Newcastle Red Bulls",
+     "other",
+     "NEWCASTLE RED BULLS 17 BATH RUGBY 77"
+    ],
+    [
+     "Yahoo",
+     "other",
+     "Bath Rugby player ratings from record win at Newcastle Red Bulls - 'Master magician'"
+    ],
+    [
+     "TNT Sports",
+     "other",
+     "Bath Rugby - Newcastle Red Bulls Stats: Rugby Scores & Results"
+    ],
+    [
+     "cwibc.co.id",
+     "other",
+     "Bath Rugby Crush Newcastle Red Bulls 77-17 at Kingston Park"
+    ],
+    [
+     "Planet Rugby",
+     "other",
+     "Newcastle v Bath: Finn Russell 'leads Red Bulls on merry dance' after 'blessing in disguise' injury"
+    ],
+    [
+     "BBC",
+     "other",
+     "The Prem: Newcastle 17-77 Bath: Finn Russell scores 32 points in demolition job"
+    ],
+    [
+     "BBC",
+     "other",
+     "The Prem: Newcastle 17-77 Bath: Finn Russell scores 32 points in demolition job"
+    ],
+    [
+     "The Times",
+     "other",
+     "Phenomenal Finn Russell scores record 32 points as Bath hammer Newcastle"
+    ]
+   ]
+  },
+  {
    "title": "Sabres set NHL record with overtime wins in 4 straight games",
    "sport": "nhl",
    "n": 8,
-   "score": 19.5,
+   "score": 18.8,
    "sources": [
     "Buffalo News",
     "CBS Sports",
@@ -2885,10 +2907,108 @@
    ]
   },
   {
-   "title": "BYU fans rush field following College Football Playoff First Round win over Indiana",
+   "title": "Oregon State quarterback Braden Atkinson plans to enter transfer portal: Source",
+   "sport": "cfb",
+   "n": 10,
+   "score": 18.8,
+   "sources": [
+    "247Sports",
+    "ClutchPoints",
+    "ESPN",
+    "IndyStar",
+    "Kansas City Star",
+    "Milwaukee Journal Sentinel",
+    "On3",
+    "OregonLive.com",
+    "Sacramento Bee",
+    "Saturday Down South",
+    "The Athletic",
+    "The New York Times",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "cfb",
+     "Oregon State quarterback Braden Atkinson plans to enter transfer portal: Source"
+    ],
+    [
+     "ESPN",
+     "cfb",
+     "Oregon State QB Braden Atkinson plans to enter transfer portal, agent says"
+    ],
+    [
+     "ESPN",
+     "cfb",
+     "Oregon State QB Braden Atkinson plans to enter transfer portal, agent says"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Oregon State quarterback Braden Atkinson plans to enter transfer portal: Source - The Athletic"
+    ],
+    [
+     "On3",
+     "cfb",
+     "Oregon State quarterback Braden Atkinson plans to enter NCAA transfer portal"
+    ],
+    [
+     "On3",
+     "cfb",
+     "NC State quarterback CJ Bailey plans to enter NCAA transfer portal"
+    ],
+    [
+     "On3",
+     "cfb",
+     "Purdue QB Ryan Browne plans to enter NCAA transfer portal"
+    ],
+    [
+     "On3",
+     "cfb",
+     "Florida State DB Nehemiah Chandler plans to enter NCAA Transfer Portal"
+    ],
+    [
+     "247Sports",
+     "cfb",
+     "Oregon State star QB Braden Atkinson enters transfer portal"
+    ],
+    [
+     "247Sports",
+     "cfb",
+     "NC State QB CJ Bailey to enter the Transfer Portal"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "cfb",
+     "Wisconsin QB Carter Smith will enter transfer portal, says report"
+    ],
+    [
+     "Kansas City Star",
+     "cfb",
+     "Colorado football DL Sedrick Smith plans to enter transfer portal"
+    ],
+    [
+     "ClutchPoints",
+     "cfb",
+     "Oregon State star QB Braden Atkinson enters transfer portal but there\u2019s a catch"
+    ],
+    [
+     "IndyStar",
+     "cfb",
+     "2-year starting Purdue quarterback Ryan Browne intends to enter transfer portal"
+    ],
+    [
+     "IndyStar",
+     "cfb",
+     "Exploring transfer portal quarterback options for Purdue football's 2027 roster"
+    ]
+   ]
+  },
+  {
+   "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
    "sport": "cfb",
    "n": 9,
-   "score": 19.4,
+   "score": 18.6,
    "sources": [
     "AL.com",
     "Boston Globe Sports",
@@ -2898,9 +3018,9 @@
     "ESPN",
     "Fort Worth Star-Telegram",
     "On3",
+    "Orlando Sentinel",
     "The Des Moines Register",
-    "The New York Times",
-    "Yahoo College Football"
+    "The New York Times"
    ],
    "members": [
     [
@@ -2981,10 +3101,77 @@
    ]
   },
   {
+   "title": "Achiuwa, Sabonis double-doubles power Kings to win over Pelicans",
+   "sport": "nba",
+   "n": 7,
+   "score": 18.6,
+   "sources": [
+    "ESPN",
+    "HoopsHype",
+    "NOLA.com",
+    "Reuters",
+    "Sportando",
+    "Sports Illustrated",
+    "TSN"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nba",
+     "Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Kings Expose Pelicans' Biggest Weaknesses in 123-112 Loss"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "Domantas Sabonis posts monster double-double in win over Pelicans"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Kings Expose Pelicans' Biggest Weaknesses in 123-112 Loss"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Achiuwa, Sabonis double-doubles power Kings to win over Pelicans"
+    ],
+    [
+     "Sportando",
+     "nba",
+     "Sacramento supera New Orleans 112-123: Sabonis e LaVine guidano i Kings"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Three Takeaways From The Kings' Encouraging Win Over The Pelicans"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Three Takeaways From The Kings' Encouraging Win Over The Pelicans"
+    ],
+    [
+     "NOLA.com",
+     "nba",
+     "Kings get three triple-doubles to beat Pelicans for the first time in four tries"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Led by Zach LaVine's 24 points, Kings defeat Pelicans for rare win"
+    ]
+   ]
+  },
+  {
    "title": "Flyers Continue Stunning Surge as Denver Barkey's Breakout Continues vs. Red Wings",
    "sport": "nhl",
    "n": 8,
-   "score": 19.1,
+   "score": 18.5,
    "sources": [
     "CBS Sports",
     "Detroit Free Press",
@@ -2996,11 +3183,6 @@
     "Yahoo NHL"
    ],
    "members": [
-    [
-     "Reuters",
-     "nhl",
-     "Flyers, buoyed by youngsters, put win streak on line vs. Red Wings"
-    ],
     [
      "Reuters",
      "nhl",
@@ -3029,11 +3211,6 @@
     [
      "CBS Sports",
      "nhl",
-     "Flyers eye fourth straight win against visiting Red Wings"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
      "Denver Barkey leads Flyers past Red Wings 5-2 for fourth straight win"
     ],
     [
@@ -3057,7 +3234,7 @@
    "title": "How Jalen Suggs' Career Night Propelled Magic Over Nets",
    "sport": "nba",
    "n": 9,
-   "score": 19.1,
+   "score": 18.4,
    "sources": [
     "ClutchPoints",
     "NBA.com",
@@ -3151,7 +3328,7 @@
    "title": "Karlsson's 2nd goal gives Penguins a 5-4 victory over Kraken in overtime",
    "sport": "nhl",
    "n": 8,
-   "score": 19.0,
+   "score": 18.4,
    "sources": [
     "CBS Sports",
     "NHL.com",
@@ -3211,108 +3388,185 @@
    ]
   },
   {
-   "title": "Blackhawks Snap Six-Game Slide, Beating Senators 5-1 In Germany",
-   "sport": "nhl",
+   "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
+   "sport": "nba",
    "n": 9,
-   "score": 18.7,
+   "score": 18.4,
    "sources": [
-    "CBS Sports",
-    "Chicago Sun-Times",
-    "Chicago Tribune",
-    "Globe and Mail",
-    "NHL.com",
+    "ClutchPoints",
+    "Eurohoops",
     "Reuters",
-    "Sportsnet",
+    "San Antonio Express-News",
+    "Sportando",
+    "Sports Illustrated",
     "TSN",
-    "Yahoo NHL"
+    "The Washington Post",
+    "Yahoo NBA"
    ],
    "members": [
     [
+     "Yahoo NBA",
+     "nba",
+     "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Tiago Splitter receives warm welcome from Spurs fans during return to San Antonio"
+    ],
+    [
+     "Eurohoops",
+     "nba",
+     "Barcelona\u2019s Juan Nunez fits San Antonio Spurs future plans"
+    ],
+    [
+     "Sportando",
+     "nba",
+     "Chicago supera San Antonio 107-111: Powell decisivo nel finale"
+    ],
+    [
+     "The Washington Post",
+     "nba",
+     "Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Powell\u2019s 24 points helps Bulls hold off Wembanyama, Harper for victory to snap Spurs\u2019 streak"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Spurs Can\u2019t Respond to Bulls in Final Minute, Despite Harper\u2019s Heroics"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Spurs Can\u2019t Respond to Bulls in Final Minute, Despite Harper\u2019s Heroics"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "\u00a1Dupla imparable! Doncic y Reaves destrozan a Minnesota; Spurs caen ante Bulls"
+    ],
+    [
      "Reuters",
-     "nhl",
-     "Blackhawks end slide, beat Sens to open 2-game set in Germany"
+     "nba",
+     "Norman Powell\u2019s late heroics lift Bulls past Spurs"
     ],
     [
-     "Yahoo NHL",
-     "nhl",
-     "Blackhawks Snap Six-Game Slide, Beating Senators 5-1 In Germany"
+     "San Antonio Express-News",
+     "nba",
+     "3 Takeaways as \"drowsy\" Spurs lose to Bulls"
     ],
     [
-     "Yahoo NHL",
-     "nhl",
-     "Blackhawks Take Down Senators In D\u00fcsseldorf, Snap Six-Game Losing Streak"
+     "San Antonio Express-News",
+     "nba",
+     "Bulls visit reminds Spurs how fortunate they are to have Billy Donovan on staff"
+    ]
+   ]
+  },
+  {
+   "title": "Sen. Ted Cruz objects to honoring WNBA champions",
+   "sport": "nba",
+   "n": 13,
+   "score": 18.3,
+   "sources": [
+    "ABC7 Bay Area",
+    "Advocate.com",
+    "CNN",
+    "NBC News",
+    "Revolt TV",
+    "San Antonio Current",
+    "San Antonio Express-News",
+    "The Hill",
+    "The San Francisco Standard",
+    "USA Today",
+    "Variety",
+    "Yahoo Sports",
+    "kcentv.com"
+   ],
+   "members": [
+    [
+     "NBC News",
+     "nba",
+     "Sen. Ted Cruz blocks WNBA championship resolution for \u2018advancing DEI\u2019"
     ],
     [
-     "CBS Sports",
-     "nhl",
-     "Blackhawks snap six-game skid with 5-1 win over Senators in Germany"
+     "The Hill",
+     "nba",
+     "Cruz blocks Schiff\u2019s resolution celebrating WNBA champions"
     ],
     [
-     "Chicago Tribune",
-     "nhl",
-     "Chicago Blackhawks win Germany opener 5-1 behind Oliver Moore\u2019s 1st career 2-goal game to snap 6-gam"
+     "San Antonio Express-News",
+     "nba",
+     "Ted Cruz blocks bill honoring WNBA team over language 'advancing DEI'"
     ],
     [
-     "Yahoo NHL",
-     "nhl",
-     "Blackhawks beat Senators 5-1 in Dusseldorf as Oliver Moore scores twice"
+     "ABC7 Bay Area",
+     "nba",
+     "Ted Cruz blocks Valkyries WNBA championship resolution"
     ],
     [
-     "TSN",
-     "nhl",
-     "Moore scores twice as Blackhawks beat Senators in Germany"
+     "Variety",
+     "nba",
+     "Ted Cruz Blocks Senate Resolution to Honor WNBA Valkyries Champion Team, Complaining It Was 'Advanci"
     ],
     [
-     "Globe and Mail",
-     "nhl",
-     "Blackhawks beat Senators 5-1 in Germany"
+     "The San Francisco Standard",
+     "other",
+     "Ted Cruz blocks Senate celebration of Valkyries\u2019 championship"
     ],
     [
-     "Yahoo NHL",
-     "nhl",
-     "Blackhawks spoil Senators star Tim Stutzle's homecoming in Germany"
+     "Advocate.com",
+     "nba",
+     "Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team\u2019s Asian Ame"
     ],
     [
-     "Sportsnet",
-     "nhl",
-     "Blackhawks spoil Stutzle\u2019s homecoming, beat Senators in Germany"
+     "Revolt TV",
+     "nba",
+     "Google names Valkyries WNBA's top trending team after Ted Cruz block"
     ],
     [
-     "TSN",
-     "nhl",
-     "Blackhawks spoil Stutzle\u2019s homecoming, beating Senators in Germany"
+     "Yahoo Sports",
+     "nba",
+     "Ted Cruz objects to resolution honoring Valkyries' WNBA championship for 'language advancing DEI'"
     ],
     [
-     "Chicago Sun-Times",
-     "nhl",
-     "Blackhawks dominate Senators by implementing lessons from practice this week"
+     "San Antonio Current",
+     "nba",
+     "Ted Cruz gets into petty pissing match over resolution honoring WNBA team"
     ],
     [
-     "NHL.com",
-     "nhl",
-     "Blackhawks, Senators introduced in D\u00fcsseldorf"
+     "USA Today",
+     "nba",
+     "Senator blocks celebration of Calif. WNBA team over 'language advancing DEI'"
     ],
     [
-     "Yahoo NHL",
-     "nhl",
-     "Moore\u2019s 2 goals power Blackhawks to a 5-1 win over Senators in Germany, snapping a 6-game skid"
+     "CNN",
+     "nba",
+     "Ted Cruz blocks WNBA championship team resolution in unusual move to jab at Adam Schiff"
     ],
     [
-     "Yahoo NHL",
-     "nhl",
-     "Line Combinations: Senators And Blackhawks Align Their Chess Pieces For Battle In Germany"
+     "kcentv.com",
+     "nba",
+     "Sen. Ted Cruz objects to honoring WNBA champions"
+    ],
+    [
+     "NBC News",
+     "nba",
+     "Sen. Ted Cruz blocks WNBA championship resolution for \u2018advancing DEI\u2019"
     ]
    ]
   },
   {
    "title": "Clark's season-high 22 points after a favorable court ruling lifts No. 5 LSU over High Point 113-74",
    "sport": "cbb",
-   "n": 7,
-   "score": 18.6,
+   "n": 6,
+   "score": 17.6,
    "sources": [
     "Biloxi Sun Herald",
     "ESPN",
-    "NOLA.com",
     "Reuters",
     "Southeastern Conference",
     "The Washington Post",
@@ -3350,11 +3604,6 @@
      "No. 5 LSU puts up 113 in dominant win vs. High Point"
     ],
     [
-     "NOLA.com",
-     "other",
-     "LSU basketball blasts undefeated High Point at home as it scores a season-high for points"
-    ],
-    [
      "Biloxi Sun Herald",
      "cbb",
      "LSU basketball's Skyy Clark goes off vs High Point after eligibility wars"
@@ -3362,164 +3611,98 @@
    ]
   },
   {
-   "title": "Hurricanes 4, Avalanche 3 \u2013 OT",
-   "sport": "nhl",
-   "n": 7,
-   "score": 18.5,
+   "title": "\"Disgusting\u2026Awful\": ESPN's Stephen A. Smith Accuses NCAA of \"Vile\" Motives Behind Banning Thomas Castellanos A",
+   "sport": "cfb",
+   "n": 10,
+   "score": 17.5,
    "sources": [
-    "CBS Sports",
-    "NHL.com",
-    "Reuters",
-    "Sportsnet",
-    "TSN",
-    "The Denver Post",
-    "Yahoo NHL",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "nhl",
-     "Hurricanes 4, Avalanche 3 \u2013 OT"
-    ],
-    [
-     "Reuters",
-     "nhl",
-     "Shayne Gostisbehere scores late in OT to lift Hurricanes past Avalanche"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Hurricanes pull out OT win after Avalanche tie it in final seconds of third"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Gostisbehere scores goal late in OT lifts Hurricanes over Avs 4-3"
-    ],
-    [
-     "CBS Sports",
-     "nhl",
-     "Hurricanes beat Avalanche 4-3 on Shayne Gostisbehere's OT winner"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Makar sends Avalanche to OT with goal in last seconds vs. Hurricanes"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Gostisbehere scores goal late in OT lifts Hurricanes over Avs"
-    ],
-    [
-     "The Denver Post",
-     "nhl",
-     "Hurricanes score late in overtime to knock off Avalanche, 4-3"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Hurricanes at Avalanche projected lineups"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Avalanche Call Up Red-Hot Hot Shot Ahead of Hurricanes Showdown"
-    ]
-   ]
-  },
-  {
-   "title": "Tatum scores 35, Celtics hit season-high 28 three-pointers in rout of Jazz",
-   "sport": "nba",
-   "n": 9,
-   "score": 18.2,
-   "sources": [
-    "Boston Globe Sports",
-    "Boston Herald",
-    "ClutchPoints",
+    "AL.com",
+    "College Football Network",
     "Deseret News",
-    "Reuters",
-    "Sportando",
-    "Sports Illustrated",
-    "TSN",
-    "Yahoo NBA"
+    "Fox News",
+    "Houston Chronicle",
+    "Orlando Sentinel",
+    "SB Nation",
+    "Sportico",
+    "Sports Business Journal",
+    "Sun Sentinel",
+    "Yahoo College Football"
    ],
    "members": [
     [
-     "TSN",
-     "nba",
-     "Tatum scores 35, Celtics hit season-high 28 three-pointers in rout of Jazz"
+     "Sportico",
+     "media",
+     "NCAA Not Giving Up in Texas Tech QB Eligibility\u00a0Fight"
+    ],
+    [
+     "Sportico",
+     "media",
+     "Texas Tech QB Sues NCAA in Home Venue to Keep CFP Hopes\u00a0Alive"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "\"Disgusting\u2026Awful\": ESPN's Stephen A. Smith Accuses NCAA of \"Vile\" Motives Behind Banning Thomas Cas"
+    ],
+    [
+     "Sports Business Journal",
+     "media",
+     "Texas Tech QB Thomas Castellanos wins eligibility TRO, can play in CFP through end of year"
+    ],
+    [
+     "AL.com",
+     "other",
+     "NCAA seeking emergency order to keep Texas Tech QB off field"
+    ],
+    [
+     "College Football Network",
+     "cfb",
+     "\u201cPatrick Mahomes Named Texas Tech\u2019s Starting QB At Miami\u201d: Insider Shares Hilarious Response to NCAA"
+    ],
+    [
+     "College Football Network",
+     "cfb",
+     "\u201cThis Just Feels Like Another Stain\u201d: ESPN Analyst Defends Texas Tech Players as Thomas Castellanos\u2019"
+    ],
+    [
+     "SB Nation",
+     "cfb",
+     "Texas Tech QB Thomas Castellanos cleared to play vs. Miami after new ruling"
+    ],
+    [
+     "Houston Chronicle",
+     "cfb",
+     "Castellanos' TRO is only appropriate way for Texas Tech to enter CFP after year of QB turmoil"
+    ],
+    [
+     "Sun Sentinel",
+     "other",
+     "Texas Tech QB Castellanos has eligibility restored for Miami playoff game"
+    ],
+    [
+     "Sun Sentinel",
+     "other",
+     "Texas Tech\u2019s Castellanos sues to restore eligibility, seeks $1 million in damages before Miami game"
+    ],
+    [
+     "Orlando Sentinel",
+     "other",
+     "Texas Tech\u2019s Castellanos sues to restore eligibility, seeks $1 million in damages before Miami game"
+    ],
+    [
+     "Orlando Sentinel",
+     "other",
+     "Texas Tech\u2019s Thomas Castellanos eligibility restored before Miami playoff game"
+    ],
+    [
+     "Orlando Sentinel",
+     "other",
+     "Texas Tech QB Castellanos files lawsuit asking court to restore eligibility before playoff game"
     ],
     [
      "Deseret News",
-     "nba",
-     "Tatum scores 35, Celtics hit season-high 28 3-pointers in 144-129 rout of Jazz"
-    ],
-    [
-     "Sportando",
-     "nba",
-     "Boston travolge i Jazz per 144 a 129"
-    ],
-    [
-     "Reuters",
-     "nba",
-     "Jayson Tatum, Celtics pour it in from 3 to cruise past Jazz"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Jayson Tatum, Celtics beat Utah Jazz to extend 8-game win streak"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
-    ],
-    [
-     "Boston Herald",
-     "nba",
-     "Celtics flirt with NBA 3-point record in dominant win over Jazz"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "3 Observations From Utah Jazz's Double-Digit Road Loss to Celtics"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "3 Observations From Utah Jazz's Double-Digit Road Loss to Celtics"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Celtics HC Joe Mazzulla opens up mindset behind 3-point shooting bonanza vs. Jazz"
-    ],
-    [
-     "Boston Herald",
-     "nba",
-     "Two key Celtics return vs. Jazz; emerging wing gets rest day"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Recent History Shows Jazz's Will Hardy Has Struggled vs. Celtics"
+     "cfb",
+     "NCAA asks appeals court to set aside order allowing Texas Tech QB Castellanos to play in CFP game"
     ]
    ]
   },
@@ -3527,7 +3710,7 @@
    "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
    "sport": "nba",
    "n": 10,
-   "score": 18.0,
+   "score": 17.4,
    "sources": [
     "Bleacher Report",
     "CBS NBA",
@@ -3609,10 +3792,94 @@
    ]
   },
   {
+   "title": "Bills vs. Bears in Week 15 should bring plenty of fireworks",
+   "sport": "nfl",
+   "n": 8,
+   "score": 17.4,
+   "sources": [
+    "Buffalo News",
+    "Chicago Sun-Times",
+    "NFL.com",
+    "Sports Business Journal",
+    "Sports Illustrated",
+    "The Arkansas Democrat-Gazette",
+    "The Athletic",
+    "The New York Times",
+    "Yahoo NFL"
+   ],
+   "members": [
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Bills vs. Bears in Week 15 should bring plenty of fireworks"
+    ],
+    [
+     "Sports Business Journal",
+     "media",
+     "Bills-Bears leads Week 15 slate of ticket prices"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Five Key Things to Know About Bears vs. Bills in Week 15"
+    ],
+    [
+     "NFL.com",
+     "nfl",
+     "How will Chicago Bears fare vs. Buffalo Bills? | 'The NFL Report'"
+    ],
+    [
+     "Buffalo News",
+     "nfl",
+     "Four keys for the Buffalo Bills to beat the Chicago Bears"
+    ],
+    [
+     "The Athletic",
+     "nfl",
+     "Ben Johnson is dominant ATS, but that doesn\u2019t make the Bears an auto-bet vs. Bills"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Ben Johnson is dominant ATS, but that doesn\u2019t make the Bears an auto-bet vs. Bills"
+    ],
+    [
+     "The Arkansas Democrat-Gazette",
+     "nfl",
+     "Bears coach sees similarities in Bills offense and his own"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Greg Rousseau Apparently 'Good to Go' for Bills vs. Bears on Saturday, But Should He?"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Greg Rousseau Apparently 'Good to Go' for Bills vs. Bears on Saturday, But Should He?"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "5 Bills to watch vs. Bears"
+    ],
+    [
+     "Chicago Sun-Times",
+     "nfl",
+     "Both sides are happy post-trade, but don't forget Bills WR DJ Moore's 'immense' value to Bears"
+    ],
+    [
+     "Chicago Sun-Times",
+     "nfl",
+     "The Bears see a lot of themselves in the Bills \u2014 now they must surpass them"
+    ]
+   ]
+  },
+  {
    "title": "Rangers blow chances in loss to Predators as any momentum from signature win slips away",
    "sport": "nhl",
    "n": 7,
-   "score": 17.9,
+   "score": 17.3,
    "sources": [
     "CBS Sports",
     "NHL.com",
@@ -3671,10 +3938,74 @@
    ]
   },
   {
+   "title": "Thomas M\u00fcller celebrates 36th career title with Vancouver's MLS Cup",
+   "sport": "soccer",
+   "n": 4,
+   "score": 17.2,
+   "sources": [
+    "Diario AS",
+    "ESPN",
+    "MLSsoccer.com",
+    "The New York Times"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "soccer",
+     "Thomas M\u00fcller celebrates 36th career title with Vancouver's MLS Cup"
+    ],
+    [
+     "ESPN",
+     "soccer",
+     "Thomas M\u00fcller celebrates 36th career title with Vancouver's MLS Cup"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "With Whitecaps on brink of MLS Cup title, M\u00fcller says Vancouver relocation threat \u2018hurts\u2019 - The Athl"
+    ],
+    [
+     "MLSsoccer.com",
+     "soccer",
+     "Thomas M\u00fcller becomes fourth MLS Cup & World Cup champion"
+    ],
+    [
+     "Diario AS",
+     "soccer",
+     "Thomas M\u00fcller keeps his promise as Vancouver makes MLS history"
+    ]
+   ]
+  },
+  {
    "title": "Unclear If Commanders WR Brandon Aiyuk Will Play In 2026",
    "sport": "nfl",
    "n": 7,
-   "score": 17.8,
+   "score": 17.2,
    "sources": [
     "Bleacher Report",
     "CBS NFL",
@@ -3748,168 +4079,91 @@
    ]
   },
   {
-   "title": "What Curt Cignetti said after BYU defeated Indiana in the College Football Playoff",
-   "sport": "cfb",
-   "n": 6,
-   "score": 17.8,
-   "sources": [
-    "Bleacher Report",
-    "CBS College Football",
-    "CBS Sports",
-    "ESPN",
-    "The New York Times",
-    "Yahoo College Football",
-    "Yahoo Sports",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "cfb",
-     "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff"
-    ],
-    [
-     "Yahoo Sports",
-     "cfb",
-     "\u201cThis Is Disgusting Behavior,\u201d \u201cGoing To Regret Doing That\u201d: CFB Fans Rip BYU Crowd for Throwing Obj"
-    ],
-    [
-     "Yahoo Sports",
-     "cfb",
-     "What Curt Cignetti said after BYU defeated Indiana in the College Football Playoff"
-    ],
-    [
-     "CBS Sports",
-     "cfb",
-     "What's next for Indiana after devastating CFP loss to BYU? Curt Cignetti faces rebuilding golden gen"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff"
-    ],
-    [
-     "ESPN",
-     "cfb",
-     "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "BYU got the home College Football Playoff game over Indiana. What\u2019s it worth?"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "BYU got the home College Football Playoff game over Indiana. What\u2019s it worth?"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "BYU got the home College Football Playoff game over Indiana. What\u2019s it worth?"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "BYU got the home College Football Playoff game over Indiana. What\u2019s it worth?"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "BYU got the home College Football Playoff game over Indiana. What\u2019s it worth?"
-    ],
-    [
-     "CBS College Football",
-     "cfb",
-     "What's next for Indiana after devastating CFP loss to BYU? Curt Cignetti faces rebuilding golden gen"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "What Curt Cignetti said after BYU defeated Indiana in the College Football Playoff"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "BYU just defeated Indiana in the College Football Playoff. Here\u2019s how social media reacted"
-    ],
-    [
-     "Yahoo College Football",
-     "cfb",
-     "How to buy Georgia vs BYU College Football Playoff tickets"
-    ]
-   ]
-  },
-  {
-   "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
+   "title": "Luka Doncic, Austin Reaves keep working magic vs Timberwolves",
    "sport": "nba",
    "n": 8,
-   "score": 17.7,
+   "score": 17.1,
    "sources": [
-    "ClutchPoints",
-    "Eurohoops",
+    "HoopsHype",
+    "Newsday",
+    "Orange County Register",
     "Reuters",
-    "San Antonio Express-News",
+    "San Francisco Chronicle",
     "Sports Illustrated",
-    "TSN",
-    "The Washington Post",
-    "Yahoo NBA"
+    "Sportsnet",
+    "Yahoo NBA",
+    "Yahoo Sports"
    ],
    "members": [
-    [
-     "Yahoo NBA",
-     "nba",
-     "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Tiago Splitter receives warm welcome from Spurs fans during return to San Antonio"
-    ],
-    [
-     "Eurohoops",
-     "nba",
-     "Barcelona\u2019s Juan Nunez fits San Antonio Spurs future plans"
-    ],
-    [
-     "The Washington Post",
-     "nba",
-     "Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Powell\u2019s 24 points helps Bulls hold off Wembanyama, Harper for victory to snap Spurs\u2019 streak"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Spurs Can\u2019t Respond to Bulls in Final Minute, Despite Harper\u2019s Heroics"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Spurs Can\u2019t Respond to Bulls in Final Minute, Despite Harper\u2019s Heroics"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "\u00a1Dupla imparable! Doncic y Reaves destrozan a Minnesota; Spurs caen ante Bulls"
-    ],
     [
      "Reuters",
      "nba",
-     "Norman Powell\u2019s late heroics lift Bulls past Spurs"
+     "Luka Doncic (42), Austin Reaves (35) carry Lakers past Timberwolves"
     ],
     [
-     "San Antonio Express-News",
+     "Yahoo NBA",
      "nba",
-     "3 Takeaways as \"drowsy\" Spurs lose to Bulls"
+     "Luka Don\u010di\u0107 and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point game"
     ],
     [
-     "San Antonio Express-News",
+     "Yahoo NBA",
      "nba",
-     "Bulls visit reminds Spurs how fortunate they are to have Billy Donovan on staff"
+     "Luka Doncic, Austin Reaves keep working magic vs Timberwolves"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Luka Doncic and Austin Reaves shine as Lakers sweep two-game Timberwolves test"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Lakers receive positive Luka Doncic injury update against Timberwolves"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "They combined for 77 points (Doncic with 42, Reaves with 35) in their 131-116 win over the Timberwol"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Luka Don\u010di\u0107 and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point game"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Lakers Reveal Luka Doncic\u2019s Status for Second Straight Timberwolves Showdown"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Luka Don\u010di\u0107 and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point game"
+    ],
+    [
+     "Sportsnet",
+     "nba",
+     "NBA Roundup: Luka Doncic scores 42 as Lakers beat Timberwolves"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Luka Doncic scores 42 as Lakers beat Timberwolves 131-116"
+    ],
+    [
+     "Newsday",
+     "nba",
+     "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense"
+    ],
+    [
+     "Orange County Register",
+     "nba",
+     "Doncic, Reaves dominate again as Lakers sweep 2 in Minnesota"
     ]
    ]
   },
@@ -3917,11 +4171,10 @@
    "title": "Lions-Vikings rematch: Can Detroit use the same offensive formula from its Week 8 victory? - The Athletic",
    "sport": "nfl",
    "n": 9,
-   "score": 17.4,
+   "score": 16.9,
    "sources": [
     "Athlon Sports",
     "CBS NFL",
-    "Charlotte Observer",
     "NBC News",
     "NFL.com",
     "Raleigh News & Observer",
@@ -3995,282 +4248,429 @@
     [
      "The Detroit News",
      "nfl",
+     "Vikings QB Kirk Cousins is 'familiar foe' to Lions but presents new challenge"
+    ],
+    [
+     "The Detroit News",
+     "nfl",
      "No Van Ginkel, no problem: Lions still wary of Vikings defense"
     ],
     [
      "CBS NFL",
      "nfl",
      "Vikings vs. Lions: How Jared Goff can overcome Brian Flores' blitz-heavy defense in pivotal NFC Nort"
-    ],
-    [
-     "Charlotte Observer",
-     "nfl",
-     "Vikings QB Kirk Cousins is 'familiar foe' to Lions but presents new challenge"
     ]
    ]
   },
   {
-   "title": "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs",
-   "sport": "cfb",
+   "title": "Blackhawks Snap Six-Game Slide, Beating Senators 5-1 In Germany",
+   "sport": "nhl",
    "n": 8,
-   "score": 17.2,
+   "score": 16.7,
    "sources": [
-    "247Sports",
-    "AL.com",
-    "Fort Worth Star-Telegram",
-    "Southeastern Conference",
-    "Sporting News",
-    "The Athletic",
-    "The New York Times",
-    "Yahoo College Football",
-    "theScore"
+    "CBS Sports",
+    "Chicago Sun-Times",
+    "Chicago Tribune",
+    "Globe and Mail",
+    "Reuters",
+    "Sportsnet",
+    "TSN",
+    "Yahoo NHL"
    ],
    "members": [
     [
-     "The Athletic",
-     "cfb",
-     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs"
+     "Reuters",
+     "nhl",
+     "Blackhawks end slide, beat Sens to open 2-game set in Germany"
     ],
     [
-     "The New York Times",
-     "cfb",
-     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
+     "Yahoo NHL",
+     "nhl",
+     "Blackhawks Snap Six-Game Slide, Beating Senators 5-1 In Germany"
     ],
     [
-     "The New York Times",
-     "cfb",
-     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
+     "Yahoo NHL",
+     "nhl",
+     "Blackhawks Take Down Senators In D\u00fcsseldorf, Snap Six-Game Losing Streak"
     ],
     [
-     "The New York Times",
-     "other",
-     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
+     "CBS Sports",
+     "nhl",
+     "Blackhawks snap six-game skid with 5-1 win over Senators in Germany"
     ],
     [
-     "The New York Times",
-     "cfb",
-     "BYU humbles Curt Cignetti\u2019s Indiana in CFP first round to knock out last season\u2019s champs - The Athle"
+     "Chicago Tribune",
+     "nhl",
+     "Chicago Blackhawks win Germany opener 5-1 behind Oliver Moore\u2019s 1st career 2-goal game to snap 6-gam"
     ],
     [
-     "Sporting News",
-     "cfb",
-     "Home cooked: Curt Cignetti, Indiana out of arguments after first-round CFP loss to BYU"
+     "Yahoo NHL",
+     "nhl",
+     "Blackhawks beat Senators 5-1 in Dusseldorf as Oliver Moore scores twice"
     ],
     [
-     "Sporting News",
-     "cfb",
-     "BYU fans boo, hurl 'stick of butter' at Indiana coach Curt Cignetti prior to first-round CFP game"
+     "TSN",
+     "nhl",
+     "Moore scores twice as Blackhawks beat Senators in Germany"
     ],
     [
-     "Yahoo College Football",
-     "cfb",
-     "Big 12 claps back at Curt Cignetti after BYU takes down Indiana in CFP"
+     "Globe and Mail",
+     "nhl",
+     "Blackhawks beat Senators 5-1 in Germany"
     ],
     [
-     "Yahoo College Football",
-     "cfb",
-     "Curt Cignetti gives BYU credit for \u2018outplaying\u2019 Indiana"
+     "Yahoo NHL",
+     "nhl",
+     "Blackhawks spoil Senators star Tim Stutzle's homecoming in Germany"
     ],
     [
-     "Yahoo College Football",
-     "cfb",
-     "BYU makes Big 12 history with CFP win over Indiana"
+     "Sportsnet",
+     "nhl",
+     "Blackhawks spoil Stutzle\u2019s homecoming, beat Senators in Germany"
     ],
     [
-     "Yahoo College Football",
-     "cfb",
-     "\u2018The Officials Have It Out for (Curt) Cignetti\u2019 \u2014 Ex-LSU DT Suggests Indiana HC Faced Retaliation vs"
+     "TSN",
+     "nhl",
+     "Blackhawks spoil Stutzle\u2019s homecoming, beating Senators in Germany"
     ],
     [
-     "247Sports",
-     "cfb",
-     "CFP First Round: Expectations for Indiana at BYU"
+     "Chicago Sun-Times",
+     "nhl",
+     "Blackhawks dominate Senators by implementing lessons from practice this week"
     ],
     [
-     "AL.com",
-     "cfb",
-     "BYU takes down defending national champion Indiana in CFP opener"
+     "Yahoo NHL",
+     "nhl",
+     "Moore\u2019s 2 goals power Blackhawks to a 5-1 win over Senators in Germany, snapping a 6-game skid"
     ],
     [
-     "Southeastern Conference",
-     "cfb",
-     "Unanimous picks on who's going to win in the first round of the CFP"
+     "Yahoo NHL",
+     "nhl",
+     "Line Combinations: Senators And Blackhawks Align Their Chess Pieces For Battle In Germany"
     ],
     [
-     "Fort Worth Star-Telegram",
-     "cfb",
-     "Thomas Castellanos situation takes another turn before CFP first round"
+     "Yahoo NHL",
+     "nhl",
+     "Senators Get Back To Work Against 31st-Place Blackhawks Friday Afternoon in Germany"
     ]
    ]
   },
   {
-   "title": "Ted Cruz blocks Valkyries WNBA championship resolution",
+   "title": "Jayson Tatum, Celtics beat Utah Jazz to extend 8-game win streak",
    "sport": "nba",
-   "n": 11,
-   "score": 17.1,
+   "n": 8,
+   "score": 16.5,
    "sources": [
-    "ABC7 Bay Area",
-    "CNN",
-    "NBC News",
-    "People.com",
-    "Revolt TV",
-    "San Antonio Express-News",
-    "The San Francisco Standard",
-    "The South Shore Press",
-    "USA Today",
-    "Variety",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "NBC News",
-     "nba",
-     "Sen. Ted Cruz blocks WNBA championship resolution for \u2018advancing DEI\u2019"
-    ],
-    [
-     "People.com",
-     "nba",
-     "Ted Cruz Blocked Resolution to Honor WNBA\u2019s Golden State Valkyries After Their First Championship Wi"
-    ],
-    [
-     "San Antonio Express-News",
-     "nba",
-     "Ted Cruz blocks bill honoring WNBA team over language 'advancing DEI'"
-    ],
-    [
-     "ABC7 Bay Area",
-     "nba",
-     "Ted Cruz blocks Valkyries WNBA championship resolution"
-    ],
-    [
-     "Variety",
-     "nba",
-     "Ted Cruz Blocks Senate Resolution to Honor WNBA Valkyries Champion Team, Complaining It Was 'Advanci"
-    ],
-    [
-     "The San Francisco Standard",
-     "other",
-     "Ted Cruz blocks Senate celebration of Valkyries\u2019 championship"
-    ],
-    [
-     "Revolt TV",
-     "nba",
-     "Google names Valkyries WNBA's top trending team after Ted Cruz block"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Ted Cruz objects to resolution honoring Valkyries' WNBA championship for 'language advancing DEI'"
-    ],
-    [
-     "USA Today",
-     "nba",
-     "Senator blocks celebration of Calif. WNBA team over 'language advancing DEI'"
-    ],
-    [
-     "CNN",
-     "nba",
-     "Ted Cruz blocks WNBA championship team resolution in unusual move to jab at Adam Schiff"
-    ],
-    [
-     "The South Shore Press",
-     "nba",
-     "Ted Cruz Blocks Senate Honor for WNBA Champion Valkyries Over DEI Language"
-    ],
-    [
-     "NBC News",
-     "nba",
-     "Sen. Ted Cruz blocks WNBA championship resolution for \u2018advancing DEI\u2019"
-    ]
-   ]
-  },
-  {
-   "title": "Texas Tech QB Thomas Castellanos cleared to play vs. Miami after new ruling",
-   "sport": "cfb",
-   "n": 9,
-   "score": 16.9,
-   "sources": [
-    "AL.com",
-    "College Football Network",
+    "Boston Globe Sports",
+    "Boston Herald",
+    "ClutchPoints",
     "Deseret News",
-    "Fox News",
-    "Houston Chronicle",
-    "Orlando Sentinel",
-    "SB Nation",
-    "Sportico",
-    "Sun Sentinel",
-    "Yahoo College Football"
+    "Reuters",
+    "Sports Illustrated",
+    "TSN",
+    "Yahoo NBA"
    ],
    "members": [
     [
-     "Sportico",
-     "media",
-     "NCAA Not Giving Up in Texas Tech QB Eligibility\u00a0Fight"
+     "Reuters",
+     "nba",
+     "Jayson Tatum, Celtics pour it in from 3 to cruise past Jazz"
     ],
     [
-     "Sportico",
-     "media",
-     "Texas Tech QB Sues NCAA in Home Venue to Keep CFP Hopes\u00a0Alive"
+     "Yahoo NBA",
+     "nba",
+     "Jayson Tatum, Celtics beat Utah Jazz to extend 8-game win streak"
     ],
     [
-     "Yahoo College Football",
-     "cfb",
-     "\"Disgusting\u2026Awful\": ESPN's Stephen A. Smith Accuses NCAA of \"Vile\" Motives Behind Banning Thomas Cas"
+     "Boston Globe Sports",
+     "nba",
+     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
     ],
     [
-     "AL.com",
-     "other",
-     "NCAA seeking emergency order to keep Texas Tech QB off field"
+     "Boston Globe Sports",
+     "nba",
+     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
     ],
     [
-     "College Football Network",
-     "cfb",
-     "\u201cPatrick Mahomes Named Texas Tech\u2019s Starting QB At Miami\u201d: Insider Shares Hilarious Response to NCAA"
+     "Boston Globe Sports",
+     "nba",
+     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
     ],
     [
-     "SB Nation",
-     "cfb",
-     "Texas Tech QB Thomas Castellanos cleared to play vs. Miami after new ruling"
+     "Boston Globe Sports",
+     "nba",
+     "Jayson Tatum, Celtics pour it on Jazz from deep to extend winning streak to eight games"
     ],
     [
-     "Houston Chronicle",
-     "cfb",
-     "Castellanos' TRO is only appropriate way for Texas Tech to enter CFP after year of QB turmoil"
-    ],
-    [
-     "Sun Sentinel",
-     "other",
-     "Texas Tech QB Castellanos has eligibility restored for Miami playoff game"
-    ],
-    [
-     "Sun Sentinel",
-     "other",
-     "Texas Tech\u2019s Castellanos sues to restore eligibility, seeks $1 million in damages before Miami game"
-    ],
-    [
-     "Orlando Sentinel",
-     "other",
-     "Texas Tech\u2019s Castellanos sues to restore eligibility, seeks $1 million in damages before Miami game"
-    ],
-    [
-     "Orlando Sentinel",
-     "other",
-     "Texas Tech\u2019s Thomas Castellanos eligibility restored before Miami playoff game"
-    ],
-    [
-     "Orlando Sentinel",
-     "other",
-     "Texas Tech QB Castellanos files lawsuit asking court to restore eligibility before playoff game"
+     "TSN",
+     "nba",
+     "Tatum scores 35, Celtics hit season-high 28 three-pointers in rout of Jazz"
     ],
     [
      "Deseret News",
-     "cfb",
-     "NCAA asks appeals court to set aside order allowing Texas Tech QB Castellanos to play in CFP game"
+     "nba",
+     "Tatum scores 35, Celtics hit season-high 28 3-pointers in 144-129 rout of Jazz"
     ],
     [
-     "Fox News",
-     "cfb",
-     "Michael Irvin weighs in on Texas Tech's QB controversy before CFP game against Miami: 'Rules are the"
+     "Boston Herald",
+     "nba",
+     "Celtics flirt with NBA 3-point record in dominant win over Jazz"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "3 Observations From Utah Jazz's Double-Digit Road Loss to Celtics"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "3 Observations From Utah Jazz's Double-Digit Road Loss to Celtics"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Celtics HC Joe Mazzulla opens up mindset behind 3-point shooting bonanza vs. Jazz"
+    ],
+    [
+     "Boston Herald",
+     "nba",
+     "Two key Celtics return vs. Jazz; emerging wing gets rest day"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Recent History Shows Jazz's Will Hardy Has Struggled vs. Celtics"
+    ]
+   ]
+  },
+  {
+   "title": "Islanders 3, Golden Knights 2 (OT): Capping off the road trip with a win",
+   "sport": "nhl",
+   "n": 7,
+   "score": 16.4,
+   "sources": [
+    "Las Vegas Review-Journal",
+    "NHL.com",
+    "Newsday",
+    "Reuters",
+    "Sportsnet",
+    "TSN",
+    "Yahoo NHL"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "nhl",
+     "Mathew Barzal lifts Islanders past Golden Knights in OT"
+    ],
+    [
+     "NHL.com",
+     "nhl",
+     "Islanders at Golden Knights projected lineups"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Islanders 3, Golden Knights 2 (OT): Capping off the road trip with a win"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Barzal scores in overtime to lift the Islanders past the Golden Knights, 3-2"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Islanders get much-needed grit, heroics to take thrilling overtime win over Golden Knights"
+    ],
+    [
+     "Yahoo NHL",
+     "nhl",
+     "Golden Knights Welcome Islanders to Vegas as Ben Hutton Faces Former Team"
+    ],
+    [
+     "Sportsnet",
+     "nhl",
+     "Islanders\u2019 Barzal scores overtime winner against Golden Knights"
+    ],
+    [
+     "Sportsnet",
+     "nhl",
+     "Penguins\u2019 Karlsson scores overtime winner vs. Kraken"
+    ],
+    [
+     "TSN",
+     "nhl",
+     "Barzal scores in overtime to lift Islanders past Golden Knighs"
+    ],
+    [
+     "Newsday",
+     "nhl",
+     "Islanders beat Golden Knights in overtime on Mathew Barzal's goal"
+    ],
+    [
+     "Las Vegas Review-Journal",
+     "nhl",
+     "Golden Knights lose again in OT, fall to Islanders"
+    ]
+   ]
+  },
+  {
+   "title": "Hornets hit 23 3-pointers to beat Thunder for fourth straight win",
+   "sport": "nba",
+   "n": 6,
+   "score": 16.3,
+   "sources": [
+    "ESPN",
+    "NBA.com",
+    "Reuters",
+    "Sports Illustrated",
+    "TSN",
+    "The Oklahoman"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nba",
+     "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Hornets hit 23 3-pointers to beat Thunder for fourth straight win"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Hornets get huge game from bench, top Thunder to extend streak"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Hornets Extend Win Streak, Defeat Shai, Thunder Behind Big Grayson Allen Night"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Oklahoma City Thunder vs Charlotte Hornets Dec 18, 2026 Play-by-Play"
+    ],
+    [
+     "The Oklahoman",
+     "nba",
+     "Oklahoma City Thunder vs. Sacramento Kings"
+    ],
+    [
+     "The Oklahoman",
+     "nba",
+     "The Oklahoman Events - Memphis Grizzlies at Oklahoma City Thunder"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Hornets Announce Starting Lineup Ahead of Winning Streak Test Against Thunder"
+    ]
+   ]
+  },
+  {
+   "title": "Wisconsin Volleyball Falls to Pitt in 2026 NCAA Final Four",
+   "sport": "other",
+   "n": 10,
+   "score": 16.0,
+   "sources": [
+    "247Sports",
+    "Atlantic Coast Conference",
+    "Channel 3000",
+    "Fort Worth Star-Telegram",
+    "Just Women's Sports",
+    "Lexington Herald Leader",
+    "Orange County Register",
+    "PennLive",
+    "Raleigh News & Observer",
+    "STLtoday.com",
+    "Sacramento Bee",
+    "Sports Business Journal",
+    "The Courier-Journal"
+   ],
+   "members": [
+    [
+     "Sports Business Journal",
+     "media",
+     "NCAA Volleyball Final Four sets indoor crowd record as Pitt, Louisville head to title game"
+    ],
+    [
+     "Just Women's Sports",
+     "other",
+     "Wisconsin Volleyball Falls to Pitt in 2026 NCAA Final Four"
+    ],
+    [
+     "Just Women's Sports",
+     "other",
+     "Pitt & Louisville Book NCAA Volleyball Final, Guarantee 1st-Time Champion"
+    ],
+    [
+     "Atlantic Coast Conference",
+     "other",
+     "Pitt Downs Wisconsin, Advances to NCAA Women\u2019s Volleyball National Championship Match"
+    ],
+    [
+     "Atlantic Coast Conference",
+     "other",
+     "Louisville Sweeps Penn State, Advances to 2026 NCAA Women\u2019s Volleyball National Championship Match"
+    ],
+    [
+     "247Sports",
+     "other",
+     "WATCH: Louisville, Pitt visit media ahead of NCAA Volleyball Championship"
+    ],
+    [
+     "Channel 3000",
+     "other",
+     "Young Wisconsin volleyball team turns Final Four loss into motivation"
+    ],
+    [
+     "Just Women's Sports",
+     "other",
+     "Wisconsin Volleyball Falls to Pitt in 2026 NCAA Final Four"
+    ],
+    [
+     "Just Women's Sports",
+     "other",
+     "Pitt & Louisville Book NCAA Volleyball Final, Guarantee 1st-Time Champion"
+    ],
+    [
+     "STLtoday.com",
+     "other",
+     "Pitt volleyball and Olivia Babcock finally break Final Four curse"
+    ],
+    [
+     "The Courier-Journal",
+     "other",
+     "Louisville represents more than just Cards in NCAA volleyball final"
+    ],
+    [
+     "The Courier-Journal",
+     "other",
+     "NCAA volleyball, UofL Cardinals press conference after Final Four win"
+    ],
+    [
+     "Raleigh News & Observer",
+     "other",
+     "NCAA volleyball sets indoor and national semifinal attendance records"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "other",
+     "NCAA volleyball sets indoor and national semifinal attendance records"
+    ],
+    [
+     "Orange County Register",
+     "other",
+     "NCAA Women\u2019s Volleyball: No. 1 seeds Pittsburgh, Louisville reach final"
     ]
    ]
   },
@@ -4278,7 +4678,7 @@
    "title": "Ricardo Juncos exits as JHR rebrands to Hollinger Motorsport under Brad Hollinger",
    "sport": "other",
    "n": 8,
-   "score": 16.5,
+   "score": 16.0,
    "sources": [
     "AutoRacing1.com",
     "Forbes",
@@ -4338,88 +4738,10 @@
    ]
   },
   {
-   "title": "Bills vs. Bears in Week 15 should bring plenty of fireworks",
-   "sport": "nfl",
-   "n": 7,
-   "score": 16.1,
-   "sources": [
-    "Buffalo News",
-    "Chicago Sun-Times",
-    "NFL.com",
-    "Sports Business Journal",
-    "Sports Illustrated",
-    "The Athletic",
-    "The New York Times",
-    "Yahoo NFL"
-   ],
-   "members": [
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Bills vs. Bears in Week 15 should bring plenty of fireworks"
-    ],
-    [
-     "Sports Business Journal",
-     "media",
-     "Bills-Bears leads Week 15 slate of ticket prices"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Five Key Things to Know About Bears vs. Bills in Week 15"
-    ],
-    [
-     "NFL.com",
-     "nfl",
-     "How will Chicago Bears fare vs. Buffalo Bills? | 'The NFL Report'"
-    ],
-    [
-     "Buffalo News",
-     "nfl",
-     "Four keys for the Buffalo Bills to beat the Chicago Bears"
-    ],
-    [
-     "The Athletic",
-     "nfl",
-     "Ben Johnson is dominant ATS, but that doesn\u2019t make the Bears an auto-bet vs. Bills"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Ben Johnson is dominant ATS, but that doesn\u2019t make the Bears an auto-bet vs. Bills"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Greg Rousseau Apparently 'Good to Go' for Bills vs. Bears on Saturday, But Should He?"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Greg Rousseau Apparently 'Good to Go' for Bills vs. Bears on Saturday, But Should He?"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "5 Bills to watch vs. Bears"
-    ],
-    [
-     "Chicago Sun-Times",
-     "nfl",
-     "Both sides are happy post-trade, but don't forget Bills WR DJ Moore's 'immense' value to Bears"
-    ],
-    [
-     "Chicago Sun-Times",
-     "nfl",
-     "The Bears see a lot of themselves in the Bills \u2014 now they must surpass them"
-    ]
-   ]
-  },
-  {
    "title": "Mackenzie Blackwood Out Several Weeks After Ankle Surgery",
    "sport": "nhl",
    "n": 8,
-   "score": 15.6,
+   "score": 15.0,
    "sources": [
     "Daily Faceoff",
     "NHL Trade Rumors",
@@ -4474,10 +4796,86 @@
    ]
   },
   {
+   "title": "Whitecaps\u2019 Mathias Laborda named MLS Cup MVP",
+   "sport": "soccer",
+   "n": 6,
+   "score": 14.9,
+   "sources": [
+    "AP News",
+    "Globe and Mail",
+    "Reuters",
+    "Sportsnet",
+    "The Seattle Times",
+    "Toronto Star"
+   ],
+   "members": [
+    [
+     "AP News",
+     "soccer",
+     "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup"
+    ],
+    [
+     "Reuters",
+     "soccer",
+     "Whitecaps defeat Revolution to capture first MLS Cup title"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup"
+    ],
+    [
+     "Sportsnet",
+     "soccer",
+     "Whitecaps lift MLS Cup trophy after clean-sheet win over Revolution"
+    ],
+    [
+     "Sportsnet",
+     "soccer",
+     "Whitecaps\u2019 Mathias Laborda named MLS Cup MVP"
+    ],
+    [
+     "Globe and Mail",
+     "soccer",
+     "Laborda scores winner as Whitecaps top Revolution to win MLS Cup"
+    ],
+    [
+     "The Seattle Times",
+     "soccer",
+     "Math\u00edas Laborda scores as Whitecaps top Revolution for first MLS Cup"
+    ],
+    [
+     "Toronto Star",
+     "soccer",
+     "Laborda scores winner as Whitecaps top Revolution to win franchise\u2019s first MLS Cup"
+    ]
+   ]
+  },
+  {
    "title": "Sengun has 25 points, seven assists as Rockets rout Grizzlies",
    "sport": "nba",
    "n": 6,
-   "score": 15.3,
+   "score": 14.8,
    "sources": [
     "Fort Worth Star-Telegram",
     "NBA.com",
@@ -4538,7 +4936,7 @@
    "title": "IPL vs PSL: The battle for cricket\u2019s biggest stars",
    "sport": "other",
    "n": 5,
-   "score": 15.3,
+   "score": 14.7,
    "sources": [
     "Al Jazeera",
     "ESPN",
@@ -4575,267 +4973,42 @@
    ]
   },
   {
-   "title": "Achiuwa, Sabonis double-doubles power Kings to win over Pelicans",
-   "sport": "nba",
-   "n": 6,
-   "score": 15.3,
-   "sources": [
-    "HoopsHype",
-    "NOLA.com",
-    "Reuters",
-    "Sports Illustrated",
-    "TSN",
-    "The Washington Post"
-   ],
-   "members": [
-    [
-     "The Washington Post",
-     "nba",
-     "Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Kings Expose Pelicans' Biggest Weaknesses in 123-112 Loss"
-    ],
-    [
-     "HoopsHype",
-     "nba",
-     "Domantas Sabonis posts monster double-double in win over Pelicans"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Kings Expose Pelicans' Biggest Weaknesses in 123-112 Loss"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Achiuwa, Sabonis double-doubles power Kings to win over Pelicans"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Three Takeaways From The Kings' Encouraging Win Over The Pelicans"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Three Takeaways From The Kings' Encouraging Win Over The Pelicans"
-    ],
-    [
-     "NOLA.com",
-     "nba",
-     "Kings get three triple-doubles to beat Pelicans for the first time in four tries"
-    ],
-    [
-     "Reuters",
-     "nba",
-     "Led by Zach LaVine's 24 points, Kings defeat Pelicans for rare win"
-    ]
-   ]
-  },
-  {
-   "title": "Watch: CE Europa players erupt in celebration after drawing Real Madrid in Copa del Rey",
-   "sport": "soccer",
+   "title": "Full return for ex-LIV players Koepka, Stenson at PNC Championship",
+   "sport": "other",
    "n": 5,
-   "score": 15.2,
+   "score": 14.6,
    "sources": [
-    "Diario AS",
     "ESPN",
-    "Goal.com",
-    "Yahoo Soccer",
-    "Yahoo Sports",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "soccer",
-     "Real Madrid drawn against giant killers Europa in Copa del Rey round of 16"
-    ],
-    [
-     "Yahoo Sports",
-     "soccer",
-     "Watch: CE Europa players erupt in celebration after drawing Real Madrid in Copa del Rey"
-    ],
-    [
-     "ESPN",
-     "soccer",
-     "Real Madrid drawn against giant killers Europa in Copa del Rey round of 16"
-    ],
-    [
-     "Yahoo Soccer",
-     "soccer",
-     "Watch: CE Europa players erupt in celebration after drawing Real Madrid in Copa del Rey"
-    ],
-    [
-     "Goal.com",
-     "soccer",
-     "Jose Mourinho's Real Madrid handed giant-killing trap against CE Europa as Barcelona and Atletico Ma"
-    ],
-    [
-     "Diario AS",
-     "soccer",
-     "Who are CE Europa, Real Madrid\u2019s fourth round Copa del Rey opponents?"
-    ],
-    [
-     "Diario AS",
-     "soccer",
-     "Compare: Real Madrid and CE Europa"
-    ],
-    [
-     "Diario AS",
-     "soccer",
-     "Compare: Real Madrid and Avila"
-    ],
-    [
-     "Yardbarker",
-     "soccer",
-     "Real Avila 1-3 Real Madrid: Match review | Copa Del Rey"
-    ]
-   ]
-  },
-  {
-   "title": "Luka Doncic, Austin Reaves keep working magic vs Timberwolves",
-   "sport": "nba",
-   "n": 7,
-   "score": 15.1,
-   "sources": [
-    "Newsday",
-    "Orange County Register",
-    "Reuters",
-    "San Francisco Chronicle",
-    "Sports Illustrated",
-    "Sportsnet",
-    "Yahoo NBA",
+    "Orlando Sentinel",
+    "TSN",
+    "The Washington Post",
     "Yahoo Sports"
    ],
    "members": [
     [
-     "Reuters",
-     "nba",
-     "Luka Doncic (42), Austin Reaves (35) carry Lakers past Timberwolves"
+     "The Washington Post",
+     "other",
+     "Full return for Koepka and Stenson. The former LIV players are at the PNC Championship"
     ],
     [
-     "Yahoo NBA",
-     "nba",
-     "Luka Don\u010di\u0107 and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point game"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Luka Doncic, Austin Reaves keep working magic vs Timberwolves"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Luka Doncic and Austin Reaves shine as Lakers sweep two-game Timberwolves test"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Lakers receive positive Luka Doncic injury update against Timberwolves"
+     "ESPN",
+     "other",
+     "Former LIV players Brooks Koepka, Henrik Stenson tee off at PNC Championship"
     ],
     [
      "Yahoo Sports",
      "other",
-     "Luka Don\u010di\u0107 and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point game"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Lakers Reveal Luka Doncic\u2019s Status for Second Straight Timberwolves Showdown"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Luka Don\u010di\u0107 and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point game"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "NBA Roundup: Luka Doncic scores 42 as Lakers beat Timberwolves"
-    ],
-    [
-     "San Francisco Chronicle",
-     "nba",
-     "Luka Doncic scores 42 as Lakers beat Timberwolves 131-116"
-    ],
-    [
-     "Newsday",
-     "nba",
-     "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense"
-    ],
-    [
-     "Orange County Register",
-     "nba",
-     "Doncic, Reaves dominate again as Lakers sweep 2 in Minnesota"
-    ]
-   ]
-  },
-  {
-   "title": "Hornets hit 23 3-pointers to beat Thunder for fourth straight win",
-   "sport": "nba",
-   "n": 5,
-   "score": 15.0,
-   "sources": [
-    "ESPN",
-    "Reuters",
-    "Sports Illustrated",
-    "TSN",
-    "The Oklahoman"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win"
+     "PNC Championship Tee Times 2026: Round One"
     ],
     [
      "TSN",
-     "nba",
-     "Hornets hit 23 3-pointers to beat Thunder for fourth straight win"
+     "other",
+     "Full return for ex-LIV players Koepka, Stenson at PNC Championship"
     ],
     [
-     "Reuters",
-     "nba",
-     "Hornets get huge game from bench, top Thunder to extend streak"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Hornets Extend Win Streak, Defeat Shai, Thunder Behind Big Grayson Allen Night"
-    ],
-    [
-     "The Oklahoman",
-     "nba",
-     "Jaylin Williams injury update: OKC Thunder forward exits early vs Charlotte Hornets"
-    ],
-    [
-     "The Oklahoman",
-     "nba",
-     "Isaiah Hartenstein injury update: Will OKC Thunder center return vs Charlotte Hornets?"
-    ],
-    [
-     "The Oklahoman",
-     "nba",
-     "Alex Caruso injury update: Will OKC Thunder guard return vs Hornets?"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Hornets Announce Starting Lineup Ahead of Winning Streak Test Against Thunder"
+     "Orlando Sentinel",
+     "other",
+     "Former LIV players Koepka, Stenson at Orlando\u2019s PNC Championship"
     ]
    ]
   },
@@ -4843,7 +5016,7 @@
    "title": "Martinez in negotiations to take over as US men\u2019s national team coach",
    "sport": "other",
    "n": 6,
-   "score": 14.9,
+   "score": 14.4,
    "sources": [
     "AP News",
     "Boston Globe Sports",
@@ -4891,50 +5064,10 @@
    ]
   },
   {
-   "title": "Full return for ex-LIV players Koepka, Stenson at PNC Championship",
-   "sport": "other",
-   "n": 5,
-   "score": 14.9,
-   "sources": [
-    "ESPN",
-    "Orlando Sentinel",
-    "TSN",
-    "The Washington Post",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "The Washington Post",
-     "other",
-     "Full return for Koepka and Stenson. The former LIV players are at the PNC Championship"
-    ],
-    [
-     "ESPN",
-     "other",
-     "Former LIV players Brooks Koepka, Henrik Stenson tee off at PNC Championship"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "PNC Championship Tee Times 2026: Round One"
-    ],
-    [
-     "TSN",
-     "other",
-     "Full return for ex-LIV players Koepka, Stenson at PNC Championship"
-    ],
-    [
-     "Orlando Sentinel",
-     "other",
-     "Former LIV players Koepka, Stenson at Orlando\u2019s PNC Championship"
-    ]
-   ]
-  },
-  {
    "title": "Pitt volleyball gets over semifinal hump, advances to first national championship",
    "sport": "other",
    "n": 6,
-   "score": 14.9,
+   "score": 14.4,
    "sources": [
     "CBS News",
     "PennLive",
@@ -4982,10 +5115,71 @@
    ]
   },
   {
+   "title": "Is there NFL football today? Saturday games, TV schedule, start times",
+   "sport": "nfl",
+   "n": 6,
+   "score": 14.4,
+   "sources": [
+    "Athlon Sports",
+    "Diario AS",
+    "Sacramento Bee",
+    "Sporting News",
+    "The Courier-Journal",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Is there NFL football today? Saturday games, TV schedule, start times"
+    ],
+    [
+     "Sporting News",
+     "nfl",
+     "NFL games on TV today: Full schedule, times, channels, live streams to watch Week 15 football"
+    ],
+    [
+     "Sporting News",
+     "nfl",
+     "What time are the NFL games today? Full TV schedule, channels, live streams for Saturday's Week 15 d"
+    ],
+    [
+     "Sporting News",
+     "cfb",
+     "What time are the College Football Playoff games today? Full TV schedule, channels, live streams for"
+    ],
+    [
+     "The Courier-Journal",
+     "cfb",
+     "What bowl games are today? Previewing the CFP and two college football bowls on Dec. 18"
+    ],
+    [
+     "Diario AS",
+     "nfl",
+     "Why are there NFL games on Saturday for Week 15?"
+    ],
+    [
+     "Diario AS",
+     "cfb",
+     "College football bowl games: Who plays today Friday Dec. 18? | Teams, times and matchups"
+    ],
+    [
+     "Athlon Sports",
+     "nfl",
+     "NFL Saturday Prop Bets: 3 Best Picks for Week 15 Saturday Football"
+    ],
+    [
+     "Sacramento Bee",
+     "nfl",
+     "NFL Week 15 Capsules (Saturday games)"
+    ]
+   ]
+  },
+  {
    "title": "Arizona State WR Reed Harris Declares For 2027 NFL Draft",
    "sport": "nfl",
    "n": 6,
-   "score": 14.8,
+   "score": 14.3,
    "sources": [
     "Athlon Sports",
     "ClutchPoints",
@@ -5033,311 +5227,80 @@
    ]
   },
   {
-   "title": "Broncos Ranked 35th in WCGA Preseason Poll",
-   "sport": "other",
-   "n": 8,
-   "score": 14.6,
-   "sources": [
-    "BYU Athletics",
-    "Boise State University Athletics",
-    "California Golden Bears Athletics",
-    "Clemson University Athletics",
-    "Gymnastics Now",
-    "KOMU 8",
-    "LSUsports.net",
-    "Michigan State University Athletics",
-    "Mizzou Athletics",
-    "Official Athletics Website",
-    "Oregon State University Athletics",
-    "Soonersports.com",
-    "UCLA Bruins",
-    "UKAthletics",
-    "University of Denver Athletics",
-    "University of North Carolina Athletics",
-    "Utah State University Athletics",
-    "adrianbulldogs.com",
-    "bwyellowjackets.com"
-   ],
-   "members": [
-    [
-     "UCLA Bruins",
-     "other",
-     "UCLA Gymnastics Ranked No. 5 in WCGA Preseason Coaches Poll - UCLA Bruins"
-    ],
-    [
-     "Mizzou Athletics",
-     "other",
-     "Gymnastics Ranked Ninth in WCGA Preseason Poll"
-    ],
-    [
-     "University of North Carolina Athletics",
-     "other",
-     "Gymnastics Ranked No. 20 In WCGA Preseason Poll"
-    ],
-    [
-     "Michigan State University Athletics",
-     "other",
-     "Gymnastics Ranked No. 17 in WCGA Preseason Poll"
-    ],
-    [
-     "Utah State University Athletics",
-     "other",
-     "Utah State Gymnastics Ranked No. 28 in WCGA Preseason Poll"
-    ],
-    [
-     "Official Athletics Website",
-     "other",
-     "Auburn gymnastics ranked No. 15 in WCGA Preseason Poll - Auburn Tigers"
-    ],
-    [
-     "University of Denver Athletics",
-     "other",
-     "Denver Picked 18th in WCGA Preseason Coaches\u2019 Poll"
-    ],
-    [
-     "Clemson University Athletics",
-     "other",
-     "Gymnastics Selected 12th in WCGA Preseason Coaches Poll"
-    ],
-    [
-     "Gymnastics Now",
-     "other",
-     "Oklahoma leads 2027 NCAA women\u2019s gymnastics preseason poll"
-    ],
-    [
-     "Soonersports.com",
-     "other",
-     "Sooners Top 2027 WCGA Preseason Coaches Poll"
-    ],
-    [
-     "LSUsports.net",
-     "other",
-     "LSU Gymnastics Ranked No. 2 in 2026 WCGA Preseason Coaches Poll"
-    ],
-    [
-     "Boise State University Athletics",
-     "other",
-     "Broncos Ranked 35th in WCGA Preseason Poll"
-    ],
-    [
-     "BYU Athletics",
-     "other",
-     "Cougars ranked No. 27 in 2027 WCGA Preseason Poll"
-    ],
-    [
-     "KOMU 8",
-     "other",
-     "Mizzou gymnastics ranked ninth in preseason poll"
-    ],
-    [
-     "Oregon State University Athletics",
-     "other",
-     "Beavers Ranked No. 22 in WCGA Preseason Poll"
-    ]
-   ]
-  },
-  {
-   "title": "Harper Murray and Bergen Reilly Back Olivia Babcock as Pitt Volleyball Star Speaks Out Against Online Abuse Du",
-   "sport": "other",
+   "title": "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title",
+   "sport": "nba",
    "n": 7,
-   "score": 14.5,
+   "score": 14.2,
    "sources": [
-    "Altoona Mirror",
-    "Audacy",
-    "College Football Network",
+    "CBS News",
+    "Click2Houston",
     "ESPN",
-    "Omaha World-Herald",
-    "Pittsburgh Post-Gazette",
-    "STLtoday.com"
+    "Fox News",
+    "People.com",
+    "PinkNews",
+    "Sports Business Journal"
    ],
    "members": [
     [
      "ESPN",
-     "other",
-     "Pitt's Babcock earns 3rd straight women's volleyball player of the year honor"
+     "nba",
+     "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title"
     ],
     [
      "ESPN",
-     "other",
-     "Pitt's Babcock earns 3rd straight women's volleyball player of the year honor"
+     "nba",
+     "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title"
     ],
     [
-     "Pittsburgh Post-Gazette",
-     "other",
-     "Pitt volleyball\u2019s Olivia Babcock makes history with her 3rd AVCA Player of the Year award"
-    ],
-    [
-     "Altoona Mirror",
-     "other",
-     "Pitt\u2019s Olivia Babcock named top volleyball player again"
-    ],
-    [
-     "Audacy",
-     "other",
-     "Pitt's Olivia Babcock Makes NCAA Volleyball History"
-    ],
-    [
-     "Pittsburgh Post-Gazette",
-     "other",
-     "Pitt volleyball\u2019s Olivia Babcock makes history with her 3rd AVCA Player of the Year award"
-    ],
-    [
-     "STLtoday.com",
-     "other",
-     "Pitt volleyball and Olivia Babcock finally break Final Four curse"
-    ],
-    [
-     "College Football Network",
-     "other",
-     "Harper Murray and Bergen Reilly Back Olivia Babcock as Pitt Volleyball Star Speaks Out Against Onlin"
-    ],
-    [
-     "Omaha World-Herald",
-     "other",
-     "Two Huskers are college volleyball's best at their positions. Pitt's Babcock makes history"
-    ]
-   ]
-  },
-  {
-   "title": "Islanders 3, Golden Knights 2 (OT): Capping off the road trip with a win",
-   "sport": "nhl",
-   "n": 6,
-   "score": 14.3,
-   "sources": [
-    "Las Vegas Review-Journal",
-    "NHL.com",
-    "Newsday",
-    "Reuters",
-    "Sportsnet",
-    "Yahoo NHL"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nhl",
-     "Mathew Barzal lifts Islanders past Golden Knights in OT"
-    ],
-    [
-     "NHL.com",
-     "nhl",
-     "Islanders at Golden Knights projected lineups"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Islanders 3, Golden Knights 2 (OT): Capping off the road trip with a win"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Barzal scores in overtime to lift the Islanders past the Golden Knights, 3-2"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Islanders get much-needed grit, heroics to take thrilling overtime win over Golden Knights"
-    ],
-    [
-     "Yahoo NHL",
-     "nhl",
-     "Golden Knights Welcome Islanders to Vegas as Ben Hutton Faces Former Team"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Islanders\u2019 Barzal scores overtime winner against Golden Knights"
-    ],
-    [
-     "Sportsnet",
-     "nhl",
-     "Penguins\u2019 Karlsson scores overtime winner vs. Kraken"
-    ],
-    [
-     "Newsday",
-     "nhl",
-     "Islanders beat Golden Knights in overtime on Mathew Barzal's goal"
-    ],
-    [
-     "Las Vegas Review-Journal",
-     "nhl",
-     "Golden Knights lose again in OT, fall to Islanders"
-    ]
-   ]
-  },
-  {
-   "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
-   "sport": "soccer",
-   "n": 5,
-   "score": 14.3,
-   "sources": [
-    "BBC",
-    "Front Office Sports",
-    "Miami Herald",
-    "Raleigh News & Observer",
-    "The Athletic",
-    "Yahoo Soccer"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "soccer",
-     "U.S. Congressional reps question FIFA over Netflix World Cup deal"
-    ],
-    [
-     "Front Office Sports",
+     "Sports Business Journal",
      "media",
-     "Democrats Push Back on Netflix\u2013World Cup Deal"
+     "Cruz, Schiff spar over language in Senate resolution honoring Valkyries\u2019 WNBA title"
     ],
     [
-     "Yahoo Soccer",
-     "soccer",
-     "US lawmakers demand answers from Fifa over Netflix\u2019s $3.75 billion World Cup deal"
+     "ESPN",
+     "nba",
+     "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title"
     ],
     [
-     "BBC",
-     "soccer",
-     "Could Netflix US World Cup deal change sports rights landscape?"
+     "People.com",
+     "nba",
+     "Ted Cruz Blocked Resolution to Honor WNBA\u2019s Golden State Valkyries After Their First Championship Wi"
     ],
     [
-     "BBC",
-     "soccer",
-     "Could Netflix US World Cup deal change sports rights landscape?"
+     "Click2Houston",
+     "nba",
+     "Cruz blocks Senate resolution honoring WNBA champion Golden State Valkyries"
     ],
     [
-     "BBC",
-     "soccer",
-     "Could Netflix US World Cup deal change sports rights landscape?"
+     "PinkNews",
+     "nba",
+     "Ted Cruz blocks Senate honour for WNBA champions Golden State Valkyries over \u2018DEI\u2019"
     ],
     [
-     "BBC",
-     "soccer",
-     "Could Netflix US World Cup deal change sports rights landscape?"
+     "Fox News",
+     "nba",
+     "Schiff, Cruz spar over resolution to honor WNBA's Valkyries championship win: 'Partisan mud fight'"
     ],
     [
-     "Miami Herald",
-     "soccer",
-     "FIFA questioned by U.S. congressional reps over Netflix's World Cup deal"
+     "Sports Business Journal",
+     "nba",
+     "Cruz, Schiff spar over language in Senate resolution honoring Valkyries\u2019 WNBA title"
     ],
     [
-     "BBC",
-     "soccer",
-     "Could Netflix US World Cup deal change sports rights landscape?"
-    ],
-    [
-     "Raleigh News & Observer",
-     "soccer",
-     "FIFA questioned by U.S. congressional reps over Netflix's World Cup deal"
+     "CBS News",
+     "nba",
+     "Ted Cruz blocks Senate resolution honoring Golden State Valkyries over diversity language"
     ]
    ]
   }
  ],
  "by_sport_women": {
-  "nba": 24,
-  "other": 83,
-  "cbb": 22,
-  "nfl": 6,
-  "cfb": 3,
+  "nba": 25,
+  "cbb": 26,
+  "other": 85,
+  "soccer": 11,
   "nhl": 1,
-  "soccer": 12
+  "nfl": 6,
+  "cfb": 3
  }
 }
