@@ -1,78 +1,94 @@
 {
- "as_of": "Dec. 18, 2026",
+ "as_of": "Dec. 19, 2026",
  "brief": [
-  "Stocks jumped Thursday: the S&P 500 rose 3.2% to 7,196.60 and the Nasdaq 4.1% to 24,420.18.",
-  "No. 21 Ole Miss plays No. 12 USC in the Las Vegas Bowl on Dec. 31 at 2:45 p.m. Central.",
-  "Ole Miss's 2027 football schedule opens with four straight home games and ends with the 100th Egg Bowl.",
-  "The House again failed to pass the annual defense bill.",
-  "Tchula declared an emergency over gun violence and set an 8 p.m. curfew.",
-  "Jennifer Anderson is the official artist for the 30th Double Decker Arts Festival."
+  "Stocks closed higher Friday: the S&P 500 rose 1.46% to 7,301.33 and the Nasdaq 1.92% to 24,888.18.",
+  "LSU is reported to be hiring Ole Miss quarterbacks coach Joe Judge as offensive coordinator; neither school had confirmed it.",
+  "No. 21 Ole Miss plays No. 12 USC in the Las Vegas Bowl on Dec. 31 at 2:45 p.m. Central on ESPN.",
+  "Senate Armed Services leaders want a vote on the defense bill the House rejected.",
+  "Oxford Fire Chief Joey Gardner was named Mississippi's career fire chief of the year.",
+  "Santa visits Holly Jolly Holidays at mTrade Park today from 5 to 8 p.m."
  ],
  "world": [
   {
-   "kicker": "Iraq",
-   "hed": "Militia Brigades Ordered Disbanded",
+   "kicker": "Iran War",
+   "hed": "Tanker Attacks Reach a Daily High",
    "body": [
-    "Prime Minister Ali al-Zaidi ordered three Popular Mobilisation Forces brigades tied to Kataib Hezbollah disbanded, giving them 72 hours to move to camps, according to a Wednesday briefing. Whether they will comply was not known."
+    "Maritime security sources told Reuters that Iran hit at least eight oil tankers within 24 hours, the most in one day of the war. Russian officials separately said Ukrainian drones struck the Crimea bridge overnight; Ukraine had not claimed it."
    ],
-   "src": "Source: The Boston Report, Dec. 16."
+   "src": "Source: The Boston Report, Dec. 18."
   },
   {
-   "kicker": "India",
-   "hed": "Deadly Coal Mine Blast",
+   "kicker": "Japan",
+   "hed": "Bank of Japan Lifts Rate to 1.5%",
    "body": [
-    "An explosion at the Chinakuri coal mine in West Bengal killed at least 18 people, and about 50 workers were still trapped as of Wednesday's report."
+    "The central bank raised its policy rate to a 31-year high, its third increase of 2026. Japan's cabinet also approved a new security strategy and a 66.3 trillion yen defense plan."
    ],
-   "src": "Source: The Boston Report, Dec. 16."
+   "src": "Source: The Boston Report, Dec. 18."
+  },
+  {
+   "kicker": "Europe",
+   "hed": "TikTok Fined 1.91 Billion Euros",
+   "body": [
+    "The European Commission fined TikTok under the Digital Services Act and ordered design changes. The company says it will appeal."
+   ],
+   "src": "Source: The Boston Report, Dec. 18."
   }
  ],
  "business": [
   {
-   "kicker": "Thursday's Close",
-   "hed": "Stocks Rally Sharply",
+   "kicker": "Friday's Close",
+   "hed": "Stocks Rise for a Third Day",
    "body": [
-    "The S&P 500 closed Thursday at 7,196.60, up 222.52 points (3.2%), the Dow at 48,973.79, up 1,057.37 (2.2%), the Nasdaq at 24,420.18, up 971.68 (4.1%), and the Russell 2000 at 2,667.86, up 61.09 (2.3%). These are closing figures."
+    "The S&P 500 closed at 7,301.33 (+1.46%), the Nasdaq at 24,888.18 (+1.92%), the Dow at 49,574.63 (+1.23%) and the Russell 2000 at 2,687.17 (+0.72%). These are closing figures; the S&P gained 3.33% on the week."
    ],
-   "src": "Source: Associated Press via Yahoo Finance."
+   "src": "Source: The Company Chronicle, Dec. 18."
   },
   {
-   "kicker": "The Fed",
-   "hed": "Fed Outlook Unchanged as Of Wednesday",
+   "kicker": "Rates & Chips",
+   "hed": "Yields High, Micron Slides",
    "body": [
-    "The January rate-increase odds and retail sales figures in earlier editions came from Dec. 16 reports and were not re-confirmed today."
+    "The 10-year Treasury yield was 4.98%. Micron fell 6.2% to $806.37, though the article said it stayed above its Dec. 15 close."
    ],
-   "src": "Sources: Reuters via WNCY; Invezz."
+   "src": "Source: The Company Chronicle, Dec. 18."
+  },
+  {
+   "kicker": "Retail",
+   "hed": "Nike Revenue Falls 11%",
+   "body": [
+    "Nike's quarterly revenue fell 11% to $11.02 billion and net income dropped 31%."
+   ],
+   "src": "Source: The Boston Report, Dec. 18."
   }
  ],
  "local": [
   {
-   "kicker": "Arts",
-   "hed": "Double Decker Picks Its Artist",
+   "kicker": "Fire Service",
+   "hed": "Oxford Chief Honored",
    "body": [
-    "Oxford artist Jennifer Anderson, a festival vendor since 2022, will create the official art for the 30th Double Decker Arts Festival, set for April 23-24, 2027. The poster and music lineup are due Jan. 26."
+    "Oxford Fire Chief Joey Gardner won the state's Career Fire Chief of the Year award at the Mid-Winter event."
    ],
-   "src": "Source: The Oxford Eagle, Dec. 16."
+   "src": "Source: The Oxford Eagle, Dec. 18."
   },
   {
-   "kicker": "Schools",
-   "hed": "Parent of the Year Named",
+   "kicker": "Obituary",
+   "hed": "Longtime Educator Remembered",
    "body": [
-    "Ferriday McClatchy, PTO president at Central Elementary, is the Oxford School District's 2026-2027 District Parent of the Year."
+    "The Oxford Eagle reports the death of Queenie Green Smith Barnes, remembered as a longtime Oxford educator dedicated to education."
    ],
-   "src": "Source: The Oxford Eagle, Dec. 16."
+   "src": "Source: The Oxford Eagle, Dec. 18."
   },
   {
-   "kicker": "City Hall",
-   "hed": "On the Aldermen's Agenda",
+   "kicker": "Education",
+   "hed": "Northwest Breaks Ground in Oxford",
    "body": [
-    "Tuesday's board agenda included a materials testing agreement for the Stone Park area pickleball court project, quotes for the Pat Lamar pedestrian bridge and a University of Mississippi easement for the Depot Trail connection. The outcome of the votes could not be confirmed."
+    "Northwest Mississippi Community College began its newest expansion at the Lafayette-Yalobusha Technical Center on its Oxford campus."
    ],
-   "src": "Source: The Local Voice (meeting agenda, Dec. 15)."
+   "src": "Source: The Oxford Eagle, Dec. 15."
   }
  ],
  "around_town": [
   [
-   "Saturday",
+   "Today",
    "Santa visits Holly Jolly Holidays at mTrade Park, 5 to 8 p.m."
   ],
   [
@@ -86,21 +102,21 @@
  ],
  "crossword": {
   "rows": [
-   "PILOT",
-   "A#E#R",
-   "STAGE",
-   "T#V#A",
-   "ALERT"
+   "SPACE",
+   "T#N#A",
+   "EAGER",
+   "E#E#L",
+   "PARTY"
   ],
   "across": [
-   "Person who flies a plane",
-   "Platform for a play",
-   "Wide awake and watchful"
+   "Outer ___ beyond Earth's air",
+   "Keen and impatient to begin",
+   "Festive gathering"
   ],
   "down": [
-   "Spaghetti or penne",
-   "Depart, as a room",
-   "Offer a gift or a drink to"
+   "Very sharp, as a hill",
+   "Rage",
+   "Ahead of schedule"
   ]
  },
  "atlantic": [
