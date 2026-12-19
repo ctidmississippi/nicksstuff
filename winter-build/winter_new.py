@@ -2,6 +2,8 @@
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
+  sub('Downhill · Val Gardena, Italy · Sat., Dec. 19'),
+  row('Cancelled (overnight snow, then fog; two delays before the race was called off); no make-up date announced', ''),
   sub('Super-G · Val Gardena, Italy · Fri., Dec. 18'),
   row('Cancelled (heavy snowfall and fog; start delayed twice and moved lower on the course); no make-up date announced', ''),
   sub('Downhill · Val Gardena, Italy · Thu., Dec. 17'),
@@ -45,6 +47,8 @@ alpine_m = block('Alpine World Cup · Men · 2026-27', [
 ])
 
 alpine_w = block('Alpine World Cup · Women · 2026-27', [
+  sub('Super-G · St. Moritz, Switzerland · Sat., Dec. 19'),
+  row('Cancelled (heavy snow and fog; start at 10:30 a.m. local time was postponed, then the race was called off); no make-up date announced', ''),
   sub('Super-G · St. Moritz, Switzerland · Fri., Dec. 18'),
   row('1. Lauren Macuga, USA', '1:15.52', H),
   row('2. Cornelia Hütter, Austria', '+0.35'),
@@ -94,18 +98,18 @@ alpine_w = block('Alpine World Cup · Women · 2026-27', [
 alpine_sched = block('Alpine World Cup · Next two weeks', [
   sub('Men'),
   row('Val Gardena · super-G (Dec. 18)', 'cancelled; no make-up date announced'),
-  row('Val Gardena · downhill', 'Sat., Dec. 19 · 5 a.m. CT'),
+  row('Val Gardena · downhill (Dec. 19)', 'cancelled; no make-up date announced'),
   row('Alta Badia, Italy · giant slalom', 'Sun., Dec. 20'),
   row('Alta Badia, Italy · slalom', 'Mon., Dec. 21'),
   row('Madonna di Campiglio, Italy · slalom', 'Wed., Dec. 23'),
   sub('Women'),
-  row('St. Moritz, Switzerland · second super-G', 'Sat., Dec. 19'),
+  row('St. Moritz, Switzerland · second super-G (Dec. 19)', 'cancelled; no make-up date announced'),
   row('St. Moritz, Switzerland · giant slalom', 'Sun., Dec. 20'),
   row('Courchevel, France · slalom', 'Tue., Dec. 22'),
   row('Gosau, Austria · giant slalom, slalom', 'Mon.-Tue., Dec. 28-29'),
   sub('Holidays'),
   row('Bormio, Italy · men’s downhill, super-G', 'Mon.-Tue., Dec. 28-29'),
-  nt('Dates from the FIS calendar; weather has already moved or cancelled five races this season. Start times are not yet listed except where shown.'),
+  nt('Dates from the FIS calendar; weather has already moved or cancelled seven races this season. Start times are not yet listed except where shown.'),
 ])
 
 # ---- Nordic
@@ -357,6 +361,14 @@ snow = block('Snowboard', [
 ])
 
 free = block('Freestyle Skiing', [
+  sub('Ski cross · Innichen, Italy · Sat., Dec. 19'),
+  row('Men: 1. David Mobaerg, Sweden; 2. Simone Deromedis, Italy +0.31; 3. Tobias Müller, Germany', '', H),
+  row('Women: 1. Sandra Näslund, Sweden; 2. Hannah Schmidt, Canada +1.37; 3. Daniela Maier, Germany', '', H),
+  nt('Reece Howden of Canada, who crashed out of Friday’s big final, did not start Saturday because of a foot injury; he says his season is over. Jared Schmidt of Canada was fourth in the men’s small final.'),
+  sub('Ski cross · Innichen · Fri., Dec. 18'),
+  row('Men: 1. Igor Omelin, Individual Neutral Athlete (first World Cup win; the other finalists crashed); 2. Youri Duplessis-Kergomard, France; 3. Reece Howden, Canada', '', H),
+  row('Women: 1. Daniela Maier, Germany; 2. Roxy Coatesworth, Canada +0.06; 3. Linnea Mobaerg, Sweden +0.17', '', H),
+  nt('Howden’s 41st World Cup podium is a men’s record. Sandra Näslund won the women’s small final.'),
   sub('Ski cross qualifying · Innichen, Italy · Thu., Dec. 17'),
   row('Men, fastest in both runs: Florian Wilmsmann, Germany', '1:14.67 · 1:14.64'),
   row('Women, fastest in both runs: Sandra Näslund, Sweden', '1:17.96 · 1:18.49'),
@@ -375,8 +387,7 @@ free = block('Freestyle Skiing', [
   row('Women: 1. Indra Brown, Australia; 2. Liu Yishan, China 86.25; 3. Amy Fraser, Canada 83.75', '91.00', H),
   row('Men: 1. Finley Melville Ives, N.Z.; 2. Matthew Labaugh, USA 89.75; 3. Hunter Hess, USA 88.00', '92.75', H),
   sub('Next'),
-  row('Ski cross · Innichen, Italy · finals (Friday’s results were not in the reports available)', 'Sat., Dec. 19 · 3:15 a.m. CT', H),
-  row('Halfpipe · Copper Mountain, Colo. · qualifying, women 9:15 a.m., men noon', 'Fri., Dec. 18'),
+  row('Halfpipe · Copper Mountain, Colo. · qualifying (Friday’s results were not in the reports available)', 'Fri., Dec. 18'),
   row('Halfpipe · Copper Mountain · finals, 11 a.m.', 'Sun., Dec. 20', H),
   row('Ski cross at Arosa, Switzerland (Dec. 15)', 'cancelled'),
   row('Moguls and dual moguls · Val St-Côme, Que.', 'Jan. 15-16'),
@@ -391,6 +402,11 @@ free = block('Freestyle Skiing', [
 ])
 
 curling = block('Curling', [
+  sub('Grand Slam · Players’ Cup · Kingston, Ont. · Fri., Dec. 18 · round robin ends'),
+  row('Women: Rachel Homan, Canada 8, Miyu Ueno, Japan 6', 'Homan 5-0 · semifinal bye', H),
+  row('Women: Kerri Einarson, Canada 7, Alina Pätz, Switzerland 6', 'Einarson 4-1 · semifinal bye'),
+  row('Men: John Epping, Canada 10, Grant Hardie, Scotland 5', 'Epping 2-3 · into the playoffs'),
+  nt('Byes to the semifinals: Homan and Einarson (women), Hardie and Yannick Schwaller (men). Epping plays Magnus Ramsfjell, Norway, in Saturday’s quarterfinals, which follow tiebreakers at 9 a.m. CT.'),
   sub('Grand Slam · Players’ Cup · Kingston, Ont. · Thu., Dec. 17 · women'),
   row('Rachel Homan, Canada 7, Isabella Wranå, Sweden 3', 'Homan 4-0 · clinched playoffs', H),
   row('Kerri Einarson, Canada 8, Miku Nihira, Japan 1', ''),
@@ -427,8 +443,7 @@ curling = block('Curling', [
   row('Miku Nihira, Japan 6, Alina Pätz, Switzerland 2', ''),
   row('Eun-ji Gim, South Korea 6, Miyu Ueno, Japan 5', ''),
   sub('Next'),
-  row('Players’ Cup round robin continues', 'Fri., Dec. 18'),
-  row('Quarterfinals · semifinals', 'Sat., Dec. 19 · 2 and 6 p.m.'),
+  row('Tiebreakers · quarterfinals · semifinals', 'Sat., Dec. 19 · 9 a.m., 2 and 6 p.m.'),
   row('Finals · women 11 a.m., men 3 p.m.', 'Sun., Dec. 20', H),
   row('12 men’s and 12 women’s teams; the field includes Homan, Einarson and Pätz (women), Jacobs, Dunstone and Mouat (men)', ''),
   sub('Grand Slam · Goldline Open · Thunder Bay, Ont. · Dec. 6'),
