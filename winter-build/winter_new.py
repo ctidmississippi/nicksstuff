@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 18, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 20, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -114,6 +114,10 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
 
 # ---- Nordic
 nordic = block('Ski Jumping · World Cup · 2026-27', [
+  sub('Engelberg, Switzerland · Sat., Dec. 19'),
+  row('Men: 1. Marius Lindvik, Norway (140 m and 131.5 m; 11th individual win); 2. Ren Nikaido, Japan 320.0; 3. Kacper Tomasiak, Poland (first World Cup podium)', '329.5', H),
+  row('Women: 1. Nozomi Maruyama, Japan (7th career win); 2. Agnes Reisch, Germany 269.5; 3. Nika Prevc, Slovenia 269.2', '284.7', H),
+  nt('Men: Daniel Tschofenig, Austria, was fourth and Gregor Deschwanden, Switzerland, fifth. Stephan Embacher still leads the overall standings, but his margin over Lindvik shrank by 22 points to 163. Domen Prevc was 36th; Stefan Kraft and Andreas Wellinger missed the second round. Women: Reisch matched her best World Cup finish; only 4.4 points separated the top four. Maruyama’s margin was 15.2 points. Prevc still leads the women’s overall standings.'),
   sub('Titisee-Neustadt, Germany · Sun., Dec. 13'),
   row('Men: 1. Ryoyu Kobayashi, Japan; 2. Maximilian Ortner, Austria 287.7; 3. Raffael Zimmermann, Austria 276.0', '294.0', H),
   row('Women: 1. Nika Prevc, Slovenia; 2. Yuki Ito, Japan 250.0; 3. Abigail Strate, Canada 247.1', '262.0', H),
@@ -139,8 +143,7 @@ nordic = block('Ski Jumping · World Cup · 2026-27', [
   row('Lillehammer · Nov. 21: 1. Eirin Maria Kvandal; 2. Midtskogen; 3. Gyda Westvold Hansen (Norway 1-2-3, and 1-through-5)', ''),
   row('Mixed team · Lillehammer · Nov. 20: Norway', 'win'),
   sub('Next'),
-  row('Engelberg · women 6:15 a.m., men 9 a.m.', 'Sat., Dec. 19', H),
-  row('Engelberg · women 6:30 a.m., men 9 a.m.', 'Sun., Dec. 20', H),
+  row('Engelberg · women 6:30 a.m., men 9 a.m. (times as scheduled)', 'Sun., Dec. 20', H),
   row('Four Hills · women: Oberstdorf Dec. 28, Garmisch Dec. 31, Innsbruck Jan. 2, Bischofshofen Jan. 5', ''),
   row('Four Hills · men: Oberstdorf Dec. 29, Garmisch Jan. 1, Innsbruck Jan. 3, Bischofshofen Jan. 6', ''),
   row('Lake Placid, N.Y. · mixed team Sun., Feb. 7 (women Feb. 6)', 'Feb. 6-7'),
@@ -292,6 +295,10 @@ shorttrack = block('Short Track · ISU World Tour', [
 ])
 
 sliding = block('Sliding · Luge, Bobsled, Skeleton', [
+  sub('Luge · Yanqing, China · Sat., Dec. 19'),
+  row('Women’s singles: 1. Merle Fraebel, Germany; 2. Ashley Farquharson, USA; 3. Kendija Aparjode, Latvia', '', H),
+  row('21. Emma Erickson, USA', ''),
+  nt('Farquharson took the women’s World Cup lead with 235 points after three races, 20 ahead of Germany’s Julia Taubitz and Fraebel. Six races remain after the holiday break. Times and the men’s and doubles results were not in the reports available.'),
   sub('Luge · PyeongChang, South Korea · Sun., Dec. 13'),
   row('Men’s singles: 1. Max Langenhan, Germany; 2. Dominik Fischnaller, Italy; 3. Felix Loch, Germany', '', H),
   row('5. Jonny Gustafson, USA', ''),
@@ -402,6 +409,12 @@ free = block('Freestyle Skiing', [
 ])
 
 curling = block('Curling', [
+  sub('Grand Slam · Players’ Cup · Kingston, Ont. · Sat., Dec. 19 · semifinals'),
+  row('Women: Isabella Wranå, Sweden 7, Rachel Homan, Canada 2', 'Wranå to final', H),
+  row('Women: Xenia Schwaller, Switzerland 6, Kerri Einarson, Canada 5', 'Schwaller to final'),
+  row('Men: Yannick Schwaller, Switzerland 8, Magnus Ramsfjell, Norway 6', ''),
+  row('Men: Grant Hardie, Scotland 7, Hösli, Switzerland 6', ''),
+  nt('Both Canadian women’s teams that had semifinal byes lost. Saturday’s quarterfinal scores were not in the reports available. Women’s final: Wranå vs. Schwaller; the men’s final pairs the two semifinal winners, Y. Schwaller and Hardie.'),
   sub('Grand Slam · Players’ Cup · Kingston, Ont. · Fri., Dec. 18 · round robin ends'),
   row('Women: Rachel Homan, Canada 8, Miyu Ueno, Japan 6', 'Homan 5-0 · semifinal bye', H),
   row('Women: Kerri Einarson, Canada 7, Alina Pätz, Switzerland 6', 'Einarson 4-1 · semifinal bye'),
@@ -443,7 +456,6 @@ curling = block('Curling', [
   row('Miku Nihira, Japan 6, Alina Pätz, Switzerland 2', ''),
   row('Eun-ji Gim, South Korea 6, Miyu Ueno, Japan 5', ''),
   sub('Next'),
-  row('Tiebreakers · quarterfinals · semifinals', 'Sat., Dec. 19 · 9 a.m., 2 and 6 p.m.'),
   row('Finals · women 11 a.m., men 3 p.m.', 'Sun., Dec. 20', H),
   row('12 men’s and 12 women’s teams; the field includes Homan, Einarson and Pätz (women), Jacobs, Dunstone and Mouat (men)', ''),
   sub('Grand Slam · Goldline Open · Thunder Bay, Ont. · Dec. 6'),
