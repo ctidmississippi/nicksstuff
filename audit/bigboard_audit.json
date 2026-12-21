@@ -1,78 +1,78 @@
 {
- "generated": "2026-12-21T18:11:04.029202+00:00",
- "raw_items": 15094,
- "raw_women": 406,
- "after_filters": 7351,
- "women_after_filters": 301,
- "clusters": 3204,
- "women_clusters": 122,
+ "generated": "2026-12-21T18:22:29.848225+00:00",
+ "raw_items": 15119,
+ "raw_women": 404,
+ "after_filters": 7365,
+ "women_after_filters": 304,
+ "clusters": 3209,
+ "women_clusters": 124,
  "women_n2": 20,
- "all_n2": 436,
+ "all_n2": 424,
  "women_n5": 4,
- "all_n5": 92,
+ "all_n5": 94,
  "top_women_clusters": [
   {
-   "title": "Olivia Babcock Powers Pitt Past Louisville for Program-1st NCAA Volleyball Title",
+   "title": "Pitt wins first volleyball national title as Olivia Babcock dominates yet again",
    "sport": "other",
    "outlets": 19,
    "rank_in_sport": 1,
-   "score": 31.8
+   "score": 31.6
   },
   {
    "title": "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly weekend",
    "sport": "cbb",
-   "outlets": 12,
+   "outlets": 8,
    "rank_in_sport": 1,
-   "score": 25.5
+   "score": 20.8
   },
   {
    "title": "Previewing Pitt-Louisville in the 2026 national championship",
    "sport": "other",
-   "outlets": 8,
+   "outlets": 7,
    "rank_in_sport": 1,
-   "score": 15.0
+   "score": 13.7
   },
   {
    "title": "Kentucky becomes the first program with 1,000 weeks ranked in the AP Top 25 men's basketball poll",
    "sport": "cbb",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 13.8
+   "score": 13.7
   },
   {
-   "title": "LSU women's basketball rises to No. 6 in AP Poll after UConn win",
-   "sport": "cbb",
+   "title": "Protect College Sports Act, explained: Casual fan's guide to how legislation will impact college football",
+   "sport": "cfb",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 11.0
+   "score": 10.6
   },
   {
    "title": "Sets, snowflakes and the title magic of Pitt's Izzy Starck",
    "sport": "nba",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 10.7
+   "score": 10.6
+  },
+  {
+   "title": "A\u2019ja Wilson & Bam Adebayo Announce Engagement, Pregnancy",
+   "sport": "nba",
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 9.3
   },
   {
    "title": "Expansion San Jose Sea Lions hand Toronto Sceptres second straight loss",
    "sport": "nfl",
    "outlets": 5,
    "rank_in_sport": 1,
-   "score": 8.7
+   "score": 8.6
   },
   {
    "title": "South Carolina Dominates Players Era Showcase With WNBA-Level Talent",
    "sport": "nba",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 8.3
-  },
-  {
-   "title": "All ACC: Volleyball National Championship",
-   "sport": "other",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 8.1
+   "score": 8.2
   },
   {
    "title": "Takeaways from Players era showcase: Watkins, other WNBA prospects display pro-ready skills",
@@ -80,6 +80,20 @@
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 7.4
+  },
+  {
+   "title": "Duke volleyball 2026 season review",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 7.3
+  },
+  {
+   "title": "LSU women's basketball ranks No. 3 in NET after beating UConn",
+   "sport": "cbb",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 6.7
   },
   {
    "title": "Drake women's basketball falls at home vs. Southern Illinois",
@@ -93,18 +107,11 @@
    "sport": "nfl",
    "outlets": 3,
    "rank_in_sport": 1,
-   "score": 5.8
+   "score": 5.7
   },
   {
    "title": "Wisconsin women's basketball keeps making history after 64-point win",
    "sport": "cbb",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 5.8
-  },
-  {
-   "title": "Vote for the Ingles WNC volleyball player of the year for 2026",
-   "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
    "score": 5.7
@@ -114,21 +121,14 @@
    "sport": "soccer",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 5.7
+   "score": 5.6
   },
   {
    "title": "2026 All West Texas volleyball team selections",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.7
-  },
-  {
-   "title": "LSU women's basketball win v UConn gives Kim Mulkey answers she needed",
-   "sport": "cbb",
-   "outlets": 2,
-   "rank_in_sport": 1,
-   "score": 5.2
+   "score": 5.6
   },
   {
    "title": "Top women's basketball coaches voice concern over PCSA's international cap",
@@ -142,21 +142,42 @@
    "sport": "cbb",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.2
+   "score": 5.1
+  },
+  {
+   "title": "Women's CBB AP Top 25: Undefeated Kentucky Reaches No. 5 For 1st Time Since 2013",
+   "sport": "cbb",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.6
+  },
+  {
+   "title": "The 2026 WTA 125 season stats wrap",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.5
+  },
+  {
+   "title": "Irvine teen combines her love of volleyball and math to give kids in need spaces to play and learn",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.5
   },
   {
    "title": "Wright State Agrees to Contract Extension with Volleyball Head Coach Travers Green",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.5
+   "score": 4.4
   },
   {
    "title": "Minnesota pro volleyball has arrived. Here\u2019s what fans need to know.",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.5
+   "score": 4.4
   },
   {
    "title": "Louisville Cardinals fall short in third volleyball title match",
@@ -173,49 +194,28 @@
    "score": 4.4
   },
   {
-   "title": "Skyler Pierce signs with Minnesota volleyball",
+   "title": "Pitt volleyball players share national championship joy with those who helped make it possible",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
    "score": 4.4
+  },
+  {
+   "title": "Skyler Pierce signs with Minnesota volleyball",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.3
   },
   {
    "title": "Women's volleyball is experiencing extraordinary growth. And it's poised to take another leap",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 4.4
+   "score": 4.3
   },
   {
    "title": "Augustana Volleyball Promotes Ally Barth to Assistant Coach",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
-  },
-  {
-   "title": "St. Mary\u2019s College Adds Flag Football, Men\u2019s Volleyball",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
-  },
-  {
-   "title": "URFC Announces the Re-Signing of Defender Tatumn Milazzo Through the 2028 NWSL Season",
-   "sport": "soccer",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
-  },
-  {
-   "title": "LSU rises in new women's basketball Power 10 rankings",
-   "sport": "cbb",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 4.3
-  },
-  {
-   "title": "Georgia Volleyball Announces Eight Transfer Signings - University of Georgia Athletics",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
@@ -226,7 +226,6 @@
   "How to watch UL Monroe vs. Oklahoma women's basketball: TV channel and streaming options for December 21",
   "How South Carolina crushed Notre Dame in women's basketball top-5 showdown",
   "Pitt vs. Louisville: How to stream NCAA Volleyball Championship today for FREE (12/20)",
-  "Serbia 2027 Season UEFA Women's Nations League Scoring Stats",
   "2027 LPGA SCHEDULE",
   "Joan Pennello, one of WTA's earliest employees, retires after 46 remarkable years",
   "What channel is Louisville volleyball vs. Pitt NCAA championship on today?",
@@ -239,11 +238,13 @@
   "Kansas City Current Secure NWSL Midfielder of the Year Croix Bethune through 2028",
   "Jemele Hill says Angel Reese proved there\u2019s \u2018hunger and thirst\u2019 beyond Caitlin Clark in WNBA",
   "\u2018SNL\u2019s Jane Wickline plays a WNBA player who can\u2019t lie in \u2018Reggie Dinkins\u2019 preview",
-  "Looking back at the realistic 2026 NWSL predictions for Gotham FC",
   "Sophie Cunningham Blasts Shortlist For Next WNBA Commissioner",
-  "Sophie Cunningham slams latest WNBA commissioner shortlist",
+  "Looking back at the realistic 2026 NWSL predictions for Gotham FC",
   "Sophie Cunningham believes the WNBA is falling short of setting the standard for women's sports: \"We haven't done it rig",
+  "Sophie Cunningham slams latest WNBA commissioner shortlist",
   "Book Recommendations / The Year in Women's Sports / Holiday Activities & Volunteering / SF Sketchfest",
+  "WNBA Star A\u2019ja Wilson Announces Pregnancy and Engagement to NBA Star Bam Adebayo",
+  "Sophie Cunningham asks a fair question: Why are no men among the reported WNBA commissioner candidates?",
   "WNBA Star A\u2019Ja Wilson Announces Pregnancy and Engagement",
   "Jamele Hill backs Angel Reese's claim she deserves credit for WNBA growth",
   "Coco Gauff Sends 1-Word Message to A\u2019ja Wilson After WNBA Star Announces Pregnancy and Engagement to Bam Adebayo",
@@ -260,7 +261,6 @@
   "WNBA Star Sophie Cunningham Spotted With \u2018Mystery\u2019 Man: What We Know",
   "Jemele Hill Credits Angel Reese for Expanding WNBA Appeal",
   "Op-Ed: Let\u2019s hope the WNBA can escape all the exhausting, unnecessary culture war chaos in 2027",
-  "WNBA Star A\u2019ja Wilson Announces Pregnancy and Engagement to NBA Star Bam Adebayo",
   "Caitlin Clark\u2019s viral throwback video shows she was ready for the spotlight long before becoming a WNBA star",
   "Indiana Fever Consider Five WNBA Free Agent Targets"
  ],
@@ -269,7 +269,7 @@
  ],
  "women_page": [
   {
-   "title": "Olivia Babcock Powers Pitt Past Louisville for Program-1st NCAA Volleyball Title",
+   "title": "Pitt wins first volleyball national title as Olivia Babcock dominates yet again",
    "sport": "other",
    "n": 19,
    "sources": [
@@ -290,29 +290,24 @@
   {
    "title": "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly weekend",
    "sport": "cbb",
-   "n": 12,
+   "n": 8,
    "sources": [
     "AP News",
+    "Bleacher Report",
     "CBS Sports",
-    "Charlotte Observer",
-    "Chicago Tribune",
     "ESPN",
-    "Houston Chronicle",
+    "On3",
     "Reuters",
     "San Francisco Chronicle",
-    "Southeastern Conference",
-    "TSN",
-    "The Courier-Journal",
-    "The State"
+    "Sports Illustrated"
    ]
   },
   {
    "title": "Previewing Pitt-Louisville in the 2026 national championship",
    "sport": "other",
-   "n": 8,
+   "n": 7,
    "sources": [
     "247Sports",
-    "Axios",
     "Bleacher Report",
     "NCAA.com",
     "PennLive.com",
@@ -333,14 +328,13 @@
    ]
   },
   {
-   "title": "LSU women's basketball rises to No. 6 in AP Poll after UConn win",
-   "sport": "cbb",
+   "title": "Protect College Sports Act, explained: Casual fan's guide to how legislation will impact college football",
+   "sport": "cfb",
    "n": 3,
    "sources": [
-    "CBS Sports",
-    "Fort Worth Star-Telegram",
-    "Yahoo College Basketball",
-    "Yahoo Sports"
+    "CBS College Football",
+    "On3",
+    "Sports Illustrated"
    ]
   },
   {
@@ -351,6 +345,16 @@
     "ESPN",
     "Pittsburgh Post-Gazette",
     "USA Today"
+   ]
+  },
+  {
+   "title": "A\u2019ja Wilson & Bam Adebayo Announce Engagement, Pregnancy",
+   "sport": "nba",
+   "n": 3,
+   "sources": [
+    "Boston Herald",
+    "College Football Network",
+    "Just Women's Sports"
    ]
   },
   {
@@ -373,15 +377,6 @@
     "Limapagi",
     "Yahoo",
     "theScore"
-   ]
-  },
-  {
-   "title": "All ACC: Volleyball National Championship",
-   "sport": "other",
-   "n": 2,
-   "sources": [
-    "ESPN",
-    "Lexington Herald Leader"
    ]
   },
   {
@@ -417,120 +412,10 @@
  ],
  "top_all": [
   {
-   "title": "Lions get better of Cousins, sweep Vikings on SNF",
-   "sport": "nfl",
-   "n": 26,
-   "score": 42.2,
-   "sources": [
-    "247Sports",
-    "AP News",
-    "Athlon Sports",
-    "Bleacher Report",
-    "CBS NFL",
-    "Charlotte Observer",
-    "Chicago Sun-Times",
-    "ClutchPoints",
-    "Dallas News",
-    "Detroit Free Press",
-    "Diario AS",
-    "ESPN",
-    "FOX News Radio",
-    "Fort Worth Star-Telegram",
-    "Fox Sports",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Lions Wire",
-    "NBC Sports",
-    "NFL.com",
-    "Pro Football Network",
-    "Pro Football Talk",
-    "Raleigh News & Observer",
-    "Reuters",
-    "Sacramento Bee"
-   ],
-   "members": [
-    [
-     "AP News",
-     "nfl",
-     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Detroit Lions Defense, Jahmyr Gibbs Dominate in 27-24 Victory Over Vikings"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Lions defence delivers a victory over Vikings to move into tie for first in NFC North"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Gibbs scores two TDs as Lions top Vikings to move into tie for first in NFC North"
-    ],
-    [
-     "Chicago Sun-Times",
-     "nfl",
-     "Lions top Vikings to move into tie for first in NFC North"
-    ],
-    [
-     "The Detroit News",
-     "nfl",
-     "Detroit Lions 27, Minnesota Vikings 24"
-    ],
-    [
-     "Detroit Free Press",
-     "nfl",
-     "It's all winners for Lions in titanic NFC North victory over Vikings"
-    ],
-    [
-     "Dallas News",
-     "nfl",
-     "Lions defense delivers a victory over the Vikings to force a tie for first in NFC North"
-    ],
-    [
-     "FOX News Radio",
-     "nfl",
-     "Detroit Lions Defeat Minnesota Vikings"
-    ],
-    [
-     "NFL.com",
-     "nfl",
-     "Jahmyr Gibbs on 57-yard TD run vs. Vikings: 'My grandma could have run through that' hole"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Jahmyr Gibbs zooms for 57-yard touchdown, Lions lead 17-10"
-    ]
-   ]
-  },
-  {
    "title": "Steelers, Ravens play to an ugly and mystifying tie",
    "sport": "nfl",
    "n": 24,
-   "score": 41.1,
+   "score": 40.8,
    "sources": [
     "247Sports",
     "AP News",
@@ -637,7 +522,117 @@
    ]
   },
   {
-   "title": "Giants-Browns: 5 plays to help you re-live Giants\u2019 comeback victory",
+   "title": "Lions get better of Cousins, sweep Vikings on SNF",
+   "sport": "nfl",
+   "n": 24,
+   "score": 39.9,
+   "sources": [
+    "247Sports",
+    "AP News",
+    "Bleacher Report",
+    "CBS NFL",
+    "Charlotte Observer",
+    "Chicago Sun-Times",
+    "ClutchPoints",
+    "Dallas News",
+    "Detroit Free Press",
+    "Diario AS",
+    "ESPN",
+    "FOX News Radio",
+    "Fort Worth Star-Telegram",
+    "Fox Sports",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Lions Wire",
+    "NBC Sports",
+    "NFL.com",
+    "Pro Football Network",
+    "Raleigh News & Observer",
+    "Reuters",
+    "Sacramento Bee",
+    "Sports Illustrated",
+    "Sportsnet"
+   ],
+   "members": [
+    [
+     "AP News",
+     "nfl",
+     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Detroit Lions Defense, Jahmyr Gibbs Dominate in 27-24 Victory Over Vikings"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Lions defence delivers a victory over Vikings to move into tie for first in NFC North"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Gibbs scores two TDs as Lions top Vikings to move into tie for first in NFC North"
+    ],
+    [
+     "Chicago Sun-Times",
+     "nfl",
+     "Lions top Vikings to move into tie for first in NFC North"
+    ],
+    [
+     "The Detroit News",
+     "nfl",
+     "Detroit Lions 27, Minnesota Vikings 24"
+    ],
+    [
+     "Detroit Free Press",
+     "nfl",
+     "It's all winners for Lions in titanic NFC North victory over Vikings"
+    ],
+    [
+     "Dallas News",
+     "nfl",
+     "Lions defense delivers a victory over the Vikings to force a tie for first in NFC North"
+    ],
+    [
+     "FOX News Radio",
+     "nfl",
+     "Detroit Lions Defeat Minnesota Vikings"
+    ],
+    [
+     "NFL.com",
+     "nfl",
+     "Jahmyr Gibbs on 57-yard TD run vs. Vikings: 'My grandma could have run through that' hole"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Jahmyr Gibbs zooms for 57-yard touchdown, Lions lead 17-10"
+    ]
+   ]
+  },
+  {
+   "title": "Browns squander 10-0 lead, fall to Giants 21-13",
    "sport": "nfl",
    "n": 23,
    "score": 39.0,
@@ -747,10 +742,118 @@
    ]
   },
   {
+   "title": "Jaguars beat the Texans: Here are the food deals, freebies fans can get for the win",
+   "sport": "nfl",
+   "n": 18,
+   "score": 33.4,
+   "sources": [
+    "ClutchPoints",
+    "ESPN",
+    "FOX News Radio",
+    "Fort Worth Star-Telegram",
+    "Houston Chronicle",
+    "Miami Herald",
+    "NFL.com",
+    "Pro Football Focus",
+    "Pro Football Talk",
+    "Reuters",
+    "San Antonio Express-News",
+    "San Francisco Chronicle",
+    "Sports Business Journal",
+    "Sports Illustrated",
+    "The Athletic",
+    "The Athletic NFL",
+    "The Courier-Journal",
+    "The Florida Times-Union",
+    "The New York Times",
+    "The Washington Post",
+    "Yahoo Sports",
+    "Yardbarker",
+    "theScore"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nfl",
+     "Jaguars clinch AFC South as Quinn Ewers steps in to take down Texans"
+    ],
+    [
+     "The Athletic NFL",
+     "nfl",
+     "Jaguars clinch AFC South as Quinn Ewers steps in to take down Texans"
+    ],
+    [
+     "Reuters",
+     "nfl",
+     "Jaguars clinch second AFC South title in a row as they outlast Texans"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "Jaguars win AFC South with 16-10 victory over Texans"
+    ],
+    [
+     "The Washington Post",
+     "nfl",
+     "Jaguars grind out a gritty 16-10 win over the Texans to clinch a second straight AFC South title"
+    ],
+    [
+     "NFL.com",
+     "nfl",
+     "Jaguars clinch division with win over Texans, are back-to-back AFC South champs for first time"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "9 Instant Observations on Jaguars' Domination of C.J. Stroud, Texans to Clinch AFC South"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "7 Winners, 4 Losers From Jaguars' AFC South Clincher vs. Texans: Travis Hunter Has a Day"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Shipley's Dozen: Jaguars Are AFC South Champs, and Now Liam Coen Can Take Them Further"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Jaguars Make Their AFC Contender Status Clear After Quinn Ewers' Start Leads to Divisional Title"
+    ],
+    [
+     "Miami Herald",
+     "nfl",
+     "Jaguars clinch second straight AFC South title, will host playoff game"
+    ],
+    [
+     "The Courier-Journal",
+     "nfl",
+     "Jacksonville Jaguars clinch AFC South, shop 2027 Jags playoff tickets"
+    ],
+    [
+     "theScore",
+     "nfl",
+     "Jags clinch AFC South title with win over Texans"
+    ],
+    [
+     "The Florida Times-Union",
+     "nfl",
+     "Jaguars set to face Texans for AFC South without Trevor Lawrence"
+    ],
+    [
+     "The Florida Times-Union",
+     "nfl",
+     "Jessie Bates III breaks down Jaguars win over Texans, AFC South title"
+    ]
+   ]
+  },
+  {
    "title": "Rams open practice window for Davante Adams in hopes he can return vs. Seahawks",
    "sport": "nfl",
    "n": 17,
-   "score": 32.9,
+   "score": 32.7,
    "sources": [
     "Bleacher Report",
     "CBS NFL",
@@ -800,6 +903,11 @@
      "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks"
     ],
     [
+     "ESPN",
+     "nfl",
+     "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks"
+    ],
+    [
      "Reuters",
      "nfl",
      "Rams open practice window for WR Davante Adams"
@@ -835,27 +943,22 @@
      "Rams open practice window for Davante Adams in hopes he can return vs. Seahawks - The Athletic"
     ],
     [
+     "The New York Times",
+     "nfl",
+     "Rams open practice window for Davante Adams in hopes he can return vs. Seahawks - The Athletic"
+    ],
+    [
      "CBS NFL",
      "nfl",
      "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid pl"
-    ],
-    [
-     "Pro Football Rumors",
-     "nfl",
-     "Rams WR Davante Adams To Return To Practice This Week"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Rams open Davante Adams\u2019 practice window, targeting return vs. Seahawks"
     ]
    ]
   },
   {
-   "title": "Commanders fans are totally done with Dan Quinn after inexcusable loss to Falcons",
+   "title": "Commanders most to blame for season-ruining Week 15 loss to Falcons",
    "sport": "nfl",
-   "n": 17,
-   "score": 32.7,
+   "n": 16,
+   "score": 32.0,
    "sources": [
     "Bleacher Report",
     "Charlotte Observer",
@@ -874,8 +977,7 @@
     "The Athletic NFL",
     "The Atlanta Journal-Constitution",
     "The New York Times",
-    "The Washington Post",
-    "Yahoo NFL"
+    "The Washington Post"
    ],
    "members": [
     [
@@ -956,10 +1058,10 @@
    ]
   },
   {
-   "title": "Olivia Babcock Powers Pitt Past Louisville for Program-1st NCAA Volleyball Title",
+   "title": "Pitt wins first volleyball national title as Olivia Babcock dominates yet again",
    "sport": "other",
    "n": 19,
-   "score": 31.8,
+   "score": 31.6,
    "sources": [
     "Atlantic Coast Conference",
     "Baltimore Sun",
@@ -1063,219 +1165,112 @@
    ]
   },
   {
-   "title": "Jaguars clinch AFC South as Quinn Ewers steps in to take down Texans",
+   "title": "Rams\u2019 Garrett says he baited Cowboys\u2019 Steele into head-butt on fourth down",
    "sport": "nfl",
    "n": 17,
-   "score": 31.0,
+   "score": 31.3,
    "sources": [
-    "247Sports",
-    "ClutchPoints",
+    "AP News",
+    "Biloxi Sun Herald",
+    "Bleacher Report",
+    "Dallas News",
+    "Diario AS",
     "ESPN",
-    "FOX News Radio",
     "Fort Worth Star-Telegram",
-    "Houston Chronicle",
+    "Kansas City Star",
     "Miami Herald",
-    "NFL.com",
-    "Pro Football Focus",
-    "Pro Football Talk",
-    "Reuters",
-    "San Antonio Express-News",
-    "San Francisco Chronicle",
-    "Sports Business Journal",
+    "NBC Sports",
+    "NOLA.com",
+    "NY Post Sports",
+    "Orange County Register",
+    "Orlando Sentinel",
+    "Raleigh News & Observer",
+    "Sacramento Bee",
     "Sports Illustrated",
+    "Sportsnet",
+    "Sun Sentinel",
+    "TSN",
     "The Athletic",
     "The Athletic NFL",
-    "The Courier-Journal",
-    "The Florida Times-Union",
     "The New York Times",
-    "The Washington Post",
+    "Yahoo NFL",
     "Yardbarker"
    ],
    "members": [
     [
-     "The Athletic",
+     "ESPN",
      "nfl",
-     "Jaguars clinch AFC South as Quinn Ewers steps in to take down Texans"
+     "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down"
     ],
     [
-     "The Athletic NFL",
+     "ESPN",
      "nfl",
-     "Jaguars clinch AFC South as Quinn Ewers steps in to take down Texans"
+     "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down"
     ],
     [
-     "Reuters",
+     "ESPN",
      "nfl",
-     "Jaguars clinch second AFC South title in a row as they outlast Texans"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Jaguars win AFC South with 16-10 victory over Texans"
-    ],
-    [
-     "The Washington Post",
-     "nfl",
-     "Jaguars grind out a gritty 16-10 win over the Texans to clinch a second straight AFC South title"
-    ],
-    [
-     "NFL.com",
-     "nfl",
-     "Jaguars clinch division with win over Texans, are back-to-back AFC South champs for first time"
-    ],
-    [
-     "NFL.com",
-     "nfl",
-     "Houston Texans linebacker Henry To'oTo'o smothers Jacksonville Jaguars quarterback Quinn Ewers for e"
+     "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down"
     ],
     [
      "Sports Illustrated",
      "nfl",
-     "9 Instant Observations on Jaguars' Domination of C.J. Stroud, Texans to Clinch AFC South"
+     "Myles Garrett Explains Baiting Terence Steele Into Boneheaded Penalty During Cowboys-Rams"
     ],
     [
-     "Sports Illustrated",
+     "TSN",
      "nfl",
-     "7 Winners, 4 Losers From Jaguars' AFC South Clincher vs. Texans: Travis Hunter Has a Day"
+     "Rams\u2019 Garrett says he baited Cowboys\u2019 Steele into head-butt on fourth down"
     ],
     [
-     "Sports Illustrated",
+     "Fort Worth Star-Telegram",
      "nfl",
-     "Shipley's Dozen: Jaguars Are AFC South Champs, and Now Liam Coen Can Take Them Further"
+     "'I got him': Rams' Myles Garrett admits luring Cowboys' Terence Steele into dumb penalty"
     ],
     [
-     "Sports Illustrated",
+     "Orange County Register",
      "nfl",
-     "Jaguars Make Their AFC Contender Status Clear After Quinn Ewers' Start Leads to Divisional Title"
+     "Myles Garrett\u2019s speech, big plays lift Rams to win over Cowboys"
     ],
     [
-     "247Sports",
+     "Yardbarker",
      "nfl",
-     "Texans' Henry To'oTo'o Sacks Quinn Ewers"
+     "Cowboys' Fourth-Down Shot Died When Steele Took Garrett's Bait"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "3 things we learned from Cowboys vs Rams"
+    ],
+    [
+     "NY Post Sports",
+     "nfl",
+     "Six things we learned from Giants\u2019 Week 15 win: The NFC East gifts that keep on giving"
     ],
     [
      "Miami Herald",
+     "other",
+     "Three things we learned in Michigan State's win over Gonzaga"
+    ],
+    [
+     "Sun Sentinel",
      "nfl",
-     "Jaguars clinch second straight AFC South title, will host playoff game"
+     "Things we learned in Miami Dolphins\u2019 28-7 loss to the Green Bay Packers"
     ],
     [
-     "The Courier-Journal",
+     "Fort Worth Star-Telegram",
+     "other",
+     "Three things we learned in Michigan State's win over Gonzaga"
+    ],
+    [
+     "Orlando Sentinel",
      "nfl",
-     "Jacksonville Jaguars clinch AFC South, shop 2027 Jags playoff tickets"
+     "Things we learned in Miami Dolphins\u2019 28-7 loss to the Green Bay Packers"
     ],
     [
-     "The Florida Times-Union",
+     "NOLA.com",
      "nfl",
-     "Jaguars set to face Texans for AFC South without Trevor Lawrence"
-    ]
-   ]
-  },
-  {
-   "title": "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions",
-   "sport": "cfb",
-   "n": 20,
-   "score": 30.2,
-   "sources": [
-    "247Sports",
-    "AL.com",
-    "Baseball America",
-    "Charlotte Observer",
-    "Cincinnati Enquirer",
-    "Eurohoops",
-    "Forbes",
-    "Fort Worth Star-Telegram",
-    "Front Office Sports",
-    "Knoxville News Sentinel",
-    "Lexington Herald Leader",
-    "On3",
-    "Sacramento Bee",
-    "Saturday Down South",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Arkansas Democrat-Gazette",
-    "The Athletic",
-    "The Commercial Appeal",
-    "The Florida Times-Union",
-    "The Guardian US Sport",
-    "The New York Times",
-    "The Tennessean",
-    "World Tennis Magazine"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "other",
-     "What do you want to know about the Protect College Sports Act? Submit your questions here"
-    ],
-    [
-     "The Athletic",
-     "cfb",
-     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
-    ],
-    [
-     "The Guardian US Sport",
-     "other",
-     "The Protect College Sports Act protects just about everyone except the athletes"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
-    ],
-    [
-     "The New York Times",
-     "cfb",
-     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
-    ],
-    [
-     "Front Office Sports",
-     "media",
-     "NCAA Silent on Fate of \u2018Class of 2022\u2019 Athletes Under Protect College Sports Act"
-    ],
-    [
-     "Forbes",
-     "other",
-     "How The Protect College Sports Act Could Reshape Tennis"
-    ],
-    [
-     "World Tennis Magazine",
-     "other",
-     "The Protect College Sports Act: What It Could Mean for the Future of College Tennis"
-    ],
-    [
-     "Sports Illustrated",
-     "cfb",
-     "CFP First Round Overreactions, Protect College Sports Act Passes"
-    ],
-    [
-     "Sports Illustrated",
-     "cbb",
-     "How the Protect College Sports Act Affects Texas A&M Basketball"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "How Protect College Sports Act international cap could affect UGA teams"
-    ],
-    [
-     "Baseball America",
-     "mlb",
-     "NCAA Coaches Explain How The Protect College Sports Act Will Affect Baseball"
+     "Rod Walker: 3 things we learned from the Saints\u2019 road victory over the Buccaneers"
     ]
    ]
   },
@@ -1381,224 +1376,20 @@
    ]
   },
   {
-   "title": "US to host Billie Jean King Cup Finals from 2027",
-   "sport": "other",
-   "n": 13,
-   "score": 28.6,
-   "sources": [
-    "AP News",
-    "BBC",
-    "BBC Sport",
-    "Billie Jean King Cup",
-    "CBC",
-    "ESPN",
-    "Reuters",
-    "SRN News",
-    "TSN",
-    "Tennis Now",
-    "Tennishead",
-    "The Athletic",
-    "The New York Times",
-    "theScore"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "other",
-     "Women's tennis' Billie Jean King Cup moves to U.S., ending China deal a year early"
-    ],
-    [
-     "Reuters",
-     "other",
-     "United States to host Billie Jean King Cup Finals from 2027"
-    ],
-    [
-     "AP News",
-     "other",
-     "US picked to host the Billie Jean King Cup final 8 under a multi-year deal, starting 2027"
-    ],
-    [
-     "BBC Sport",
-     "other",
-     "US to host Billie Jean King Cup Finals from 2027"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
-    ],
-    [
-     "ESPN",
-     "other",
-     "U.S. to host Billie Jean King Cup final 8 starting in 2027"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
-    ],
-    [
-     "BBC",
-     "other",
-     "Billie Jean King Cup Finals 2027: United States to host event from next year"
-    ],
-    [
-     "Billie Jean King Cup",
-     "other",
-     "USA to host Billie Jean King Cup by Gainbridge Final 8 from 2027 onwards"
-    ],
-    [
-     "ESPN",
-     "other",
-     "U.S. to host Billie Jean King Cup final 8 starting in 2027"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
-    ],
-    [
-     "Tennishead",
-     "other",
-     "What happened the last time the Billie Jean King Cup was held by the USA as it's announced as new ho"
-    ]
-   ]
-  },
-  {
-   "title": "Rams\u2019 Garrett says he baited Cowboys\u2019 Steele into head-butt on fourth down",
-   "sport": "nfl",
-   "n": 14,
-   "score": 28.3,
-   "sources": [
-    "AP News",
-    "Biloxi Sun Herald",
-    "Bleacher Report",
-    "Charlotte Observer",
-    "Dallas News",
-    "Diario AS",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "NBC Sports",
-    "Orange County Register",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The Athletic NFL",
-    "The New York Times",
-    "Yahoo NFL",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nfl",
-     "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Myles Garrett Explains Baiting Terence Steele Into Boneheaded Penalty During Cowboys-Rams"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Rams\u2019 Garrett says he baited Cowboys\u2019 Steele into head-butt on fourth down"
-    ],
-    [
-     "Fort Worth Star-Telegram",
-     "nfl",
-     "'I got him': Rams' Myles Garrett admits luring Cowboys' Terence Steele into dumb penalty"
-    ],
-    [
-     "Orange County Register",
-     "nfl",
-     "Myles Garrett\u2019s speech, big plays lift Rams to win over Cowboys"
-    ],
-    [
-     "Yardbarker",
-     "nfl",
-     "Cowboys' Fourth-Down Shot Died When Steele Took Garrett's Bait"
-    ],
-    [
-     "The Athletic",
-     "nfl",
-     "Rams again ride Blake Corum, keep playoff hopes alive with win over Cowboys"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Rams again ride Blake Corum, keep playoff hopes alive with win over Cowboys"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Rams again ride Blake Corum, keep playoff hopes alive with win over Cowboys - The Athletic"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford"
-    ]
-   ]
-  },
-  {
    "title": "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30",
    "sport": "nfl",
-   "n": 15,
-   "score": 28.2,
+   "n": 16,
+   "score": 29.8,
    "sources": [
     "247Sports",
     "AP News",
     "Biloxi Sun Herald",
     "Charlotte Observer",
     "Diario AS",
+    "IndyStar",
     "Kansas City Star",
     "Las Vegas Review-Journal",
+    "Lexington Herald Leader",
     "Miami Herald",
     "NBC Sports",
     "NFL.com",
@@ -1613,6 +1404,7 @@
     "The Denver Post",
     "The New York Times",
     "Yahoo NFL",
+    "Yahoo Sports",
     "Yardbarker"
    ],
    "members": [
@@ -1630,6 +1422,11 @@
      "AP News",
      "nfl",
      "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "6 things we learned from the Broncos unbelievable 31-30 win over the Raiders"
     ],
     [
      "AP News",
@@ -1645,6 +1442,21 @@
      "Pro Football Talk",
      "nfl",
      "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "6 things we learned from the Broncos unbelievable 31-30 win over the Raiders"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Raiders\u2019 inability to close out games haunts them in 31-30 loss to Broncos"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Broncos' Biggest Winners & Losers in Epic 31-30 Comeback Win Over Raiders"
     ],
     [
      "Sports Illustrated",
@@ -1670,34 +1482,229 @@
      "The Denver Post",
      "nfl",
      "How it Happened: Broncos beat Raiders on yet another fourth-quarter comeback"
+    ]
+   ]
+  },
+  {
+   "title": "Lions don't expect Amon-Ra St. Brown's ribs injury to be a 'long-term thing'",
+   "sport": "nfl",
+   "n": 14,
+   "score": 29.3,
+   "sources": [
+    "CBS NFL",
+    "CBS Sports",
+    "Charlotte Observer",
+    "Detroit Free Press",
+    "ESPN",
+    "Fort Worth Star-Telegram",
+    "Kansas City Star",
+    "NBC Sports",
+    "Pro Football Talk",
+    "Raleigh News & Observer",
+    "Sports Illustrated",
+    "TSN",
+    "The Athletic",
+    "The Athletic NFL",
+    "The Detroit News",
+    "The New York Times",
+    "The Washington Post",
+    "Yahoo Sports",
+    "Yardbarker",
+    "theScore"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nfl",
+     "Lions don't expect Amon-Ra St. Brown's ribs injury to be a 'long-term thing'"
     ],
     [
-     "The Denver Post",
+     "ESPN",
      "nfl",
-     "PHOTOS: Denver Broncos continue fourth quarter magic, defeating the Las Vegas Raiders 31-30 in NFL W"
+     "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday"
     ],
     [
-     "The Denver Post",
+     "Yahoo Sports",
      "nfl",
-     "PHOTOS: Denver Broncos beat Las Vegas Raiders, 31-30, in NFL Week 15"
+     "NFL Week 15 injury roundup: Amon-Ra St. Brown, Carnell Tate and more"
     ],
     [
-     "Kansas City Star",
+     "CBS Sports",
      "nfl",
-     "5 takeaways from Broncos' 31-30 comeback win vs. Raiders"
+     "Amon-Ra St. Brown injury update: Lions star wide receiver suffered rib injury vs. Vikings"
     ],
     [
-     "Kansas City Star",
+     "The Athletic NFL",
      "nfl",
-     "Broncos continue making NFL history with 31-30 comeback win over Raiders"
+     "Lions don't expect Amon-Ra St. Brown's ribs injury to be a 'long-term thing'"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Lions don\u2019t expect Amon-Ra St. Brown\u2019s ribs injury to be a \u2018long-term thing\u2019 - The Athletic"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "Amon-Ra St. Brown downgraded to out with ribs injury"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "Amon-Ra St. Brown to have tests on ribs, Lions don't think it's a long-term injury"
+    ],
+    [
+     "The Washington Post",
+     "nfl",
+     "Lions star receiver Amon-Ra St. Brown injures ribs, leaves game vs. Vikings"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Lions don\u2019t expect Amon-Ra St. Brown\u2019s ribs injury to be a \u2018long-term thing\u2019 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Lions don\u2019t expect Amon-Ra St. Brown\u2019s ribs injury to be a \u2018long-term thing\u2019 - The Athletic"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Amon-Ra St. Brown dealing with rib injury, returns to Lions-Vikings"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Amon-Ra St. Brown dealing with rib injury, returns to Lions-Vikings"
+    ],
+    [
+     "CBS NFL",
+     "nfl",
+     "Amon-Ra St. Brown injury update: Lions star wide receiver suffered rib injury vs. Vikings"
+    ]
+   ]
+  },
+  {
+   "title": "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions",
+   "sport": "cfb",
+   "n": 19,
+   "score": 29.3,
+   "sources": [
+    "247Sports",
+    "AL.com",
+    "Baseball America",
+    "Cincinnati Enquirer",
+    "Eurohoops",
+    "Forbes",
+    "Fort Worth Star-Telegram",
+    "Front Office Sports",
+    "Knoxville News Sentinel",
+    "Lexington Herald Leader",
+    "Sacramento Bee",
+    "Saturday Down South",
+    "Sports Illustrated",
+    "Sportsnet",
+    "TSN",
+    "The Arkansas Democrat-Gazette",
+    "The Athletic",
+    "The Commercial Appeal",
+    "The Florida Times-Union",
+    "The Guardian US Sport",
+    "The New York Times",
+    "The Tennessean",
+    "World Tennis Magazine",
+    "Yahoo Sports",
+    "theScore"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "other",
+     "What do you want to know about the Protect College Sports Act? Submit your questions here"
+    ],
+    [
+     "The Athletic",
+     "cfb",
+     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
+    ],
+    [
+     "The Guardian US Sport",
+     "other",
+     "The Protect College Sports Act protects just about everyone except the athletes"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
+    ],
+    [
+     "The New York Times",
+     "cfb",
+     "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions"
+    ],
+    [
+     "Front Office Sports",
+     "media",
+     "NCAA Silent on Fate of \u2018Class of 2022\u2019 Athletes Under Protect College Sports Act"
+    ],
+    [
+     "Forbes",
+     "other",
+     "How The Protect College Sports Act Could Reshape Tennis"
+    ],
+    [
+     "World Tennis Magazine",
+     "other",
+     "The Protect College Sports Act: What It Could Mean for the Future of College Tennis"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "CFP First Round Overreactions, Protect College Sports Act Passes"
+    ],
+    [
+     "Sports Illustrated",
+     "cbb",
+     "How the Protect College Sports Act Affects Texas A&M Basketball"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "How Protect College Sports Act international cap could affect UGA teams"
+    ],
+    [
+     "Baseball America",
+     "mlb",
+     "NCAA Coaches Explain How The Protect College Sports Act Will Affect Baseball"
     ]
    ]
   },
   {
    "title": "Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title",
    "sport": "nfl",
-   "n": 14,
-   "score": 27.6,
+   "n": 15,
+   "score": 28.6,
    "sources": [
     "AP News",
     "Biloxi Sun Herald",
@@ -1710,6 +1717,7 @@
     "Lexington Herald Leader",
     "Miami Herald",
     "NBC Sports",
+    "NFL.com",
     "Raleigh News & Observer",
     "Reuters",
     "Sacramento Bee",
@@ -1802,413 +1810,101 @@
    ]
   },
   {
-   "title": "Lions don't expect Amon-Ra St. Brown's ribs injury to be a 'long-term thing'",
-   "sport": "nfl",
+   "title": "US to host Billie Jean King Cup Finals from 2027",
+   "sport": "other",
    "n": 13,
-   "score": 26.9,
-   "sources": [
-    "CBS NFL",
-    "CBS Sports",
-    "Charlotte Observer",
-    "ClutchPoints",
-    "Detroit Free Press",
-    "ESPN",
-    "Fort Worth Star-Telegram",
-    "Kansas City Star",
-    "NBC Sports",
-    "Pro Football Talk",
-    "Raleigh News & Observer",
-    "Sports Illustrated",
-    "TSN",
-    "The Athletic",
-    "The Athletic NFL",
-    "The Detroit News",
-    "The New York Times",
-    "The Washington Post",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nfl",
-     "Lions don't expect Amon-Ra St. Brown's ribs injury to be a 'long-term thing'"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday"
-    ],
-    [
-     "CBS Sports",
-     "nfl",
-     "Amon-Ra St. Brown injury update: Lions star wide receiver suffered rib injury vs. Vikings"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Lions don't expect Amon-Ra St. Brown's ribs injury to be a 'long-term thing'"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Lions don\u2019t expect Amon-Ra St. Brown\u2019s ribs injury to be a \u2018long-term thing\u2019 - The Athletic"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Amon-Ra St. Brown downgraded to out with ribs injury"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Amon-Ra St. Brown to have tests on ribs, Lions don't think it's a long-term injury"
-    ],
-    [
-     "The Washington Post",
-     "nfl",
-     "Lions star receiver Amon-Ra St. Brown injures ribs, leaves game vs. Vikings"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Lions don\u2019t expect Amon-Ra St. Brown\u2019s ribs injury to be a \u2018long-term thing\u2019 - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Lions don\u2019t expect Amon-Ra St. Brown\u2019s ribs injury to be a \u2018long-term thing\u2019 - The Athletic"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Amon-Ra St. Brown dealing with rib injury, returns to Lions-Vikings"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Amon-Ra St. Brown dealing with rib injury, returns to Lions-Vikings"
-    ],
-    [
-     "CBS NFL",
-     "nfl",
-     "Amon-Ra St. Brown injury update: Lions star wide receiver suffered rib injury vs. Vikings"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Why Lions Expressed Some Concern About Amon-Ra St. Brown Injury"
-    ]
-   ]
-  },
-  {
-   "title": "Things we learned in Miami Dolphins\u2019 28-7 loss to the Green Bay Packers",
-   "sport": "nfl",
-   "n": 15,
-   "score": 25.9,
-   "sources": [
-    "Athlon Sports",
-    "Biloxi Sun Herald",
-    "Bleacher Report",
-    "Fort Worth Star-Telegram",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Miami Herald",
-    "Milwaukee Journal Sentinel",
-    "NBC Sports",
-    "NOLA.com",
-    "NY Post Sports",
-    "Orlando Sentinel",
-    "Pro Football Network",
-    "Raleigh News & Observer",
-    "Reuters",
-    "Sacramento Bee",
-    "Sports Illustrated",
-    "Sun Sentinel",
-    "TSN",
-    "The Athletic",
-    "The Athletic NFL",
-    "The Washington Post",
-    "Yahoo NFL"
-   ],
-   "members": [
-    [
-     "Yahoo NFL",
-     "nfl",
-     "3 things we learned from Cowboys vs Rams"
-    ],
-    [
-     "NY Post Sports",
-     "nfl",
-     "Six things we learned from Giants\u2019 Week 15 win: The NFC East gifts that keep on giving"
-    ],
-    [
-     "Miami Herald",
-     "other",
-     "Three things we learned in Michigan State's win over Gonzaga"
-    ],
-    [
-     "Sun Sentinel",
-     "nfl",
-     "Things we learned in Miami Dolphins\u2019 28-7 loss to the Green Bay Packers"
-    ],
-    [
-     "Fort Worth Star-Telegram",
-     "other",
-     "Three things we learned in Michigan State's win over Gonzaga"
-    ],
-    [
-     "Orlando Sentinel",
-     "nfl",
-     "Things we learned in Miami Dolphins\u2019 28-7 loss to the Green Bay Packers"
-    ],
-    [
-     "NOLA.com",
-     "nfl",
-     "Rod Walker: 3 things we learned from the Saints\u2019 road victory over the Buccaneers"
-    ],
-    [
-     "The Athletic",
-     "nfl",
-     "Jordan Love uses his legs to keep Packers\u2019 playoff hopes alive with win over Dolphins"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Jordan Love uses his legs to keep Packers\u2019 playoff hopes alive with win over Dolphins"
-    ],
-    [
-     "Reuters",
-     "nfl",
-     "Jordan Love, Packers dismiss Dolphins, boost playoff hopes"
-    ],
-    [
-     "The Washington Post",
-     "nfl",
-     "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Jordan Love rush TD gives Packers 7-0 lead over Dolphins"
-    ],
-    [
-     "Miami Herald",
-     "nfl",
-     "Packers beat Dolphins, keep playoff hopes alive as Jordan Love showcases his legs"
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "nfl",
-     "Jordan Love breaks out his wheels as Packers show they can run to beat Dolphins | Pete Dougherty"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "5 takeaways from the Packers' convincing 28-7 win over Dolphins"
-    ]
-   ]
-  },
-  {
-   "title": "Jayson Tatum\u2019s heroics takes down scrappy Pistons, Celtics win 118-115",
-   "sport": "nba",
-   "n": 15,
-   "score": 25.8,
-   "sources": [
-    "Boston Globe Sports",
-    "Boston Herald",
-    "Boston.com",
-    "Detroit Free Press",
-    "Houston Chronicle",
-    "NBA.com",
-    "Pro Football Network",
-    "Reuters",
-    "Sports Illustrated",
-    "Sportsnet.ca",
-    "TSN",
-    "The Athletic",
-    "The Detroit News",
-    "The Washington Post",
-    "Yahoo NBA",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nba",
-     "Jayson Tatum shines late, leading surging Celtics past Pistons"
-    ],
-    [
-     "Reuters",
-     "nba",
-     "NBA roundup: Jayson Tatum (35), Celtics top Pistons for 9th win in row"
-    ],
-    [
-     "The Washington Post",
-     "nba",
-     "Tatum pours in 35 as the Celtics survive the Pistons 118-115 for 9th straight win"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Keys to the Game: Celtics 118, Pistons 115"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Jayson Tatum\u2019s heroics takes down scrappy Pistons, Celtics win 118-115"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Tatum pours in 35 as Celtics survive Pistons for ninth straight win"
-    ],
-    [
-     "Sportsnet.ca",
-     "nba",
-     "Tatum stays red hot as Celtics survive Pistons for ninth straight win"
-    ],
-    [
-     "The Detroit News",
-     "nba",
-     "Pistons can't keep up with Jayson Tatum, Paul George in loss to Celtics"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
-    ],
-    [
-     "Boston Globe Sports",
-     "nba",
-     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
-    ],
-    [
-     "Boston Herald",
-     "nba",
-     "Jayson Tatum\u2019s fourth-quarter takeover powers streaking Celtics past Pistons"
-    ],
-    [
-     "Boston.com",
-     "nba",
-     "Jayson Tatum\u2019s clutch shooting lifts Celtics over Pistons for ninth straight win: 7 takeaways"
-    ],
-    [
-     "The Athletic",
-     "nba",
-     "Pistons rookie Ebuka Okorie grew up a Celtics fan. Then came his dream night in Boston"
-    ]
-   ]
-  },
-  {
-   "title": "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly weekend",
-   "sport": "cbb",
-   "n": 12,
-   "score": 25.5,
+   "score": 28.4,
    "sources": [
     "AP News",
-    "CBS Sports",
-    "Charlotte Observer",
-    "Chicago Tribune",
+    "BBC",
+    "BBC Sport",
+    "Billie Jean King Cup",
+    "CBC",
     "ESPN",
-    "Houston Chronicle",
     "Reuters",
-    "San Francisco Chronicle",
-    "Southeastern Conference",
+    "SRN News",
     "TSN",
-    "The Courier-Journal",
-    "The State",
-    "Yahoo College Basketball"
+    "Tennis Now",
+    "Tennishead",
+    "The Athletic",
+    "The New York Times",
+    "theScore"
    ],
    "members": [
     [
-     "CBS Sports",
-     "cbb",
-     "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly week"
+     "The Athletic",
+     "other",
+     "Women's tennis' Billie Jean King Cup moves to U.S., ending China deal a year early"
     ],
     [
      "Reuters",
-     "cbb",
-     "Women's college basketball: No. 1 South Carolina crushes No. 5 Notre Dame"
+     "other",
+     "United States to host Billie Jean King Cup Finals from 2027"
     ],
     [
      "AP News",
-     "cbb",
-     "Women\u2019s college basketball"
-    ],
-    [
-     "ESPN",
-     "cbb",
-     "Oklahoma State Cowgirls Women's College Basketball Roster"
-    ],
-    [
-     "ESPN",
-     "cbb",
-     "Elms Blazers 2026-27 Women's College Basketball Stats"
-    ],
-    [
-     "Yahoo College Basketball",
-     "cbb",
-     "\"Now We Got Some Shooters\": Dawn Staley Reacts as No. 1 South Carolina Torches No. 5 Notre Dame 114\u2013"
-    ],
-    [
-     "TSN",
-     "cbb",
-     "Makeer's career-high 23 points helps No. 1 South Carolina storm past No. 5 Notre Dame"
-    ],
-    [
-     "San Francisco Chronicle",
-     "cbb",
-     "No. 1 South Carolina routs No. 5 Notre Dame 114-81 behind Agot Makeer\u2019s 23"
-    ],
-    [
-     "Houston Chronicle",
-     "cbb",
-     "No. 1 South Carolina routs No. 5 Notre Dame 114-81 behind Agot Makeer\u2019s 23"
-    ],
-    [
-     "The Courier-Journal",
-     "cbb",
-     "What we learned from Notre Dame women's basketball in Players Era Showcase"
-    ],
-    [
-     "Southeastern Conference",
-     "cbb",
-     "No. 1 South Carolina records 114 points in win vs. No. 5 Notre Dame"
-    ],
-    [
-     "Southeastern Conference",
-     "cbb",
-     "Analyzing how No. 1 South Carolina took control against No. 5 Notre Dame"
-    ],
-    [
-     "Chicago Tribune",
-     "cbb",
-     "4 takeaways from No. 1 Illinois\u2019 win over Missouri \u2014 and No. 5 Notre Dame women\u2019s loss to No. 1 Sout"
-    ],
-    [
-     "Charlotte Observer",
      "other",
-     "How Dawn Staley described Agot Makeer's transformation after South Carolina win vs Notre Dame"
+     "US picked to host the Billie Jean King Cup final 8 under a multi-year deal, starting 2027"
     ],
     [
-     "The State",
-     "cbb",
-     "No. 1 South Carolina hangs 114 on No. 5 Notre Dame in dominant win. What we learned"
+     "BBC Sport",
+     "other",
+     "US to host Billie Jean King Cup Finals from 2027"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
+    ],
+    [
+     "ESPN",
+     "other",
+     "U.S. to host Billie Jean King Cup final 8 starting in 2027"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
+    ],
+    [
+     "BBC",
+     "other",
+     "Billie Jean King Cup Finals 2027: United States to host event from next year"
+    ],
+    [
+     "Billie Jean King Cup",
+     "other",
+     "USA to host Billie Jean King Cup by Gainbridge Final 8 from 2027 onwards"
+    ],
+    [
+     "ESPN",
+     "other",
+     "U.S. to host Billie Jean King Cup final 8 starting in 2027"
+    ],
+    [
+     "The New York Times",
+     "other",
+     "Women\u2019s tennis\u2019 Billie Jean King Cup moves to U.S., ending China deal a year early"
+    ],
+    [
+     "Tennishead",
+     "other",
+     "What happened the last time the Billie Jean King Cup was held by the USA as it's announced as new ho"
+    ],
+    [
+     "BBC",
+     "other",
+     "Billie Jean King Cup Finals 2027: United States to host event from next year"
     ]
    ]
   },
@@ -2216,7 +1912,7 @@
    "title": "Islanders\u2019 Bo Horvat out 4-6 weeks, Mitchell Chaffee out 1-2 weeks",
    "sport": "nhl",
    "n": 11,
-   "score": 24.8,
+   "score": 24.6,
    "sources": [
     "Daily Faceoff",
     "ESPN",
@@ -2297,7 +1993,7 @@
    "title": "Antti Niemi, first Finland-born goalie to win Stanley Cup, dies aged 43",
    "sport": "nhl",
    "n": 12,
-   "score": 24.7,
+   "score": 24.5,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -2394,7 +2090,7 @@
    "title": "Murray-Boyles steps up as short-handed Raptors upset Rockets",
    "sport": "nba",
    "n": 11,
-   "score": 23.5,
+   "score": 23.3,
    "sources": [
     "ClutchPoints",
     "ESPN",
@@ -2487,10 +2183,207 @@
    ]
   },
   {
+   "title": "Chiefs and Patriots Playoff Scenarios: How Monday Night Football Impacts the AFC Playoff Picture",
+   "sport": "nfl",
+   "n": 11,
+   "score": 22.9,
+   "sources": [
+    "Boston Globe Sports",
+    "CBS NFL",
+    "CBS Sports",
+    "ClutchPoints",
+    "DAZN",
+    "Detroit Free Press",
+    "Kansas City Star",
+    "MARCA",
+    "Pro Football Network",
+    "Sports Illustrated",
+    "TSN",
+    "Yahoo NFL"
+   ],
+   "members": [
+    [
+     "CBS Sports",
+     "nfl",
+     "Chiefs-Patriots picks for Monday night, plus breaking down the NFL playoff picture and Week 15 grade"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "5 Patriots to Watch in Monday Night Football Battle Against Chiefs"
+    ],
+    [
+     "Pro Football Network",
+     "nfl",
+     "Chiefs and Patriots Playoff Scenarios: How Monday Night Football Impacts the AFC Playoff Picture"
+    ],
+    [
+     "Kansas City Star",
+     "nfl",
+     "Chiefs and Patriots take center stage on Monday night: Download a game-day poster"
+    ],
+    [
+     "Boston Globe Sports",
+     "nfl",
+     "Patriots rule out running back TreVeyon Henderson for Monday night against Chiefs"
+    ],
+    [
+     "Boston Globe Sports",
+     "nfl",
+     "Patriots rule out running back TreVeyon Henderson for Monday night against Chiefs"
+    ],
+    [
+     "Detroit Free Press",
+     "nfl",
+     "New England Patriots at Kansas City Chiefs best prop bets for Monday Night Football"
+    ],
+    [
+     "MARCA",
+     "nfl",
+     "Will Taylor Swift be at Chiefs vs Patriots? What we know about her attendance at Monday Night Footba"
+    ],
+    [
+     "DAZN",
+     "nfl",
+     "Patriots' TreVeyon Henderson out for Monday Night Football vs. Chiefs"
+    ],
+    [
+     "CBS NFL",
+     "nfl",
+     "Chiefs-Patriots: Can Mahomes, Walker III bounce back against frisky, injured Patriots team?"
+    ],
+    [
+     "DAZN",
+     "nfl",
+     "Patriots vs. Chiefs: Mahomes and DeVito injury latest"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Kingdom Keys: 3 Keys to a Chiefs victory against the Patriots"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Patriots, Chiefs ready for crucial battle in AFC playoff race on TSN"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Patriots News: Pats-Chiefs high-stakes clash on MNF"
+    ],
+    [
+     "Kansas City Star",
+     "nfl",
+     "Behind Enemy Lines: Top intel on New England before Chiefs vs Patriots"
+    ]
+   ]
+  },
+  {
+   "title": "Jayson Tatum\u2019s heroics takes down scrappy Pistons, Celtics win 118-115",
+   "sport": "nba",
+   "n": 15,
+   "score": 22.9,
+   "sources": [
+    "Boston Globe Sports",
+    "Boston Herald",
+    "Boston.com",
+    "Detroit Free Press",
+    "Houston Chronicle",
+    "NBA.com",
+    "Pro Football Network",
+    "Reuters",
+    "Sports Illustrated",
+    "Sportsnet.ca",
+    "TSN",
+    "The Athletic",
+    "The Detroit News",
+    "The Washington Post",
+    "Yahoo NBA"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "nba",
+     "Jayson Tatum shines late, leading surging Celtics past Pistons"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "NBA roundup: Jayson Tatum (35), Celtics top Pistons for 9th win in row"
+    ],
+    [
+     "The Washington Post",
+     "nba",
+     "Tatum pours in 35 as the Celtics survive the Pistons 118-115 for 9th straight win"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Keys to the Game: Celtics 118, Pistons 115"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Jayson Tatum\u2019s heroics takes down scrappy Pistons, Celtics win 118-115"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Tatum pours in 35 as Celtics survive Pistons for ninth straight win"
+    ],
+    [
+     "Sportsnet.ca",
+     "nba",
+     "Tatum stays red hot as Celtics survive Pistons for ninth straight win"
+    ],
+    [
+     "The Detroit News",
+     "nba",
+     "Pistons can't keep up with Jayson Tatum, Paul George in loss to Celtics"
+    ],
+    [
+     "Boston Globe Sports",
+     "nba",
+     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
+    ],
+    [
+     "Boston Globe Sports",
+     "nba",
+     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
+    ],
+    [
+     "Boston Globe Sports",
+     "nba",
+     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
+    ],
+    [
+     "Boston Globe Sports",
+     "nba",
+     "Fourth-quarter fire: Jayson Tatum\u2019s late flurry lifts Celtics over Pistons to ninth straight win"
+    ],
+    [
+     "Boston Herald",
+     "nba",
+     "Jayson Tatum\u2019s fourth-quarter takeover powers streaking Celtics past Pistons"
+    ],
+    [
+     "Boston.com",
+     "nba",
+     "Jayson Tatum\u2019s clutch shooting lifts Celtics over Pistons for ninth straight win: 7 takeaways"
+    ],
+    [
+     "The Athletic",
+     "nba",
+     "Pistons rookie Ebuka Okorie grew up a Celtics fan. Then came his dream night in Boston"
+    ]
+   ]
+  },
+  {
    "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
    "sport": "nfl",
    "n": 11,
-   "score": 23.0,
+   "score": 22.8,
    "sources": [
     "AP News",
     "Athlon Sports",
@@ -2589,7 +2482,7 @@
    "title": "Carson Beck's performance one of the few bright spots in Cardinals' 35-14 loss to Jets",
    "sport": "nfl",
    "n": 13,
-   "score": 22.9,
+   "score": 22.7,
    "sources": [
     "247Sports",
     "Hartford Courant",
@@ -2628,11 +2521,6 @@
      "Sports Illustrated",
      "nfl",
      "5 Jets Studs Outshine the Duds in 35-14 Blowout Win Over Cardinals in Week 15"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Beck\u2019s performance one of the few bright spots in Cardinals\u2019 loss to Jets"
     ],
     [
      "San Francisco Chronicle",
@@ -2683,103 +2571,114 @@
      "Sports Illustrated",
      "nfl",
      "8 Winners, Losers From Cardinals vs Jets: Kedon Slovis Adds Injury to Insult"
-    ]
-   ]
-  },
-  {
-   "title": "Patriots rule out running back TreVeyon Henderson for Monday night against Chiefs",
-   "sport": "nfl",
-   "n": 11,
-   "score": 22.3,
-   "sources": [
-    "Boston Globe Sports",
-    "CBS NFL",
-    "CBS Sports",
-    "ClutchPoints",
-    "DAZN",
-    "Detroit Free Press",
-    "Fox News",
-    "Kansas City Star",
-    "MARCA",
-    "Sports Illustrated",
-    "TSN",
-    "Yahoo NFL"
-   ],
-   "members": [
-    [
-     "CBS Sports",
-     "nfl",
-     "Chiefs-Patriots picks for Monday night, plus breaking down the NFL playoff picture and Week 15 grade"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "5 Patriots to Watch in Monday Night Football Battle Against Chiefs"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "Chiefs and Patriots take center stage on Monday night: Download a game-day poster"
-    ],
-    [
-     "Boston Globe Sports",
-     "nfl",
-     "Patriots rule out running back TreVeyon Henderson for Monday night against Chiefs"
-    ],
-    [
-     "Boston Globe Sports",
-     "nfl",
-     "Patriots rule out running back TreVeyon Henderson for Monday night against Chiefs"
-    ],
-    [
-     "Detroit Free Press",
-     "nfl",
-     "New England Patriots at Kansas City Chiefs best prop bets for Monday Night Football"
-    ],
-    [
-     "MARCA",
-     "nfl",
-     "Will Taylor Swift be at Chiefs vs Patriots? What we know about her attendance at Monday Night Footba"
-    ],
-    [
-     "DAZN",
-     "nfl",
-     "Patriots' TreVeyon Henderson out for Monday Night Football vs. Chiefs"
-    ],
-    [
-     "CBS NFL",
-     "nfl",
-     "Chiefs-Patriots: Can Mahomes, Walker III bounce back against frisky, injured Patriots team?"
-    ],
-    [
-     "DAZN",
-     "nfl",
-     "Patriots vs. Chiefs: Mahomes and DeVito injury latest"
-    ],
-    [
-     "Fox News",
-     "nfl",
-     "Kenneth Walker III and Patrick Mahomes look to carry Chiefs past struggling Patriots in Week 15"
     ],
     [
      "TSN",
      "nfl",
-     "Patriots, Chiefs ready for crucial battle in AFC playoff race on TSN"
+     "Cardinals QB Slovis ruled out after taking hard hit vs. Jets"
+    ]
+   ]
+  },
+  {
+   "title": "Jordan Love uses his legs to keep Packers\u2019 playoff hopes alive with win over Dolphins",
+   "sport": "nfl",
+   "n": 12,
+   "score": 22.6,
+   "sources": [
+    "Athlon Sports",
+    "Biloxi Sun Herald",
+    "Bleacher Report",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "Milwaukee Journal Sentinel",
+    "NBC Sports",
+    "Orlando Sentinel",
+    "Pro Football Network",
+    "Raleigh News & Observer",
+    "Reuters",
+    "Sports Illustrated",
+    "Sun Sentinel",
+    "TSN",
+    "The Athletic",
+    "The Athletic NFL",
+    "The Washington Post"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nfl",
+     "Jordan Love uses his legs to keep Packers\u2019 playoff hopes alive with win over Dolphins"
     ],
     [
-     "Yahoo NFL",
+     "The Athletic NFL",
      "nfl",
-     "Patriots News: Pats-Chiefs high-stakes clash on MNF"
+     "Jordan Love uses his legs to keep Packers\u2019 playoff hopes alive with win over Dolphins"
     ],
     [
-     "Yahoo NFL",
+     "Reuters",
      "nfl",
-     "5 questions with a Chiefs expert: How will Andy Reid attack the Patriots?"
+     "Jordan Love, Packers dismiss Dolphins, boost playoff hopes"
+    ],
+    [
+     "The Washington Post",
+     "nfl",
+     "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Jordan Love rush TD gives Packers 7-0 lead over Dolphins"
+    ],
+    [
+     "Miami Herald",
+     "nfl",
+     "Packers beat Dolphins, keep playoff hopes alive as Jordan Love showcases his legs"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "nfl",
+     "Jordan Love breaks out his wheels as Packers show they can run to beat Dolphins | Pete Dougherty"
     ],
     [
      "Kansas City Star",
      "nfl",
-     "Behind Enemy Lines: Top intel on New England before Chiefs vs Patriots"
+     "5 takeaways from the Packers' convincing 28-7 win over Dolphins"
+    ],
+    [
+     "Biloxi Sun Herald",
+     "nfl",
+     "5 takeaways from the Packers' convincing 28-7 win over Dolphins"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Winners and Losers: Josh Jacobs Sparks Packers\u2019 Season-Saving Win Over Dolphins"
+    ],
+    [
+     "Biloxi Sun Herald",
+     "nfl",
+     "Packers RB Josh Jacobs lost 10 pounds to illness before 105-yard game vs. Dolphins"
+    ],
+    [
+     "Miami Herald",
+     "nfl",
+     "Packers down Dolphins 28-7 in regime\u2019s return trip to Green Bay and more takeaways"
+    ],
+    [
+     "Sun Sentinel",
+     "nfl",
+     "Instant Analysis: Green Bay Packers 28, Miami Dolphins 7"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Miami Dolphins vs. Green Bay Packers - 2026-12-20"
+    ],
+    [
+     "Orlando Sentinel",
+     "nfl",
+     "Instant Analysis: Green Bay Packers 28, Miami Dolphins 7"
     ]
    ]
   },
@@ -2787,7 +2686,7 @@
    "title": "Bucks\u2019 Trent says he is focused on future in wake of NBA probe",
    "sport": "nba",
    "n": 9,
-   "score": 21.6,
+   "score": 21.5,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
@@ -2861,6 +2760,11 @@
      "Gary Trent Jr., Bucks to Discuss Parting Ways After NBA Amends Contract in Probe, New Rumors Reveal"
     ],
     [
+     "Bleacher Report",
+     "nba",
+     "Gary Trent Jr. Declines to Speak on NBA Probe After Scoring 26 Amid Bucks Contract Buyout Rumors"
+    ],
+    [
      "Milwaukee Journal Sentinel",
      "nba",
      "NBA punished Bucks for bad decisions with Gary Trent Jr.; changes need to be made"
@@ -2869,107 +2773,99 @@
      "Milwaukee Journal Sentinel",
      "nba",
      "Bucks head coach Taylor Jenkins speaks on NBA penalties, Gary Trent Jr."
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "nba",
-     "Gary Trent Jr., Taylor Jenkins speak on Bucks' first game after NBA penalty"
     ]
    ]
   },
   {
-   "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
-   "sport": "nba",
-   "n": 10,
-   "score": 21.4,
+   "title": "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly weekend",
+   "sport": "cbb",
+   "n": 8,
+   "score": 20.8,
    "sources": [
     "AP News",
-    "Biloxi Sun Herald",
     "Bleacher Report",
-    "Boston Globe Sports",
-    "CBS NBA",
-    "College Football Network",
-    "Kansas City Star",
-    "Milwaukee Journal Sentinel",
-    "Pro Football Network",
-    "Sportico",
-    "Sports Business Journal"
+    "CBS Sports",
+    "ESPN",
+    "On3",
+    "Reuters",
+    "San Francisco Chronicle",
+    "Sports Illustrated"
    ],
    "members": [
     [
      "AP News",
-     "nba",
-     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+     "cbb",
+     "Men\u2019s college basketball"
     ],
     [
      "AP News",
-     "nba",
-     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+     "cbb",
+     "Women\u2019s college basketball"
+    ],
+    [
+     "CBS Sports",
+     "cbb",
+     "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly week"
+    ],
+    [
+     "Reuters",
+     "cbb",
+     "Women's college basketball: No. 1 South Carolina crushes No. 5 Notre Dame"
+    ],
+    [
+     "ESPN",
+     "cbb",
+     "Mission Patriots Men's College Basketball Roster"
+    ],
+    [
+     "ESPN",
+     "cbb",
+     "Penn State Berks Nittany Lions 2026-27 Men's College Basketball Stats"
+    ],
+    [
+     "ESPN",
+     "cbb",
+     "Nelson American Indian Warriors 2026-27 Men's College Basketball Stats"
     ],
     [
      "AP News",
-     "nba",
-     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+     "cbb",
+     "Men\u2019s college basketball"
     ],
     [
      "AP News",
-     "nba",
-     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+     "cbb",
+     "Women\u2019s college basketball"
     ],
     [
-     "AP News",
-     "nba",
-     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+     "ESPN",
+     "cbb",
+     "Oklahoma State Cowgirls Women's College Basketball Roster"
     ],
     [
-     "CBS NBA",
-     "nba",
-     "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing "
+     "ESPN",
+     "cbb",
+     "Elms Blazers 2026-27 Women's College Basketball Stats"
     ],
     [
-     "Sportico",
-     "media",
-     "NBA Hammers Bucks for Salary-Cap Circumvention in Trent Jr.\u00a0Deal"
-    ],
-    [
-     "Sports Business Journal",
-     "media",
-     "NBA fines Bucks $14M, suspend GM Horst over Trent Jr. salary cap violation"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018Worst Long-Term Situation in the Entire NBA\u2019 \u2014 Insider Gets Blunt on Bucks\u2019 Future After Gary Trent"
+     "ESPN",
+     "cbb",
+     "IU Wesleyan Wildcats Women's College Basketball Roster"
     ],
     [
      "Bleacher Report",
-     "nba",
-     "Gary Trent Jr. Reacts to NBA's Bucks Salary Cap Circumvention Punishments, Amended Contract"
+     "cbb",
+     "Saint Leo Basketball Schedule for the College Basketball (Men's) Season"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "Bucks Punished by NBA Over Gary Trent Jr. Contract, Salary Cap Circumvention"
+     "Sports Illustrated",
+     "cbb",
+     "Boston College Men\u2019s Basketball Routs New Haven For 10th Win of Season"
     ],
     [
-     "Bleacher Report",
-     "nba",
-     "Bucks' Updated NBA Draft Picks, Salary Cap Outlook After Gary Trent Jr. Contract Probe Punishments"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Bucks' Updated NBA Draft Picks, Salary Cap Outlook After Gary Trent Jr. Contract Probe Punishments"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Gary Trent Jr. Reacts to NBA's Bucks Salary Cap Circumvention Punishments, Amended Contract"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Bucks Punished by NBA Over Gary Trent Jr. Contract, Salary Cap Circumvention"
+     "On3",
+     "cbb",
+     "Women's college basketball Top 25: Texas climbs, LSU makes a statement"
     ]
    ]
   },
@@ -2977,7 +2873,7 @@
    "title": "Ipswich sack manager O'Neil after just six months",
    "sport": "soccer",
    "n": 10,
-   "score": 21.0,
+   "score": 20.8,
    "sources": [
     "BBC",
     "BBC Football",
@@ -3073,7 +2969,7 @@
    "title": "Bruno Fernandes says bottom-placed Manchester United will not be relegated - 'It won't happen to us'",
    "sport": "soccer",
    "n": 9,
-   "score": 20.9,
+   "score": 20.7,
    "sources": [
     "ESPN",
     "MARCA",
@@ -3166,10 +3062,105 @@
    ]
   },
   {
+   "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
+   "sport": "nba",
+   "n": 9,
+   "score": 19.9,
+   "sources": [
+    "AP News",
+    "Biloxi Sun Herald",
+    "Bleacher Report",
+    "Boston Globe Sports",
+    "CBS NBA",
+    "College Football Network",
+    "Kansas City Star",
+    "Milwaukee Journal Sentinel",
+    "Pro Football Network",
+    "Sportico"
+   ],
+   "members": [
+    [
+     "AP News",
+     "nba",
+     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention"
+    ],
+    [
+     "CBS NBA",
+     "nba",
+     "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing "
+    ],
+    [
+     "Sportico",
+     "media",
+     "NBA Hammers Bucks for Salary-Cap Circumvention in Trent Jr.\u00a0Deal"
+    ],
+    [
+     "Pro Football Network",
+     "nba",
+     "\u2018Worst Long-Term Situation in the Entire NBA\u2019 \u2014 Insider Gets Blunt on Bucks\u2019 Future After Gary Trent"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Bucks' Updated NBA Draft Picks, Salary Cap Outlook After Gary Trent Jr. Contract Probe Punishments"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Gary Trent Jr. Reacts to NBA's Bucks Salary Cap Circumvention Punishments, Amended Contract"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Bucks Punished by NBA Over Gary Trent Jr. Contract, Salary Cap Circumvention"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Bucks' Updated NBA Draft Picks, Salary Cap Outlook After Gary Trent Jr. Contract Probe Punishments"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Gary Trent Jr. Reacts to NBA's Bucks Salary Cap Circumvention Punishments, Amended Contract"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Bucks Punished by NBA Over Gary Trent Jr. Contract, Salary Cap Circumvention"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "nba",
+     "NBA punishes Bucks, GM Jon Horst for Gary Trent Jr. salary cap violation"
+    ]
+   ]
+  },
+  {
    "title": "\u2018I Had My Workouts Here,\u2019 \u2018They Definitely Didn\u2019t Want Me\u2019 \u2014 Warriors Forward Yaxel Lendeborg Gets Blunt About",
    "sport": "nba",
    "n": 11,
-   "score": 19.8,
+   "score": 19.6,
    "sources": [
     "Biloxi Sun Herald",
     "Fort Worth Star-Telegram",
@@ -3263,71 +3254,162 @@
    ]
   },
   {
-   "title": "Mario Cristobal shares update on injured Miami RBs Javian Mallory, Mark Fletcher",
-   "sport": "cfb",
-   "n": 8,
-   "score": 19.8,
+   "title": "New U.S. men\u2019s soccer coach Martinez wants \u2018arrogance and personality\u2019 of a World Cup winner",
+   "sport": "soccer",
+   "n": 5,
+   "score": 19.5,
    "sources": [
-    "Athlon Sports",
-    "ClutchPoints",
-    "ESPN",
-    "Orlando Sentinel",
-    "Sun Sentinel",
+    "AP News",
+    "CNN",
+    "Fox News",
     "TSN",
-    "Tampa Bay Times",
-    "Yahoo College Football",
-    "Yardbarker"
+    "theScore"
+   ],
+   "members": [
+    [
+     "AP News",
+     "soccer",
+     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+    ],
+    [
+     "AP News",
+     "soccer",
+     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+    ],
+    [
+     "TSN",
+     "soccer",
+     "New U.S. men\u2019s soccer coach Martinez wants \u2018arrogance and personality\u2019 of a World Cup winner"
+    ],
+    [
+     "CNN",
+     "soccer",
+     "New US soccer coach Roberto Mart\u00ednez wants \u2018arrogance and personality\u2019 of a World Cup winner"
+    ],
+    [
+     "theScore",
+     "soccer",
+     "Roberto Martinez named USMNT coach through 2030 World Cup"
+    ],
+    [
+     "Fox News",
+     "soccer",
+     "USMNT appoint proven manager Roberto Martinez as head coach through the 2030 World Cup | OutKick"
+    ]
+   ]
+  },
+  {
+   "title": "David Duval and son, Brady, earn three-shot victory at PNC Championship",
+   "sport": "other",
+   "n": 10,
+   "score": 19.4,
+   "sources": [
+    "Boston Globe Sports",
+    "ESPN",
+    "Golf Channel",
+    "Golfweek",
+    "Orlando Sentinel",
+    "PGA Tour",
+    "The State",
+    "The Washington Post",
+    "Yahoo Sports",
+    "theScore"
    ],
    "members": [
     [
      "ESPN",
      "other",
-     "Mario Cristobal expects Miami's Mark Fletcher Jr., Javian Mallory to play vs. Utah"
+     "David Duval and his son, Brady, win PNC Championship by 3 shots"
     ],
     [
-     "Yahoo College Football",
-     "cfb",
-     "Mario Cristobal shares update on injured Miami RBs Javian Mallory, Mark Fletcher"
-    ],
-    [
-     "TSN",
+     "The Washington Post",
      "other",
-     "Cristobal expects Miami\u2019s Fletcher, Mallory to play vs. Utah"
+     "Duval and son power their way to 3-shot victory in PNC Championship"
     ],
     [
-     "Tampa Bay Times",
+     "ESPN",
      "other",
-     "Miami backs Javian Mallory, Mark Fletcher Jr. avoid serious injury"
+     "David Duval and his son, Brady, win PNC Championship by 3 shots"
     ],
     [
-     "ClutchPoints",
-     "cfb",
-     "Miami Football\u2019s Mario Cristobal delivers \u2018100%\u2019 Fiesta Bowl injury update for Mark Fletcher Jr., Ja"
-    ],
-    [
-     "Sun Sentinel",
-     "nhl",
-     "Hurricanes\u2019 Javian Mallory, who was carted off field, and Mark Fletcher Jr. avoid serious injury"
-    ],
-    [
-     "TSN",
+     "Golfweek",
      "other",
-     "Cristobal expects Miami\u2019s Fletcher, Mallory to play vs. Utah"
+     "David Duval wins PNC Championship with long-bombing son Brady"
     ],
     [
-     "Orlando Sentinel",
-     "cfb",
-     "Hurricanes running backs Javian Mallory, Mark Fletcher Jr. expected to play in Fiesta Bowl"
+     "Yahoo Sports",
+     "other",
+     "David Duval, son Brady, post a scramble 59 to capture PNC Championship"
     ],
     [
-     "Athlon Sports",
-     "cfb",
-     "Mario Cristobal, Miami Face Transfer Portal Blow Before CFP\u2019s Fiesta Bowl"
+     "Yahoo Sports",
+     "other",
+     "PNC Championship 2026 prize money: How much David and Brady Duval earn from purse"
     ],
     [
-     "Yardbarker",
-     "nhl",
-     "Miami Hurricanes' Mario Cristobal Shares Big Running Back Update"
+     "Yahoo Sports",
+     "other",
+     "David Duval makes it a family double, wins PNC Championship with long-hitting son Brady"
+    ],
+    [
+     "PGA Tour",
+     "other",
+     "David Duval, son Brady power way to three-shot victory at PNC Championship"
+    ],
+    [
+     "Golf Channel",
+     "other",
+     "David and Brady Duval win PNC Championship"
+    ],
+    [
+     "Golf Channel",
+     "other",
+     "David and Brady Duval power their way to three-shot victory in PNC Championship"
+    ],
+    [
+     "Golfweek",
+     "other",
+     "David Duval wins PNC Championship with long-bombing son Brady"
+    ],
+    [
+     "Boston Globe Sports",
+     "other",
+     "David Duval and son, Brady, earn three-shot victory at PNC Championship"
+    ],
+    [
+     "Boston Globe Sports",
+     "other",
+     "David Duval and son shoot 58 and lead PNC Championship over Stensons and Goosens"
+    ],
+    [
+     "PGA Tour",
+     "other",
+     "David Duval, son Brady power way to three-shot victory at PNC Championship"
+    ],
+    [
+     "PGA Tour",
+     "other",
+     "Team Duval birdies No. 18 to win 2026 PNC Championship"
     ]
    ]
   },
@@ -3335,7 +3417,7 @@
    "title": "McDavid, Draisaitl roll on as Oilers beat Ducks to take NHL points lead",
    "sport": "nhl",
    "n": 9,
-   "score": 19.5,
+   "score": 19.4,
    "sources": [
     "CBS Sports",
     "Globe and Mail",
@@ -3409,7 +3491,7 @@
    "title": "Islanders 4, Rangers 3 (OT): Matthew Schaefer does it again",
    "sport": "nhl",
    "n": 7,
-   "score": 19.3,
+   "score": 19.2,
    "sources": [
     "CBS Sports",
     "ESPN",
@@ -3498,10 +3580,402 @@
    ]
   },
   {
+   "title": "\u2018You Trade One Injured Guy for Another\u2019 \u2013 NBA Legend Makes Feelings Clear on 76ers\u2019 Rumored Interest in Joel E",
+   "sport": "nba",
+   "n": 8,
+   "score": 19.0,
+   "sources": [
+    "Bleacher Report",
+    "ClutchPoints",
+    "ESPN",
+    "Hoops Rumors",
+    "HoopsHype",
+    "Pro Football Network",
+    "RealGM",
+    "Sportsnet.ca"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nba",
+     "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week"
+    ],
+    [
+     "Hoops Rumors",
+     "nba",
+     "Joel Embiid Out At Least One Week With Ankle Sprain, Bone Bruise"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Joel Embiid Injury, Latest Rumors on 76ers' Timeline to Return from Ankle Issue"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "76ers 'would never trade' Joel Embiid?"
+    ],
+    [
+     "Pro Football Network",
+     "nba",
+     "\u2018You Trade One Injured Guy for Another\u2019 \u2013 NBA Legend Makes Feelings Clear on 76ers\u2019 Rumored Interest"
+    ],
+    [
+     "Pro Football Network",
+     "nba",
+     "\u2018Going Down With the Ship Sinking,\u2019 \u2018He Was Never Going Anywhere\u2019 \u2014 NBA Fans Have Mixed Feelings Ove"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Joel Embiid Injury, Latest Rumors on 76ers' Timeline to Return from Ankle Issue"
+    ],
+    [
+     "Sportsnet.ca",
+     "nba",
+     "76ers' Embiid to miss at least one week with ankle injury"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Joel Embiid Injury, Latest Rumors on 76ers' Timeline to Return from Ankle Issue"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "NBA rumors: Marc Stein\u2019s 76ers source \u2018adamant\u2019 about why Joel Embiid won\u2019t be traded"
+    ],
+    [
+     "RealGM",
+     "nba",
+     "Sixers Won't Trade Joel Embiid Due To Bond With Franchise, Fans"
+    ]
+   ]
+  },
+  {
+   "title": "Hawks lose second game of back-to-back to Thunder, 120-110",
+   "sport": "nba",
+   "n": 9,
+   "score": 18.9,
+   "sources": [
+    "Biloxi Sun Herald",
+    "ClutchPoints",
+    "Kansas City Star",
+    "Miami Herald",
+    "Reuters",
+    "Sacramento Bee",
+    "Sportsnet.ca",
+    "TSN",
+    "The Atlanta Journal-Constitution",
+    "The Oklahoman",
+    "The Washington Post",
+    "Yahoo NBA"
+   ],
+   "members": [
+    [
+     "The Washington Post",
+     "nba",
+     "Shai Gilgeous-Alexander scores 34, leads Thunder to 120-110 win over Hawks"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Hawks lose second game of back-to-back to Thunder, 120-110"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Gilgeous-Alexander, McCain lead Thunder to win over Hawks"
+    ],
+    [
+     "The Atlanta Journal-Constitution",
+     "nba",
+     "Hawks fall to Thunder on second night of back-to-back games"
+    ],
+    [
+     "Sportsnet.ca",
+     "nba",
+     "Gilgeous-Alexander leads all scorers as Thunder take down Hawks"
+    ],
+    [
+     "Miami Herald",
+     "nba",
+     "Shai Gilgeous-Alexander, OKC Thunder hold on for bounce-back win vs Hawks"
+    ],
+    [
+     "Kansas City Star",
+     "nba",
+     "Shai Gilgeous-Alexander stays 'resilient' for OKC Thunder in win over Hawks"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Lu Dort reveals major regret after getting torched by ex-Thunder teammate Shai Gilgeous-Alexander"
+    ],
+    [
+     "Sacramento Bee",
+     "nba",
+     "Shai Gilgeous-Alexander, OKC Thunder hold on for bounce-back win vs Hawks"
+    ],
+    [
+     "Sacramento Bee",
+     "nba",
+     "Player grades: Thunder move on with NBA life in 120-110 win over Hawks"
+    ],
+    [
+     "Biloxi Sun Herald",
+     "nba",
+     "Photos: Best images from Thunder's 120-110 win over Hawks"
+    ],
+    [
+     "The Oklahoman",
+     "nba",
+     "Mark Daigneault breaks down OKC Thunder win at Atlanta Hawks"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Slow-starting Hawks unable to mount comeback in loss to Thunder"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Thunder display excellent marksmanship, edge host Hawks"
+    ]
+   ]
+  },
+  {
+   "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+   "sport": "other",
+   "n": 10,
+   "score": 18.9,
+   "sources": [
+    "Autosport",
+    "Dewitt Daily News",
+    "Formula1.com",
+    "Fort Worth Star-Telegram",
+    "Motorsport.com",
+    "RaceFans",
+    "Racer",
+    "Reuters",
+    "The Race",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "other",
+     "Former principal Cowell to leave Aston Martin F1 team, George joins"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Aston Martin F1 executive leaves team after terrible 2026 season"
+    ],
+    [
+     "Dewitt Daily News",
+     "other",
+     "Motor racing-Former principal Cowell to leave Aston Martin F1 team, George joins"
+    ],
+    [
+     "Autosport",
+     "other",
+     "Cowell leaves Aston Martin as former Honda engineer joins"
+    ],
+    [
+     "Motorsport.com",
+     "other",
+     "Andy Cowell formally leaves Aston Martin as former Honda engineer joins"
+    ],
+    [
+     "Formula1.com",
+     "other",
+     "Andy Cowell departs as Aston Martin confirm new addition"
+    ],
+    [
+     "The Race",
+     "other",
+     "Another Aston Martin F1 reshuffle as ex-CEO Cowell leaves"
+    ],
+    [
+     "RaceFans",
+     "other",
+     "Former Mercedes engine chief Cowell leaves Aston Martin after two years | Formula 1"
+    ],
+    [
+     "Racer",
+     "other",
+     "Changes at the top, and a new focus on Honda partnership for Aston Martin"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "other",
+     "Former team principal Andy Cowell leaves Aston Martin"
+    ]
+   ]
+  },
+  {
+   "title": "Canada Red claims gold in GSOC wheelchair curling with win over South Korea",
+   "sport": "other",
+   "n": 7,
+   "score": 18.9,
+   "sources": [
+    "CBC",
+    "Canadian Paralympic Committee",
+    "Castanet",
+    "ESPN",
+    "Kingston Daily",
+    "TSN",
+    "The Curling News"
+   ],
+   "members": [
+    [
+     "Canadian Paralympic Committee",
+     "other",
+     "Canada Red repeats as Grand Slam wheelchair curling champion"
+    ],
+    [
+     "The Curling News",
+     "other",
+     "Grand Slam Curling Season Roundup"
+    ],
+    [
+     "Castanet",
+     "other",
+     "Canada Red claims gold in GSOC wheelchair curling with 10-7 win over South Korea"
+    ],
+    [
+     "Kingston Daily",
+     "other",
+     "Close thrilling victories cap off Grand Slam of Curling's Player's Cup in Kingston"
+    ],
+    [
+     "ESPN",
+     "other",
+     "Grand Slam of Curling: Players' Cup (Men's Finals)"
+    ],
+    [
+     "CBC",
+     "other",
+     "Schwaller and her Swiss rink capture 1st Grand Slam of Curling victory"
+    ],
+    [
+     "TSN",
+     "other",
+     "Canada Red claims gold in GSOC wheelchair curling with win over South Korea"
+    ],
+    [
+     "TSN",
+     "other",
+     "Canada Red claims gold in GSOC wheelchair curling with win over South Korea"
+    ]
+   ]
+  },
+  {
+   "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+   "sport": "soccer",
+   "n": 10,
+   "score": 18.4,
+   "sources": [
+    "BBC Football",
+    "BBC Sport",
+    "Football London",
+    "Football365",
+    "Goal.com",
+    "London Evening Standard",
+    "Reuters",
+    "Sky Sports Football",
+    "The Independent",
+    "Yahoo Soccer"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "soccer",
+     "Man Utd hit rock bottom for Christmas after defeat at Arsenal"
+    ],
+    [
+     "Reuters",
+     "soccer",
+     "Arsenal head for Christmas six points clear after nervy win over Man Utd"
+    ],
+    [
+     "BBC Sport",
+     "soccer",
+     "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan"
+    ],
+    [
+     "BBC Sport",
+     "soccer",
+     "Man Utd bottom of the table at Christmas - what does history tell us?"
+    ],
+    [
+     "BBC Sport",
+     "soccer",
+     "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas"
+    ],
+    [
+     "BBC Sport",
+     "soccer",
+     "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary"
+    ],
+    [
+     "BBC Football",
+     "soccer",
+     "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan"
+    ],
+    [
+     "Sky Sports Football",
+     "soccer",
+     "Arsenal hold on to beat Man Utd despite fightback from bottom side"
+    ],
+    [
+     "Yahoo Soccer",
+     "soccer",
+     "Man Utd's nightmare before Christmas"
+    ],
+    [
+     "The Independent",
+     "soccer",
+     "Bruno Fernandes issues defiant message as Man Utd fall bottom at Christmas"
+    ],
+    [
+     "The Independent",
+     "soccer",
+     "Kai Havertz insists Man Utd are a \u2018top team\u2019 despite new Christmas low"
+    ],
+    [
+     "Goal.com",
+     "soccer",
+     "'I was impressed!' - Arsenal boss Mikel Arteta backs Mauricio Pochettino to turn Man Utd around desp"
+    ],
+    [
+     "Goal.com",
+     "soccer",
+     "'We knew how good they were!' - Ben White hails Arsenal team-mates after surviving Man Utd scare to "
+    ],
+    [
+     "Goal.com",
+     "soccer",
+     "Christmas joy for Arsenal! Christos Tzolis hails 'really nice' first Gunners goal in 3-2 Man Utd win"
+    ],
+    [
+     "Football London",
+     "soccer",
+     "Arsenal's transfer need becomes clearer in Man Utd win and how VAR tried to ruin Christmas"
+    ]
+   ]
+  },
+  {
    "title": "Red Wings Rebound With 4-1 Win Over Lightning",
    "sport": "nhl",
-   "n": 10,
-   "score": 19.3,
+   "n": 9,
+   "score": 18.0,
    "sources": [
     "CBS Sports",
     "Kansas City Star",
@@ -3510,7 +3984,6 @@
     "NHL.com",
     "Pro Hockey Rumors",
     "Reuters",
-    "TSN",
     "Tampa Bay Times",
     "The Detroit News",
     "Yahoo NHL",
@@ -3586,211 +4059,78 @@
      "Yahoo NHL",
      "nhl",
      "Faulk, Edvinsson score goals to lift Red Wings to 4-1 victory over Lightning"
-    ],
-    [
-     "TSN",
-     "nhl",
-     "Faulk, Edvinsson score goals to lift Red Wings to victory over Lightning"
     ]
    ]
   },
   {
-   "title": "\u2018You Trade One Injured Guy for Another\u2019 \u2013 NBA Legend Makes Feelings Clear on 76ers\u2019 Rumored Interest in Joel E",
-   "sport": "nba",
-   "n": 8,
-   "score": 19.1,
+   "title": "College Basketball Rankings: AP Poll Top 25 updated after Week 7 non-conference slate",
+   "sport": "cbb",
+   "n": 6,
+   "score": 17.2,
    "sources": [
-    "Bleacher Report",
-    "ClutchPoints",
+    "Baltimore Sun",
     "ESPN",
-    "Hoops Rumors",
-    "HoopsHype",
-    "Pro Football Network",
-    "RealGM",
-    "Sportsnet.ca"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week"
-    ],
-    [
-     "Hoops Rumors",
-     "nba",
-     "Joel Embiid Out At Least One Week With Ankle Sprain, Bone Bruise"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Joel Embiid Injury, Latest Rumors on 76ers' Timeline to Return from Ankle Issue"
-    ],
-    [
-     "HoopsHype",
-     "nba",
-     "76ers 'would never trade' Joel Embiid?"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018You Trade One Injured Guy for Another\u2019 \u2013 NBA Legend Makes Feelings Clear on 76ers\u2019 Rumored Interest"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018Going Down With the Ship Sinking,\u2019 \u2018He Was Never Going Anywhere\u2019 \u2014 NBA Fans Have Mixed Feelings Ove"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Joel Embiid Injury, Latest Rumors on 76ers' Timeline to Return from Ankle Issue"
-    ],
-    [
-     "Sportsnet.ca",
-     "nba",
-     "76ers' Embiid to miss at least one week with ankle injury"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Joel Embiid Injury, Latest Rumors on 76ers' Timeline to Return from Ankle Issue"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "NBA rumors: Marc Stein\u2019s 76ers source \u2018adamant\u2019 about why Joel Embiid won\u2019t be traded"
-    ],
-    [
-     "RealGM",
-     "nba",
-     "Sixers Won't Trade Joel Embiid Due To Bond With Franchise, Fans"
-    ]
-   ]
-  },
-  {
-   "title": "Cowell leaves Aston Martin as former Honda engineer joins",
-   "sport": "other",
-   "n": 10,
-   "score": 19.0,
-   "sources": [
-    "Autosport",
-    "Dewitt Daily News",
-    "Formula1.com",
-    "Fort Worth Star-Telegram",
-    "Motorsport.com",
-    "RaceFans",
-    "Racer",
-    "Reuters",
-    "The Race",
+    "Omaha World-Herald",
+    "On3",
+    "Sports Illustrated",
+    "Yahoo College Basketball",
     "Yahoo Sports"
    ],
    "members": [
     [
-     "Reuters",
-     "other",
-     "Former principal Cowell to leave Aston Martin F1 team, George joins"
-    ],
-    [
      "Yahoo Sports",
-     "other",
-     "Aston Martin F1 executive leaves team after terrible 2026 season"
+     "cbb",
+     "College Basketball Rankings: AP Poll Top 25 updated after Week 7 non-conference slate"
     ],
     [
-     "Dewitt Daily News",
-     "other",
-     "Motor racing-Former principal Cowell to leave Aston Martin F1 team, George joins"
+     "ESPN",
+     "cbb",
+     "Breaking down the AP Top 25 women's basketball poll following Week 7"
     ],
     [
-     "Autosport",
-     "other",
-     "Cowell leaves Aston Martin as former Honda engineer joins"
+     "Sports Illustrated",
+     "cbb",
+     "Where Does WVU Basketball Stand in the New AP Top 25 Rankings?"
     ],
     [
-     "Motorsport.com",
-     "other",
-     "Andy Cowell formally leaves Aston Martin as former Honda engineer joins"
+     "Yahoo College Basketball",
+     "cbb",
+     "College Basketball Rankings: AP Poll Top 25 updated after Week 7 non-conference slate"
     ],
     [
-     "Formula1.com",
-     "other",
-     "Andy Cowell departs as Aston Martin confirm new addition"
+     "Yahoo College Basketball",
+     "cbb",
+     "Men's college basketball rankings after Week 7: Updated Coaches Poll, AP Top 25"
     ],
     [
-     "The Race",
-     "other",
-     "Another Aston Martin F1 reshuffle as ex-CEO Cowell leaves"
+     "Yahoo College Basketball",
+     "cbb",
+     "College Basketball Rankings: Coaches Poll Top 25 released after Week 7"
     ],
     [
-     "RaceFans",
-     "other",
-     "Former Mercedes engine chief Cowell leaves Aston Martin after two years | Formula 1"
+     "Yahoo College Basketball",
+     "cbb",
+     "Women's College Basketball Rankings: AP Poll Top 25 released after Week 7"
     ],
     [
-     "Racer",
-     "other",
-     "Changes at the top, and a new focus on Honda partnership for Aston Martin"
+     "Sports Illustrated",
+     "cbb",
+     "Where Does WVU Basketball Stand in the New AP Top 25 Rankings?"
     ],
     [
-     "Fort Worth Star-Telegram",
-     "other",
-     "Former team principal Andy Cowell leaves Aston Martin"
-    ]
-   ]
-  },
-  {
-   "title": "Coast Guard Suspends Search for Swimmer Off Sunset Cliffs",
-   "sport": "other",
-   "n": 7,
-   "score": 17.7,
-   "sources": [
-    "Hoodline",
-    "NBC 7 San Diego",
-    "OB Rag",
-    "Patch",
-    "Times of San Diego",
-    "Yahoo",
-    "cbs8.com"
-   ],
-   "members": [
-    [
-     "Patch",
-     "other",
-     "Coast Guard Suspends Search For Missing Swimmer Off San Diego Coast"
+     "On3",
+     "cbb",
+     "College Basketball Top 25: Kentucky's resurgence headlines Week 8 rankings"
     ],
     [
-     "OB Rag",
-     "other",
-     "Coast Guard Suspends Search for Swimmer Off Sunset Cliffs"
+     "Baltimore Sun",
+     "cbb",
+     "Kentucky up to No. 5 in AP Top 25 women\u2019s poll, Maryland drops to No. 20"
     ],
     [
-     "cbs8.com",
-     "other",
-     "Coast Guard suspends search for missing swimmer off Sunset Cliffs"
-    ],
-    [
-     "NBC 7 San Diego",
-     "other",
-     "Coast Guard suspends search for missing swimmer near Sunset Cliffs"
-    ],
-    [
-     "Times of San Diego",
-     "other",
-     "UPDATED: Coast Guard suspends search for man who went missing while swimming at Sunset Cliffs"
-    ],
-    [
-     "Hoodline",
-     "other",
-     "Missing Swimmer Search Underway at Sunset Cliffs, San Diego"
-    ],
-    [
-     "Yahoo",
-     "other",
-     "Coast Guard searching for missing swimmer off Sunset Cliffs"
+     "Omaha World-Herald",
+     "cbb",
+     "Nebraska women's basketball returns to the AP Top 25 after Bay Area blowout"
     ]
    ]
   },
@@ -3798,7 +4138,7 @@
    "title": "Roberto Mart\u00ednez takes over USMNT with many skeptics, but he's all-in in the right places",
    "sport": "soccer",
    "n": 6,
-   "score": 17.3,
+   "score": 17.2,
    "sources": [
     "Diario AS",
     "ESPN",
@@ -3891,7 +4231,7 @@
    "title": "Manchester United in last place in Premier League after loss to leader Arsenal",
    "sport": "soccer",
    "n": 8,
-   "score": 17.0,
+   "score": 16.9,
    "sources": [
     "AP News",
     "CBS Sports",
@@ -3981,10 +4321,67 @@
    ]
   },
   {
+   "title": "Mario Cristobal shares update on injured Miami RBs Javian Mallory, Mark Fletcher",
+   "sport": "cfb",
+   "n": 6,
+   "score": 16.9,
+   "sources": [
+    "ESPN",
+    "Orlando Sentinel",
+    "Sun Sentinel",
+    "TSN",
+    "Tampa Bay Times",
+    "Yahoo College Football",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "other",
+     "Mario Cristobal expects Miami's Mark Fletcher Jr., Javian Mallory to play vs. Utah"
+    ],
+    [
+     "Yahoo College Football",
+     "cfb",
+     "Mario Cristobal shares update on injured Miami RBs Javian Mallory, Mark Fletcher"
+    ],
+    [
+     "TSN",
+     "other",
+     "Cristobal expects Miami\u2019s Fletcher, Mallory to play vs. Utah"
+    ],
+    [
+     "Tampa Bay Times",
+     "other",
+     "Miami backs Javian Mallory, Mark Fletcher Jr. avoid serious injury"
+    ],
+    [
+     "Sun Sentinel",
+     "nhl",
+     "Hurricanes\u2019 Javian Mallory, who was carted off field, and Mark Fletcher Jr. avoid serious injury"
+    ],
+    [
+     "TSN",
+     "other",
+     "Cristobal expects Miami\u2019s Fletcher, Mallory to play vs. Utah"
+    ],
+    [
+     "Orlando Sentinel",
+     "cfb",
+     "Hurricanes running backs Javian Mallory, Mark Fletcher Jr. expected to play in Fiesta Bowl"
+    ],
+    [
+     "Yardbarker",
+     "nhl",
+     "Miami Hurricanes' Mario Cristobal Shares Big Running Back Update"
+    ]
+   ]
+  },
+  {
    "title": "WR George Pickens Benched For Opening Series Of Cowboys\u2019 Week 15 Game",
    "sport": "nfl",
    "n": 6,
-   "score": 16.9,
+   "score": 16.8,
    "sources": [
     "Athlon Sports",
     "Bleacher Report",
@@ -4035,7 +4432,7 @@
    "title": "Noah Cates scores twice in Flyers' 4-1 victory over Bruins that extends win streak to 5",
    "sport": "nhl",
    "n": 8,
-   "score": 16.9,
+   "score": 16.8,
    "sources": [
     "Boston Globe Sports",
     "Boston Herald",
@@ -4110,176 +4507,10 @@
    ]
   },
   {
-   "title": "Transfer window offers slim hope to rock-bottom Man Utd",
-   "sport": "soccer",
-   "n": 7,
-   "score": 16.8,
-   "sources": [
-    "BBC Football",
-    "BBC Sport",
-    "Football365",
-    "Reuters",
-    "Sky Sports Football",
-    "The Independent",
-    "Yahoo Soccer",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "soccer",
-     "Transfer window offers slim hope to rock-bottom Man Utd"
-    ],
-    [
-     "Reuters",
-     "soccer",
-     "Man Utd hit rock bottom for Christmas after defeat at Arsenal"
-    ],
-    [
-     "Reuters",
-     "soccer",
-     "Arsenal head for Christmas six points clear after nervy win over Man Utd"
-    ],
-    [
-     "BBC Sport",
-     "soccer",
-     "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan"
-    ],
-    [
-     "BBC Sport",
-     "soccer",
-     "Man Utd bottom of the table at Christmas - what does history tell us?"
-    ],
-    [
-     "BBC Sport",
-     "soccer",
-     "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas"
-    ],
-    [
-     "BBC Sport",
-     "soccer",
-     "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary"
-    ],
-    [
-     "BBC Football",
-     "soccer",
-     "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan"
-    ],
-    [
-     "Sky Sports Football",
-     "soccer",
-     "Arsenal hold on to beat Man Utd despite fightback from bottom side"
-    ],
-    [
-     "Yahoo Soccer",
-     "soccer",
-     "Man Utd's nightmare before Christmas"
-    ],
-    [
-     "The Independent",
-     "soccer",
-     "Bruno Fernandes issues defiant message as Man Utd fall bottom at Christmas"
-    ],
-    [
-     "Football365",
-     "soccer",
-     "16 Conclusions from Arsenal 3-2 Man Utd: Bottom at Christmas, top at Christmas, and everything in be"
-    ]
-   ]
-  },
-  {
-   "title": "ESPN's Laura Rutledge says conversation with T.J. Watt was not off the record",
-   "sport": "nfl",
-   "n": 7,
-   "score": 16.7,
-   "sources": [
-    "AL.com",
-    "Awful Announcing",
-    "Cleveland.com Sports",
-    "ClutchPoints",
-    "NJ.com",
-    "PennLive",
-    "Pro Football Network",
-    "Pro Football Talk",
-    "Syracuse.com",
-    "The Athletic",
-    "The Athletic NFL",
-    "Yahoo NFL",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "other",
-     "ESPN's Laura Rutledge says conversation with T.J. Watt was not off the record"
-    ],
-    [
-     "Yahoo Sports",
-     "nfl",
-     "Laura Rutledge reveals conversation with T.J. Watt about Mike McCarthy was not off the record"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "ESPN's Laura Rutledge says conversation with T.J. Watt was not off the record"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Dispute emerges as to whether T.J. Watt spoke on or off the record about Mike McCarthy"
-    ],
-    [
-     "Awful Announcing",
-     "media",
-     "Laura Rutledge clarifies conversation with T.J. Watt was not off the record"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Laura Rutledge reveals details of controversial T.J. Watt interview"
-    ],
-    [
-     "Pro Football Network",
-     "nfl",
-     "\u2018It Was Set Up by Steelers PR,\u2019 \u2018Internet Click Bait\u2019 \u2014 ESPN Star Laura Rutledge Fires Back at Radio"
-    ],
-    [
-     "AL.com",
-     "other",
-     "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds"
-    ],
-    [
-     "ClutchPoints",
-     "nfl",
-     "Steelers\u2019 T.J. Watt takes issue with Laura Rutledge spilling \u2018private\u2019 Mike McCarthy revelations"
-    ],
-    [
-     "Cleveland.com Sports",
-     "other",
-     "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds"
-    ],
-    [
-     "NJ.com",
-     "other",
-     "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds"
-    ],
-    [
-     "PennLive",
-     "other",
-     "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds"
-    ],
-    [
-     "Syracuse.com",
-     "other",
-     "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds"
-    ]
-   ]
-  },
-  {
    "title": "World Darts Championship schedule and results",
    "sport": "other",
    "n": 6,
-   "score": 16.7,
+   "score": 16.6,
    "sources": [
     "BBC",
     "BBC Sport",
@@ -4327,285 +4558,141 @@
    ]
   },
   {
-   "title": "Hawks lose second game of back-to-back to Thunder, 120-110",
-   "sport": "nba",
-   "n": 8,
-   "score": 16.6,
+   "title": "Coast Guard Suspends Search for Swimmer Off Sunset Cliffs",
+   "sport": "other",
+   "n": 6,
+   "score": 16.0,
    "sources": [
-    "Biloxi Sun Herald",
-    "ClutchPoints",
-    "Kansas City Star",
-    "Miami Herald",
-    "Reuters",
-    "Sacramento Bee",
-    "Sportsnet.ca",
-    "TSN",
-    "The Atlanta Journal-Constitution",
-    "The Washington Post",
-    "Yahoo NBA"
+    "Hoodline",
+    "NBC 7 San Diego",
+    "OB Rag",
+    "Patch",
+    "Times of San Diego",
+    "cbs8.com"
    ],
    "members": [
     [
-     "The Washington Post",
-     "nba",
-     "Shai Gilgeous-Alexander scores 34, leads Thunder to 120-110 win over Hawks"
+     "Patch",
+     "other",
+     "Coast Guard Suspends Search For Missing Swimmer Off San Diego Coast"
     ],
     [
-     "Yahoo NBA",
-     "nba",
-     "Hawks lose second game of back-to-back to Thunder, 120-110"
+     "OB Rag",
+     "other",
+     "Coast Guard Suspends Search for Swimmer Off Sunset Cliffs"
     ],
     [
-     "TSN",
-     "nba",
-     "Gilgeous-Alexander, McCain lead Thunder to win over Hawks"
+     "cbs8.com",
+     "other",
+     "Coast Guard suspends search for missing swimmer off Sunset Cliffs"
     ],
     [
-     "The Atlanta Journal-Constitution",
-     "nba",
-     "Hawks fall to Thunder on second night of back-to-back games"
+     "NBC 7 San Diego",
+     "other",
+     "Coast Guard suspends search for missing swimmer near Sunset Cliffs"
     ],
     [
-     "Sportsnet.ca",
-     "nba",
-     "Gilgeous-Alexander leads all scorers as Thunder take down Hawks"
+     "Times of San Diego",
+     "other",
+     "UPDATED: Coast Guard suspends search for man who went missing while swimming at Sunset Cliffs"
     ],
     [
-     "Miami Herald",
-     "nba",
-     "Shai Gilgeous-Alexander, OKC Thunder hold on for bounce-back win vs Hawks"
-    ],
-    [
-     "Kansas City Star",
-     "nba",
-     "Shai Gilgeous-Alexander stays 'resilient' for OKC Thunder in win over Hawks"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Lu Dort reveals major regret after getting torched by ex-Thunder teammate Shai Gilgeous-Alexander"
-    ],
-    [
-     "Sacramento Bee",
-     "nba",
-     "Shai Gilgeous-Alexander, OKC Thunder hold on for bounce-back win vs Hawks"
-    ],
-    [
-     "Sacramento Bee",
-     "nba",
-     "Player grades: Thunder move on with NBA life in 120-110 win over Hawks"
-    ],
-    [
-     "Biloxi Sun Herald",
-     "nba",
-     "Photos: Best images from Thunder's 120-110 win over Hawks"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Slow-starting Hawks unable to mount comeback in loss to Thunder"
-    ],
-    [
-     "Reuters",
-     "nba",
-     "Thunder display excellent marksmanship, edge host Hawks"
+     "Hoodline",
+     "other",
+     "Missing Swimmer Search Underway at Sunset Cliffs, San Diego"
     ]
    ]
   },
   {
-   "title": "Cooper Flagg was a teenage superstar, and his 20s should terrify the NBA",
-   "sport": "nba",
-   "n": 6,
-   "score": 16.4,
+   "title": "Protect College Sports Act Passes Congress; Implications For College Hockey",
+   "sport": "nhl",
+   "n": 8,
+   "score": 16.0,
    "sources": [
-    "CBS NBA",
-    "CBS Sports",
-    "College Football Network",
-    "Pro Football Network",
-    "Raleigh News & Observer",
-    "Sports Illustrated",
-    "Yahoo NBA",
-    "Yahoo Sports"
+    "Daily Faceoff",
+    "Deseret News",
+    "Golf Channel",
+    "Pro Hockey Rumors",
+    "The New York Times",
+    "Tomahawk Nation",
+    "Yahoo Sports",
+    "ZooTennis"
    ],
    "members": [
+    [
+     "The New York Times",
+     "nhl",
+     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nhl",
+     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
+    ],
+    [
+     "Daily Faceoff",
+     "nhl",
+     "How the U.S. Protect College Sports Act will affect men\u2019s and women\u2019s hockey"
+    ],
+    [
+     "Pro Hockey Rumors",
+     "nhl",
+     "Protect College Sports Act Passes Congress; Implications For College Hockey"
+    ],
     [
      "Yahoo Sports",
-     "nba",
-     "Cooper Flagg was a teenage superstar, and his 20s should terrify the NBA"
-    ],
-    [
-     "CBS Sports",
-     "nba",
-     "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record"
-    ],
-    [
-     "CBS NBA",
-     "nba",
-     "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Cooper Flagg was a teenage superstar, and his 20s should terrify the NBA"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Cooper Flagg turns 20. Is he the most accomplished teenager in NBA history?"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Where Cooper Flagg Ranks Among Teenagers in NBA History"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018He\u2019s Done Everything,\u2019 \u2018That\u2019s All We\u2019re Going Off Of\u2019 \u2014 3-Time All-Star Backs Cooper Flagg As the "
-    ],
-    [
-     "College Football Network",
-     "nba",
-     "\u201cCooper Flagg Is Better Than LeBron James\u201d: Fans in Awe as Mavericks Star Drops 48 Points to Shatter"
-    ],
-    [
-     "Raleigh News & Observer",
-     "nba",
-     "Cooper Flagg at 20: All of his NBA records as a teenager"
-    ]
-   ]
-  },
-  {
-   "title": "Where does the Gary Trent Jr. punishment leave the Bucks?",
-   "sport": "nba",
-   "n": 7,
-   "score": 16.2,
-   "sources": [
-    "ClutchPoints",
-    "Front Office Sports",
-    "Milwaukee Journal Sentinel",
-    "Sports Business Journal",
-    "Sports Illustrated",
-    "The Athletic",
-    "The Athletic NBA",
-    "The New York Times",
-    "Yahoo NBA"
-   ],
-   "members": [
-    [
-     "The Athletic",
      "other",
-     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns"
+     "College golf could look very different thanks to this amendment added to the Protect College Sports "
     ],
     [
-     "The Athletic NBA",
-     "nba",
-     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns"
-    ],
-    [
-     "The Athletic NBA",
-     "nba",
-     "Where does the Gary Trent Jr. punishment leave the Bucks?"
-    ],
-    [
-     "The New York Times",
+     "Tomahawk Nation",
      "other",
-     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns - The Athletic"
+     "How the Protect College Sports Act affects Florida State\u2019s conference options, football and Olympic "
     ],
     [
-     "The New York Times",
+     "ZooTennis",
      "other",
-     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns - The Athletic"
+     "Protect College Sports Act Passes with Major Implications for College Tennis"
     ],
     [
-     "The New York Times",
+     "Yahoo Sports",
      "other",
-     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns - The Athletic"
+     "College golf could look very different thanks to this amendment added to the Protect College Sports "
     ],
     [
-     "Front Office Sports",
-     "media",
-     "NBA Punishes Bucks for Cap Circumvention in Gary Trent Jr. Deal"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "'It was harsher than I thought it would be': What's next for Bucks after punishment for Gary Trent J"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "NBPA president Fred VanVleet backs Gary Trent Jr. after Bucks cap circumvention punishment: 'It's ju"
-    ],
-    [
-     "Sports Business Journal",
-     "media",
-     "VanVleet: NBA repealing Gary Trent Jr.\u2019s contract a \u2018slippery slope\u2019"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Gary Trent Jr. punishment pushes Bucks to sell before NBA trade deadline"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Why the Milwaukee Bucks should wait to waive Gary Trent Jr."
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "What the NBA's Gary Trent Jr. punishment of Bucks means for Tyler Herro and Jaime Jaquez Jr."
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "nba",
-     "What are the NBA penalties in the Bucks-Gary Trent Jr. salary cap case?"
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "nba",
-     "What draft picks do the Bucks have after the Gary Trent Jr. penalty?"
-    ]
-   ]
-  },
-  {
-   "title": "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers",
-   "sport": "cbb",
-   "n": 5,
-   "score": 15.9,
-   "sources": [
-    "CBS Sports",
-    "ESPN",
-    "The Washington Post",
-    "Yahoo College Basketball",
-    "theScore"
-   ],
-   "members": [
-    [
-     "CBS Sports",
-     "cbb",
-     "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers"
-    ],
-    [
-     "ESPN",
-     "cbb",
-     "Braden Frager sets Nebraska record with 44 points, Big Ten mark with 12 3s"
-    ],
-    [
-     "The Washington Post",
+     "Golf Channel",
      "other",
-     "Nebraska's Braden Frager got the hot hand early on his way to record-setting 44 points, 12 3s"
+     "Senate passes Protect College Sports Act, including amendment that figures to greatly affect college"
     ],
     [
-     "Yahoo College Basketball",
-     "cbb",
-     "Nebraska\u2019s Braden Frager Breaks Records, Makes History"
-    ],
-    [
-     "theScore",
+     "Golf Channel",
      "other",
-     "Nebraska's Frager sets records with 44 points, 12 threes"
+     "Senate passes Protect College Sports Act, including amendment that figures to greatly affect college"
+    ],
+    [
+     "Deseret News",
+     "nhl",
+     "Opinion: College hockey had finally gotten it right. The Protect College Sports Act unravels that pr"
     ]
    ]
   },
@@ -4622,11 +4709,6 @@
     "Yahoo Sports"
    ],
    "members": [
-    [
-     "AP News",
-     "other",
-     "Pope Leo XIV, lover of all things automotive, meets with F1 champion Kimi Antonelli at the Vatican"
-    ],
     [
      "AP News",
      "other",
@@ -4665,10 +4747,50 @@
    ]
   },
   {
+   "title": "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers",
+   "sport": "cbb",
+   "n": 5,
+   "score": 15.8,
+   "sources": [
+    "CBS Sports",
+    "ESPN",
+    "The Washington Post",
+    "Yahoo College Basketball",
+    "theScore"
+   ],
+   "members": [
+    [
+     "CBS Sports",
+     "cbb",
+     "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers"
+    ],
+    [
+     "ESPN",
+     "cbb",
+     "Braden Frager sets Nebraska record with 44 points, Big Ten mark with 12 3s"
+    ],
+    [
+     "The Washington Post",
+     "other",
+     "Nebraska's Braden Frager got the hot hand early on his way to record-setting 44 points, 12 3s"
+    ],
+    [
+     "Yahoo College Basketball",
+     "cbb",
+     "Nebraska\u2019s Braden Frager Breaks Records, Makes History"
+    ],
+    [
+     "theScore",
+     "other",
+     "Nebraska's Frager sets records with 44 points, 12 threes"
+    ]
+   ]
+  },
+  {
    "title": "Arsenal's Mikel Arteta predicted 'really sad' Manchester United penalty - 'I told them it's coming'",
    "sport": "soccer",
    "n": 5,
-   "score": 15.8,
+   "score": 15.7,
    "sources": [
     "BBC",
     "ESPN",
@@ -4756,121 +4878,78 @@
    ]
   },
   {
-   "title": "David Duval and son, Brady, earn three-shot victory at PNC Championship",
-   "sport": "other",
-   "n": 10,
-   "score": 15.4,
+   "title": "Clippers turn to Aaron Gordon in team debut vs. Nuggets",
+   "sport": "nba",
+   "n": 6,
+   "score": 15.2,
    "sources": [
-    "Boston Globe Sports",
-    "ESPN",
-    "Golf Channel",
-    "Golfweek",
-    "Orlando Sentinel",
-    "PGA Tour",
-    "The State",
-    "The Washington Post",
-    "Yahoo Sports",
-    "theScore"
+    "HoopsHype",
+    "NBA.com",
+    "RealGM",
+    "Reuters",
+    "Sports Illustrated",
+    "Yahoo Sports"
    ],
    "members": [
     [
-     "ESPN",
-     "other",
-     "David Duval and his son, Brady, win PNC Championship by 3 shots"
+     "Reuters",
+     "nba",
+     "Clippers turn to Aaron Gordon in team debut vs. Nuggets"
     ],
     [
-     "The Washington Post",
-     "other",
-     "Duval and son power their way to 3-shot victory in PNC Championship"
+     "HoopsHype",
+     "nba",
+     "Aaron Gordon expected to debut for Clippers tomorrow against former team, Nuggets"
     ],
     [
-     "ESPN",
-     "other",
-     "David Duval and his son, Brady, win PNC Championship by 3 shots"
-    ],
-    [
-     "Golfweek",
-     "other",
-     "David Duval wins PNC Championship with long-bombing son Brady"
+     "RealGM",
+     "nba",
+     "Aaron Gordon Set For Clippers Debut Against Nuggets On Monday"
     ],
     [
      "Yahoo Sports",
-     "other",
-     "David Duval, son Brady, post a scramble 59 to capture PNC Championship"
+     "nba",
+     "NBA rumors: The Jamal Murray reason Nuggets went all in with Clippers trade"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "PNC Championship 2026 prize money: How much David and Brady Duval earn from purse"
+     "Sports Illustrated",
+     "nba",
+     "Two Obvious Storylines to Watch for in Nuggets vs. Clippers"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "David Duval makes it a family double, wins PNC Championship with long-hitting son Brady"
+     "NBA.com",
+     "nba",
+     "Denver Nuggets vs LA Clippers Dec 21, 2026 Box Scores"
     ],
     [
-     "PGA Tour",
-     "other",
-     "David Duval, son Brady power way to three-shot victory at PNC Championship"
-    ],
-    [
-     "Golf Channel",
-     "other",
-     "David and Brady Duval power their way to three-shot victory in PNC Championship"
-    ],
-    [
-     "Golfweek",
-     "other",
-     "David Duval wins PNC Championship with long-bombing son Brady"
-    ],
-    [
-     "Boston Globe Sports",
-     "other",
-     "David Duval and son, Brady, earn three-shot victory at PNC Championship"
-    ],
-    [
-     "Boston Globe Sports",
-     "other",
-     "David Duval and son shoot 58 and lead PNC Championship over Stensons and Goosens"
-    ],
-    [
-     "PGA Tour",
-     "other",
-     "David Duval, son Brady power way to three-shot victory at PNC Championship"
-    ],
-    [
-     "PGA Tour",
-     "other",
-     "David Duval makes birdie on No. 17 at PNC Championship"
-    ],
-    [
-     "Orlando Sentinel",
-     "other",
-     "David Duval and son Brady power their way to 3-shot victory in PNC Championship"
+     "NBA.com",
+     "nba",
+     "Philadelphia 76ers vs Charlotte Hornets Dec 21, 2026 Box Scores"
     ]
    ]
   },
   {
-   "title": "Cardinals expected to make Carson Beck decision for Week 16 vs. Saints",
+   "title": "Carson Beck on track to start in Week 16",
    "sport": "nfl",
    "n": 6,
-   "score": 15.1,
+   "score": 14.8,
    "sources": [
     "ClutchPoints",
     "NBC Sports",
-    "Pro Football Talk",
     "Sacramento Bee",
+    "Sporting News",
     "Sports Illustrated",
+    "Yahoo NFL",
     "Yahoo Sports"
    ],
    "members": [
     [
      "Yahoo Sports",
      "nfl",
-     "Cardinals expected to make Carson Beck decision for Week 16 vs. Saints"
+     "Carson Beck on track to start in Week 16"
     ],
     [
-     "Pro Football Talk",
+     "Yahoo Sports",
      "nfl",
      "Report: Carson Beck is expected to start for Cardinals vs. Saints in Week 16"
     ],
@@ -4883,6 +4962,16 @@
      "NBC Sports",
      "nfl",
      "Carson Beck is active as the Cardinals\u2019 backup QB"
+    ],
+    [
+     "Sporting News",
+     "nfl",
+     "Cardinals expected to make Carson Beck decision for Week 16 vs. Saints"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Report: Carson Beck is expected to start for Cardinals vs. Saints in Week 16"
     ],
     [
      "Sports Illustrated",
@@ -4902,306 +4991,141 @@
    ]
   },
   {
-   "title": "Previewing Pitt-Louisville in the 2026 national championship",
-   "sport": "other",
-   "n": 8,
-   "score": 15.0,
+   "title": "Where does the Gary Trent Jr. punishment leave the Bucks?",
+   "sport": "nba",
+   "n": 6,
+   "score": 14.6,
    "sources": [
-    "247Sports",
-    "Axios",
-    "Bleacher Report",
-    "NCAA.com",
-    "PennLive.com",
-    "The Courier-Journal",
-    "USA Today",
-    "WTAE"
+    "ClutchPoints",
+    "Milwaukee Journal Sentinel",
+    "Sports Business Journal",
+    "Sports Illustrated",
+    "The Athletic",
+    "The Athletic NBA",
+    "The New York Times",
+    "Yahoo NBA"
    ],
    "members": [
     [
-     "Bleacher Report",
+     "The Athletic",
      "other",
-     "Pitt Beats Louisville to Win 2026 NCAA Volleyball Championship Bracket"
+     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns"
     ],
     [
-     "WTAE",
-     "other",
-     "Pitt Panthers bring NCAA national championship home to Pittsburgh after win over Louisville"
+     "The Athletic NBA",
+     "nba",
+     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns"
     ],
     [
-     "NCAA.com",
-     "other",
-     "Previewing Pitt-Louisville in the 2026 national championship"
+     "The Athletic NBA",
+     "nba",
+     "Where does the Gary Trent Jr. punishment leave the Bucks?"
     ],
     [
-     "USA Today",
+     "The New York Times",
      "other",
-     "NCAA volleyball winners and losers: Pitt makes history, Louisville falls short"
+     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns - The Athletic"
     ],
     [
-     "WTAE",
+     "The New York Times",
      "other",
-     "Pittsburgh lights up for Pitt women\u2019s volleyball national championship win"
+     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns - The Athletic"
     ],
     [
-     "USA Today",
+     "The New York Times",
      "other",
-     "Pitt-Louisville NCAA volleyball championship match sets attendance record"
+     "Gary Trent Jr. punishment a \u2018slippery slope,\u2019 players union president warns - The Athletic"
     ],
     [
-     "PennLive.com",
-     "other",
-     "Pitt volleyball makes history! Here\u2019s where to buy Panthers NCAA championship merch"
+     "Yahoo NBA",
+     "nba",
+     "'It was harsher than I thought it would be': What's next for Bucks after punishment for Gary Trent J"
     ],
     [
-     "NCAA.com",
-     "other",
-     "Pittsburgh wins 2026 NCAA DI women\u2019s volleyball championship"
+     "Yahoo NBA",
+     "nba",
+     "NBPA president Fred VanVleet backs Gary Trent Jr. after Bucks cap circumvention punishment: 'It's ju"
     ],
     [
-     "Axios",
-     "other",
-     "Pitt volleyball makes history"
+     "Sports Business Journal",
+     "media",
+     "VanVleet: NBA repealing Gary Trent Jr.\u2019s contract a \u2018slippery slope\u2019"
     ],
     [
-     "247Sports",
-     "other",
-     "Louisville Volleyball Falls to Pitt in National Championship Match"
+     "Sports Illustrated",
+     "nba",
+     "Gary Trent Jr. punishment pushes Bucks to sell before NBA trade deadline"
     ],
     [
-     "NCAA.com",
-     "other",
-     "Pittsburgh wins 2026 NCAA DI women\u2019s volleyball championship"
+     "Sports Illustrated",
+     "nba",
+     "Why the Milwaukee Bucks should wait to waive Gary Trent Jr."
     ],
     [
-     "The Courier-Journal",
-     "other",
-     "Louisville-Pitt volleyball rivalry gets NCAA championship treatment"
+     "Sports Illustrated",
+     "nba",
+     "What the NBA's Gary Trent Jr. punishment of Bucks means for Tyler Herro and Jaime Jaquez Jr."
     ],
     [
-     "The Courier-Journal",
-     "other",
-     "Louisville volleyball's championship persistence will be rewarded soon"
+     "Milwaukee Journal Sentinel",
+     "nba",
+     "What are the NBA penalties in the Bucks-Gary Trent Jr. salary cap case?"
     ],
     [
-     "The Courier-Journal",
-     "other",
-     "Watch Louisville volleyball press conference after championship loss"
+     "Milwaukee Journal Sentinel",
+     "nba",
+     "What draft picks do the Bucks have after the Gary Trent Jr. penalty?"
     ],
     [
-     "The Courier-Journal",
-     "other",
-     "Louisville battles Pitt in 2026 NCAA volleyball national championship"
+     "Milwaukee Journal Sentinel",
+     "nba",
+     "Did the NBA voiding part of Gary Trent Jr.'s contract help the Bucks?"
     ]
    ]
   },
   {
-   "title": "Protect College Sports Act Passes Congress; Implications For College Hockey",
+   "title": "Jets sign Morgan Barron to seven-year extension",
    "sport": "nhl",
-   "n": 7,
-   "score": 14.9,
+   "n": 6,
+   "score": 14.5,
    "sources": [
+    "ClutchPoints",
     "Daily Faceoff",
-    "Deseret News",
+    "NHL Trade Rumors",
     "Pro Hockey Rumors",
-    "The New York Times",
-    "Tomahawk Nation",
-    "Yahoo Sports",
-    "ZooTennis"
+    "Sportsnet",
+    "The Hockey News"
    ],
    "members": [
     [
-     "The New York Times",
-     "nhl",
-     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nhl",
-     "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic"
-    ],
-    [
      "Daily Faceoff",
      "nhl",
-     "How the U.S. Protect College Sports Act will affect men\u2019s and women\u2019s hockey"
+     "Jets sign Morgan Barron to seven-year extension"
     ],
     [
      "Pro Hockey Rumors",
      "nhl",
-     "Protect College Sports Act Passes Congress; Implications For College Hockey"
+     "Jets To Sign Morgan Barron To Seven-Year Extension"
     ],
     [
-     "Yahoo Sports",
-     "other",
-     "Senate passes Protect College Sports Act, including amendment that figures to greatly affect college"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "College golf could look very different thanks to this amendment added to the Protect College Sports "
-    ],
-    [
-     "Tomahawk Nation",
-     "other",
-     "How the Protect College Sports Act affects Florida State\u2019s conference options, football and Olympic "
-    ],
-    [
-     "ZooTennis",
-     "other",
-     "Protect College Sports Act Passes with Major Implications for College Tennis"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "College golf could look very different thanks to this amendment added to the Protect College Sports "
-    ],
-    [
-     "Deseret News",
+     "The Hockey News",
      "nhl",
-     "Opinion: College hockey had finally gotten it right. The Protect College Sports Act unravels that pr"
-    ]
-   ]
-  },
-  {
-   "title": "New U.S. men\u2019s soccer coach Martinez wants \u2018arrogance and personality\u2019 of a World Cup winner",
-   "sport": "soccer",
-   "n": 3,
-   "score": 14.7,
-   "sources": [
-    "AP News",
-    "CNN",
-    "TSN"
-   ],
-   "members": [
-    [
-     "AP News",
-     "soccer",
-     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+     "Winnipeg Jets Sign Morgan Barron To Seven-Year Extension"
     ],
     [
-     "AP News",
-     "soccer",
-     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+     "Sportsnet",
+     "nhl",
+     "Jets sign Morgan Barron to seven-year, $31.5-million extension"
     ],
     [
-     "AP News",
-     "soccer",
-     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
+     "ClutchPoints",
+     "nhl",
+     "Jets hand out $31.5 million contract extension to player having career season"
     ],
     [
-     "AP News",
-     "soccer",
-     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
-    ],
-    [
-     "AP News",
-     "soccer",
-     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
-    ],
-    [
-     "AP News",
-     "soccer",
-     "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner"
-    ],
-    [
-     "TSN",
-     "soccer",
-     "New U.S. men\u2019s soccer coach Martinez wants \u2018arrogance and personality\u2019 of a World Cup winner"
-    ],
-    [
-     "CNN",
-     "soccer",
-     "New US soccer coach Roberto Mart\u00ednez wants \u2018arrogance and personality\u2019 of a World Cup winner"
-    ]
-   ]
-  },
-  {
-   "title": "Italy World Cup Alpine Skiing",
-   "sport": "other",
-   "n": 6,
-   "score": 14.6,
-   "sources": [
-    "CBC",
-    "Corsicana Daily Sun",
-    "Olympics",
-    "SRN News",
-    "TNT Sports",
-    "WV News"
-   ],
-   "members": [
-    [
-     "WV News",
-     "other",
-     "Italy World Cup Alpine Skiing"
-    ],
-    [
-     "Corsicana Daily Sun",
-     "other",
-     "APTOPIX Italy World Cup Alpine Skiing"
-    ],
-    [
-     "CBC",
-     "other",
-     "FIS Alpine Skiing World Cup: Men's Slalom Run 1 - Alta Badia"
-    ],
-    [
-     "CBC",
-     "other",
-     "FIS Alpine Skiing World Cup: Men's Slalom Run 2 - Alta Badia"
-    ],
-    [
-     "CBC",
-     "other",
-     "FIS Alpine Skiing World Cup: Women's Slalom Run 1 - Courchevel"
-    ],
-    [
-     "CBC",
-     "other",
-     "FIS Alpine Skiing World Cup: Women's Slalom Run 2 - Courchevel"
-    ],
-    [
-     "SRN News",
-     "other",
-     "Alpine skiing-France\u2019s Azzolin gives up maiden World Cup podium amid online harassment"
-    ],
-    [
-     "TNT Sports",
-     "other",
-     "Women's Slalom Related Videos: Live Alpine Skiing Updates"
-    ],
-    [
-     "WV News",
-     "other",
-     "Italy World Cup Alpine Skiing"
-    ],
-    [
-     "Corsicana Daily Sun",
-     "other",
-     "APTOPIX Italy World Cup Alpine Skiing"
-    ],
-    [
-     "Olympics",
-     "soccer",
-     "Alpine Ski World Cup 2026-27: Lucas Pinheiro Braathen wins Alta Badia \u201cdogfight\u201d to extend giant sla"
+     "NHL Trade Rumors",
+     "nhl",
+     "Winnipeg Jets Hand Forward Massive 7-Year Extension"
     ]
    ]
   },
@@ -5209,7 +5133,7 @@
    "title": "New Zealand clinch last-gasp victory to secure first win against Australia in 15 years",
    "sport": "other",
    "n": 7,
-   "score": 14.5,
+   "score": 14.4,
    "sources": [
     "BBC Sport",
     "Houston Chronicle",
@@ -5295,53 +5219,53 @@
    ]
   },
   {
-   "title": "Clippers turn to Aaron Gordon in team debut vs. Nuggets",
+   "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
    "sport": "nba",
-   "n": 6,
+   "n": 5,
    "score": 14.4,
    "sources": [
-    "ClutchPoints",
-    "HoopsHype",
-    "NBA.com",
-    "RealGM",
-    "Reuters",
-    "Sports Illustrated"
+    "CBS NBA",
+    "CBS Sports",
+    "College Football Network",
+    "Raleigh News & Observer",
+    "Sports Illustrated",
+    "Yahoo NBA"
    ],
    "members": [
     [
-     "Reuters",
+     "CBS Sports",
      "nba",
-     "Clippers turn to Aaron Gordon in team debut vs. Nuggets"
+     "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record"
     ],
     [
-     "HoopsHype",
+     "CBS NBA",
      "nba",
-     "Aaron Gordon expected to debut for Clippers tomorrow against former team, Nuggets"
+     "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record"
     ],
     [
-     "RealGM",
+     "Yahoo NBA",
      "nba",
-     "Aaron Gordon Set For Clippers Debut Against Nuggets On Monday"
+     "Cooper Flagg was a teenage superstar, and his 20s should terrify the NBA"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Cooper Flagg turns 20. Is he the most accomplished teenager in NBA history?"
     ],
     [
      "Sports Illustrated",
      "nba",
-     "Two Obvious Storylines to Watch for in Nuggets vs. Clippers"
+     "Where Cooper Flagg Ranks Among Teenagers in NBA History"
     ],
     [
-     "ClutchPoints",
+     "College Football Network",
      "nba",
-     "NBA rumors: The Jamal Murray reason Nuggets went all in with Clippers trade"
+     "\u201cCooper Flagg Is Better Than LeBron James\u201d: Fans in Awe as Mavericks Star Drops 48 Points to Shatter"
     ],
     [
-     "NBA.com",
+     "Raleigh News & Observer",
      "nba",
-     "Denver Nuggets vs LA Clippers Dec 21, 2026 Box Scores"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Philadelphia 76ers vs Charlotte Hornets Dec 21, 2026 Box Scores"
+     "Cooper Flagg at 20: All of his NBA records as a teenager"
     ]
    ]
   },
@@ -5349,7 +5273,7 @@
    "title": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
    "sport": "nba",
    "n": 6,
-   "score": 14.3,
+   "score": 14.2,
    "sources": [
     "ClutchPoints",
     "HoopsHype",
@@ -5406,7 +5330,7 @@
    "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
    "sport": "nfl",
    "n": 5,
-   "score": 14.3,
+   "score": 14.2,
    "sources": [
     "CBS NFL",
     "ClutchPoints",
@@ -5452,7 +5376,7 @@
    "title": "Buccaneers\u2019 playoff hopes end as Saints rally, halt five-game losing skid",
    "sport": "nfl",
    "n": 6,
-   "score": 14.3,
+   "score": 14.2,
    "sources": [
     "Biloxi Sun Herald",
     "Fort Worth Star-Telegram",
@@ -5617,10 +5541,11 @@
  ],
  "by_sport_women": {
   "cbb": 31,
-  "other": 63,
-  "soccer": 9,
-  "nba": 15,
   "nhl": 1,
-  "nfl": 3
+  "cfb": 1,
+  "other": 64,
+  "nfl": 3,
+  "soccer": 9,
+  "nba": 15
  }
 }
