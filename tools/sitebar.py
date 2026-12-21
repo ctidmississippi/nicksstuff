@@ -37,7 +37,7 @@ AGATE_DIRS = ("agate/", "winter/", "summer/", "swim/", "track/", "bowl/", "socce
               "standings/", "brackets/", "football/", "conference-week/",
               "playoffs/", "sec/", "tennis/", "madness/", "worldcup/",
               "nfl/", "nba/", "nhl/", "golf/", "racing/", "fights/", "olympics/", "offseason/", "college/",
-              "cycling/", "minors/", "summer-cups/", "prep/", "on-this-date/", "preview-2027/", "specials/", "wjc/", "afcon-qualifiers/")
+              "cycling/", "minors/", "summer-cups/", "prep/", "on-this-date/", "preview-2027/", "specials/", "primers/", "wjc/", "afcon-qualifiers/")
 SKIP_DIRS = ("audit/", "assets/", ".task-notes/")
 SKIP_NAMES = ("agnav.html",)
 # Pages that stand on their own: they get the link fixes and basics, but no site bar (Nick, Dec. 13).
