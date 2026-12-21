@@ -41,8 +41,8 @@ QUERY = {}
 OWN_PDF = ("playoffs", "sec", "tennis", "madness", "worldcup",
            "nfl", "nba", "nhl", "golf", "racing", "fights", "olympics", "offseason", "college",
            "cycling", "minors", "summer-cups", "prep", "on-this-date", "preview-2027", "wjc", "afcon-qualifiers")
-# Agate pages that are not printed: Agate Specials and League Primers are lists of print pages, each with its own PDF.
-NO_PDF = ("specials", "primers")
+# Agate pages that are not printed: Agate Specials and League Ledgers are lists of print pages, each with its own PDF.
+NO_PDF = ("specials", "ledgers")
 
 PRINT_CSS = """<style id="agate-pdf-css">
 @media print{
