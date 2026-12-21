@@ -2,7 +2,7 @@ import re, os
 s=open('index.html').read()
 head=s[:s.index('</head>')]
 head=re.sub(r'<title>.*?</title>','<title>The Winter Agate</title>',head,flags=re.S)
-head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Sunday, December 20, 2026')
+head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Monday, December 21, 2026')
 head+='<style>.agblock.watch{border:1px solid currentColor;padding:4px 6px 2px;background:rgba(127,127,127,.07)}.agblock.watch h5{margin-top:0}@media print{.seasonpage{break-before:page;margin-top:0}}</style>'+'<style id="fullwidth">/* Full screen width (Dec. 14): sport groups and long lists run on across every column instead of stacking down a few. */\n@media screen and (min-width:1100px){.wrap{max-width:none!important}html:not(.compact) .agate{column-count:auto!important;column-width:265px!important}.agate .sportgrp{break-inside:auto!important}.agate h3.sport,.agate .agblock h5,.agate .agblock div.sub,.agate table.ag caption{break-after:avoid}.agate .agblock{break-inside:auto!important}.agate .agblock>div,.agate .agblock>h5{break-inside:avoid}}</style>'+'<style id="readable">/* Readability first (Dec. 14): bold only for heads (sport, block and table captions, column heads), Ole Miss and live games. Results, winners, times and labels are plain type, as on a newspaper agate page. */\n.agate b,.agate strong,.strip b,.ticker span b,.dl b,.num b{font-weight:inherit!important}\n.g .w,.agate .g .w,.card .r.w,.card .r.w b,.agate p.bq,.agate table.lsc td,.agate table.ag tr.hl td,.agate .agblock div.hlr{font-weight:400!important}\n.agate table.ag tr.hl.om td,.agate .agblock div.hlr.om,.agate div.hl.om,.strip .card .r.om b,.strip .card .r.om span{font-weight:700!important}\n</style>'
 scripts=s[s.index('<script>', s.index('<div class="colophon">')):]
 exec(open('winter_more.py').read())
@@ -35,27 +35,27 @@ def _pwhl_card():
         return [card('PWHL',f"{pwhl._nm(w)} {max(sa,sh)}, {pwhl._nm(l)} {min(sa,sh)}",'Final',g['when'].strftime('%a.'))]
     except Exception:
         return []
-strip='<section class="strip"><div class="hd">Latest Winners<span>Through Sunday morning, Dec. 20</span></div>'+''.join([
- card('Alpine · W super-G','Lauren Macuga, USA','1:15.52','St. Moritz · Fri.'),
- card('Alpine · M downhill','Dominik Paris, ITA','1:26.14','Val Gardena · Thu.'),
+strip='<section class="strip"><div class="hd">Latest Winners<span>Through Sunday, Dec. 20</span></div>'+''.join([
+ card('Alpine · M giant slalom','Lucas Pinheiro Braathen, BRA','1:48.28','Alta Badia · Sun.'),
+ card('Ski jumping · men','Marius Lindvik, NOR','335.6','Engelberg · Sun.'),
+ card('Ski jumping · women','Yuki Ito, JPN','280.3','Engelberg · Sun.'),
+ card('Curling · W Players’ Cup','Xenia Schwaller, SUI','Final','Kingston · Sun.'),
+ card('Curling · M Players’ Cup','Grant Hardie, SCO','Final','Kingston · Sun.'),
+ card('Freeski · M halfpipe','Hunter Hess, USA','93.25','Copper · Sun.'),
+ card('Freeski · W halfpipe','Lainey Belle Steen, USA','97.50','Copper · Sun.'),
+ card('Luge · M singles','Max Langenhan, GER','Final','Yanqing · Sun.'),
+ card('Luge · mixed doubles','United States','Final','Yanqing · Sun.'),
+ card('Bobsled · 2-woman','Nolte-Levi, GER','Final','Cortina · Sun.'),
+ card('Bobsled · 4-man','Adam Ammour, GER','Final','Cortina · Sun.'),
+ card('Snowboard · M halfpipe','Alessandro Barbieri, USA','94.75','Copper · Sat.'),
+ card('Snowboard · W halfpipe','Mitsuki Ono, JPN','90.00','Copper · Sat.'),
  card('Ski jumping · men','Marius Lindvik, NOR','329.5','Engelberg · Sat.'),
  card('Ski jumping · women','Nozomi Maruyama, JPN','284.7','Engelberg · Sat.'),
  card('Luge · W singles','Merle Fraebel, GER','Final','Yanqing · Sat.'),
  card('Ski cross · men','David Mobaerg, SWE','by 0.31','Innichen · Sat.'),
  card('Ski cross · women','Sandra Näslund, SWE','by 1.37','Innichen · Sat.'),
- card('Ski cross · men','Igor Omelin, AIN','Final','Innichen · Fri.'),
- card('Ski cross · women','Daniela Maier, GER','by 0.06','Innichen · Fri.'),
- card('Alpine · M slalom','Lucas Pinheiro Braathen, BRA','1:35.95','Val d’Isère · Sun.'),
- card('Speed · M 500','Jordan Stolz, USA','34.53','Stavanger · Sun.'),
- card('Speed · W 500','Femke Kok, NED','37.43','Stavanger · Sun.'),
- card('Snowboard · M slopestyle','Øyvind Kirkhus, NOR','83.93','Breckenridge · Sun.'),
- card('Snowboard · W slopestyle','Kokomo Murase, JPN','76.90','Breckenridge · Sun.'),
- card('Biathlon · M mass start','Martin Uldal, NOR','34:46.1','Le Grand-Bornand · Sun.'),
- card('Biathlon · W mass start','Lou Jeanmonnot, FRA','32:15.3','Le Grand-Bornand · Sun.'),
- card('Ski jumping · men','Ryoyu Kobayashi, JPN','294.0','Titisee-Neustadt · Sun.'),
- card('Ski jumping · women','Nika Prevc, SLO','262.0','Titisee-Neustadt · Sun.'),
- card('Cross-country · M 5K','Antoine Cyr, CAN','11:12.1','Davos · Sun.'),
- card('Cross-country · W 5K','Victoria Carl, GER','by 8.2','Davos · Sun.'),
+ card('Alpine · W super-G','Lauren Macuga, USA','1:15.52','St. Moritz · Fri.'),
+ card('Alpine · M downhill','Dominik Paris, ITA','1:26.14','Val Gardena · Thu.'),
  *_pwhl_card(),
 ])+'</section>'
 names=['This Week &amp; Calendar','2026-27 Season Calendar','Alpine Skiing','Nordic','Speedskating','Figure Skating','Short Track','Sliding','Snowboard','Freestyle','Curling','Hockey']
@@ -69,13 +69,13 @@ body=f'''</head>
 <h1>The Winter Agate</h1>
 <div class="motto">“Every slalom, every jump, every split. The Olympic winter sports, in small type.”</div>
 </header>
-<div class="dl"><span><b>Sunday Edition</b> · December 20, 2026</span><span>Oxford, Miss. — Results through Sunday morning, Dec. 20 · checked Sunday</span><span><b>Wranå and Schwaller to meet in Players’ Cup women’s final</b> · Homan and Einarson lose semifinals · Lindvik and Maruyama win in Engelberg · Farquharson takes luge World Cup lead</span></div>
+<div class="dl"><span><b>Monday Edition</b> · December 21, 2026</span><span>Oxford, Miss. — Results through Sunday, Dec. 20 · checked Monday</span><span><b>Pinheiro Braathen wins Alta Badia giant slalom</b> · Lindvik sweeps Engelberg, Ito takes women’s event · X. Schwaller and Hardie win Players’ Cup · U.S. sweeps men’s ski halfpipe at Copper · St. Moritz giant slalom cancelled</span></div>
 {nav}
 {strip}
 <div class="agate">
 {grp(names[0],cal)}{grp(names[2],alpine_m,alpine_w,alpine_sched)}{grp(names[3],nordic,xc,biath)}{grp(names[4],speed)}{grp(names[5],figure)}{grp(names[6],shorttrack)}{grp(names[7],sliding)}{grp(names[8],snow)}{grp(names[9],free)}{grp(names[10],curling)}{grp(names[11],hockey,wjc_block)}</div>
 <div class="agate seasonpage">{grp(names[1],season_blocks)}</div>
-<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing, FasterSkier, Ski Racing and NHL.com reports, checked Sunday, Dec. 20. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
+<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing, FasterSkier, Ski Racing and NHL.com reports, checked Monday, Dec. 21. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
 </div>
 '''
 os.makedirs('out',exist_ok=True)
