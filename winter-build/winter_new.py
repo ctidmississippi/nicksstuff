@@ -1,7 +1,14 @@
-# Winter Agate refresh · Dec. 21, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 22, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
+  sub('Slalom · Alta Badia, Italy · Mon., Dec. 21 (night)'),
+  row('1. Loïc Meillard, Switzerland (first win of the season)', '1:42.65', H),
+  row('2. Clément Noël, France', '+0.48'),
+  row('3. Eduard Hallberg, Finland', '+0.56'),
+  row('4. Henrik Kristoffersen, Norway +0.64 (eight hundredths out of third) · 5. Paco Rassat, France +0.79 · 6. Atle Lie McGrath, Norway +1.11 · 7. Lucas Pinheiro Braathen, Brazil +1.39', ''),
+  row('19. Jett Seymour, USA (top American)', '+2.32'),
+  nt('Meillard led after the first run by 0.21 over Pinheiro Braathen, who went wide in the bottom section of the second run and caught his feet in a rut; Pinheiro Braathen still leads the slalom standings. Gustav Wissting, Sweden, had the fastest second run from bib 43. Seymour moved up eight places; Ben Ritchie, Cooper Puckett and Jevin Palmquist missed the second run.'),
   sub('Giant slalom · Alta Badia, Italy · Sun., Dec. 20'),
   row('1. Lucas Pinheiro Braathen, Brazil', '1:48.28', H),
   row('2. Loïc Meillard, Switzerland', '+0.17'),
@@ -108,7 +115,6 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
   sub('Men'),
   row('Val Gardena · super-G (Dec. 18)', 'cancelled; no make-up date announced'),
   row('Val Gardena · downhill (Dec. 19)', 'cancelled; no make-up date announced'),
-  row('Alta Badia, Italy · slalom', 'Mon., Dec. 21'),
   row('Madonna di Campiglio, Italy · slalom', 'Wed., Dec. 23'),
   sub('Women'),
   row('St. Moritz, Switzerland · second super-G (Dec. 19)', 'cancelled; no make-up date announced'),
@@ -526,8 +532,8 @@ hockey = block('Hockey', [
   row('USA forward Will Horcoff is missing camp (illness)', ''),
   row('Canada: 22-player roster includes defenseman Landon DuPont and forward Dima Zhilkin; camp in Calgary', 'Dec. 13-20'),
   sub('World Juniors · exhibitions'),
-  row('United States vs. Latvia', 'Mon., Dec. 21', H),
-  row('Canada vs. Sweden', 'Tue., Dec. 22'),
+  row('United States 5, Latvia 0 · Red Deer, Alta. · Cullen Potter scored twice; Sean Barnhill, Ethan Wyttenbach and Teddy Mutryn also scored', 'Mon., Dec. 21', H),
+  row('Canada vs. Sweden · Edmonton', 'Tue., Dec. 22 · 5 p.m. CT'),
   row('United States vs. Czechia', 'Wed., Dec. 23', H),
   sub('Women’s World Championship · Herning, Denmark · Nov. 16'),
   row('<b>United States 6, Canada 2</b> (gold) · Knight 2, Pannek 2', 'Final', H),
