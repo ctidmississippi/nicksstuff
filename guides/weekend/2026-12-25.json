@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-25",
+ "title": "Weekend viewing guide",
+ "dates": "Fri., Dec. 25 to Sun., Dec. 27, 2026",
+ "lede": "Every game worth a look this weekend, with where to watch it. Picks are shaded. All times Central.",
+ "must": [
+  "<b>Christmas Day</b>: an NFL tripleheader, with Packers at Bears at noon and Bills at Broncos at 3:30 p.m. on Netflix and Rams at Seahawks at 7:15 p.m. on FOX, around five NBA games on ABC and ESPN from 11 a.m.",
+  "<b>Newcastle v Manchester City</b>, Saturday at 2 p.m. on NBC, the night game of the Premier League's Boxing Day card at St. James' Park.",
+  "<b>Rangers at Kilmarnock</b>, Saturday at 11:45 a.m. on CBS Sports Network and Paramount+.",
+  "<b>The Predators host Detroit</b> Saturday at 6 p.m., then the <b>United States opens the World Juniors</b> against Germany at 8:30 p.m. on NHL Network.",
+  "<b>Titans at Raiders</b>, Sunday at 3:05 p.m. on FOX, with 49ers at Chiefs right behind it at 3:25 p.m. on CBS.",
+  "<b>Ole Miss</b>: the women host Mississippi Valley State Sunday at 2 p.m. Next week the football team plays USC in the Las Vegas Bowl, Thursday, Dec. 31, at 2:45 p.m. on ESPN."
+ ],
+ "collide": [
+  "<b>Friday, noon to 2 p.m.</b> Packers–Bears overlaps Spurs–Knicks and the start of Heat–Celtics.",
+  "<b>Friday, 7 to 9:30 p.m.</b> Thunder–Timberwolves tips at 7, and Rams–Seahawks kicks off 15 minutes later.",
+  "<b>Saturday, 11:30 a.m. to 1:30 p.m.</b> Hull–Liverpool, Kilmarnock–Rangers and the Pinstripe Bowl all run at once.",
+  "<b>Saturday, 6 to 9 p.m.</b> The Predators, Canada's World Juniors opener, the Cactus Bowl and Commanders–Vikings stack up before USA–Germany at 8:30.",
+  "<b>Sunday, 1 to 4 p.m.</b> Palace–Arsenal, the Ole Miss women and the late NFL games overlap."
+ ],
+ "days": [
+  {
+   "name": "Friday, Dec. 25",
+   "rows": [
+    {
+     "time": "11:00 a.m.",
+     "tag": "NBA",
+     "event": "Spurs at Knicks",
+     "watch": "ABC/ESPN",
+     "pick": false
+    },
+    {
+     "time": "Noon",
+     "tag": "NFL",
+     "event": "Packers at Bears",
+     "watch": "Netflix",
+     "pick": true
+    },
+    {
+     "time": "1:30 p.m.",
+     "tag": "NBA",
+     "event": "Heat at Celtics",
+     "watch": "ABC/ESPN",
+     "pick": false
+    },
+    {
+     "time": "3:30 p.m.",
+     "tag": "NFL",
+     "event": "Bills at Broncos",
+     "watch": "Netflix",
+     "pick": false
+    },
+    {
+     "time": "4:00 p.m.",
+     "tag": "NBA",
+     "event": "76ers at Lakers",
+     "watch": "ABC/ESPN",
+     "pick": false
+    },
+    {
+     "time": "7:00 p.m.",
+     "tag": "NBA",
+     "event": "Thunder at Timberwolves",
+     "watch": "ABC/ESPN",
+     "pick": false
+    },
+    {
+     "time": "7:15 p.m.",
+     "tag": "NFL",
+     "event": "Rams at Seahawks",
+     "watch": "FOX",
+     "pick": false
+    },
+    {
+     "time": "9:30 p.m.",
+     "tag": "NBA",
+     "event": "Nuggets at Warriors",
+     "watch": "ABC/ESPN",
+     "pick": false
+    }
+   ],
+   "notes": [
+    "The NBA's five Christmas games are split between ABC and ESPN.",
+    "No Premier League or bowl games on Christmas Day."
+   ]
+  },
+  {
+   "name": "Saturday, Dec. 26",
+   "rows": [
+    {
+     "time": "6:30 a.m.",
+     "tag": "Premier League",
+     "event": "Aston Villa v Leeds United",
+     "watch": "USA Network, Universo",
+     "pick": false
+    },
+    {
+     "time": "9:00 a.m.",
+     "tag": "Premier League",
+     "event": "Everton v Sunderland",
+     "watch": "USA Network, Universo",
+     "pick": false
+    },
+    {
+     "time": "9:00 a.m.",
+     "tag": "Premier League",
+     "event": "Fulham v Brighton; Ipswich Town v Brentford; Tottenham v Bournemouth",
+     "watch": "Peacock",
+     "pick": false
+    },
+    {
+     "time": "11:00 a.m.",
+     "tag": "Bowl Season",
+     "event": "Pinstripe Bowl: Virginia v Northwestern, Yankee Stadium",
+     "watch": "ABC",
+     "pick": false
+    },
+    {
+     "time": "11:30 a.m.",
+     "tag": "Premier League",
+     "event": "Hull City v Liverpool",
+     "watch": "NBC, Telemundo, Universo",
+     "pick": false
+    },
+    {
+     "time": "11:45 a.m.",
+     "tag": "Scottish Premiership",
+     "event": "Kilmarnock v Rangers, Rugby Park",
+     "watch": "CBS Sports Network, Paramount+",
+     "pick": true
+    },
+    {
+     "time": "1:00 p.m.",
+     "tag": "Bowl Season",
+     "event": "Fenway Bowl: James Madison v Pittsburgh, Fenway Park",
+     "watch": "ESPN",
+     "pick": false
+    },
+    {
+     "time": "2:00 p.m.",
+     "tag": "Premier League",
+     "event": "Newcastle United v Manchester City",
+     "watch": "NBC, Telemundo, Universo",
+     "pick": true
+    },
+    {
+     "time": "2:30 p.m.",
+     "tag": "Bowl Season",
+     "event": "Duke's Mayo Bowl: Illinois v North Carolina, Charlotte",
+     "watch": "ABC",
+     "pick": false
+    },
+    {
+     "time": "3:30 p.m.",
+     "tag": "NFL",
+     "event": "Bengals at Colts",
+     "watch": "NFL Network",
+     "pick": false
+    },
+    {
+     "time": "4:30 p.m.",
+     "tag": "Bowl Season",
+     "event": "68 Ventures Bowl: Marshall v Central Michigan, Mobile",
+     "watch": "ESPN",
+     "pick": false
+    },
+    {
+     "time": "6:00 p.m.",
+     "tag": "NHL",
+     "event": "Red Wings at Predators, Bridgestone Arena",
+     "watch": "Scripps, ESPN+",
+     "pick": true
+    },
+    {
+     "time": "6:00 p.m.",
+     "tag": "World Juniors",
+     "event": "Canada v Switzerland, Edmonton",
+     "watch": "NHL Network",
+     "pick": false
+    },
+    {
+     "time": "6:30 p.m.",
+     "tag": "Bowl Season",
+     "event": "Cactus Bowl: Minnesota v UCF, Tempe",
+     "watch": "ABC",
+     "pick": false
+    },
+    {
+     "time": "7:00 p.m.",
+     "tag": "NFL",
+     "event": "Commanders at Vikings",
+     "watch": "NFL Network",
+     "pick": false
+    },
+    {
+     "time": "8:30 p.m.",
+     "tag": "World Juniors",
+     "event": "United States v Germany, Red Deer",
+     "watch": "NHL Network",
+     "pick": true
+    }
+   ],
+   "notes": [
+    "Premier League channels are from the league's own fixture calendar, updated Wednesday.",
+    "Kilmarnock–Rangers kicks off at 5:45 p.m. in Scotland; DirecTV's guide lists it on CBS Sports Network.",
+    "The World Juniors are in Edmonton and Red Deer, Alberta; NHL Network has the tournament in the U.S."
+   ]
+  },
+  {
+   "name": "Sunday, Dec. 27",
+   "rows": [
+    {
+     "time": "8:00 a.m.",
+     "tag": "Premier League",
+     "event": "Coventry City v Chelsea",
+     "watch": "USA Network, Telemundo",
+     "pick": false
+    },
+    {
+     "time": "10:30 a.m.",
+     "tag": "Premier League",
+     "event": "Manchester United v Nottingham Forest",
+     "watch": "USA Network, Telemundo",
+     "pick": false
+    },
+    {
+     "time": "10:30 a.m.",
+     "tag": "Tennis",
+     "event": "Six Kings Slam, Riyadh: Medvedev v Musetti; Zverev v Ruud not before noon",
+     "watch": "Netflix",
+     "pick": false
+    },
+    {
+     "time": "Noon",
+     "tag": "NFL",
+     "event": "Buccaneers at Falcons, Browns at Ravens, Patriots at Jets (CBS); Panthers at Steelers, Chargers at Dolphins, Cardinals at Saints (FOX)",
+     "watch": "CBS, FOX (regional)",
+     "pick": false
+    },
+    {
+     "time": "1:00 p.m.",
+     "tag": "Premier League",
+     "event": "Crystal Palace v Arsenal",
+     "watch": "NBC, Telemundo",
+     "pick": false
+    },
+    {
+     "time": "2:00 p.m.",
+     "tag": "Ole Miss",
+     "event": "Women's basketball v Mississippi Valley State, Oxford",
+     "watch": "TV not listed",
+     "pick": true
+    },
+    {
+     "time": "3:05 p.m.",
+     "tag": "NFL",
+     "event": "Titans at Raiders",
+     "watch": "FOX (regional)",
+     "pick": true
+    },
+    {
+     "time": "3:25 p.m.",
+     "tag": "NFL",
+     "event": "49ers at Chiefs",
+     "watch": "CBS",
+     "pick": false
+    },
+    {
+     "time": "7:20 p.m.",
+     "tag": "NFL",
+     "event": "Jaguars at Cowboys",
+     "watch": "NBC, Peacock",
+     "pick": false
+    }
+   ],
+   "notes": [
+    "Ole Miss Athletics lists radio and audio only for the women's game.",
+    "Monday: Ole Miss men host Jackson State at 6 p.m. on SEC Network+, and the Giants play at Detroit at 7:15 p.m. (CBS Sports lists ABC; NFL.com lists ESPN)."
+   ]
+  }
+ ],
+ "sources": "Checked Wednesday, Dec. 23, against the Premier League's fixture calendar, CBS Sports' NFL schedule, NBC's NBA Christmas listing, NCAA.com's bowl schedule, Ole Miss Athletics, theScore, Elite Prospects, Netflix, Sports Mole and DirecTV's guide. Kickoff times can move; the league sites have the last word."
+}

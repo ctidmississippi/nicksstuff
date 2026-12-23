@@ -216,8 +216,12 @@ def build_guides_index():
     write(page, body)
 
 
-def build_weekend(g):
+def build_weekend(g, latest=None):
     page = f'guides/weekend/{g["date"]}/index.html'
+    newer = ""
+    if latest and latest["date"] != g["date"]:
+        newer = (f'<section><p class="note" style="font-size:13px"><b>Newer edition:</b> '
+                 f'<a href="{rel(page, "/guides/weekend/" + latest["date"] + "/")}">{e(latest["dates"])}</a></p></section>')
 
     def table(d):
         star = ' class="star"'
@@ -233,7 +237,7 @@ def build_weekend(g):
     body = (head(page, f'Weekend viewing guide, {g["dates"]} | Nick’s Stuff', f'What to watch {g["dates"]}, with times and channels. All times Central.')
             + mast("Weekend viewing guide", f'{e(g["dates"])} | All times Central', e(g["lede"]), small=True)
             + '<main id="main" class="wrap"><div class="front" style="grid-template-columns:minmax(0,1fr) minmax(0,2fr)">'
-            + f'<div class="col"><section><h2 class="h2b">If you watch nothing else</h2><ul style="list-style:none;margin:0;padding:0;font-size:13px;line-height:17px">{must}</ul></section>'
+            + f'<div class="col">{newer}<section><h2 class="h2b">If you watch nothing else</h2><ul style="list-style:none;margin:0;padding:0;font-size:13px;line-height:17px">{must}</ul></section>'
             + f'<section><h2 class="h2b">Where the weekend collides</h2><ul style="list-style:none;margin:0;padding:0;font-size:13px;line-height:17px">{col}</ul></section>'
             + f'<p class="note">{e(g["sources"])}</p></div>'
             + '<div class="col">' + "".join(table(d) for d in g["days"]) + "</div>"
@@ -269,8 +273,9 @@ def write(page, text):
 
 
 if __name__ == "__main__":
-    for g in weekend_guides():
-        build_weekend(g)
+    wg = weekend_guides()
+    for g in wg:
+        build_weekend(g, wg[-1])
     build_guides_index()
     build_home()
     build_404()
