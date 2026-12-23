@@ -1,73 +1,81 @@
 {
- "as_of": "Dec. 22, 2026",
+ "as_of": "Dec. 23, 2026",
  "brief": [
-  "Ole Miss 365 reports Texas State coach G.J. Kinne is set to become Ole Miss offensive coordinator; the school has not announced it.",
-  "The S&P 500 closed Monday at 7,349.16, up about 0.7%, per the Associated Press.",
-  "No. 19 Ole Miss (11-1) plays Southern Miss in Biloxi Tuesday at 3 p.m.",
-  "A Euronews bulletin lists the Senate defense bill as stalled; Sen. Jack Reed says critical issues remain.",
-  "About 18,000 Mississippians 21 and younger have lost SNAP in a year, preliminary state data show.",
-  "Ole Miss plays USC in the Las Vegas Bowl Dec. 31 at 2:45 p.m. Central on ESPN."
+  "Reports conflict on whether Texas State's G.J. Kinne will be Ole Miss offensive coordinator; no school announcement as of Tuesday.",
+  "The S&P 500 closed Tuesday at 7,318.07, down 0.42%, per one market summary.",
+  "No. 19 Ole Miss (12-1) beat Southern Miss 85-56 in Biloxi; Jackson State visits Monday at 6 p.m.",
+  "The House passed a bill limiting advanced-chip exports to U.S. adversaries, one market report said.",
+  "Black voters asked a court to halt Mississippi's new Supreme Court map; the state says the lines first matter in 2027.",
+  "Grand Chateau owner Ramesh Ramchandran left Hinds County jail Monday after a judge suspended his sentence."
  ],
  "world": [
   {
    "kicker": "Congress",
-   "hed": "Defense Bill Remains Stalled",
+   "hed": "House Passes Chip Export Bill",
    "body": [
-    "A Euronews bulletin Monday said the defense authorization is stalled, with Sen. Jack Reed saying critical issues remain. It also reported the Senate confirmed a surgeon general and passed a short-term extension of spy powers; we saw headlines only."
+    "One market summary said the House passed a bill restricting exports of advanced chips and manufacturing equipment to adversaries such as China. We did not retrieve the vote or text."
    ],
-   "src": "Source: Euronews via Yahoo News, Dec. 21."
+   "src": "Source: Eurasia Business News, Dec. 23."
   },
   {
-   "kicker": "Weather",
-   "hed": "Holiday-Week Storm Forecast",
+   "kicker": "Courts",
+   "hed": "Senate Confirms Butler to 5th Circuit",
    "body": [
-    "The same bulletin flagged a Christmas-week storm expected to cause travel delays. We did not retrieve a forecast for Mississippi."
+    "A HottyToddy headline dated Dec. 21 said the Senate confirmed Mississippi attorney Todd Butler to the 5th U.S. Circuit Court of Appeals. We saw the headline only."
    ],
-   "src": "Source: Euronews via Yahoo News, Dec. 21."
+   "src": "Source: HottyToddy headline list, Dec. 21."
   }
  ],
  "business": [
   {
-   "kicker": "Monday's Close",
-   "hed": "Stocks Gain; S&P 500 at 7,349",
+   "kicker": "Tuesday's Close",
+   "hed": "Tech Drags Stocks Lower",
    "body": [
-    "Final closing figures: the S&P 500 rose about 0.7% to 7,349.16, the Dow about 0.5% to 49,799.83, the Nasdaq about 0.5% to 25,017.28 and the Russell 2000 about 0.3% to 2,695.66. Tuesday's session had not opened."
+    "Closing figures per one summary: S&P 500 down 0.42% to 7,318.07; Dow down 0.04% to 49,781.23; Nasdaq down 1.08% to 24,745.98; Russell 2000 down 0.7% to 2,676.87. The report put the 10-year yield near 5.01%. These are not intraday numbers; we could not cross-check with AP."
    ],
-   "src": "Source: Associated Press via Yahoo Finance, Dec. 21."
+   "src": "Source: Eurasia Business News, Dec. 23."
   },
   {
-   "kicker": "Minerals",
-   "hed": "Mississippi Eyes Lithium",
+   "kicker": "Chips",
+   "hed": "Nvidia Cut by S&P Global Ratings",
    "body": [
-    "The state development authority and the University of Mississippi are studying whether lithium can be mined from the Smackover Formation, Mississippi Today reported. A researcher called the work early and grant-dependent; a $950,000 federal contract supports a 15-day brine-sampling trip in the Gulf's Orca Basin."
+    "S&P Global Ratings lowered Nvidia's long-term credit rating to AA- from AA, citing governance concerns and a possible export-control probe, the same report said. Nvidia shares fell 4.6%."
    ],
-   "src": "Source: Mississippi Today, Dec. 21."
+   "src": "Source: Eurasia Business News, Dec. 23."
   }
  ],
  "local": [
   {
-   "kicker": "Ole Miss",
-   "hed": "Kinne Reported as Next Offensive Coordinator",
+   "kicker": "Ole Miss Basketball",
+   "hed": "Rebels Win in Biloxi, Return Home Monday",
    "body": [
-    "Ole Miss 365 reported Monday that Texas State's G.J. Kinne is set to take the Rebels' offensive coordinator job. Ole Miss had not announced a hire."
+    "No. 19 Ole Miss (12-1) beat Southern Miss 85-56 Tuesday. Jackson State visits Oxford Monday at 6 p.m. Central on SECN+."
    ],
-   "src": "Sources: Heavy, Nacionale, Dec. 21."
+   "src": "Source: Ole Miss Athletics, Dec. 22."
   },
   {
-   "kicker": "Ole Miss Basketball",
-   "hed": "Rebels Play in Biloxi, Then Return to Oxford",
+   "kicker": "Ole Miss Football",
+   "hed": "Coordinator Search Still Open",
    "body": [
-    "No. 19 Ole Miss (11-1) meets Southern Miss Tuesday at 3 p.m. in Biloxi. Jackson State visits Oxford Dec. 28 at 6 p.m. and Georgia on Jan. 2 at noon."
+    "Reports on G.J. Kinne conflict: one said he was set to take the job, another said his interest cooled. Ole Miss had announced nothing as of Tuesday."
    ],
-   "src": "Source: Mississippi Today, Dec. 21."
+   "src": "Source: Nacionale, Dec. 22."
   },
   {
    "kicker": "County",
-   "hed": "Lafayette Has a Winter Weather Plan",
+   "hed": "Supervisors, Aldermen Handle Housing and Trail Items",
    "body": [
-    "Supervisors approved a winter operations and shelter plan Dec. 7 coordinating the county, Oxford and the university. A shelter stands by when an ice watch forecasts at least half an inch of ice, per the Oxford Eagle."
+    "The Oxford Eagle's Dec. 22 headlines say supervisors approved a 123-home subdivision and aldermen OK'd an easement for a CB Webb trail connection. We saw headlines only. Another headline reported a fire at Honey Baked Ham that leaves Christmas orders uncertain."
    ],
-   "src": "Source: The Oxford Eagle, Dec. 9."
+   "src": "Source: The Oxford Eagle headline list, Dec. 22."
+  },
+  {
+   "kicker": "Oxford",
+   "hed": "Young to Lead OPC",
+   "body": [
+    "The Oxford Eagle reported Dec. 21 that Young will take over as OPC director; we saw the headline only and could not confirm what OPC refers to."
+   ],
+   "src": "Source: The Oxford Eagle headline list, Dec. 21."
   }
  ],
  "around_town": [
@@ -94,21 +102,21 @@
  ],
  "crossword": {
   "rows": [
-   "BLAZE",
-   "E#L#V",
-   "GLOVE",
-   "I#N#N",
-   "NIGHT"
+   "PLAYS",
+   "L#B#U",
+   "AMONG",
+   "N#U#A",
+   "ENTER"
   ],
   "across": [
-   "Campfire flare-up",
-   "Mitten's cousin",
-   "Dark hours, as on Christmas Eve"
+   "Performs, as in a theater",
+   "Surrounded by",
+   "Come in"
   ],
   "down": [
-   "Start",
-   "Come ___ (accompany)",
-   "Happening, as at a gala"
+   "Jet or jetliner",
+   "Roughly, or concerning",
+   "Sweet stuff in cookies"
   ]
  },
  "atlantic": [
