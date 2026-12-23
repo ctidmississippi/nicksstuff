@@ -22,7 +22,7 @@ EV = [
  (D(12,23), D(12,23), 'Alpine · men’s slalom · Madonna di Campiglio, Italy', 'Wed., Dec. 23', False, False),
  (D(12,21), D(12,21), 'World Juniors exhibition · United States vs. Latvia', 'Mon., Dec. 21', False, False),
  (D(12,22), D(12,22), 'World Juniors exhibition · Canada vs. Sweden · Edmonton', 'Tue., Dec. 22 · 5 p.m. CT', False, False),
- (D(12,23), D(12,23), 'World Juniors exhibition · United States vs. Czechia', 'Wed., Dec. 23', False, False),
+ (D(12,23), D(12,23), 'World Juniors exhibition · United States vs. Czechia · Blackfalds, Alta.', 'Wed., Dec. 23 · 8 p.m. CT', False, False),
  (D(12,26), D(12,26), 'World Junior Hockey Championship opens · Edmonton &amp; Red Deer, Alta.', 'Sat., Dec. 26', True, False),
  (D(12,31), D(1,1,2027), 'Four Hills ski jumping · Garmisch-Partenkirchen · women Dec. 31; men Jan. 1', 'Dec. 31-Jan. 1', False, False),
  (D(1,2,2027), D(1,3,2027), 'Biathlon World Cup · Pokljuka, Slovenia', 'Jan. 2-3', False, False),

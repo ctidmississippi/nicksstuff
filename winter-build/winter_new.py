@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 22, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 23, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -61,6 +61,12 @@ alpine_m = block('Alpine World Cup · Men · 2026-27', [
 ])
 
 alpine_w = block('Alpine World Cup · Women · 2026-27', [
+  sub('Slalom · Courchevel, France · Tue., Dec. 22 (night)'),
+  row('1. Lara Colturi, Albania (second career win, first World Cup win for Albania)', 'winner', H),
+  row('2. Camille Rast, Switzerland', '+1.07'),
+  row('3. Katharina Truppe, Austria', '+1.15'),
+  row('4. Emma Aicher, Germany (from 11th after run one) · 8. Lena Duerr, Germany · 9. Paula Moltzan, USA (tied)', ''),
+  nt('Colturi led by 0.31 after the first run and has two wins and two seconds in four slaloms this season. Shiffrin skipped Courchevel and is entered in Gosau, Austria (giant slalom Dec. 28, slalom Dec. 29). Reports gave Truppe’s margin to Rast as 0.08; the full results sheet and winning time were not in the reports available.'),
   sub('Giant slalom · St. Moritz, Switzerland · Sun., Dec. 20'),
   row('Cancelled (heavy snow, strong wind and a poor forecast); it would have been the first World Cup giant slalom there in 10 years; no make-up date announced', ''),
   sub('Super-G · St. Moritz, Switzerland · Sat., Dec. 19'),
@@ -119,7 +125,6 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
   sub('Women'),
   row('St. Moritz, Switzerland · second super-G (Dec. 19)', 'cancelled; no make-up date announced'),
   row('St. Moritz, Switzerland · giant slalom (Dec. 20)', 'cancelled; no make-up date announced'),
-  row('Courchevel, France · slalom', 'Tue., Dec. 22'),
   row('Gosau, Austria · giant slalom, slalom', 'Mon.-Tue., Dec. 28-29'),
   sub('Holidays'),
   row('Bormio, Italy · men’s downhill, super-G', 'Mon.-Tue., Dec. 28-29'),
@@ -533,8 +538,9 @@ hockey = block('Hockey', [
   row('Canada: 22-player roster includes defenseman Landon DuPont and forward Dima Zhilkin; camp in Calgary', 'Dec. 13-20'),
   sub('World Juniors · exhibitions'),
   row('United States 5, Latvia 0 · Red Deer, Alta. · Cullen Potter scored twice; Sean Barnhill, Ethan Wyttenbach and Teddy Mutryn also scored', 'Mon., Dec. 21', H),
-  row('Canada vs. Sweden · Edmonton', 'Tue., Dec. 22 · 5 p.m. CT'),
-  row('United States vs. Czechia', 'Wed., Dec. 23', H),
+  row('Canada 3, Sweden 2 · Edmonton · Brady Martin and Mathis Preston scored power-play goals 14 seconds apart in the second period; Tommy Lafreniere also scored. Canada opens the tournament vs. Switzerland Sat., Dec. 26', 'Tue., Dec. 22', H),
+  row('Canada 5, Sweden 2 · Red Deer, Alta. · Caleb Desnoyers 2; Caleb Malhotra, Brady Martin, Mathis Preston', 'Sun., Dec. 20'),
+  row('United States vs. Czechia · Blackfalds, Alta. · 8 p.m. CT', 'Wed., Dec. 23', H),
   sub('Women’s World Championship · Herning, Denmark · Nov. 16'),
   row('<b>United States 6, Canada 2</b> (gold) · Knight 2, Pannek 2', 'Final', H),
   sub('Milano Cortina Olympics · gold medal games'),
