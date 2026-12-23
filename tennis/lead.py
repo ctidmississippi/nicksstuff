@@ -4,6 +4,7 @@ Fields, holders and dates are from the tournaments' own announcements and the AT
 (as of Dec. 15, 2026); fields grow and change as entries and withdrawals come in, so update the lists here.
 espn: words that pick the event out of ESPN's tennis scoreboard, which supplies draws, times and results.
 tz: hours ahead of Central time in January.
+sched: the published schedule, as (local date and time, hours ahead of Central, city, what is played); shown in Central time.
 """
 import datetime as dt
 D = dt.date
@@ -11,6 +12,7 @@ TC = "Tennis Channel"
 
 EVENTS = [
     dict(key="wtl", city="Bengaluru", name="World Tennis League", first=D(2026, 12, 17), last=D(2026, 12, 20),
+         result="Kites beat Eagles 21-15 in the Dec. 20 final, the first team to defend the title",
          where="SM Krishna Tennis Stadium, Bengaluru, India", what="Exhibition: four mixed teams of four",
          espn=None, tz=11.5, tv=None, holders=None,
          teams=[("Eagles", "Nick Kyrgios, Sumit Nagal; Paula Badosa, Rutuja Bhosale"),
@@ -20,13 +22,23 @@ EVENTS = [
     dict(key="six", city="Riyadh", name="Six Kings Slam", first=D(2026, 12, 27), last=D(2026, 12, 30),
          where="ANB Arena, Riyadh, Saudi Arabia", what="Exhibition: six men, knockout",
          espn=None, tz=9, tv="Netflix", holders="Jannik Sinner (2024, 2025)",
-         men=["Carlos Alcaraz", "Novak Djokovic", "Alexander Zverev", "Taylor Fritz", "Alex de Minaur", "Learner Tien"],
-         field_note="As announced by Riyadh Season in October; it has not confirmed all six for the new dates."),
+         men=["Carlos Alcaraz", "Novak Djokovic", "Alexander Zverev", "Daniil Medvedev", "Casper Ruud", "Lorenzo Musetti"],
+         field_note="As listed by Netflix on Dec. 23: Medvedev, Ruud and Musetti replaced Taylor Fritz (injured), Alex de Minaur and "
+                    "Learner Tien. Alcaraz and Djokovic go straight to the semifinals.",
+         sched=[("2026-12-27 19:30", 9, "", "Quarterfinal: Daniil Medvedev v Lorenzo Musetti"),
+                ("2026-12-27 21:00", 9, "", "Quarterfinal, not before: Alexander Zverev v Casper Ruud"),
+                ("2026-12-28 19:30", 9, "", "Semifinal: Carlos Alcaraz v Medvedev or Musetti"),
+                ("2026-12-28 21:00", 9, "", "Semifinal, not before: Novak Djokovic v Zverev or Ruud"),
+                ("2026-12-30 19:30", 9, "", "Third-place match"),
+                ("2026-12-30 21:00", 9, "", "Final, not before")],
+         sched_src="Netflix's schedule as of Dec. 23."),
     dict(key="uc", city="Perth and Sydney", name="United Cup", first=D(2027, 1, 1), last=D(2027, 1, 10),
          where="RAC Arena, Perth, and Ken Rosewall Arena, Sydney", what="Mixed teams, 18 nations",
          espn=("united cup",), tz=None, tv=TC, holders="Poland (beat Switzerland in the 2026 final)",
          schedule=[("Perth groups", "Jan. 1-5; quarterfinal Jan. 6"), ("Sydney groups", "Jan. 2-6; quarterfinals Jan. 7-8"),
                    ("Semifinals", "Sat., Jan. 9, Sydney"), ("Final", "Sun., Jan. 10, Sydney")],
+         sched=[('2027-01-01 10:00', 14, 'Perth', 'Croatia v Kazakhstan (Group A)'), ('2027-01-01 17:00', 14, 'Perth', 'Poland v Switzerland (Group E)'), ('2027-01-02 10:00', 14, 'Perth', 'Italy v Denmark (Group C)'), ('2027-01-02 17:00', 14, 'Perth', 'United States v Kazakhstan (Group A)'), ('2027-01-02 10:30', 17, 'Sydney', 'France v Great Britain (Group D)'), ('2027-01-02 17:30', 17, 'Sydney', 'Czechia v Greece (Group B)'), ('2027-01-03 10:00', 14, 'Perth', 'Germany v Switzerland (Group E)'), ('2027-01-03 17:00', 14, 'Perth', 'Canada v Italy (Group C)'), ('2027-01-03 10:30', 17, 'Sydney', 'Belgium v Argentina (Group F)'), ('2027-01-03 17:30', 17, 'Sydney', 'Australia v Great Britain (Group D)'), ('2027-01-04 10:00', 14, 'Perth', 'Poland v Germany (Group E)'), ('2027-01-04 17:00', 14, 'Perth', 'United States v Croatia (Group A)'), ('2027-01-04 10:30', 17, 'Sydney', 'Czechia v Hungary (Group B)'), ('2027-01-04 17:30', 17, 'Sydney', 'Spain v Argentina (Group F)'), ('2027-01-05 10:00', 14, 'Perth', 'Canada v Denmark (Group C)'), ('2027-01-05 10:30', 17, 'Sydney', 'Greece v Hungary (Group B)'), ('2027-01-05 17:30', 17, 'Sydney', 'France v Australia (Group D)'), ('2027-01-06 10:00', 14, 'Perth', 'Quarterfinal 1: Group A winner v best Perth runner-up'), ('2027-01-06 17:00', 14, 'Perth', 'Quarterfinal 2: Group C winner v Group E winner'), ('2027-01-06 10:30', 17, 'Sydney', 'Belgium v Spain (Group F)'), ('2027-01-07 17:30', 17, 'Sydney', 'Quarterfinal 3: Group B winner v best Sydney runner-up'), ('2027-01-08 17:30', 17, 'Sydney', 'Quarterfinal 4: Group D winner v Group F winner'), ('2027-01-09 10:30', 17, 'Sydney', 'Semifinal 1: winners of QF2 and QF3'), ('2027-01-09 17:30', 17, 'Sydney', 'Semifinal 2: winners of QF1 and QF4'), ('2027-01-10 17:30', 17, 'Sydney', 'Final')],
+         sched_src="The tournament's tie schedule; each tie is a men's singles, a women's singles and a mixed doubles from the session's start.",
          groups=[("A", "Perth", [("United States", "Ben Shelton", "Coco Gauff"), ("Croatia", "Dino Prizmic", "Donna Vekic"), ("Kazakhstan", "Aleksandr Shevchenko", "Yulia Putintseva")]),
                  ("C", "Perth", [("Canada", "Felix Auger-Aliassime", "Victoria Mboko"), ("Italy", "Flavio Cobolli", "Elisabetta Cocciaretto"), ("Denmark", "Holger Rune", "Clara Tauson")]),
                  ("E", "Perth", [("Poland", "Hubert Hurkacz", "Maja Chwalinska"), ("Germany", "Yannick Hanfmann", "Tamara Korpatsch"), ("Switzerland", "Jerome Kym", "Belinda Bencic")]),
@@ -47,7 +59,9 @@ EVENTS = [
                 "Jasmine Paolini", "Peyton Stearns", "Liudmila Samsonova", "Ashlyn Krueger", "Daria Snigur", "Cristina Bucsa", "Kamilla Rakhimova",
                 "Kimberly Birrell", "Katie Boulter", "Magdalena Frech", "Lilli Tagger", "Yuliia Starodubtseva", "Anhelina Kalinina", "Alycia Parks",
                 "Elena-Gabriela Ruse", "Zeynep Sonmez", "Tatjana Maria"],
-         field_note="The full field as announced by the tournament on Dec. 9."),
+         field_note="The full field as announced by the tournament on Dec. 9.",
+         sched=[('2027-01-03 11:00', 16, '', 'Qualifying and first round'), ('2027-01-04 11:00', 16, '', 'First round: day session'), ('2027-01-04 18:30', 16, '', 'First round: night session'), ('2027-01-05 11:00', 16, '', 'First and second rounds: day session'), ('2027-01-05 18:30', 16, '', 'First and second rounds: night session'), ('2027-01-06 11:00', 16, '', 'Second round: day session'), ('2027-01-06 18:30', 16, '', 'Second round: night session'), ('2027-01-07 11:00', 16, '', 'Second and third rounds: day session'), ('2027-01-07 18:30', 16, '', 'Second and third rounds: night session'), ('2027-01-08 11:00', 16, '', 'Quarterfinals, men and women: day session'), ('2027-01-08 18:30', 16, '', 'Quarterfinals, men and women: night session'), ('2027-01-09 11:00', 16, '', "Women's semifinals and one men's semifinal"), ('2027-01-09 18:30', 16, '', "The other men's semifinal; women's doubles final"), ('2027-01-10 14:00', 16, '', "Finals: men's doubles, women's singles, men's singles")],
+         sched_src="The tournament's draft session schedule; match-by-match times come the evening before."),
     dict(key="hk", city="Hong Kong", name="Hong Kong Open", first=D(2027, 1, 3), last=D(2027, 1, 10),
          where="Victoria Park, Hong Kong", what="ATP 250", espn=("hong kong",), tz=14, tv=None,
          holders="Alexander Bublik",

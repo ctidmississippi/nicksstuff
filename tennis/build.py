@@ -205,6 +205,23 @@ def field_table(title, names, tour, cap=None):
     return t
 
 
+def sched_block(L, printing=False):
+    """The published schedule, by Central-time day, from today on. In print, the next two days that have play."""
+    rows = []
+    for loc, ahead, city, what in L.get("sched") or []:
+        ct = dt.datetime.strptime(loc, "%Y-%m-%d %H:%M") - dt.timedelta(hours=ahead)
+        if ct.date() >= TODAY: rows.append((ct, city, what))
+    if not rows: return ""
+    rows.sort(key=lambda r: r[0])
+    out, dates = [], sorted({r[0].date() for r in rows})
+    for d in dates[: (2 if printing else None)]:
+        body = "".join(f'<div class="ln g" data-t="{e_(what)}"><span>{e_(what)}'
+                       + (f' <span class="note">{e_(city)}</span>' if city else "") + f'</span><span>{e_(tstr(ct))}</span></div>'
+                       for ct, city, what in rows if ct.date() == d)
+        out.append(blk(f"Schedule, {wmd(d)}", body))
+    return "".join(out)
+
+
 def event_section(e, L, printing=False):
     """One event: facts, then (once ESPN has its draws) live and next matches and results by round;
     before that, the announced field by ranking. printing keeps it short for the one-page PDF."""
@@ -220,6 +237,7 @@ def event_section(e, L, printing=False):
     for draw, w, l, sc in champions(e or {"draws": {}, "key": ""}):
         pairs.append((f"{draw}'s champion", f"{pn(w)} d. {pn(l)}, {e_(sc)}"))
     parts = [facts("The event", pairs)]
+    if L and L.get("sched"): parts.append(sched_block(L, printing))
     draws = (e or {}).get("draws") or {}
     if draws:
         allm = [(d, m) for d, ms in draws.items() for m in ms.values()]
@@ -263,7 +281,9 @@ SECTIONS, PRINT = [], []
 glance = facts("Australian Open 2027", [
     ("Where", "Melbourne Park, Melbourne"),
     ("Qualifying", "Jan. 11-16"),
+    ("Draw", "Thu., Jan. 14"),
     ("Main draw", "Sun., Jan. 17 - Sun., Jan. 31"),
+    ("Sessions", "Outside courts from 6 p.m. and show courts from 7 p.m. the evening before; night session from 2 a.m."),
     ("Women's final", "Sat., Jan. 30"),
     ("Men's final", "Sun., Jan. 31"),
     ("TV", "ESPN networks, ESPN+"),
@@ -280,13 +300,16 @@ if LEAD_ON:
     for title, a, b in groups:
         lines = []
         for L in EVENTS:
-            if not (a <= L["last"] <= b) or TODAY > L["last"] + DAY: continue
+            if not (a <= L["last"] <= b) or (TODAY > L["last"] + DAY and not L.get("result")): continue
             e = EVS.get(L["key"])
             won = "; ".join(f"{d}: {w['name']}" for d, w, l, sc in champions(e)) if e else ""
             hol = f" Holders: {e_(L['holders'])}." if L.get("holders") and L.get("brief") else ""
             lines.append(f'<div class="fact g" data-t="{e_(L["name"])}">{run_in(L["name"])} {e_(dates_of(L["first"], L["last"]))}, '
                          f'{e_(L["city"])}. {e_(L["what"])}.{hol}'
-                         + (f" Champions: {e_(won)}." if won else "") + "</div>")
+                         + (f" Champions: {e_(won)}." if won else "") + (f" Result: {e_(L['result'])}." if L.get("result") else "") + "</div>")
+        if title.startswith("December"):
+            lines.append('<div class="fact g" data-t="Hopman Cup">' + run_in("Hopman Cup:") +
+                         " not on the road to Melbourne; it has been a July event in Bari, Italy, since 2025.</div>")
         if lines: blocks.append(blk(title, "".join(lines)))
     if blocks:
         SECTIONS.append(("road", "The Road to Melbourne", "".join(blocks))); PRINT.append(SECTIONS[-1])
