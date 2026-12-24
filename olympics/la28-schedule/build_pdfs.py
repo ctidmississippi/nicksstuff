@@ -95,6 +95,38 @@ def write(doc, name):
     d = HTML(hp, base_url=HERE).render(); d.write_pdf(os.path.join(OUT, name + ".pdf")); os.remove(hp)
     return len(d.pages)
 
+from golds import pick, name
+
+def gold_page(fs, lh, nc, lo, hi):
+    days = sorted(set(r["date"] for r in rows if r["g"] and lo <= r["date"] <= hi))
+    body = []; total = 0
+    for d in days:
+        rs = sorted([r for r in rows if r["date"] == d and r["g"]], key=lambda r: (r["start"], r["sport"], r["session"]))
+        n = sum(r["g"] for r in rs); total += n
+        body.append(f'<h2 class="day">{E(dap(d))} <span>{n}</span></h2>')
+        cur = None
+        for r in rs:
+            if r["start"] != cur:
+                body.append(f'<h3 class="tm">{ap(r["start"])}</h3>'); cur = r["start"]
+            ev = "; ".join(E(name(r["sport"], u)) for u in pick(r["sport"], r["event"], r["g"]))
+            body.append(f'<p><span class="sp">{E(r["sport"])}</span> {ev}</p>')
+    css = CSS % dict(fs=fs, lh=lh, nc=nc) + """
+h2.day{font:900 1em "LF";letter-spacing:.06em;text-transform:uppercase;border-top:1.5pt solid #161616;border-bottom:0.5pt solid #161616;margin:4pt 0 1.5pt;padding:1pt 0;break-after:avoid;display:flex;justify-content:space-between}
+h2.day span{font-weight:400}
+"""
+    return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>LA28 Olympic Agate, gold-medal events</title><style>{css}</style></head><body>
+<div class="mast"><h1>LA28 Olympic Agate</h1><div class="dl"><span>Gold-medal events</span>July {int(days[0][8:])} to {int(days[-1][8:])}, 2028<span>{total} events</span></div></div>
+<div class="cols">{''.join(body)}</div></body></html>"""
+
+for lo, hi, nm in (("2028-07-01", "2028-07-22", "la28-agate-golds-jul-15-22"), ("2028-07-23", "2028-07-31", "la28-agate-golds-jul-23-30")):
+    done = False
+    for nc in (5, 6):
+        for fs in (7.6, 7.2, 6.9, 6.6):
+            if write(gold_page(fs, 1.12, nc, lo, hi), nm) == 1:
+                print(nm, "1 page at", fs, "pt,", nc, "cols"); done = True; break
+        if done: break
+    if not done: print(nm, "DOES NOT FIT")
+
 print("grid", write(grid_page(), "la28-agate-grid"), "page(s)")
 for date in sorted(set(r["date"] for r in rows)):
     done = False
