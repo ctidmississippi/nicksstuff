@@ -1,0 +1,847 @@
+date,start,end,sport,session,venue,event,gold_medals,bronze_matches
+2028-07-10,14:00,16:15,Football,FBL01,New York Stadium,Men's Group Stage,0,0
+2028-07-10,16:00,18:15,Football,FBL03,Columbus Stadium,Men's Group Stage,0,0
+2028-07-10,16:00,18:15,Football,FBL05,Nashville Stadium,Men's Group Stage,0,0
+2028-07-10,17:30,19:45,Football,FBL02,New York Stadium,Men's Group Stage,0,0
+2028-07-10,19:30,21:45,Football,FBL04,Columbus Stadium,Men's Group Stage,0,0
+2028-07-10,20:30,22:45,Football,FBL06,St. Louis Stadium,Men's Group Stage,0,0
+2028-07-11,14:00,16:15,Football,FBL13,San José Stadium,Women's Group Stage,0,0
+2028-07-11,14:30,16:45,Football,FBL10,New York Stadium,Women's Group Stage,0,0
+2028-07-11,17:00,19:15,Football,FBL09,Columbus Stadium,Women's Group Stage,0,0
+2028-07-11,17:30,19:45,Football,FBL14,San José Stadium,Women's Group Stage,0,0
+2028-07-11,18:00,20:15,Football,FBL11,San Diego Stadium,Women's Group Stage,0,0
+2028-07-11,19:00,21:15,Football,FBL07,Nashville Stadium,Women's Group Stage,0,0
+2028-07-11,20:00,22:15,Football,FBL08,St. Louis Stadium,Women's Group Stage,0,0
+2028-07-11,21:30,23:45,Football,FBL12,San Diego Stadium,Women's Group Stage,0,0
+2028-07-12,14:00,18:15,Basketball,BKB01,Intuit Dome,Women's Group Phase,0,0
+2028-07-12,20:00,21:45,Basketball,BKB02,Intuit Dome,Women's Group Phase,0,0
+2028-07-12,23:30,01:15,Basketball,BKB03,Intuit Dome,Women's Group Phase,0,0
+2028-07-12,11:00,14:30,Cricket,CKT01,Fairgrounds Cricket Stadium,Women's Group Stage,0,0
+2028-07-12,20:00,23:30,Cricket,CKT02,Fairgrounds Cricket Stadium,Women's Group Stage,0,0
+2028-07-12,11:00,14:30,Handball,HBL01,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-12,16:00,19:30,Handball,HBL02,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-12,21:00,00:30,Handball,HBL03,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-12,11:00,16:00,Hockey,HOC01,Carson Field,Men's Pool Matches,0,0
+2028-07-12,19:00,00:00,Hockey,HOC02,Carson Field,Men's Pool Matches,0,0
+2028-07-12,12:00,15:00,Rugby Sevens,RU701,Carson Stadium,Women's Pool A; Women's Pool B; Women's Pool C,0,0
+2028-07-12,18:00,21:00,Rugby Sevens,RU702,Carson Stadium,Women's Pool A; Women's Pool B; Women's Pool C,0,0
+2028-07-12,12:00,15:00,Water Polo,WPO01,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-12,16:30,19:30,Water Polo,WPO02,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-12,21:00,00:00,Water Polo,WPO03,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-13,13:00,16:00,Baseball/Softball,BSB01,Dodger Stadium,Baseball Group Stage,0,0
+2028-07-13,21:00,00:00,Baseball/Softball,BSB02,Dodger Stadium,Baseball Group Stage,0,0
+2028-07-13,14:00,18:15,Basketball,BKB04,Intuit Dome,Men's Group Phase,0,0
+2028-07-13,20:00,21:45,Basketball,BKB05,Intuit Dome,Women's Group Phase,0,0
+2028-07-13,23:30,01:15,Basketball,BKB06,Intuit Dome,Women's Group Phase,0,0
+2028-07-13,11:00,14:30,Cricket,CKT03,Fairgrounds Cricket Stadium,Women's Group Stage,0,0
+2028-07-13,20:00,23:30,Cricket,CKT04,Fairgrounds Cricket Stadium,Women's Group Stage,0,0
+2028-07-13,14:30,16:45,Football,FBL17,Columbus Stadium,Men's Group Stage,0,0
+2028-07-13,15:30,17:45,Football,FBL15,New York Stadium,Men's Group Stage,0,0
+2028-07-13,17:00,19:15,Football,FBL20,Nashville Stadium,Men's Group Stage,0,0
+2028-07-13,18:00,20:15,Football,FBL18,Columbus Stadium,Men's Group Stage,0,0
+2028-07-13,19:00,21:15,Football,FBL16,New York Stadium,Men's Group Stage,0,0
+2028-07-13,20:30,22:45,Football,FBL19,St. Louis Stadium,Men's Group Stage,0,0
+2028-07-13,11:00,14:30,Handball,HBL04,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-13,16:00,19:30,Handball,HBL05,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-13,21:00,00:30,Handball,HBL06,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-13,11:00,16:00,Hockey,HOC03,Carson Field,Women's Pool Matches,0,0
+2028-07-13,19:00,00:00,Hockey,HOC04,Carson Field,Women's Pool Matches,0,0
+2028-07-13,12:00,15:00,Rugby Sevens,RU703,Carson Stadium,Women's Pool A; Women's Pool B; Women's Pool C,0,0
+2028-07-13,18:00,21:00,Rugby Sevens,RU704,Carson Stadium,Women's Placing 9-12; Women's Quarter-finals,0,0
+2028-07-13,12:00,15:00,Water Polo,WPO04,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-13,16:30,19:30,Water Polo,WPO05,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-13,21:00,00:00,Water Polo,WPO06,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-14,19:00,,Ceremonies,CER01A,2028 Stadium,Opening Ceremony,0,0
+2028-07-14,14:00,16:15,Football,FBL23,Columbus Stadium,Women's Group Stage,0,0
+2028-07-14,14:00,16:15,Football,FBL24,New York Stadium,Women's Group Stage,0,0
+2028-07-14,14:30,16:45,Football,FBL21,Nashville Stadium,Women's Group Stage,0,0
+2028-07-14,15:00,17:15,Football,FBL22,St. Louis Stadium,Women's Group Stage,0,0
+2028-07-14,15:00,17:15,Football,FBL27,San Diego Stadium,Women's Group Stage,0,0
+2028-07-14,15:30,17:45,Football,FBL25,San José Stadium,Women's Group Stage,0,0
+2028-07-14,23:00,01:15,Football,FBL26,San José Stadium,Women's Group Stage,0,0
+2028-07-14,23:00,01:15,Football,FBL28,San Diego Stadium,Women's Group Stage,0,0
+2028-07-14,09:00,12:10,Slalom Paddle,PSL01,OKC Whitewater Center,Women's Kayak Single Heats; Men's Kayak Single Heats,0,0
+2028-07-15,13:30,16:00,Artistic Gymnastics,GAR01,DTLA Arena,Men's Qualification - Subdivision 1,0,0
+2028-07-15,17:30,20:00,Artistic Gymnastics,GAR02,DTLA Arena,Men's Qualification - Subdivision 2,0,0
+2028-07-15,21:30,00:00,Artistic Gymnastics,GAR03,DTLA Arena,Men's Qualification - Subdivision 3,0,0
+2028-07-15,11:00,15:30,Athletics,ATH01,LA Memorial Coliseum,Women's 100m Preliminary Round; Men's 100m Preliminary Round; Women's Shot Put Qualification; Women's 5000m Round 1; Men's Pole Vault Qualification; Women's 800m Round 1; Women's Hammer Throw Qualification; Women's 100m Round 1; Men's 100m Round 1,0,0
+2028-07-15,18:55,22:15,Athletics,ATH02,LA Memorial Coliseum,"Women's Triple Jump Qualification; Men's 400m Hurdles Round 1; Men's High Jump Qualification; Men's Discus Throw Qualification; Women's 100m Semi-Final; Women's 400m Hurdles Round 1; Women's Shot Put Final; Men's 10,000m Final; Women's 100m Final",3,0
+2028-07-15,10:00,13:45,Badminton,BDM01,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-15,16:45,19:00,Badminton,BDM02,Galen Center,Men's Doubles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-15,20:45,23:45,Badminton,BDM03,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage,0,0
+2028-07-15,13:00,16:00,Baseball/Softball,BSB03,Dodger Stadium,Baseball Group Stage,0,0
+2028-07-15,21:00,00:00,Baseball/Softball,BSB04,Dodger Stadium,Baseball Group Stage,0,0
+2028-07-15,14:00,18:15,Basketball,BKB07,Intuit Dome,Men's Group Phase,0,0
+2028-07-15,20:00,21:45,Basketball,BKB08,Intuit Dome,Men's Group Phase,0,0
+2028-07-15,23:30,01:15,Basketball,BKB09,Intuit Dome,Men's Group Phase,0,0
+2028-07-15,11:00,14:00,Beach Volleyball,VBV01,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-15,16:00,20:00,Beach Volleyball,VBV02,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-15,22:00,01:00,Beach Volleyball,VBV03,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-15,14:00,16:35,Boxing,BOX01,Peacock Theater,Men's 55kg - Prelims - Round of 32; Men's 65kg - Prelims - Round of 32; Men's +90kg - Prelims - Round of 16; Women's 54kg - Prelims - Round of 32; Women's 60kg - Prelims - Round of 32; Women's 65kg - Prelims - Round of 32,0,0
+2028-07-15,21:00,23:35,Boxing,BOX02,Peacock Theater,Men's 55kg - Prelims - Round of 32; Men's 65kg - Prelims - Round of 32; Men's +90kg - Prelims - Round of 16; Women's 54kg - Prelims - Round of 32; Women's 60kg - Prelims - Round of 32; Women's 65kg - Prelims - Round of 32,0,0
+2028-07-15,11:00,14:30,Cricket,CKT05,Fairgrounds Cricket Stadium,Women's Group Stage,0,0
+2028-07-15,20:00,23:30,Cricket,CKT06,Fairgrounds Cricket Stadium,Women's Group Stage,0,0
+2028-07-15,12:30,14:50,Cycling BMX Racing,BMX01,Valley Complex 4,"Men, Quarterfinals; Women, Quarterfinals; Men, Last Chance Race; Women, Last Chance Race",0,0
+2028-07-15,11:00,13:30,Equestrian,EQU01,Santa Anita Park,Eventing Dressage - Team and Ind.-D1 S1,0,0
+2028-07-15,18:30,21:00,Equestrian,EQU02,Santa Anita Park,Eventing Dressage - Team and Ind.-D1 S2,0,0
+2028-07-15,11:00,18:20,Fencing,FEN01,LA Convention Center Hall 1,Men's Sabre Individual Table of 64; Women's Épée Individual Table of 64; Men's Sabre Individual Table of 32; Women's Épée Individual Table of 32; Men's Sabre Individual Table of 16; Women's Épée Individual Table of 16; Men's Sabre Individual Table of 8; Women's Épée Individual Table of 8,0,0
+2028-07-15,20:30,00:35,Fencing,FEN02,LA Convention Center Hall 1,Men's Sabre Individual Semifinals; Women's Épée Individual Semifinals; Men's Sabre Individual Bronze Mdl Bout; Women's Épée Individual Bronze Mdl Bout; Men's Sabre Individual Gold Medal Bout; Women's Épée Individual Gold Medal Bout,2,2
+2028-07-15,16:00,19:30,Flag Football,FFB01,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-15,21:15,00:45,Flag Football,FFB02,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-15,11:00,14:30,Handball,HBL07,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-15,16:00,19:30,Handball,HBL08,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-15,21:00,00:30,Handball,HBL09,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-15,11:00,16:00,Hockey,HOC05,Carson Field,Men's Pool Matches,0,0
+2028-07-15,19:30,00:30,Hockey,HOC06,Carson Field,Women's Pool Matches,0,0
+2028-07-15,12:00,16:00,Judo,JUD01,LA Convention Center Hall 2,Men -60 kg Elimination Round of 32; Women -48 kg Elimination Round of 32; Men -60 kg Elimination Round of 16; Women -48 kg Elimination Round of 16; Men -60 kg Quarterfinals; Women -48 kg Quarterfinals,0,0
+2028-07-15,18:00,21:00,Judo,JUD02,LA Convention Center Hall 2,Women -48 kg Repechage; Women -48 kg Semifinals; Men -60 kg Repechage; Men -60 kg Semifinals; Women -48 kg Bronze Contest A; Women -48 kg Bronze Contest B; Women -48 kg Final; Men -60 kg Bronze Contest A; Men -60 kg Bronze Contest B; Men -60 kg Final,2,4
+2028-07-15,11:00,15:30,Modern Pentathlon,MPN01,Valley Complex 2,Women's Individual Semi-finals,0,0
+2028-07-15,18:00,19:25,Rowing,ROW01,Marine Stadium,Men's Double Sculls Heats; Women's Single Sculls Heats; Men's Pair Heats,0,0
+2028-07-15,15:00,18:00,Rugby Sevens,RU705,Carson Stadium,Women's Placing 5-8; Women's Placing 11-12; Women's Placing 9-10; Women's Semi-finals,0,0
+2028-07-15,21:00,23:30,Rugby Sevens,RU706,Carson Stadium,Women's Placing 7-8; Women's Placing 5-6; Women's Bronze Medal Match; Women's Gold Medal Match,1,1
+2028-07-15,15:45,23:00,Shooting,SHO01,Long Beach Target Shooting Hall,10m Air Rifle Women's Qualification; 10m Air Rifle Men's Qualification; 10m Air Rifle Women's Final; 10m Air Rifle Men's Final,2,0
+2028-07-15,10:00,13:10,Slalom Paddle,PSL02,OKC Whitewater Center,Women's Kayak Single Semifinal; Women's Kayak Single Final,1,0
+2028-07-15,21:30,01:15,Squash,SQU01,Comcast Squash Center at Universal Studios,Women's Singles Round of 16; Men's Singles Round of 16,0,0
+2028-07-15,09:30,19:00,Surfing,SRF01,Trestles State Beach,Men's Round 1; Women's Round 1,0,0
+2028-07-15,12:00,15:00,Table Tennis,TTE01,LA Convention Center Hall 3,Men's Singles Round of 64; Women's Singles Round of 64; Mixed Doubles Round of 16,0,0
+2028-07-15,16:30,19:30,Table Tennis,TTE02,LA Convention Center Hall 3,Men's Doubles Round of 16; Women's Doubles Round of 16,0,0
+2028-07-15,21:30,00:30,Table Tennis,TTE03,LA Convention Center Hall 3,Men's Singles Round of 64; Women's Singles Round of 64,0,0
+2028-07-15,09:30,12:10,Triathlon,TRI01,Venice Beach,Women's Individual,1,0
+2028-07-15,11:00,13:30,Volleyball,VVO01,Honda Center,Men's Preliminary Phase,0,0
+2028-07-15,15:00,17:30,Volleyball,VVO02,Honda Center,Men's Preliminary Phase,0,0
+2028-07-15,19:00,21:30,Volleyball,VVO03,Honda Center,Men's Preliminary Phase,0,0
+2028-07-15,23:00,01:30,Volleyball,VVO04,Honda Center,Men's Preliminary Phase,0,0
+2028-07-15,12:00,15:00,Water Polo,WPO07,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-15,16:30,19:30,Water Polo,WPO08,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-15,21:00,00:00,Water Polo,WPO09,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-16,16:00,18:00,3x3 Basketball,BK301,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-16,19:30,21:30,3x3 Basketball,BK302,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-16,23:00,01:00,3x3 Basketball,BK303,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-16,11:45,15:35,Artistic Gymnastics,GAR04,DTLA Arena,Women's Qualification - Subdivision 1; Women's Qualification - Subdivision 2,0,0
+2028-07-16,17:05,18:45,Artistic Gymnastics,GAR05,DTLA Arena,Women's Qualification - Subdivision 3,0,0
+2028-07-16,20:15,21:55,Artistic Gymnastics,GAR06,DTLA Arena,Women's Qualification - Subdivision 4,0,0
+2028-07-16,23:25,01:05,Artistic Gymnastics,GAR07,DTLA Arena,Women's Qualification - Subdivision 5,0,0
+2028-07-16,11:00,14:00,Athletics,ATH03,LA Memorial Coliseum,Men's Decathlon 100m; Women's Discus Throw Qualification; Men's Shot Put Qualification; Men's Decathlon Long Jump; Women's 800m Repechage; 4x400m Mixed Relay Round 1; Men's Long Jump Qualification; Men's Decathlon Shot Put,0,0
+2028-07-16,17:15,21:00,Athletics,ATH04,LA Memorial Coliseum,Men's Decathlon High Jump; Men's Shot Put Final; Men's 1500m Round 1; Men's 100m Semi-Final; Women's Hammer Throw Final; 4x400m Mixed Relay Final; Men's Decathlon 400m; Men's 100m Final,4,0
+2028-07-16,10:00,13:00,Badminton,BDM04,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-16,16:30,18:45,Badminton,BDM05,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-16,20:30,00:15,Badminton,BDM06,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-16,13:00,16:00,Baseball/Softball,BSB05,Dodger Stadium,Baseball Group Stage,0,0
+2028-07-16,21:00,00:00,Baseball/Softball,BSB06,Dodger Stadium,Baseball Group Stage,0,0
+2028-07-16,14:00,18:15,Basketball,BKB10,Intuit Dome,Women's Group Phase,0,0
+2028-07-16,20:00,21:45,Basketball,BKB11,Intuit Dome,Women's Group Phase,0,0
+2028-07-16,23:30,01:15,Basketball,BKB12,Intuit Dome,Women's Group Phase,0,0
+2028-07-16,11:00,14:00,Beach Volleyball,VBV04,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-16,16:00,20:00,Beach Volleyball,VBV05,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-16,22:00,01:00,Beach Volleyball,VBV06,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-16,14:00,17:10,Boxing,BOX03,Peacock Theater,Women's 51kg - Prelims - Round of 32; Women's 70kg - Prelims - Round of 16; Men's 60kg - Prelims - Round of 32; Men's 70kg - Prelims - Round of 32; Men's 90kg - Prelims - Round of 16,0,0
+2028-07-16,21:00,00:10,Boxing,BOX04,Peacock Theater,Women's 51kg - Prelims - Round of 32; Women's 70kg - Prelims - Round of 16; Men's 60kg - Prelims - Round of 32; Men's 70kg - Prelims - Round of 32; Men's 90kg - Prelims - Round of 16,0,0
+2028-07-16,11:00,14:30,Cricket,CKT07,Fairgrounds Cricket Stadium,Women's Second Round,0,0
+2028-07-16,20:00,23:30,Cricket,CKT08,Fairgrounds Cricket Stadium,Women's Second Round,0,0
+2028-07-16,12:30,15:00,Cycling BMX Racing,BMX02,Valley Complex 4,"Men, Semifinals; Women, Semifinals; Men, Final; Women, Final",2,0
+2028-07-16,12:00,13:45,Diving,DIV01,Rose Bowl Aquatics Center,Women's 3m Springboard Preliminary,0,0
+2028-07-16,11:00,13:30,Equestrian,EQU03,Santa Anita Park,Eventing Dressage - Team and Ind.-D2 S1,0,0
+2028-07-16,11:00,19:00,Fencing,FEN03,LA Convention Center Hall 1,Men's Épée Individual Table of 64; Women's Foil Individual Table of 64; Men's Épée Individual Table of 32; Women's Foil Individual Table of 32; Men's Épée Individual Table of 16; Women's Foil Individual Table of 16; Men's Épée Individual Table of 8; Women's Foil Individual Table of 8,0,0
+2028-07-16,20:30,00:55,Fencing,FEN04,LA Convention Center Hall 1,Men's Épée Individual Semifinals; Women's Foil Individual Semifinals; Men's Épée Individual Bronze Medal Bout; Women's Foil Individual Bronze Mdl Bout; Men's Épée Individual Gold Medal Bout; Women's Foil Individual Gold Medal Bout,2,2
+2028-07-16,16:00,19:30,Flag Football,FFB03,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-16,21:15,00:45,Flag Football,FFB04,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-16,16:00,18:15,Football,FBL30,Columbus Stadium,Men's Group Stage,0,0
+2028-07-16,16:00,18:15,Football,FBL33,St. Louis Stadium,Men's Group Stage,0,0
+2028-07-16,18:30,20:45,Football,FBL29,New York Stadium,Men's Group Stage,0,0
+2028-07-16,18:30,20:45,Football,FBL32,Nashville Stadium,Men's Group Stage,0,0
+2028-07-16,19:30,21:45,Football,FBL31,Columbus Stadium,Men's Group Stage,0,0
+2028-07-16,19:30,21:45,Football,FBL34,St. Louis Stadium,Men's Group Stage,0,0
+2028-07-16,11:00,14:30,Handball,HBL10,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-16,16:00,19:30,Handball,HBL11,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-16,21:00,00:30,Handball,HBL12,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-16,11:00,16:00,Hockey,HOC07,Carson Field,Men's Pool Matches,0,0
+2028-07-16,19:00,00:00,Hockey,HOC08,Carson Field,Men's Pool Matches,0,0
+2028-07-16,12:00,16:00,Judo,JUD03,LA Convention Center Hall 2,Men -66 kg Elimination Round of 32; Women -52 kg Elimination Round of 32; Men -66 kg Elimination Round of 16; Women -52 kg Elimination Round of 16; Men -66 kg Quarterfinals; Women -52 kg Quarterfinals,0,0
+2028-07-16,18:00,21:00,Judo,JUD04,LA Convention Center Hall 2,Men -66 kg Repechage; Men -66 kg Semifinals; Women -52 kg Repechage; Women -52 kg Semifinals; Men -66 kg Bronze Contest A; Men -66 kg Bronze Contest B; Men -66 kg Final; Women -52 kg Bronze Contest A; Women -52 kg Bronze Contest B; Women -52 kg Final,2,4
+2028-07-16,11:00,15:30,Modern Pentathlon,MPN02,Valley Complex 2,Men's Individual Semi-finals,0,0
+2028-07-16,11:00,12:55,Rowing,ROW02,Marine Stadium,Women's Double Sculls Heats; Women's Pair Heats; Men's Single Sculls Heats; Men's Double Sculls Semifinals; Men's Pair Semifinals,0,0
+2028-07-16,12:00,15:00,Rugby Sevens,RU707,Carson Stadium,Men's Pool A; Men's Pool B; Men's Pool C,0,0
+2028-07-16,18:00,21:00,Rugby Sevens,RU708,Carson Stadium,Men's Pool B; Men's Pool C; Men's Pool A,0,0
+2028-07-16,16:00,22:00,Sailing,SAL01,Belmont Shore,Men's Kite Qualification Series; Women's Kite Qualification Series,0,0
+2028-07-16,15:45,23:00,Shooting,SHO02,Long Beach Target Shooting Hall,10m Air Pistol Men's Qualification; 10m Air Pistol Women's Qualification; 10m Air Pistol Men's Final; 10m Air Pistol Women's Final,2,0
+2028-07-16,09:00,12:10,Slalom Paddle,PSL03,OKC Whitewater Center,Men's Kayak Single Semifinal; Men's Kayak Single Final,1,0
+2028-07-16,21:30,01:15,Squash,SQU02,Comcast Squash Center at Universal Studios,Women's Singles Round of 16; Men's Singles Round of 16,0,0
+2028-07-16,09:30,19:00,Surfing,SRF02,Trestles State Beach,Women's Round 2; Men's Round 2,0,0
+2028-07-16,12:00,15:00,Table Tennis,TTE04,LA Convention Center Hall 3,Mixed Doubles Quarterfinals; Men's Singles Round of 64; Women's Singles Round of 64,0,0
+2028-07-16,17:30,20:30,Table Tennis,TTE05,LA Convention Center Hall 3,Men's Singles Round of 64; Women's Singles Round of 64,0,0
+2028-07-16,22:15,01:15,Table Tennis,TTE06,LA Convention Center Hall 3,Men's Singles Round of 64; Women's Singles Round of 64; Mixed Doubles Semifinals,0,0
+2028-07-16,09:30,12:00,Triathlon,TRI02,Venice Beach,Men's Individual,1,0
+2028-07-16,11:00,13:30,Volleyball,VVO05,Honda Center,Men's Preliminary Phase,0,0
+2028-07-16,15:00,17:30,Volleyball,VVO06,Honda Center,Men's Preliminary Phase,0,0
+2028-07-16,19:00,21:30,Volleyball,VVO07,Honda Center,Women's Preliminary Phase,0,0
+2028-07-16,23:00,01:30,Volleyball,VVO08,Honda Center,Women's Preliminary Phase,0,0
+2028-07-16,12:00,15:00,Water Polo,WPO10,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-16,16:30,19:30,Water Polo,WPO11,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-16,21:00,00:00,Water Polo,WPO12,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-17,16:00,18:00,3x3 Basketball,BK304,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-17,19:30,21:30,3x3 Basketball,BK305,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-17,23:00,01:00,3x3 Basketball,BK306,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-17,19:15,22:30,Artistic Gymnastics,GAR08,DTLA Arena,Men's Team Final,1,0
+2028-07-17,11:00,16:00,Athletics,ATH05,LA Memorial Coliseum,Men's Decathlon 110m Hurdles; Women's 3000m Steeplechase Round 1; Men's Decathlon Discus Throw; Men's 400m Round 1; Women's Triple Jump Final; Men's 400m Hurdles Repechage; Men's Decathlon Pole Vault; Women's 400m Hurdles Repechage,1,0
+2028-07-17,18:30,21:30,Athletics,ATH06,LA Memorial Coliseum,Men's Pole Vault Final; Men's Decathlon Javelin Throw; 4x100m Mixed Relay Round 1; Men's 1500m Repechage; Women's 800m Semi-Final; 4x100m Mixed Relay Final; Men's Decathlon 1500m - Heat 1,3,0
+2028-07-17,10:00,13:00,Badminton,BDM07,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-17,16:30,18:45,Badminton,BDM08,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-17,20:45,23:45,Badminton,BDM09,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Group Play Stage,0,0
+2028-07-17,13:00,16:00,Baseball/Softball,BSB07,Dodger Stadium,Baseball Quarterfinals,0,0
+2028-07-17,21:00,00:00,Baseball/Softball,BSB08,Dodger Stadium,Baseball Quarterfinals,0,0
+2028-07-17,14:00,18:15,Basketball,BKB13,Intuit Dome,Women's Group Phase,0,0
+2028-07-17,20:00,21:45,Basketball,BKB14,Intuit Dome,Men's Group Phase,0,0
+2028-07-17,23:30,01:15,Basketball,BKB15,Intuit Dome,Men's Group Phase,0,0
+2028-07-17,11:00,14:00,Beach Volleyball,VBV07,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-17,16:00,20:00,Beach Volleyball,VBV08,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-17,22:00,01:00,Beach Volleyball,VBV09,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-17,14:00,17:10,Boxing,BOX05,Peacock Theater,Men's 55kg - Prelims - Round of 16; Men's 65kg - Prelims - Round of 16; Women's 60kg - Prelims - Round of 16,0,0
+2028-07-17,21:00,00:10,Boxing,BOX06,Peacock Theater,Men's 55kg - Prelims - Round of 16; Men's 65kg - Prelims - Round of 16; Women's 60kg - Prelims - Round of 16,0,0
+2028-07-17,11:00,14:30,Cricket,CKT09,Fairgrounds Cricket Stadium,Women's Second Round,0,0
+2028-07-17,20:00,23:30,Cricket,CKT10,Fairgrounds Cricket Stadium,Women's Second Round,0,0
+2028-07-17,12:00,14:30,Cycling Mountain Bike,MTB01,Industry Hills MTB Course,Men's Cross-country,1,0
+2028-07-17,12:00,13:40,Diving,DIV02,Rose Bowl Aquatics Center,Women's 3m Springboard Semifinal,0,0
+2028-07-17,17:40,19:05,Diving,DIV03,Rose Bowl Aquatics Center,Women's 3m Springboard Final,1,0
+2028-07-17,10:00,13:30,Equestrian,EQU04,Santa Anita Park,Eventing Cross Country Team and Ind.,0,0
+2028-07-17,11:00,18:20,Fencing,FEN05,LA Convention Center Hall 1,Women's Sabre Individual Table of 64; Men's Foil Individual Table of 64; Women's Sabre Individual Table of 32; Men's Foil Individual Table of 32; Women's Sabre Individual Table of 16; Men's Foil Individual Table of 16; Women's Sabre Individual Table of 8; Men's Foil Individual Table of 8,0,0
+2028-07-17,20:30,00:40,Fencing,FEN06,LA Convention Center Hall 1,Women's Sabre Individual Semifinals; Men's Foil Individual Semifinals; Women's Sabre Individual Brz Mdl Bout; Men's Foil Individual Bronze Medal Bout; Women's Sabre Individual Gold Mdl Bout; Men's Foil Individual Gold Medal Bout,2,2
+2028-07-17,16:00,19:30,Flag Football,FFB05,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-17,21:15,00:45,Flag Football,FFB06,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-17,16:00,18:15,Football,FBL35,St. Louis Stadium,Women's Group Stage,0,0
+2028-07-17,16:00,18:15,Football,FBL36,Nashville Stadium,Women's Group Stage,0,0
+2028-07-17,18:00,20:15,Football,FBL39,San José Stadium,Women's Group Stage,0,0
+2028-07-17,18:00,20:15,Football,FBL41,San Diego Stadium,Women's Group Stage,0,0
+2028-07-17,19:30,21:45,Football,FBL37,Nashville Stadium,Women's Group Stage,0,0
+2028-07-17,19:30,21:45,Football,FBL38,New York Stadium,Women's Group Stage,0,0
+2028-07-17,21:30,23:45,Football,FBL40,San José Stadium,Women's Group Stage,0,0
+2028-07-17,21:30,23:45,Football,FBL42,San Diego Stadium,Women's Group Stage,0,0
+2028-07-17,11:00,14:30,Handball,HBL13,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-17,16:00,19:30,Handball,HBL14,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-17,21:00,00:30,Handball,HBL15,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-17,11:00,16:00,Hockey,HOC09,Carson Field,Men's Pool Matches,0,0
+2028-07-17,19:00,00:00,Hockey,HOC10,Carson Field,Women's Pool Matches,0,0
+2028-07-17,12:00,16:00,Judo,JUD05,LA Convention Center Hall 2,Men -73 kg Elimination Round of 32; Women -57 kg Elimination Round of 32; Men -73 kg Elimination Round of 16; Women -57 kg Elimination Round of 16; Men -73 kg Quarterfinals; Women -57 kg Quarterfinals,0,0
+2028-07-17,18:00,21:00,Judo,JUD06,LA Convention Center Hall 2,Women -57 kg Repechage; Women -57 kg Semifinals; Men -73 kg Repechage; Men -73 kg Semifinals; Women -57 kg Bronze Contest A; Women -57 kg Bronze Contest B; Women -57 kg Final; Men -73 kg Bronze Contest A; Men -73 kg Bronze Contest B; Men -73 kg Final,2,4
+2028-07-17,11:00,13:00,Modern Pentathlon,MPN03,Valley Complex 2,"Women's Final, Fencing; Women's Final, Obstacle; Women's Final, Swimming; Women's Final, Laser Run",1,0
+2028-07-17,13:00,16:00,Open Water Swimming,OWS01,Belmont Shore,Women's 10km,1,0
+2028-07-17,11:00,13:15,Rowing,ROW03,Marine Stadium,Women's Single Sculls Quarterfinals; Women's Double Sculls Semifinals; Women's Pair Semifinals; Men's Double Sculls Final C; Men's Pair Final C; Men's Double Sculls Final B; Men's Pair Final B; Men's Double Sculls Final A; Men's Pair Final A,2,0
+2028-07-17,12:00,15:00,Rugby Sevens,RU709,Carson Stadium,Men's Pool C; Men's Pool A; Men's Pool B,0,0
+2028-07-17,18:00,21:00,Rugby Sevens,RU710,Carson Stadium,Men's Placing 9-12; Men's Quarter-finals,0,0
+2028-07-17,16:00,22:00,Sailing,SAL02,Belmont Shore,Men's Kite Qualification Series; Men's Windsurfing Qualification Series; Women's Kite Qualification Series; Women's Windsurfing Qualification Series,0,0
+2028-07-17,11:30,16:30,Shooting,SHO03,Whittier Narrows Clay Shooting Center,Skeet Men's Qualification - Day 1; Skeet Women's Qualification - Day 1,0,0
+2028-07-17,17:00,23:00,Shooting,SHO04,Long Beach Target Shooting Hall,10m Air Rifle Mixed Team Qualification; 10m Air Pistol Mixed Team Qualification; 10m Air Rifle Mixed Team Final; 10m Air Pistol Mixed Team Final,2,0
+2028-07-17,09:00,11:35,Slalom Paddle,PSL04,OKC Whitewater Center,Women's Canoe Single Heats; Men's Canoe Single Heats,0,0
+2028-07-17,21:30,01:15,Squash,SQU03,Comcast Squash Center at Universal Studios,Women's Singles Round of 16; Men's Singles Round of 16,0,0
+2028-07-17,09:30,19:00,Surfing,SRF03,Trestles State Beach,Men's Round 3; Women's Round 3,0,0
+2028-07-17,12:00,15:00,Table Tennis,TTE07,LA Convention Center Hall 3,Men's Doubles Quarterfinals; Women's Doubles Quarterfinals; Men's Singles Round of 64; Women's Singles Round of 64,0,0
+2028-07-17,17:00,20:00,Table Tennis,TTE08,LA Convention Center Hall 3,Men's Singles Round of 64; Women's Singles Round of 64,0,0
+2028-07-17,23:00,01:15,Table Tennis,TTE09,LA Convention Center Hall 3,Mixed Doubles Bronze Medal Match; Mixed Doubles Gold Medal Match,1,1
+2028-07-17,11:00,13:30,Volleyball,VVO09,Honda Center,Women's Preliminary Phase,0,0
+2028-07-17,15:00,17:30,Volleyball,VVO10,Honda Center,Women's Preliminary Phase,0,0
+2028-07-17,19:00,21:30,Volleyball,VVO11,Honda Center,Women's Preliminary Phase,0,0
+2028-07-17,23:00,01:30,Volleyball,VVO12,Honda Center,Women's Preliminary Phase,0,0
+2028-07-17,12:00,15:00,Water Polo,WPO13,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-17,16:30,19:30,Water Polo,WPO14,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-17,21:00,00:00,Water Polo,WPO15,Long Beach Aquatics Center,Men's Preliminary Round,0,0
+2028-07-18,16:00,18:00,3x3 Basketball,BK307,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-18,19:30,21:30,3x3 Basketball,BK308,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-18,23:00,01:00,3x3 Basketball,BK309,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-18,20:00,22:30,Artistic Gymnastics,GAR09,DTLA Arena,Women's Team Final,1,0
+2028-07-18,11:30,14:10,Athletics,ATH07,LA Memorial Coliseum,Women's Pole Vault Qualification; Men's 3000m Steeplechase Round 1; Women's 400m Round 1; Men's Triple Jump Qualification; Men's 110m Hurdles Round 1,0,0
+2028-07-18,17:45,20:50,Athletics,ATH08,LA Memorial Coliseum,Men's 200m Round 1; Men's High Jump Final; Men's Discus Throw Final; Women's 5000m Final; Men's 400m Hurdles Semi-Final; Men's 1500m Semi-Final; Women's 400m Hurdles Semi-Final; Women's 800m Final,4,0
+2028-07-18,10:00,13:00,Badminton,BDM10,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage,0,0
+2028-07-18,16:30,18:45,Badminton,BDM11,Galen Center,Men's Doubles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage,0,0
+2028-07-18,20:30,23:30,Badminton,BDM12,Galen Center,Men's Doubles Group Play Stage; Men's Singles Group Play Stage; Women's Doubles Group Play Stage; Women's Singles Group Play Stage,0,0
+2028-07-18,13:00,16:00,Baseball/Softball,BSB09,Dodger Stadium,Baseball Semifinals,0,0
+2028-07-18,21:00,00:00,Baseball/Softball,BSB10,Dodger Stadium,Baseball Semifinals,0,0
+2028-07-18,14:00,18:15,Basketball,BKB16,Intuit Dome,Men's Group Phase,0,0
+2028-07-18,20:00,21:45,Basketball,BKB17,Intuit Dome,Men's Group Phase,0,0
+2028-07-18,23:30,01:15,Basketball,BKB18,Intuit Dome,Men's Group Phase,0,0
+2028-07-18,11:00,14:00,Beach Volleyball,VBV10,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-18,16:00,20:00,Beach Volleyball,VBV11,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-18,22:00,01:00,Beach Volleyball,VBV12,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-18,14:00,17:10,Boxing,BOX07,Peacock Theater,Women's 54kg - Prelims - Round of 16; Women's 57kg - Prelims - Round of 32; Men's 80kg - Prelims - Round of 16; Men's +90kg - Quarterfinals,0,0
+2028-07-18,21:00,00:10,Boxing,BOX08,Peacock Theater,Women's 54kg - Prelims - Round of 16; Women's 57kg - Prelims - Round of 32; Men's 80kg - Prelims - Round of 16; Men's +90kg - Quarterfinals,0,0
+2028-07-18,11:00,14:30,Cricket,CKT11,Fairgrounds Cricket Stadium,Women's Second Round,0,0
+2028-07-18,20:00,23:30,Cricket,CKT12,Fairgrounds Cricket Stadium,Women's Second Round,0,0
+2028-07-18,12:00,14:30,Cycling Mountain Bike,MTB02,Industry Hills MTB Course,Women's Cross-country,1,0
+2028-07-18,12:00,13:55,Diving,DIV04,Rose Bowl Aquatics Center,Men's 3m Springboard Preliminary,0,0
+2028-07-18,17:30,19:30,Diving,DIV05,Rose Bowl Aquatics Center,Men's 3m Springboard Semifinal,0,0
+2028-07-18,18:30,00:00,Equestrian,EQU05,Santa Anita Park,Eventing Team Jumping Final; Eventing Individual Jumping Final,2,0
+2028-07-18,11:00,16:30,Fencing,FEN07,LA Convention Center Hall 1,Women's Épée Team Table of 8; Women's Épée Team Classification 5-8; Women's Épée Team Placement 5-6; Women's Épée Team Placement 7-8; Women's Épée Team Semifinals,0,0
+2028-07-18,20:30,23:10,Fencing,FEN08,LA Convention Center Hall 1,Women's Épée Team Bronze Medal Match; Women's Épée Team Gold Medal Match,1,1
+2028-07-18,16:00,19:30,Flag Football,FFB07,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-18,21:15,00:45,Flag Football,FFB08,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-18,11:00,14:30,Handball,HBL16,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-18,16:00,19:30,Handball,HBL17,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-18,21:00,00:30,Handball,HBL18,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-18,11:00,16:00,Hockey,HOC11,Carson Field,Women's Pool Matches,0,0
+2028-07-18,19:30,00:30,Hockey,HOC12,Carson Field,Women's Pool Matches,0,0
+2028-07-18,12:00,16:00,Judo,JUD07,LA Convention Center Hall 2,Men -81 kg Elimination Round of 64; Women -63 kg Elimination Round of 32; Men -81 kg Elimination Round of 32; Men -81 kg Elimination Round of 16; Women -63 kg Elimination Round of 16; Men -81 kg Quarterfinals; Women -63 kg Quarterfinals,0,0
+2028-07-18,18:00,21:00,Judo,JUD08,LA Convention Center Hall 2,Men -81 kg Repechage; Men -81 kg Semifinals; Women -63 kg Repechage; Women -63 kg Semifinals; Men -81 kg Bronze Contest A; Men -81 kg Bronze Contest B; Men -81 kg Final; Women -63 kg Bronze Contest A; Women -63 kg Bronze Contest B; Women -63 kg Final,2,4
+2028-07-18,11:00,13:00,Modern Pentathlon,MPN04,Valley Complex 2,"Men's Final, Fencing; Men's Final, Obstacle; Men's Final, Swimming; Men's Final, Laser Run",1,0
+2028-07-18,13:00,16:00,Open Water Swimming,OWS02,Belmont Shore,Men's 10km,1,0
+2028-07-18,11:00,13:15,Rowing,ROW04,Marine Stadium,Men's Quad. Sculls Heats; Men's Four Heats; Men's Single Sculls Quarterfinals; Women's Double Sculls Final C; Women's Pair Final C; Women's Double Sculls Final B; Women's Pair Final B; Women's Double Sculls Final A; Women's Pair Final A,2,0
+2028-07-18,15:00,18:00,Rugby Sevens,RU711,Carson Stadium,Men's Placing 5-8; Men's Placing 11-12; Men's Placing 9-10; Men's Semi-finals,0,0
+2028-07-18,21:00,23:30,Rugby Sevens,RU712,Carson Stadium,Men's Placing 7-8; Men's Placing 5-6; Men's Bronze Medal Match; Men's Gold Medal Match,1,1
+2028-07-18,16:00,22:00,Sailing,SAL03,Belmont Shore,Men's Kite Qualification Series; Men's Windsurfing Qualification Series; Women's Kite Qualification Series; Women's Windsurfing Qualification Series,0,0
+2028-07-18,11:30,19:15,Shooting,SHO05,Whittier Narrows Clay Shooting Center,Skeet Men's Qualification - Day 2; Skeet Women's Qualification - Day 2; Skeet Women's Final; Skeet Men's Final,2,0
+2028-07-18,19:00,22:10,Skateboarding,SKB01,Valley Complex 1,Women's Street Prelims,0,0
+2028-07-18,09:00,12:10,Slalom Paddle,PSL05,OKC Whitewater Center,Women's Canoe Single Semifinal; Women's Canoe Single Final,1,0
+2028-07-18,21:30,01:15,Squash,SQU04,Comcast Squash Center at Universal Studios,Women's Singles Round of 16; Men's Singles Round of 16,0,0
+2028-07-18,09:30,20:00,Surfing,SRF04,Trestles State Beach,Men's Quarterfinals; Women's Quarterfinals; Men's Semifinals; Women's Semifinals; Men's Bronze Medal Match; Women's Bronze Medal Match; Men's Gold Medal Match; Women's Gold Medal Match,2,2
+2028-07-18,12:00,15:00,Table Tennis,TTE10,LA Convention Center Hall 3,Men's Singles Round of 32; Women's Singles Round of 32; Men's Doubles Semifinals,0,0
+2028-07-18,17:00,20:00,Table Tennis,TTE11,LA Convention Center Hall 3,Men's Singles Round of 32; Women's Singles Round of 32,0,0
+2028-07-18,23:00,01:15,Table Tennis,TTE12,LA Convention Center Hall 3,Men's Doubles Bronze Medal Match; Men's Doubles Gold Medal Match,1,1
+2028-07-18,11:00,13:30,Volleyball,VVO13,Honda Center,Men's Preliminary Phase,0,0
+2028-07-18,15:00,17:30,Volleyball,VVO14,Honda Center,Men's Preliminary Phase,0,0
+2028-07-18,19:00,21:30,Volleyball,VVO15,Honda Center,Men's Preliminary Phase,0,0
+2028-07-18,23:00,01:30,Volleyball,VVO16,Honda Center,Men's Preliminary Phase,0,0
+2028-07-18,12:00,15:00,Water Polo,WPO16,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-18,16:30,19:30,Water Polo,WPO17,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-18,21:00,00:00,Water Polo,WPO18,Long Beach Aquatics Center,Women's Preliminary Round,0,0
+2028-07-19,16:00,18:00,3x3 Basketball,BK310,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-19,19:30,21:30,3x3 Basketball,BK311,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-19,23:00,01:00,3x3 Basketball,BK312,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-19,19:15,22:15,Artistic Gymnastics,GAR10,DTLA Arena,Men's All-Around Final,1,0
+2028-07-19,11:35,14:00,Athletics,ATH09,LA Memorial Coliseum,Men's Hammer Throw Qualification; Women's 400m Repechage; Men's 400m Repechage; Women's Long Jump Qualification; Men's 200m Repechage; Women's 3000m Steeplechase Final,1,0
+2028-07-19,18:00,20:40,Athletics,ATH10,LA Memorial Coliseum,Men's 110m Hurdles Repechage; Women's Discus Throw Final; Women's 1500m Round 1; Men's Long Jump Final; Women's 200m Round 1; Men's 1500m Final; Men's 400m Hurdles Final,4,0
+2028-07-19,10:00,13:30,Badminton,BDM13,Galen Center,Men's Singles Group Play Stage; Women's Singles Group Play Stage; Mixed Doubles Quarterfinals,0,0
+2028-07-19,16:30,18:45,Badminton,BDM14,Galen Center,Men's Singles Group Play Stage; Women's Singles Group Play Stage,0,0
+2028-07-19,20:30,23:30,Badminton,BDM15,Galen Center,Men's Singles Group Play Stage; Women's Singles Group Play Stage,0,0
+2028-07-19,13:00,16:00,Baseball/Softball,BSB11,Dodger Stadium,Baseball Bronze Medal Game,0,1
+2028-07-19,21:00,00:30,Baseball/Softball,BSB12,Dodger Stadium,Baseball Gold Medal Game,1,0
+2028-07-19,14:00,18:15,Basketball,BKB19,Intuit Dome,Women's Group Phase,0,0
+2028-07-19,20:00,21:45,Basketball,BKB20,Intuit Dome,Women's Group Phase,0,0
+2028-07-19,23:30,01:15,Basketball,BKB21,Intuit Dome,Women's Group Phase,0,0
+2028-07-19,11:00,14:00,Beach Volleyball,VBV13,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-19,16:00,20:00,Beach Volleyball,VBV14,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-19,22:00,01:00,Beach Volleyball,VBV15,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-19,14:00,17:10,Boxing,BOX09,Peacock Theater,Women's 60kg - Quarterfinals; Women's 70kg - Quarterfinals; Men's 60kg - Prelims - Round of 16; Men's 70kg - Prelims - Round of 16,0,0
+2028-07-19,21:00,00:10,Boxing,BOX10,Peacock Theater,Women's 60kg - Quarterfinals; Women's 70kg - Quarterfinals; Men's 60kg - Prelims - Round of 16; Men's 70kg - Prelims - Round of 16,0,0
+2028-07-19,11:00,14:30,Cricket,CKT13,Fairgrounds Cricket Stadium,Women's Bronze Medal Match,0,1
+2028-07-19,12:30,16:20,Cycling Road,CRD01,LA Zoo,Women's Individual Time Trial; Men's Individual Time Trial,2,0
+2028-07-19,17:30,19:05,Diving,DIV06,Rose Bowl Aquatics Center,Men's 3m Springboard Final,1,0
+2028-07-19,11:00,15:40,Fencing,FEN09,LA Convention Center Hall 1,Men's Sabre Team Table of 8; Men's Sabre Team Classification 5-8; Men's Sabre Team Placement 7-8; Men's Sabre Team Placement 5-6; Men's Sabre Team Semifinals,0,0
+2028-07-19,20:30,22:50,Fencing,FEN10,LA Convention Center Hall 1,Men's Sabre Team Bronze Medal Match; Men's Sabre Team Gold Medal Match,1,1
+2028-07-19,16:00,19:30,Flag Football,FFB09,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-19,21:15,00:45,Flag Football,FFB10,Exposition Park Stadium,Men's Preliminary Round; Women's Preliminary Round,0,0
+2028-07-19,11:00,20:00,Golf,GLF01,Riviera Country Club,Men's Round 1,0,0
+2028-07-19,11:00,14:30,Handball,HBL19,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-19,16:00,19:30,Handball,HBL20,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-19,21:00,00:30,Handball,HBL21,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-19,11:00,16:00,Hockey,HOC13,Carson Field,Men's Pool Matches,0,0
+2028-07-19,19:00,00:00,Hockey,HOC14,Carson Field,Men's Pool Matches,0,0
+2028-07-19,12:00,16:00,Judo,JUD09,LA Convention Center Hall 2,Men -90 kg Elimination Round of 32; Women -70 kg Elimination Round of 32; Men -90 kg Elimination Round of 16; Women -70 kg Elimination Round of 16; Men -90 kg Quarterfinals; Women -70 kg Quarterfinals,0,0
+2028-07-19,18:00,21:00,Judo,JUD10,LA Convention Center Hall 2,Women -70 kg Repechage; Women -70 kg Semifinals; Men -90 kg Repechage; Men -90 kg Semifinals; Women -70 kg Bronze Contest A; Women -70 kg Bronze Contest B; Women -70 kg Final; Men -90 kg Bronze Contest A; Men -90 kg Bronze Contest B; Men -90 kg Final,2,4
+2028-07-19,11:00,12:55,Rowing,ROW05,Marine Stadium,Women's Single Sculls Final F; Women's Single Sculls Final E; Women's Single Sculls Semifinals; Women's Quad. Sculls Heats; Women's Four Heats; Men's Quad. Sculls Final B; Men's Four Final B; Men's Quad. Sculls Final A; Men's Four Final A,2,0
+2028-07-19,16:00,22:00,Sailing,SAL04,Belmont Shore,Men's Windsurfing Qualification Series; Women's Windsurfing Qualification Series; Women's Kite Final - Race 7; Men's Kite Final - Race 7,2,0
+2028-07-19,11:30,16:00,Shooting,SHO06,Long Beach Target Shooting Hall,50m Rifle 3 Pos. Men's Qualification; 50m Rifle 3 Positions Men's Final,1,0
+2028-07-19,12:30,15:40,Skateboarding,SKB02,Valley Complex 1,Men's Street Prelims,0,0
+2028-07-19,22:30,00:00,Skateboarding,SKB03,Valley Complex 1,Women's Street Final,1,0
+2028-07-19,09:00,12:10,Slalom Paddle,PSL06,OKC Whitewater Center,Men's Canoe Single Semifinal; Men's Canoe Single Final,1,0
+2028-07-19,21:30,01:15,Squash,SQU05,Comcast Squash Center at Universal Studios,Women's Singles Quarter-finals; Men's Singles Quarter-finals,0,0
+2028-07-19,09:30,19:00,Surfing,,,Reserve Day,0,0
+2028-07-19,12:00,15:00,Table Tennis,TTE13,LA Convention Center Hall 3,Men's Singles Round of 32; Women's Singles Round of 32; Women's Doubles Semifinals,0,0
+2028-07-19,17:00,20:00,Table Tennis,TTE14,LA Convention Center Hall 3,Men's Singles Round of 32; Women's Singles Round of 32,0,0
+2028-07-19,23:00,01:15,Table Tennis,TTE15,LA Convention Center Hall 3,Women's Doubles Bronze Medal Match; Women's Doubles Gold Medal Match,1,1
+2028-07-19,13:00,18:30,Tennis,TEN01,Carson Courts,Mixed Doubles First Round,0,0
+2028-07-19,13:00,18:30,Tennis,TEN03,Carson Courts,Mixed Doubles First Round,0,0
+2028-07-19,20:30,01:30,Tennis,TEN04,Carson Courts,Mixed Doubles Quarterfinals,0,0
+2028-07-19,20:30,01:30,Tennis,TEN05,Carson Courts,Mixed Doubles Quarterfinals,0,0
+2028-07-19,11:00,13:30,Volleyball,VVO17,Honda Center,Men's Preliminary Phase,0,0
+2028-07-19,15:00,17:30,Volleyball,VVO18,Honda Center,Men's Preliminary Phase,0,0
+2028-07-19,19:00,21:30,Volleyball,VVO19,Honda Center,Women's Preliminary Phase,0,0
+2028-07-19,23:00,01:30,Volleyball,VVO20,Honda Center,Women's Preliminary Phase,0,0
+2028-07-19,13:30,16:30,Water Polo,WPO19,Long Beach Aquatics Center,Men's Quarterfinal,0,0
+2028-07-19,19:00,22:00,Water Polo,WPO20,Long Beach Aquatics Center,Men's Quarterfinal,0,0
+2028-07-20,16:00,18:00,3x3 Basketball,BK313,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-20,19:30,21:30,3x3 Basketball,BK314,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-20,23:00,01:00,3x3 Basketball,BK315,Valley Complex 3,Men's Group Phase; Women's Group Phase,0,0
+2028-07-20,20:00,22:30,Artistic Gymnastics,GAR11,DTLA Arena,Women's All-Around Final,1,0
+2028-07-20,11:30,14:00,Athletics,ATH11,LA Memorial Coliseum,Women's Javelin Throw Qualification; Women's High Jump Qualification; Men's 800m Round 1; Women's 200m Repechage; Men's 3000m Steeplechase Final,1,0
+2028-07-20,17:15,20:30,Athletics,ATH12,LA Memorial Coliseum,Women's Pole Vault Final; Women's 1500m Repechage; Men's Hammer Throw Final; Women's 400m Semi-Final; Men's 400m Semi-Final; Men's 110m Hurdles Semi-Final; Men's 200m Semi-Final; Women's 400m Hurdles Final,3,0
+2028-07-20,10:00,14:00,Badminton,BDM16,Galen Center,Mixed Doubles Semifinals; Women's Doubles Quarterfinals; Women's Singles Round of 16,0,0
+2028-07-20,16:30,19:30,Badminton,BDM17,Galen Center,Women's Singles Round of 16; Men's Singles Round of 16,0,0
+2028-07-20,21:30,00:30,Badminton,BDM18,Galen Center,Men's Doubles Quarterfinals; Men's Singles Round of 16,0,0
+2028-07-20,14:00,18:15,Basketball,BKB22,Intuit Dome,Women's Group Phase,0,0
+2028-07-20,20:00,21:45,Basketball,BKB23,Intuit Dome,Men's Group Phase,0,0
+2028-07-20,23:30,01:15,Basketball,BKB24,Intuit Dome,Men's Group Phase,0,0
+2028-07-20,11:00,14:00,Beach Volleyball,VBV16,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-20,16:00,20:00,Beach Volleyball,VBV17,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-20,22:00,01:00,Beach Volleyball,VBV18,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-20,14:00,17:10,Boxing,BOX11,Peacock Theater,Men's 65kg - Quarterfinals; Men's 90kg - Quarterfinals; Women's 51kg - Prelims - Round of 16; Women's 65kg - Prelims - Round of 16,0,0
+2028-07-20,21:00,00:10,Boxing,BOX12,Peacock Theater,Men's 65kg - Quarterfinals; Men's 90kg - Quarterfinals; Women's 51kg - Prelims - Round of 16; Women's 65kg - Prelims - Round of 16,0,0
+2028-07-20,11:00,15:00,Cricket,CKT14,Fairgrounds Cricket Stadium,Women's Gold Medal Match,1,0
+2028-07-20,12:00,14:15,Diving,DIV07,Rose Bowl Aquatics Center,Women's 10m Platform Preliminary,0,0
+2028-07-20,17:30,19:10,Diving,DIV08,Rose Bowl Aquatics Center,Women's 10m Platform Semifinal,0,0
+2028-07-20,11:00,13:45,Equestrian,EQU06,Santa Anita Park,Dressage Grand Prix Team and Ind - D1 S1,0,0
+2028-07-20,18:15,21:00,Equestrian,EQU07,Santa Anita Park,Dressage Grand Prix Team and Ind - D1 S2,0,0
+2028-07-20,11:00,16:20,Fencing,FEN11,LA Convention Center Hall 1,Men's Épée Team Table of 8; Men's Épée Team Classification 5-8; Men's Épée Team Placement 5-6; Men's Épée Team Placement 7-8; Men's Épée Team Semifinals,0,0
+2028-07-20,20:30,23:10,Fencing,FEN12,LA Convention Center Hall 1,Men's Épée Team Bronze Medal Match; Men's Épée Team Gold Medal Match,1,1
+2028-07-20,16:00,18:20,Flag Football,FFB11,Exposition Park Stadium,Men's Semifinals,0,0
+2028-07-20,14:00,17:00,Football,FBL46,New York Stadium,Men's Quarter-final,0,0
+2028-07-20,17:00,20:00,Football,FBL43,Columbus Stadium,Men's Quarter-final,0,0
+2028-07-20,17:00,20:00,Football,FBL45,St. Louis Stadium,Men's Quarter-final,0,0
+2028-07-20,20:00,23:00,Football,FBL44,Nashville Stadium,Men's Quarter-final,0,0
+2028-07-20,11:00,20:00,Golf,GLF02,Riviera Country Club,Men's Round 2,0,0
+2028-07-20,11:00,14:30,Handball,HBL22,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-20,16:00,19:30,Handball,HBL23,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-20,21:00,00:30,Handball,HBL24,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-20,11:00,16:00,Hockey,HOC15,Carson Field,Men's Pool Matches,0,0
+2028-07-20,19:00,00:00,Hockey,HOC16,Carson Field,Women's Pool Matches,0,0
+2028-07-20,12:00,16:00,Judo,JUD11,LA Convention Center Hall 2,Men -100 kg Elimination Round of 32; Women -78 kg Elimination Round of 32; Men -100 kg Elimination Round of 16; Women -78 kg Elimination Round of 16; Men -100 kg Quarterfinals; Women -78 kg Quarterfinals,0,0
+2028-07-20,18:00,21:00,Judo,JUD12,LA Convention Center Hall 2,Men -100 kg Repechage; Men -100 kg Semifinals; Women -78 kg Repechage; Women -78 kg Semifinals; Men -100 kg Bronze Contest A; Men -100 kg Bronze Contest B; Men -100 kg Final; Women -78 kg Bronze Contest A; Women -78 kg Bronze Contest B; Women -78 kg Final,2,4
+2028-07-20,11:30,13:15,Rowing,ROW06,Marine Stadium,Men's Single Sculls Final F; Men's Single Sculls Final E; Men's Single Sculls Semifinals; Men's Eight Heats; Women's Quad. Sculls Final B; Women's Four Final B; Women's Quad. Sculls Final A; Women's Four Final A,2,0
+2028-07-20,16:00,19:00,Sailing,SAL05,Belmont Shore,Men's Windsurfing Final - Race 1; Women's Windsurfing Final - Race 1,2,0
+2028-07-20,11:30,16:00,Shooting,SHO07,Long Beach Target Shooting Hall,50m Rifle 3 Pos. Women's Qualification; 50m Rifle 3 Positions Women's Final,1,0
+2028-07-20,22:30,00:00,Skateboarding,SKB04,Valley Complex 1,Men's Street Final,1,0
+2028-07-20,09:00,12:05,Slalom Paddle,PSL07,OKC Whitewater Center,Women's Kayak Cross Round 1; Men's Kayak Cross Round 1; Women's Kayak Cross Repechage; Men's Kayak Cross Repechage,0,0
+2028-07-20,21:30,01:15,Squash,SQU06,Comcast Squash Center at Universal Studios,Women's Singles Quarter-finals; Men's Singles Quarter-finals,0,0
+2028-07-20,09:30,19:00,Surfing,,,Reserve Day,0,0
+2028-07-20,12:00,15:00,Table Tennis,TTE16,LA Convention Center Hall 3,Men's Singles Round of 16; Women's Singles Round of 16,0,0
+2028-07-20,17:00,20:00,Table Tennis,TTE17,LA Convention Center Hall 3,Men's Singles Round of 16; Women's Singles Round of 16,0,0
+2028-07-20,22:00,00:00,Table Tennis,TTE18,LA Convention Center Hall 3,Men's Singles Round of 16; Women's Singles Round of 16,0,0
+2028-07-20,13:00,18:30,Tennis,TEN06,Carson Courts,Mixed Doubles Semifinals,0,0
+2028-07-20,13:00,22:00,Tennis,TEN07,Carson Courts,Men's Singles First Round; Women's Singles First Round,0,0
+2028-07-20,13:00,22:00,Tennis,TEN08,Carson Courts,Men's Singles First Round; Women's Singles First Round,0,0
+2028-07-20,13:00,22:00,Tennis,TEN09,Carson Courts,Men's Singles First Round; Women's Singles First Round,0,0
+2028-07-20,20:30,02:00,Tennis,TEN10,Carson Courts,Mixed Doubles Bronze Medal Match; Mixed Doubles Gold Medal Match,1,1
+2028-07-20,10:00,12:00,Triathlon,TRI03,Venice Beach,Mixed Relay,1,0
+2028-07-20,11:00,13:30,Volleyball,VVO21,Honda Center,Women's Preliminary Phase,0,0
+2028-07-20,15:00,17:30,Volleyball,VVO22,Honda Center,Women's Preliminary Phase,0,0
+2028-07-20,19:00,21:30,Volleyball,VVO23,Honda Center,Women's Preliminary Phase,0,0
+2028-07-20,23:00,01:30,Volleyball,VVO24,Honda Center,Women's Preliminary Phase,0,0
+2028-07-20,13:30,16:30,Water Polo,WPO21,Long Beach Aquatics Center,Women's Quarterfinal,0,0
+2028-07-20,19:00,22:00,Water Polo,WPO22,Long Beach Aquatics Center,Women's Quarterfinal,0,0
+2028-07-21,16:00,18:00,3x3 Basketball,BK316,Valley Complex 3,Men's Play-in Games; Women's Play-in Games,0,0
+2028-07-21,19:30,21:30,3x3 Basketball,BK317,Valley Complex 3,Men's Quarterfinals; Women's Quarterfinals,0,0
+2028-07-21,23:00,01:00,3x3 Basketball,BK318,Valley Complex 3,Men's Quarterfinals; Women's Quarterfinals,0,0
+2028-07-21,21:30,01:15,Archery,ARC03,Carson Stadium,Compound Mixed Team 1/8 Elimination Rnd; Compound Mixed Team Quarterfinals; Compound Mixed Team Semifinals; Compound Mixed Team Bronze Medal Match; Compound Mixed Team Gold Medal Match,1,1
+2028-07-21,11:35,14:25,Athletics,ATH13,LA Memorial Coliseum,Women's Heptathlon 100m Hurdles; Men's 5000m Round 1; Women's Heptathlon High Jump; Women's 100m Hurdles Round 1; Men's Triple Jump Final; Men's 800m Repechage,1,0
+2028-07-21,18:15,21:20,Athletics,ATH14,LA Memorial Coliseum,"Women's Heptathlon Shot Put; Men's Javelin Throw Qualification; Women's 1500m Semi-Final; Women's 200m Semi-Final; Women's Heptathlon 200m; Women's 10,000m Final; Men's 110m Hurdles Final; Men's 200m Final",3,0
+2028-07-21,10:00,14:40,Badminton,BDM19,Galen Center,Mixed Doubles Gold Medal Match; Mixed Doubles Bronze Medal Match; Women's Doubles Semifinals,1,1
+2028-07-21,19:00,01:00,Badminton,BDM20,Galen Center,Men's Singles Quarterfinals; Men's Doubles Semifinals,0,0
+2028-07-21,14:00,18:15,Basketball,BKB25,Intuit Dome,Men's Group Phase,0,0
+2028-07-21,20:00,21:45,Basketball,BKB26,Intuit Dome,Men's Group Phase,0,0
+2028-07-21,23:30,01:15,Basketball,BKB27,Intuit Dome,Men's Group Phase,0,0
+2028-07-21,11:00,14:00,Beach Volleyball,VBV19,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-21,16:00,20:00,Beach Volleyball,VBV20,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-21,22:00,01:00,Beach Volleyball,VBV21,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-21,14:00,17:10,Boxing,BOX13,Peacock Theater,Men's 55kg - Quarterfinals; Men's 80kg - Quarterfinals; Women's 57kg - Prelims - Round of 16; Women's 75kg - Prelims - Round of 16,0,0
+2028-07-21,21:00,00:10,Boxing,BOX14,Peacock Theater,Men's 55kg - Quarterfinals; Men's 80kg - Quarterfinals; Women's 57kg - Prelims - Round of 16; Women's 75kg - Prelims - Round of 16,0,0
+2028-07-21,12:00,14:25,Diving,DIV09,Rose Bowl Aquatics Center,Men's 10m Platform Preliminary,0,0
+2028-07-21,17:30,18:55,Diving,DIV10,Rose Bowl Aquatics Center,Women's 10m Platform Final,1,0
+2028-07-21,11:00,13:45,Equestrian,EQU08,Santa Anita Park,Dressage Grand Prix Team and Ind - D2 S1,0,0
+2028-07-21,18:15,21:00,Equestrian,EQU09,Santa Anita Park,Dressage Grand Prix Team and Ind - D2 S2,0,0
+2028-07-21,11:00,16:20,Fencing,FEN13,LA Convention Center Hall 1,Women's Foil Team Table of 8; Women's Foil Team Classification 5-8; Women's Foil Team Placement 5-6; Women's Foil Team Placement 7-8; Women's Foil Team Semifinals,0,0
+2028-07-21,20:30,23:10,Fencing,FEN14,LA Convention Center Hall 1,Women's Foil Team Bronze Medal Match; Women's Foil Team Gold Medal Match,1,1
+2028-07-21,15:30,17:50,Flag Football,FFB12,Exposition Park Stadium,Women's Semifinals,0,0
+2028-07-21,19:30,22:40,Flag Football,FFB13,Exposition Park Stadium,Men's Bronze Medal Game; Men's Gold Medal Game,1,1
+2028-07-21,16:00,19:00,Football,FBL48,Nashville Stadium,Women's Quarter-final,0,0
+2028-07-21,19:00,22:00,Football,FBL49,San Diego Stadium,Women's Quarter-final,0,0
+2028-07-21,21:00,00:00,Football,FBL47,Rose Bowl Stadium,Women's Quarter-final,0,0
+2028-07-21,22:00,01:00,Football,FBL50,San José Stadium,Women's Quarter-final,0,0
+2028-07-21,11:00,20:00,Golf,GLF03,Riviera Country Club,Men's Round 3,0,0
+2028-07-21,11:00,14:30,Handball,HBL25,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-21,16:00,19:30,Handball,HBL26,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-21,21:00,00:30,Handball,HBL27,Long Beach Arena,Men's Preliminary Round,0,0
+2028-07-21,11:00,16:00,Hockey,HOC17,Carson Field,Women's Pool Matches,0,0
+2028-07-21,19:00,00:00,Hockey,HOC18,Carson Field,Women's Pool Matches,0,0
+2028-07-21,12:00,16:00,Judo,JUD13,LA Convention Center Hall 2,Men +100 kg Elimination Round of 32; Women +78 kg Elimination Round of 32; Men +100 kg Elimination Round of 16; Women +78 kg Elimination Round of 16; Men +100 kg Quarterfinals; Women +78 kg Quarterfinals,0,0
+2028-07-21,18:00,21:00,Judo,JUD14,LA Convention Center Hall 2,Women +78 kg Repechage; Women +78 kg Semifinals; Men +100 kg Repechage; Men +100 kg Semifinals; Women +78 kg Bronze Contest A; Women +78 kg Bronze Contest B; Women +78 kg Final; Men +100 kg Bronze Contest A; Men +100 kg Bronze Contest B; Men +100 kg Final,2,4
+2028-07-21,12:00,13:30,Rowing,ROW07,Marine Stadium,Women's Single Sculls Final D; Women's Single Sculls Final C; Women's Single Sculls Final B; Men's Eight Final B; Women's Eight Heats; Men's Eight Final A; Women's Single Sculls Final A,2,0
+2028-07-21,11:30,16:30,Shooting,SHO08,Whittier Narrows Clay Shooting Center,Trap Men's Qualification - Day 1; Trap Women's Qualification - Day 1,0,0
+2028-07-21,09:00,11:00,Slalom Paddle,PSL08,OKC Whitewater Center,Men's Kayak Cross 1/8 Finals; Women's Kayak Cross 1/8 Finals,0,0
+2028-07-21,22:30,01:15,Squash,SQU07,Comcast Squash Center at Universal Studios,Women's Singles Semi-finals,0,0
+2028-07-21,09:30,19:00,Surfing,,,Reserve Day,0,0
+2028-07-21,12:00,15:00,Table Tennis,TTE19,LA Convention Center Hall 3,Women's Singles Quarterfinals; Men's Singles Quarterfinals,0,0
+2028-07-21,17:00,20:00,Table Tennis,TTE20,LA Convention Center Hall 3,Women's Singles Quarterfinals; Men's Singles Quarterfinals,0,0
+2028-07-21,23:00,01:00,Table Tennis,TTE21,LA Convention Center Hall 3,Women's Singles Quarterfinals; Men's Singles Quarterfinals,0,0
+2028-07-21,13:00,18:30,Tennis,TEN11,Carson Courts,Men's Singles First Round; Women's Singles First Round,0,0
+2028-07-21,13:00,22:00,Tennis,TEN12,Carson Courts,Men's Singles First Round; Women's Singles First Round; Men's Doubles First Round,0,0
+2028-07-21,13:00,22:00,Tennis,TEN13,Carson Courts,Men's Singles First Round; Women's Singles First Round; Women's Doubles First Round,0,0
+2028-07-21,13:00,22:00,Tennis,TEN14,Carson Courts,Men's Singles First Round; Women's Singles First Round; Men's Doubles First Round; Women's Doubles First Round,0,0
+2028-07-21,20:30,01:30,Tennis,TEN15,Carson Courts,Men's Singles First Round; Women's Singles First Round,0,0
+2028-07-21,14:30,17:15,Trampoline Gymnastics,GTR01,DTLA Arena,Men's Qualification; Men's Final,1,0
+2028-07-21,22:00,00:45,Trampoline Gymnastics,GTR02,DTLA Arena,Women's Qualification; Women's Final,1,0
+2028-07-21,11:00,13:30,Volleyball,VVO25,Honda Center,Men's Preliminary Phase,0,0
+2028-07-21,15:00,17:30,Volleyball,VVO26,Honda Center,Men's Preliminary Phase,0,0
+2028-07-21,19:00,21:30,Volleyball,VVO27,Honda Center,Men's Preliminary Phase,0,0
+2028-07-21,23:00,01:30,Volleyball,VVO28,Honda Center,Men's Preliminary Phase,0,0
+2028-07-21,13:30,16:30,Water Polo,WPO23,Long Beach Aquatics Center,Men's Semifinal,0,0
+2028-07-21,19:00,22:00,Water Polo,WPO24,Long Beach Aquatics Center,Women's Semifinal,0,0
+2028-07-22,19:00,21:00,3x3 Basketball,BK319,Valley Complex 3,Men's Semifinals; Women's Semifinals,0,0
+2028-07-22,23:00,01:30,3x3 Basketball,BK320,Valley Complex 3,Men's Bronze Medal Game; Women's Bronze Medal Game; Men's Gold Medal Game; Women's Gold Medal Game,2,2
+2028-07-22,11:30,14:35,Archery,ARC04,Carson Stadium,Recurve Men's Ind 1/32 Elimination Rnd; Recurve Women's Ind 1/32 Elimination Rnd,0,0
+2028-07-22,22:00,00:35,Archery,ARC05,Carson Stadium,Recurve Men's Ind 1/32 Elimination Rnd; Recurve Women's Ind 1/32 Elimination Rnd; Recurve Men's Ind 1/16 Elimination Rnd; Recurve Women's Ind 1/16 Elimination Rnd,0,0
+2028-07-22,13:30,16:15,Artistic Gymnastics,GAR12,DTLA Arena,Men's Floor Exercise Final; Women's Vault Final; Men's Pommel Horse Final,3,0
+2028-07-22,16:05,20:15,Athletics,ATH15,LA Memorial Coliseum,Women's Heptathlon Long Jump; Women's 100m Hurdles Repechage; Women's Heptathlon Javelin Throw; Men's 800m Semi-Final; Women's Long Jump Final; Men's 4x100m Relay Round 1; Women's 400m Final; Men's 400m Final; Women's Heptathlon 800m - Heat 2; Women's 200m Final,5,0
+2028-07-22,10:00,12:40,Badminton,BDM21,Galen Center,Women's Doubles Gold Medal Match; Women's Doubles Bronze Medal Match,1,1
+2028-07-22,20:15,00:15,Badminton,BDM22,Galen Center,Women's Singles Quarterfinals,0,0
+2028-07-22,15:00,17:00,Basketball,BKB28,Intuit Dome,Women's Quarterfinal,0,0
+2028-07-22,22:00,00:00,Basketball,BKB29,Intuit Dome,Women's Quarterfinal,0,0
+2028-07-22,11:00,13:00,Beach Volleyball,VBV22,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-22,21:00,01:00,Beach Volleyball,VBV23,Allianz Beach Arena,Men's Preliminary Phase; Women's Preliminary Phase,0,0
+2028-07-22,14:00,17:10,Boxing,BOX15,Peacock Theater,Women's 51kg - Quarterfinals; Women's 54kg - Quarterfinals; Women's 65kg - Quarterfinals; Women's 70kg - Semifinal; Men's 60kg - Quarterfinals; Men's 70kg - Quarterfinals; Men's +90kg - Semifinal,0,2
+2028-07-22,21:00,00:10,Boxing,BOX16,Peacock Theater,Women's 51kg - Quarterfinals; Women's 54kg - Quarterfinals; Women's 65kg - Quarterfinals; Women's 70kg - Semifinal; Men's 60kg - Quarterfinals; Men's 70kg - Quarterfinals; Men's +90kg - Semifinal,0,2
+2028-07-22,11:00,14:30,Cricket,CKT15,Fairgrounds Cricket Stadium,Men's Group Stage,0,0
+2028-07-22,20:00,23:30,Cricket,CKT16,Fairgrounds Cricket Stadium,Men's Group Stage,0,0
+2028-07-22,13:10,18:15,Cycling Road,CRD02,Venice Beach Boardwalk,Women's Road Race,1,0
+2028-07-22,12:00,14:00,Diving,DIV11,Rose Bowl Aquatics Center,Men's 10m Platform Semifinal,0,0
+2028-07-22,17:30,19:05,Diving,DIV12,Rose Bowl Aquatics Center,Men's 10m Platform Final,1,0
+2028-07-22,11:00,13:45,Equestrian,EQU10,Santa Anita Park,Dress. Grand Prix Special Team Final-S1,1,0
+2028-07-22,18:15,21:00,Equestrian,EQU11,Santa Anita Park,Dress. Grand Prix Special Team Final-S2,1,0
+2028-07-22,11:30,16:50,Fencing,FEN15,LA Convention Center Hall 1,Men's Foil Team Table of 8; Men's Foil Team Classification 5-8; Men's Foil Team Placement 5-6; Men's Foil Team Placement 7-8; Men's Foil Team Semifinals,0,0
+2028-07-22,20:30,23:10,Fencing,FEN16,LA Convention Center Hall 1,Men's Foil Team Bronze Medal Match; Men's Foil Team Gold Medal Match,1,1
+2028-07-22,14:30,17:40,Flag Football,FFB14,Exposition Park Stadium,Women's Bronze Medal Game; Women's Gold Medal Game,1,1
+2028-07-22,11:00,20:30,Golf,GLF04,Riviera Country Club,Men's Round 4,1,0
+2028-07-22,11:00,14:30,Handball,HBL28,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-22,16:00,19:30,Handball,HBL29,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-22,21:00,00:30,Handball,HBL30,Long Beach Arena,Women's Preliminary Round,0,0
+2028-07-22,11:00,16:00,Hockey,HOC19,Carson Field,Men's Play-in,0,0
+2028-07-22,19:00,00:00,Hockey,HOC20,Carson Field,Men's Play-in,0,0
+2028-07-22,10:00,16:00,Judo,JUD15,LA Convention Center Hall 2,Mixed Team Elimination Round of 32; Mixed Team Elimination Round of 16; Mixed Team Quarterfinals; Mixed Team Repechage; Mixed Team Semifinals,0,0
+2028-07-22,18:00,21:00,Judo,JUD16,LA Convention Center Hall 2,Mixed Team Bronze Medal A; Mixed Team Bronze Medal B; Mixed Team Final,1,2
+2028-07-22,12:30,13:50,Rowing,ROW08,Marine Stadium,Men's Single Sculls Final D; Men's Single Sculls Final C; Men's Single Sculls Final B; Women's Eight Final B; Women's Eight Final A; Men's Single Sculls Final A,2,0
+2028-07-22,11:30,19:30,Shooting,SHO09,Long Beach Target Shooting Hall,25m Rapid Fire Pistol Men's Qual-Stage 1; 25m Pistol Women's Qual. Precision,0,0
+2028-07-22,11:30,19:15,Shooting,SHO10,Whittier Narrows Clay Shooting Center,Trap Men's Qualification - Day 2; Trap Women's Qualification - Day 2; Trap Women's Final; Trap Men's Final,2,0
+2028-07-22,09:00,11:20,Slalom Paddle,PSL09,OKC Whitewater Center,Women's Kayak Cross Quarterfinals; Men's Kayak Cross Quarterfinals; Women's Kayak Cross Semifinals; Men's Kayak Cross Semifinals; Women's Kayak Cross Final; Men's Kayak Cross Final,2,0
+2028-07-22,22:30,01:15,Squash,SQU08,Comcast Squash Center at Universal Studios,Men's Singles Semi-finals,0,0
+2028-07-22,09:30,19:00,Surfing,,,Reserve Day,0,0
+2028-07-22,11:30,13:30,Swimming,SWM01,2028 Stadium,Men's 100m Breaststroke - Heats; Men's 400m Freestyle - Heats; Men's 4x100m Freestyle Relay - Heats; Men's 50m Butterfly - Heats; Women's 100m Butterfly - Heats; Women's 400m Freestyle - Heats; Women's 4x100m Freestyle Relay - Heats; Women's 50m Backstroke - Heats,0,0
+2028-07-22,20:00,22:20,Swimming,SWM02,2028 Stadium,Men's 400m Freestyle Final; Women's 100m Butterfly Semifinals; Men's 50m Butterfly Semifinals; Women's 400m Freestyle Final; Men's 100m Breaststroke Semifinals; Women's 50m Backstroke Semifinals; Men's 4x100m Freestyle Relay Final; Women's 4x100m Freestyle Relay Final,4,0
+2028-07-22,16:00,18:00,Table Tennis,TTE22,LA Convention Center Hall 3,Women's Singles Semifinals,0,0
+2028-07-22,23:00,01:15,Table Tennis,TTE23,LA Convention Center Hall 3,Women's Singles Bronze Medal Match; Women's Singles Gold Medal Match,1,1
+2028-07-22,13:00,18:30,Tennis,TEN16,Carson Courts,Men's Singles Second Round; Women's Doubles First Round; Women's Singles Second Round,0,0
+2028-07-22,13:00,22:00,Tennis,TEN17,Carson Courts,Men's Singles Second Round; Women's Singles Second Round; Men's Doubles First Round,0,0
+2028-07-22,13:00,22:00,Tennis,TEN18,Carson Courts,Men's Singles Second Round; Women's Singles Second Round; Men's Doubles First Round,0,0
+2028-07-22,13:00,22:00,Tennis,TEN19,Carson Courts,Men's Singles Second Round; Women's Singles Second Round; Men's Doubles First Round; Women's Doubles First Round,0,0
+2028-07-22,20:30,01:30,Tennis,TEN20,Carson Courts,Women's Singles Second Round; Men's Singles Second Round,0,0
+2028-07-22,11:00,13:30,Volleyball,VVO29,Honda Center,Men's Preliminary Phase,0,0
+2028-07-22,15:00,17:30,Volleyball,VVO30,Honda Center,Men's Preliminary Phase,0,0
+2028-07-22,19:00,21:30,Volleyball,VVO31,Honda Center,Women's Preliminary Phase,0,0
+2028-07-22,23:00,01:30,Volleyball,VVO32,Honda Center,Women's Preliminary Phase,0,0
+2028-07-22,13:30,15:00,Water Polo,WPO25,Long Beach Aquatics Center,Men's Bronze Medal Match,0,1
+2028-07-22,17:00,19:00,Water Polo,WPO26,Long Beach Aquatics Center,Men's Gold Medal Match,1,0
+2028-07-23,11:30,14:35,Archery,ARC06,Carson Stadium,Recurve Men's Ind 1/16 Elimination Rnd; Recurve Men's Ind 1/32 Elimination Rnd; Recurve Women's Ind 1/16 Elimination Rnd; Recurve Women's Ind 1/32 Elimination Rnd,0,0
+2028-07-23,22:00,00:35,Archery,ARC07,Carson Stadium,Recurve Men's Ind 1/32 Elimination Rnd; Recurve Women's Ind 1/32 Elimination Rnd; Recurve Men's Ind 1/16 Elimination Rnd; Recurve Women's Ind 1/16 Elimination Rnd,0,0
+2028-07-23,12:30,15:15,Artistic Gymnastics,GAR13,DTLA Arena,Men's Rings Final; Women's Uneven Bars Final; Men's Vault Final,3,0
+2028-07-23,17:40,20:15,Athletics,ATH16,LA Memorial Coliseum,Women's 4x400m Relay Round 1; Women's High Jump Final; Men's 4x400m Relay Round 1; Women's Javelin Throw Final; Women's 4x100m Relay Round 1; Women's 100m Hurdles Semi-Final; Men's 800m Final; Women's 1500m Final; Men's 4x100m Relay Final,5,0
+2028-07-23,10:00,13:10,Badminton,BDM23,Galen Center,Men's Doubles Gold Medal Match; Men's Singles Semifinals,1,0
+2028-07-23,21:30,01:00,Badminton,BDM24,Galen Center,Women's Singles Semifinals; Men's Doubles Bronze Medal Match,0,1
+2028-07-23,09:00,11:30,Baseball/Softball,BSB13,OKC Softball Park,Softball Group Stage,0,0
+2028-07-23,16:00,18:30,Baseball/Softball,BSB14,OKC Softball Park,Softball Group Stage,0,0
+2028-07-23,20:30,23:00,Baseball/Softball,BSB15,OKC Softball Park,Softball Group Stage,0,0
+2028-07-23,15:00,17:00,Basketball,BKB30,Intuit Dome,Women's Quarterfinal,0,0
+2028-07-23,22:00,00:00,Basketball,BKB31,Intuit Dome,Women's Quarterfinal,0,0
+2028-07-23,11:00,13:00,Beach Volleyball,VBV24,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-23,15:00,17:00,Beach Volleyball,VBV25,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-23,19:00,21:00,Beach Volleyball,VBV26,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-23,23:00,01:00,Beach Volleyball,VBV27,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-23,14:00,16:35,Boxing,BOX17,Peacock Theater,Women's 57kg - Quarterfinals; Women's 75kg - Quarterfinals; Men's 55kg - Semifinal,0,1
+2028-07-23,11:00,14:30,Cricket,CKT17,Fairgrounds Cricket Stadium,Men's Group Stage,0,0
+2028-07-23,20:00,23:30,Cricket,CKT18,Fairgrounds Cricket Stadium,Men's Group Stage,0,0
+2028-07-23,11:30,18:15,Cycling Road,CRD03,Venice Beach Boardwalk,Men's Road Race,1,0
+2028-07-23,11:30,16:10,Fencing,FEN17,LA Convention Center Hall 1,Women's Sabre Team Table of 8; Women's Sabre Team Classification 5-8; Women's Sabre Team Placement 5-6; Women's Sabre Team Placement 7-8; Women's Sabre Team Semifinals,0,0
+2028-07-23,20:30,22:50,Fencing,FEN18,LA Convention Center Hall 1,Women's Sabre Team Bronze Medal Match; Women's Sabre Team Gold Medal Match,1,1
+2028-07-23,12:00,18:55,Golf,GLF05,Riviera Country Club,Mixed Team Round 1,0,0
+2028-07-23,11:00,13:00,Handball,HBL31,Long Beach Arena,Men's Quarterfinal,0,0
+2028-07-23,14:30,16:30,Handball,HBL32,Long Beach Arena,Men's Quarterfinal,0,0
+2028-07-23,18:00,20:00,Handball,HBL33,Long Beach Arena,Men's Quarterfinal,0,0
+2028-07-23,21:30,23:30,Handball,HBL34,Long Beach Arena,Men's Quarterfinal,0,0
+2028-07-23,11:00,16:00,Hockey,HOC21,Carson Field,Women's Play-in,0,0
+2028-07-23,19:00,00:00,Hockey,HOC22,Carson Field,Women's Play-in,0,0
+2028-07-23,16:00,22:00,Sailing,SAL06,Port of Los Angeles,Men's Dinghy Qualification Series; Women's Dinghy Qualification Series,0,0
+2028-07-23,11:30,23:00,Shooting,SHO11,Long Beach Target Shooting Hall,25m Rapid Fire Pistol Men's Qual-Stage 2; 25m Pistol Women's Qual. Rapid; 25m Rapid Fire Pistol Men's Final; 25m Pistol Women's Final,2,0
+2028-07-23,22:30,01:30,Squash,SQU09,Comcast Squash Center at Universal Studios,Women's Singles Bronze Medal Match; Women's Singles Gold Medal Match,1,1
+2028-07-23,09:30,19:00,Surfing,,,Reserve Day,0,0
+2028-07-23,11:30,13:30,Swimming,SWM03,2028 Stadium,Men's 100m Backstroke - Heats; Men's 400m Individual Medley - Heats; Women's 100m Breaststroke - Heats; Women's 100m Freestyle - Heats,0,0
+2028-07-23,20:00,22:05,Swimming,SWM04,2028 Stadium,Women's 100m Butterfly Final; Men's 50m Butterfly Final; Women's 100m Breaststroke Semifinals; Men's 400m Individual Medley Final; Men's 100m Backstroke Semifinals; Women's 100m Freestyle Semifinals; Men's 100m Breaststroke Final; Women's 50m Backstroke Final,5,0
+2028-07-23,16:00,18:00,Table Tennis,TTE24,LA Convention Center Hall 3,Men's Singles Semifinals,0,0
+2028-07-23,23:00,01:15,Table Tennis,TTE25,LA Convention Center Hall 3,Men's Singles Bronze Medal Match; Men's Singles Gold Medal Match,1,1
+2028-07-23,13:00,18:30,Tennis,TEN21,Carson Courts,Men's Singles Second Round; Women's Singles Third Round,0,0
+2028-07-23,13:00,22:00,Tennis,TEN22,Carson Courts,Women's Singles Third Round; Men's Singles Second Round; Men's Doubles Second Round,0,0
+2028-07-23,13:00,22:00,Tennis,TEN23,Carson Courts,Women's Singles Third Round; Men's Singles Second Round; Men's Doubles Second Round; Women's Doubles Second Round,0,0
+2028-07-23,13:00,22:00,Tennis,TEN24,Carson Courts,Men's Singles Second Round; Women's Doubles Second Round; Men's Doubles Second Round; Women's Singles Third Round,0,0
+2028-07-23,20:30,01:30,Tennis,TEN25,Carson Courts,Women's Singles Third Round; Men's Singles Second Round,0,0
+2028-07-23,11:00,13:30,Volleyball,VVO33,Honda Center,Women's Preliminary Phase,0,0
+2028-07-23,15:00,17:30,Volleyball,VVO34,Honda Center,Women's Preliminary Phase,0,0
+2028-07-23,19:00,21:30,Volleyball,VVO35,Honda Center,Women's Preliminary Phase,0,0
+2028-07-23,23:00,01:30,Volleyball,VVO36,Honda Center,Women's Preliminary Phase,0,0
+2028-07-23,13:30,15:00,Water Polo,WPO27,Long Beach Aquatics Center,Women's Bronze Medal Match,0,1
+2028-07-23,17:00,19:00,Water Polo,WPO28,Long Beach Aquatics Center,Women's Gold Medal Match,1,0
+2028-07-24,12:30,14:40,Archery,ARC08,Carson Stadium,Recurve Women's Ind 1/32 Elimination Rnd; Recurve Women's Ind 1/16 Elimination Rnd,0,0
+2028-07-24,21:30,01:10,Archery,ARC09,Carson Stadium,Recurve Men's Team Quarterfinals; Recurve Men's Team Semifinals; Recurve Men's Team Bronze Medal Match; Recurve Men's Team Gold Medal Match,1,1
+2028-07-24,12:30,16:00,Artistic Gymnastics,GAR14,DTLA Arena,Women's Balance Beam Final; Men's Parallel Bars Final; Women's Floor Exercise Final; Men's Horizontal Bar Final,4,0
+2028-07-24,18:25,20:15,Athletics,ATH17,LA Memorial Coliseum,Men's Javelin Throw Final; Women's 4x100m Relay Final; Men's 5000m Final; Women's 100m Hurdles Final; Men's 4x400m Relay Final; Women's 4x400m Relay Final,6,0
+2028-07-24,10:00,12:40,Badminton,BDM25,Galen Center,Men's Singles Gold Medal Match; Men's Singles Bronze Medal Match,1,1
+2028-07-24,22:30,01:10,Badminton,BDM26,Galen Center,Women's Singles Bronze Medal Match; Women's Singles Gold Medal Match,1,1
+2028-07-24,09:00,11:30,Baseball/Softball,BSB16,OKC Softball Park,Softball Group Stage,0,0
+2028-07-24,16:00,18:30,Baseball/Softball,BSB17,OKC Softball Park,Softball Group Stage,0,0
+2028-07-24,20:30,23:00,Baseball/Softball,BSB18,OKC Softball Park,Softball Group Stage,0,0
+2028-07-24,15:00,17:00,Basketball,BKB32,Intuit Dome,Men's Quarterfinal,0,0
+2028-07-24,22:00,00:00,Basketball,BKB33,Intuit Dome,Men's Quarterfinal,0,0
+2028-07-24,11:00,13:00,Beach Volleyball,VBV28,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-24,15:00,17:00,Beach Volleyball,VBV29,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-24,19:00,21:00,Beach Volleyball,VBV30,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-24,23:00,01:00,Beach Volleyball,VBV31,Allianz Beach Arena,Men's Round of 16; Women's Round of 16,0,0
+2028-07-24,11:30,13:40,Climbing,CLB01,Long Beach Climbing Theater,Men's Boulder Semifinal,0,0
+2028-07-24,15:45,17:25,Climbing,CLB02,Long Beach Climbing Theater,Men's Speed Qualification; Women's Speed Qualification,0,0
+2028-07-24,11:00,14:30,Cricket,CKT19,Fairgrounds Cricket Stadium,Men's Group Stage,0,0
+2028-07-24,20:00,23:30,Cricket,CKT20,Fairgrounds Cricket Stadium,Men's Group Stage,0,0
+2028-07-24,10:30,14:00,Equestrian,EQU12,Santa Anita Park,Dressage Individual Grand Prix Freestyle,1,0
+2028-07-24,15:00,18:00,Football,FBL51,San Diego Stadium,Men's Semi-final,0,0
+2028-07-24,22:00,01:00,Football,FBL52,Rose Bowl Stadium,Men's Semi-final,0,0
+2028-07-24,10:00,16:00,Golf,GLF06,Riviera Country Club,Mixed Team Round 2,1,0
+2028-07-24,11:00,13:00,Handball,HBL35,Long Beach Arena,Women's Quarterfinal,0,0
+2028-07-24,14:30,16:30,Handball,HBL36,Long Beach Arena,Women's Quarterfinal,0,0
+2028-07-24,18:00,20:00,Handball,HBL37,Long Beach Arena,Women's Quarterfinal,0,0
+2028-07-24,21:30,23:30,Handball,HBL38,Long Beach Arena,Women's Quarterfinal,0,0
+2028-07-24,11:00,16:00,Hockey,HOC23,Carson Field,Men's Quarter-finals,0,0
+2028-07-24,19:00,00:00,Hockey,HOC24,Carson Field,Men's Quarter-finals,0,0
+2028-07-24,13:30,17:00,Lacrosse,LAC01,Exposition Park Stadium,Men's Qualifying Round,0,0
+2028-07-24,20:30,00:00,Lacrosse,LAC02,Exposition Park Stadium,Women's Qualifying Round,0,0
+2028-07-24,10:30,14:15,Rowing Coastal Beach Sprints,RCB01,Belmont Shore,Women's Solo Time Trials; Men's Solo Time Trials; Women's Solo Knockout; Men's Solo Knockout,0,0
+2028-07-24,16:30,18:50,Rowing Coastal Beach Sprints,RCB02,Belmont Shore,Women's Solo Quarterfinals; Women's Solo Semifinals; Women's Solo Bronze Medal Race; Women's Solo Gold Medal Race; Men's Solo Quarterfinals; Men's Solo Semifinals; Men's Solo Bronze Medal Race; Men's Solo Gold Medal Race,2,2
+2028-07-24,16:00,22:00,Sailing,SAL07,Port of Los Angeles,Men's Dinghy Qualification Series; Women's Dinghy Qualification Series; Mixed Dinghy Qualification Series; Mixed Multihull Qualification Series,0,0
+2028-07-24,11:30,18:45,Shooting,SHO12,Whittier Narrows Clay Shooting Center,Trap Mixed Team Qualification; Trap Mixed Team Final,1,0
+2028-07-24,22:30,01:30,Squash,SQU10,Comcast Squash Center at Universal Studios,Men's Singles Bronze Medal Match; Men's Singles Gold Medal Match,1,1
+2028-07-24,11:30,13:30,Swimming,SWM05,2028 Stadium,Men's 1500m Freestyle - Heats; Men's 200m Butterfly - Heats; Men's 200m Freestyle - Heats; Men's 50m Breaststroke - Heats; Women's 100m Backstroke - Heats; Women's 400m Individual Medley - Heats,0,0
+2028-07-24,20:00,22:10,Swimming,SWM06,2028 Stadium,Women's 100m Freestyle Final; Men's 200m Freestyle Semifinals; Women's 100m Backstroke Semifinals; Men's 100m Backstroke Final; Women's 100m Breaststroke Final; Men's 50m Breaststroke Semifinals; Men's 200m Butterfly Semifinals; Women's 400m Individual Medley Final,4,0
+2028-07-24,12:00,17:00,Table Tennis,TTE26,LA Convention Center Hall 3,Mixed Team Round of 16,0,0
+2028-07-24,19:00,00:00,Table Tennis,TTE27,LA Convention Center Hall 3,Mixed Team Round of 16,0,0
+2028-07-24,13:00,18:30,Tennis,TEN26,Carson Courts,Men's Singles Third Round; Women's Singles Quarterfinals,0,0
+2028-07-24,13:00,22:00,Tennis,TEN27,Carson Courts,Men's Singles Third Round; Women's Singles Quarterfinals; Women's Doubles Second Round,0,0
+2028-07-24,13:00,22:00,Tennis,TEN28,Carson Courts,Men's Singles Third Round; Women's Singles Quarterfinals; Men's Doubles Quarterfinals; Women's Doubles Second Round,0,0
+2028-07-24,13:00,22:00,Tennis,TEN29,Carson Courts,Men's Singles Third Round; Men's Doubles Quarterfinals; Women's Doubles Second Round,0,0
+2028-07-24,20:30,01:30,Tennis,TEN30,Carson Courts,Men's Singles Third Round; Women's Singles Quarterfinals,0,0
+2028-07-24,11:00,13:30,Volleyball,VVO37,Honda Center,Men's Quarterfinals,0,0
+2028-07-24,15:00,17:30,Volleyball,VVO38,Honda Center,Men's Quarterfinals,0,0
+2028-07-24,19:00,21:30,Volleyball,VVO39,Honda Center,Men's Quarterfinals,0,0
+2028-07-24,23:00,01:30,Volleyball,VVO40,Honda Center,Men's Quarterfinals,0,0
+2028-07-24,13:00,15:00,Wrestling,WRE01,LA Convention Center Hall 2,MGR 130kg 1/8 Finals; MGR 60kg 1/8 Finals; WFS 50kg 1/8 Finals; MGR 130kg 1/4 Finals; MGR 60kg 1/4 Finals; WFS 50kg 1/4 Finals,0,0
+2028-07-24,21:00,22:00,Wrestling,WRE02,LA Convention Center Hall 2,MGR 60kg Semifinals; MGR 130kg Semifinals; WFS 50kg Semifinals,0,0
+2028-07-25,12:30,14:40,Archery,ARC10,Carson Stadium,Recurve Men's Ind 1/32 Elimination Rnd; Recurve Men's Ind 1/16 Elimination Rnd,0,0
+2028-07-25,21:30,01:10,Archery,ARC11,Carson Stadium,Recurve Women's Team Quarterfinals; Recurve Women's Team Semifinals; Recurve Women's Team Bronze Medal Match; Recurve Women's Team Gold Medal Match,1,1
+2028-07-25,17:30,20:15,Artistic Gymnastics,GAR15,DTLA Arena,Mixed Team Final Round 1; Mixed Team Final Round 2; Mixed Team Final Medal Round-Rotation 1; Mixed Team Final Medal Round-Rotation 2,1,0
+2028-07-25,13:00,15:00,Artistic Swimming,SWA01,Long Beach Aquatics Center,Women's Duet Technical Routine,0,0
+2028-07-25,09:00,11:30,Baseball/Softball,BSB19,OKC Softball Park,Softball Group Stage,0,0
+2028-07-25,16:00,18:30,Baseball/Softball,BSB20,OKC Softball Park,Softball Group Stage,0,0
+2028-07-25,20:30,23:00,Baseball/Softball,BSB21,OKC Softball Park,Softball Group Stage,0,0
+2028-07-25,15:00,17:00,Basketball,BKB34,Intuit Dome,Men's Quarterfinal,0,0
+2028-07-25,22:00,00:00,Basketball,BKB35,Intuit Dome,Men's Quarterfinal,0,0
+2028-07-25,15:00,17:00,Beach Volleyball,VBV32,Allianz Beach Arena,Men's Quarterfinals; Women's Quarterfinals,0,0
+2028-07-25,22:00,00:00,Beach Volleyball,VBV33,Allianz Beach Arena,Men's Quarterfinals; Women's Quarterfinals,0,0
+2028-07-25,11:15,13:25,Climbing,CLB03,Long Beach Climbing Theater,Women's Boulder Semifinal,0,0
+2028-07-25,20:45,22:00,Climbing,CLB04,Long Beach Climbing Theater,Men's Lead Semifinal,0,0
+2028-07-25,11:00,14:30,Cricket,CKT21,Fairgrounds Cricket Stadium,Men's Second Round,0,0
+2028-07-25,20:00,23:30,Cricket,CKT22,Fairgrounds Cricket Stadium,Men's Second Round,0,0
+2028-07-25,11:00,12:00,Cycling Track,CTR01,Carson Velodrome,"Women's Team Sprint, Qualifying; Men's Team Sprint, Qualifying",0,0
+2028-07-25,14:00,17:00,Cycling Track,CTR02,Carson Velodrome,"Women's Team Sprint, First Round; Men's Team Sprint, First Round; Men's Team Pursuit, Qualifying; Women's Team Sprint, Final for place 7-8; Women's Team Sprint, Final for place 5-6; Women's Team Sprint, Finals - For Bronze; Women's Team Sprint, Finals - For Gold; Men's Team Sprint, Finals for places 7-8; Men's Team Sprint, Finals for places 5-6; Men's Team Sprint, Finals - For Bronze; Men's Team Sprint, Finals - For Gold",2,2
+2028-07-25,15:00,16:05,Diving,DIV13,Rose Bowl Aquatics Center,Women's 3m Synchronised Final,1,0
+2028-07-25,11:00,14:00,Equestrian,EQU13,Santa Anita Park,Jumping Team Qualifier,0,0
+2028-07-25,18:00,21:00,Football,FBL53,San Diego Stadium,Women's Semi-final,0,0
+2028-07-25,21:00,00:00,Football,FBL54,Rose Bowl Stadium,Women's Semi-final,0,0
+2028-07-25,11:30,13:30,Handball,HBL39,Long Beach Arena,Men's Semifinal,0,0
+2028-07-25,15:00,17:00,Handball,HBL40,Long Beach Arena,Men's Semifinal,0,0
+2028-07-25,11:00,16:00,Hockey,HOC25,Carson Field,Women's Quarter-finals,0,0
+2028-07-25,19:00,00:00,Hockey,HOC26,Carson Field,Women's Quarter-finals,0,0
+2028-07-25,13:30,17:00,Lacrosse,LAC03,Exposition Park Stadium,Men's Qualifying Round,0,0
+2028-07-25,20:30,00:00,Lacrosse,LAC04,Exposition Park Stadium,Women's Qualifying Round,0,0
+2028-07-25,12:00,13:50,Rowing Coastal Beach Sprints,RCB03,Belmont Shore,Mixed Double Sculls Time Trials; Mixed Double Sculls Knockout,0,0
+2028-07-25,16:00,17:20,Rowing Coastal Beach Sprints,RCB04,Belmont Shore,Mixed Double Sculls Quarterfinals; Mixed Double Sculls Semifinals; Mixed Double Sculls Bronze Medal Race; Mixed Double Sculls Gold Medal Race,1,1
+2028-07-25,16:00,22:00,Sailing,SAL08,Port of Los Angeles,Men's Skiff Qualification Series; Men's Dinghy Qualification Series; Women's Skiff Qualification Series; Women's Dinghy Qualification Series; Mixed Dinghy Qualification Series; Mixed Multihull Qualification Series,0,0
+2028-07-25,12:30,15:30,Skateboarding,SKB05,Valley Complex 2,Men's Park Prelims,0,0
+2028-07-25,22:00,01:00,Skateboarding,SKB06,Valley Complex 2,Women's Park Prelims,0,0
+2028-07-25,11:00,14:30,Sprint Paddle,PSP01,Marine Stadium,Men's Kayak Double 500m Heats; Women's Kayak Double 500m Heats; Men's Canoe Single 1000m Heats; Women's Canoe Single 200m Heats; Men's Kayak Double 500m Quarterfinals; Women's Kayak Double 500m Quarterfinals; Men's Canoe Single 1000m Quarterfinals; Women's Canoe Single 200m Quarterfinals,0,0
+2028-07-25,11:30,13:30,Swimming,SWM07,2028 Stadium,Men's 50m Freestyle - Heats; Women's 1500m Freestyle - Heats; Women's 200m Breaststroke - Heats; Women's 200m Freestyle - Heats,0,0
+2028-07-25,20:00,22:15,Swimming,SWM08,2028 Stadium,Women's 200m Breaststroke Semifinals; Men's 200m Freestyle Final; Men's 50m Breaststroke Final; Men's 1500m Freestyle Final; Women's 200m Freestyle Semifinals; Men's 200m Butterfly Final; Men's 50m Freestyle Semifinals; Women's 100m Backstroke Final,5,0
+2028-07-25,12:00,17:00,Table Tennis,TTE28,LA Convention Center Hall 3,Mixed Team Round of 16,0,0
+2028-07-25,19:00,00:00,Table Tennis,TTE29,LA Convention Center Hall 3,Mixed Team Round of 16,0,0
+2028-07-25,13:00,18:30,Tennis,TEN31,Carson Courts,Men's Singles Quarterfinals; Women's Singles Semifinals,0,0
+2028-07-25,13:00,22:00,Tennis,TEN32,Carson Courts,Men's Singles Quarterfinals; Women's Doubles Quarterfinals; Men's Doubles Semifinals,0,0
+2028-07-25,13:00,22:00,Tennis,TEN33,Carson Courts,Men's Singles Quarterfinals; Women's Doubles Quarterfinals; Men's Doubles Semifinals,0,0
+2028-07-25,20:30,01:30,Tennis,TEN35,Carson Courts,Men's Singles Quarterfinals; Women's Singles Semifinals,0,0
+2028-07-25,11:00,13:30,Volleyball,VVO41,Honda Center,Women's Quarterfinals,0,0
+2028-07-25,15:00,17:30,Volleyball,VVO42,Honda Center,Women's Quarterfinals,0,0
+2028-07-25,19:00,21:30,Volleyball,VVO43,Honda Center,Women's Quarterfinals,0,0
+2028-07-25,23:00,01:30,Volleyball,VVO44,Honda Center,Women's Quarterfinals,0,0
+2028-07-25,18:50,21:00,Weightlifting,WLF01,Peacock Theater,Men's 65kg,1,0
+2028-07-25,22:50,01:00,Weightlifting,WLF02,Peacock Theater,Women's 53kg,1,0
+2028-07-25,13:00,15:30,Wrestling,WRE03,LA Convention Center Hall 2,MGR 130kg Repechage; MGR 60kg Repechage; WFS 50kg Repechage; MGR 77kg 1/8 Finals; MGR 97kg 1/8 Finals; WFS 53kg 1/8 Finals; MGR 77kg 1/4 Finals; MGR 97kg 1/4 Finals; WFS 53kg 1/4 Finals,0,0
+2028-07-25,21:00,00:30,Wrestling,WRE04,LA Convention Center Hall 2,MGR 77kg Semifinals; MGR 97kg Semifinals; WFS 53kg Semifinals; MGR 60kg Bronze Medal Match; MGR 60kg Final; MGR 130kg Bronze Medal Match; MGR 130kg Final; WFS 50kg Bronze Medal Match; WFS 50kg Final,3,6
+2028-07-26,12:30,15:05,Archery,ARC12,Carson Stadium,Recurve Mixed Team 1/8 Elimination Round,0,0
+2028-07-26,22:00,01:10,Archery,ARC13,Carson Stadium,Recurve Mixed Team Quarterfinals; Recurve Mixed Team Semifinals; Recurve Mixed Team Bronze Medal Match; Recurve Mixed Team Gold Medal Match,1,1
+2028-07-26,13:00,15:15,Artistic Swimming,SWA02,Long Beach Aquatics Center,Women's Duet Free Routine,1,0
+2028-07-26,09:00,11:30,Baseball/Softball,BSB22,OKC Softball Park,Softball Group Stage,0,0
+2028-07-26,16:00,18:30,Baseball/Softball,BSB23,OKC Softball Park,Softball Group Stage,0,0
+2028-07-26,20:30,23:00,Baseball/Softball,BSB24,OKC Softball Park,Softball Group Stage,0,0
+2028-07-26,18:00,20:00,Basketball,BKB36,Intuit Dome,Women's Semifinal,0,0
+2028-07-26,23:30,01:30,Basketball,BKB37,Intuit Dome,Women's Semifinal,0,0
+2028-07-26,15:00,17:00,Beach Volleyball,VBV34,Allianz Beach Arena,Men's Quarterfinals; Women's Quarterfinals,0,0
+2028-07-26,22:00,00:00,Beach Volleyball,VBV35,Allianz Beach Arena,Men's Quarterfinals; Women's Quarterfinals,0,0
+2028-07-26,11:00,12:30,Climbing,CLB05,Long Beach Climbing Theater,"Men's Speed Quarterfinals; Women's Speed Quarterfinals; Men's Speed Semifinals; Women's Speed Semifinals; Men's Speed, Small Final; Men's Speed, Big Final; Women's Speed, Small Final; Women's Speed, Big Final",2,2
+2028-07-26,20:45,22:00,Climbing,CLB06,Long Beach Climbing Theater,Women's Lead Semifinal,0,0
+2028-07-26,11:00,14:30,Cricket,CKT23,Fairgrounds Cricket Stadium,Men's Second Round,0,0
+2028-07-26,20:00,23:30,Cricket,CKT24,Fairgrounds Cricket Stadium,Men's Second Round,0,0
+2028-07-26,10:45,14:15,Cycling Track,CTR03,Carson Velodrome,"Women's Team Pursuit, Qualifying; Men's Team Pursuit, First Round; Women's Keirin, First Round; Men's Sprint, Qualifying; Women's Keirin, Repechages",0,0
+2028-07-26,15:45,18:45,Cycling Track,CTR04,Carson Velodrome,"Men's Sprint, 1/32 Finals; Men's Team Pursuit Finals for places 7-8; Men's Team Pursuit Finals for places 5-6; Men's Team Pursuit, Finals - For Bronze; Men's Team Pursuit, Finals - For Gold; Men's Sprint, 1/32 Finals Repechages; Women's Keirin, Quarterfinals; Men's Sprint, 1/16 Finals; Men's Sprint, 1/16 Finals Repechages",1,1
+2028-07-26,16:00,17:15,Diving,DIV14,Rose Bowl Aquatics Center,Men's 3m Synchronised Final,1,0
+2028-07-26,11:00,13:10,Equestrian,EQU14,Santa Anita Park,Jumping Team Final,1,0
+2028-07-26,11:00,20:00,Golf,GLF07,Riviera Country Club,Women's Round 1,0,0
+2028-07-26,11:30,13:30,Handball,HBL41,Long Beach Arena,Women's Semifinal,0,0
+2028-07-26,15:00,17:00,Handball,HBL42,Long Beach Arena,Women's Semifinal,0,0
+2028-07-26,11:00,13:00,Hockey,HOC27,Carson Field,Men's Semi-finals,0,0
+2028-07-26,22:00,00:00,Hockey,HOC28,Carson Field,Men's Semi-finals,0,0
+2028-07-26,13:30,17:00,Lacrosse,LAC05,Exposition Park Stadium,Men's Qualifying Round,0,0
+2028-07-26,20:30,00:00,Lacrosse,LAC06,Exposition Park Stadium,Women's Qualifying Round,0,0
+2028-07-26,16:00,22:00,Sailing,SAL09,Port of Los Angeles,Men's Skiff Qualification Series; Men's Dinghy Final Race 1; Men's Dinghy Final Race 2; Women's Skiff Qualification Series; Women's Dinghy Final Race 1; Women's Dinghy Final Race 2; Mixed Dinghy Qualification Series; Mixed Multihull Qualification Series,2,0
+2028-07-26,22:00,23:15,Skateboarding,SKB07,Valley Complex 2,Men's Park Final,1,0
+2028-07-26,11:00,14:40,Sprint Paddle,PSP02,Marine Stadium,Men's Kayak Double 500m Semifinals; Women's Kayak Double 500m Semifinals; Men's Canoe Single 1000m Semifinals; Men's Kayak Double 500m Final B; Women's Kayak Double 500m Final B; Men's Kayak Double 500m Final A; Women's Kayak Double 500m Final A; Men's Canoe Single 1000m Final B; Men's Canoe Single 1000m Final A,3,0
+2028-07-26,11:30,13:30,Swimming,SWM09,2028 Stadium,Men's 200m Backstroke - Heats; Men's 200m Individual Medley - Heats; Men's 4x200m Freestyle Relay - Heats; Women's 50m Butterfly - Heats,0,0
+2028-07-26,20:00,22:30,Swimming,SWM10,2028 Stadium,Men's 200m Individual Medley Semifinals; Women's 200m Freestyle Final; Men's 50m Freestyle Final; Women's 50m Butterfly Semifinals; Women's 200m Breaststroke Final; Men's 200m Backstroke Semifinals; Women's 1500m Freestyle Final; Men's 4x200m Freestyle Relay Final,5,0
+2028-07-26,12:00,17:00,Table Tennis,TTE30,LA Convention Center Hall 3,Mixed Team Round of 16,0,0
+2028-07-26,19:00,00:00,Table Tennis,TTE31,LA Convention Center Hall 3,Mixed Team Round of 16,0,0
+2028-07-26,11:00,14:30,Taekwondo,TKW01,LA Convention Center Hall 1,Women -49kg Round of 16; Men -58kg Round of 16,0,0
+2028-07-26,17:00,20:00,Taekwondo,TKW02,LA Convention Center Hall 1,Women -49kg Quarterfinals; Men -58kg Quarterfinals; Women -49kg Semifinals; Men -58kg Semifinals,0,0
+2028-07-26,21:30,00:45,Taekwondo,TKW03,LA Convention Center Hall 1,Women -49kg Repechages; Men -58kg Repechages; Women -49kg Bronze Medal Contests; Men -58kg Bronze Medal Contests; Women -49kg Gold Medal Contest; Men -58kg Gold Medal Contest,2,4
+2028-07-26,13:00,18:30,Tennis,TEN36,Carson Courts,Men's Singles Semifinals; Women's Doubles Semifinals,0,0
+2028-07-26,20:30,01:30,Tennis,TEN37,Carson Courts,Men's Singles Semifinals; Women's Doubles Semifinals,0,0
+2028-07-26,13:00,15:30,Volleyball,VVO45,Honda Center,Men's Semifinals,0,0
+2028-07-26,18:00,20:30,Volleyball,VVO46,Honda Center,Men's Semifinals,0,0
+2028-07-26,16:10,21:00,Weightlifting,WLF03,Peacock Theater,Women's 61kg; Women's 69kg,2,0
+2028-07-26,22:50,01:00,Weightlifting,WLF04,Peacock Theater,Men's 75kg,1,0
+2028-07-26,13:00,15:30,Wrestling,WRE05,LA Convention Center Hall 2,MGR 77kg Repechage; MGR 97kg Repechage; WFS 53kg Repechage; MGR 67kg 1/8 Finals; MGR 87kg 1/8 Finals; WFS 57kg 1/8 Finals; MGR 67kg 1/4 Finals; MGR 87kg 1/4 Finals; WFS 57kg 1/4 Finals,0,0
+2028-07-26,21:00,00:30,Wrestling,WRE06,LA Convention Center Hall 2,MGR 67kg Semifinals; MGR 87kg Semifinals; WFS 57kg Semifinals; MGR 77kg Bronze Medal Match; MGR 77kg Final; MGR 97kg Bronze Medal Match; MGR 97kg Final; WFS 53kg Bronze Medal Match; WFS 53kg Final,3,6
+2028-07-27,12:30,14:15,Archery,ARC14,Carson Stadium,Recurve Men's Ind 1/8 Elimination Round,0,0
+2028-07-27,22:30,00:50,Archery,ARC15,Carson Stadium,Recurve Men's Individual Quarterfinals; Recurve Men's Individual Semifinals; Recurve Men's Indl Bronze Medal Match; Recurve Men's Ind Gold Medal Match,1,1
+2028-07-27,13:00,14:30,Artistic Swimming,SWA03,Long Beach Aquatics Center,Open Team Technical Routine,0,0
+2028-07-27,09:30,13:35,Athletics,ATH18,,Men's Half Marathon Race Walk; Women's Half Marathon Race Walk,2,0
+2028-07-27,09:00,11:30,Baseball/Softball,BSB25,OKC Softball Park,Softball Group Stage,0,0
+2028-07-27,16:00,18:30,Baseball/Softball,BSB26,OKC Softball Park,Softball Group Stage,0,0
+2028-07-27,20:30,23:00,Baseball/Softball,BSB27,OKC Softball Park,Softball Group Stage,0,0
+2028-07-27,18:00,20:00,Basketball,BKB38,Intuit Dome,Men's Semifinal,0,0
+2028-07-27,23:30,01:30,Basketball,BKB39,Intuit Dome,Men's Semifinal,0,0
+2028-07-27,15:00,17:00,Beach Volleyball,VBV36,Allianz Beach Arena,Men's Semifinals; Women's Semifinals,0,0
+2028-07-27,22:00,00:00,Beach Volleyball,VBV37,Allianz Beach Arena,Men's Semifinals; Women's Semifinals,0,0
+2028-07-27,14:00,16:10,Boxing,BOX18,DTLA Arena,Men's 90kg - Semifinal; Women's 51kg - Semifinal; Women's 65kg - Semifinal; Women's 70kg - Final,1,3
+2028-07-27,20:00,22:10,Boxing,BOX19,DTLA Arena,Women's 54kg - Semifinal; Men's 70kg - Semifinal; Men's 80kg - Semifinal; Men's 55kg - Final,1,3
+2028-07-27,11:00,12:55,Climbing,CLB07,Long Beach Climbing Theater,Men's Boulder Final,1,0
+2028-07-27,11:00,14:30,Cricket,CKT25,Fairgrounds Cricket Stadium,Men's Second Round,0,0
+2028-07-27,20:00,23:30,Cricket,CKT26,Fairgrounds Cricket Stadium,Men's Second Round,0,0
+2028-07-27,13:00,18:05,Cycling Track,CTR05,Carson Velodrome,"Women's Team Pursuit, First Round; Men's Omnium, Scratch Race 1/4; Men's Sprint, 1/8 Finals; Men's Omnium, Tempo Race 2/4; Men's Sprint, 1/8 Finals Repechages; Women's Keirin, Semifinals; Men's Sprint, Quarterfinals; Men's Omnium, Elimination Race 3/4; Women's Keirin, Final for places 7-12; Women's Keirin, Final for Gold; Women's Team Pursuit, Fnls for place 7-8; Women's Team Pursuit, Fnls for place 5-6; Women's Team Pursuit, Fnls - For Bronze; Women's Team Pursuit, Finals - For Gold; Men's Omnium, Points Race 4/4; Men's Sprint, Final for 5th-8th Places",3,1
+2028-07-27,16:00,17:05,Diving,DIV15,Rose Bowl Aquatics Center,Women's 10m Synchronised Final,1,0
+2028-07-27,20:00,23:00,Football,FBL55,San Diego Stadium,Men's Bronze Medal Match,0,1
+2028-07-27,11:00,20:00,Golf,GLF08,Riviera Country Club,Women's Round 2,0,0
+2028-07-27,11:30,13:30,Handball,HBL43,Long Beach Arena,Men's Bronze Medal Match,0,1
+2028-07-27,15:00,17:30,Handball,HBL44,Long Beach Arena,Men's Gold Medal Match,1,0
+2028-07-27,11:00,13:00,Hockey,HOC29,Carson Field,Women's Semi-finals,0,0
+2028-07-27,21:30,23:30,Hockey,HOC30,Carson Field,Women's Semi-finals,0,0
+2028-07-27,13:30,17:00,Lacrosse,LAC07,Exposition Park Stadium,Men's Qualifying Round,0,0
+2028-07-27,20:30,00:00,Lacrosse,LAC08,Exposition Park Stadium,Women's Qualifying Round,0,0
+2028-07-27,14:30,17:45,Rhythmic Gymnastics,GRY01,Galen Center,Individual All-Around Qualification,0,0
+2028-07-27,19:30,22:45,Rhythmic Gymnastics,GRY02,Galen Center,Individual All-Around Qualification,0,0
+2028-07-27,16:00,22:00,Sailing,SAL10,Port of Los Angeles,Men's Skiff Qualification Series; Women's Skiff Qualification Series; Mixed Dinghy Final Race 1; Mixed Dinghy Final Race 2; Mixed Multihull Final Race 1; Mixed Multihull Final Race 2,2,0
+2028-07-27,22:00,23:15,Skateboarding,SKB08,Valley Complex 2,Women's Park Final,1,0
+2028-07-27,11:00,15:30,Sprint Paddle,PSP03,Marine Stadium,Men's Kayak Four 500m Heats; Women's Kayak Four 500m Heats; Women's Canoe Double 500m Heats; Men's Canoe Double 500m Heats; Men's Kayak Single 1000m Heats; Women's Kayak Single 500m Heats; Men's Kayak Four 500m Quarterfinals; Men's Canoe Double 500m Quarterfinals; Women's Canoe Double 500m Quarterfinals; Women's Kayak Four 500m Quarterfinals; Men's Kayak Single 1000m Quarterfinals; Women's Kayak Single 500m Quarterfinals,0,0
+2028-07-27,11:30,13:30,Swimming,SWM11,2028 Stadium,Men's 100m Freestyle - Heats; Men's 200m Breaststroke - Heats; Women's 200m Backstroke - Heats; Women's 200m Individual Medley - Heats; Women's 4x200m Freestyle Relay - Heats,0,0
+2028-07-27,20:00,22:15,Swimming,SWM12,2028 Stadium,Women's 200m Ind. Medley Semifinals; Men's 200m Backstroke Final; Men's 200m Breaststroke Semifinals; Women's 50m Butterfly Final; Men's 100m Freestyle Semifinals; Women's 200m Backstroke Semifinals; Men's 200m Individual Medley Final; Women's 4x200m Freestyle Relay Final,4,0
+2028-07-27,12:00,17:00,Table Tennis,TTE32,LA Convention Center Hall 3,Mixed Team Quarterfinals,0,0
+2028-07-27,19:00,00:00,Table Tennis,TTE33,LA Convention Center Hall 3,Mixed Team Quarterfinals,0,0
+2028-07-27,11:00,14:30,Taekwondo,TKW04,LA Convention Center Hall 1,Men -68kg Round of 16; Women -57kg Round of 16,0,0
+2028-07-27,17:00,20:00,Taekwondo,TKW05,LA Convention Center Hall 1,Men -68kg Quarterfinals; Women -57kg Quarterfinals; Men -68kg Semifinals; Women -57kg Semifinals,0,0
+2028-07-27,21:30,00:45,Taekwondo,TKW06,LA Convention Center Hall 1,Men -68kg Repechages; Women -57kg Repechages; Men -68kg Bronze Medal Contests; Women -57kg Bronze Medal Contests; Men -68kg Gold Medal Contest; Women -57kg Gold Medal Contest,2,4
+2028-07-27,13:00,18:30,Tennis,TEN38,Carson Courts,Women's Singles Bronze Medal Match; Women's Singles Gold Medal Match,1,1
+2028-07-27,20:30,02:00,Tennis,TEN39,Carson Courts,Men's Doubles Bronze Medal Match; Men's Doubles Gold Medal Match,1,1
+2028-07-27,13:00,15:30,Volleyball,VVO47,Honda Center,Women's Semifinals,0,0
+2028-07-27,18:00,20:30,Volleyball,VVO48,Honda Center,Women's Semifinals,0,0
+2028-07-27,16:10,21:00,Weightlifting,WLF05,Peacock Theater,Men's 85kg; Men's 95kg,2,0
+2028-07-27,22:50,01:00,Weightlifting,WLF06,Peacock Theater,Women's 77kg,1,0
+2028-07-27,13:00,15:30,Wrestling,WRE07,LA Convention Center Hall 2,MGR 67kg Repechage; MGR 87kg Repechage; WFS 57kg Repechage; MFS 57kg 1/8 Finals; MFS 86kg 1/8 Finals; WFS 62kg 1/8 Finals; MFS 57kg 1/4 Finals; MFS 86kg 1/4 Finals; WFS 62kg 1/4 Finals,0,0
+2028-07-27,21:00,00:30,Wrestling,WRE08,LA Convention Center Hall 2,MFS 57kg Semifinals; MFS 86kg Semifinals; WFS 62kg Semifinals; MGR 67kg Bronze Medal Match; MGR 67kg Final; MGR 87kg Bronze Medal Match; MGR 87kg Final; WFS 57kg Bronze Medal Match; WFS 57kg Final,3,6
+2028-07-28,11:30,13:15,Archery,ARC16,Carson Stadium,Recurve Women's Ind 1/8 Elimination Rnd,0,0
+2028-07-28,22:30,00:50,Archery,ARC17,Carson Stadium,Recurve Women's Individual Quarterfinals; Recurve Women's Individual Semifinals; Recurve Women's Ind Bronze Medal Match; Recurve Women's Ind Gold Medal Match,1,1
+2028-07-28,13:00,14:30,Artistic Swimming,SWA04,Long Beach Aquatics Center,Open Team Free Routine,0,0
+2028-07-28,19:00,21:30,Baseball/Softball,BSB28,OKC Softball Park,Softball Bronze Medal Game,0,1
+2028-07-28,18:00,20:00,Basketball,BKB40,Intuit Dome,Women's Bronze Medal Game,0,1
+2028-07-28,17:30,20:30,Beach Volleyball,VBV38,Allianz Beach Arena,Women's Bronze Medal Match; Women's Gold Medal Match,1,1
+2028-07-28,14:00,15:40,Boxing,BOX20,DTLA Arena,Women's 60kg - Semifinal; Men's 60kg - Semifinal; Men's +90kg - Final,1,2
+2028-07-28,20:00,21:40,Boxing,BOX21,DTLA Arena,Men's 65kg - Semifinal; Women's 75kg - Semifinal; Women's 51kg - Final,1,2
+2028-07-28,11:00,12:55,Climbing,CLB08,Long Beach Climbing Theater,Women's Boulder Final,1,0
+2028-07-28,15:45,17:00,Climbing,CLB09,Long Beach Climbing Theater,Men's Lead Final,1,0
+2028-07-28,11:00,14:30,Cricket,CKT27,Fairgrounds Cricket Stadium,Men's Bronze Medal Match,0,1
+2028-07-28,12:30,15:30,Cycling BMX Freestyle,BMF01,Valley Complex 1,Women's Park Qualification; Men's Park Qualification,0,0
+2028-07-28,11:00,13:20,Cycling Track,CTR06,Carson Velodrome,"Women's Sprint, Qualifying; Men's Sprint, Semifinals; Women's Sprint, 1/32 Finals; Women's Sprint, 1/32 Finals Repechages",0,0
+2028-07-28,15:00,17:15,Cycling Track,CTR07,Carson Velodrome,"Men's Sprint, Finals - Gold; Women's Madison, Final; Women's Sprint, 1/16 Finals; Women's Sprint, 1/16 Finals Repechages",2,0
+2028-07-28,18:00,19:15,Diving,DIV16,Rose Bowl Aquatics Center,Men's 10m Synchronised Final,1,0
+2028-07-28,10:00,14:00,Equestrian,EQU15,Santa Anita Park,Jumping Individual Qualification,0,0
+2028-07-28,15:00,18:00,Football,FBL56,San Diego Stadium,Women's Bronze Medal Match,0,1
+2028-07-28,20:00,23:00,Football,FBL57,Rose Bowl Stadium,Men's Gold Medal Match,1,0
+2028-07-28,11:00,20:00,Golf,GLF09,Riviera Country Club,Women's Round 3,0,0
+2028-07-28,11:30,13:30,Handball,HBL45,Long Beach Arena,Women's Bronze Medal Match,0,1
+2028-07-28,15:00,17:30,Handball,HBL46,Long Beach Arena,Women's Gold Medal Match,1,0
+2028-07-28,12:30,14:30,Hockey,HOC31,Carson Field,Men's Bronze Medal Match,0,1
+2028-07-28,23:00,01:30,Hockey,HOC32,Carson Field,Men's Gold Medal Match,1,0
+2028-07-28,13:30,17:00,Lacrosse,LAC09,Exposition Park Stadium,Men's Qualifying Round,0,0
+2028-07-28,20:30,00:00,Lacrosse,LAC10,Exposition Park Stadium,Women's Qualifying Round,0,0
+2028-07-28,15:00,17:45,Rhythmic Gymnastics,GRY03,Galen Center,Group All-Around Qualification,0,0
+2028-07-28,20:00,22:45,Rhythmic Gymnastics,GRY04,Galen Center,Individual All-Around Final,1,0
+2028-07-28,16:00,19:00,Sailing,SAL11,Port of Los Angeles,Men's Skiff Final Race 1; Men's Skiff Final Race 2; Women's Skiff Final Race 1; Women's Skiff Final Race 2,2,0
+2028-07-28,11:00,14:40,Sprint Paddle,PSP04,Marine Stadium,Women's Kayak Single 500m Semifinals; Women's Canoe Double 500m Semifinals; Men's Kayak Single 1000m Semifinals; Women's Kayak Single 500m Final C; Women's Kayak Single 500m Final B; Women's Canoe Double 500m Final B; Women's Kayak Single 500m Final A; Women's Canoe Double 500m Final A; Men's Kayak Single 1000m Final B; Men's Kayak Single 1000m Final A,3,0
+2028-07-28,11:30,13:30,Swimming,SWM13,2028 Stadium,Men's 100m Butterfly - Heats; Men's 50m Backstroke - Heats; Men's 800m Freestyle - Heats; Women's 50m Breaststroke - Heats; Mixed 4x100m Medley Relay - Heats,0,0
+2028-07-28,20:00,21:45,Swimming,SWM14,2028 Stadium,Men's 100m Butterfly Semifinals; Women's 200m Backstroke Final; Men's 200m Breaststroke Final; Women's 50m Breaststroke Semifinals; Men's 50m Backstroke Semifinals; Women's 200m Individual Medley Final; Men's 100m Freestyle Final,4,0
+2028-07-28,14:30,17:00,Table Tennis,TTE34,LA Convention Center Hall 3,Mixed Team Semifinals,0,0
+2028-07-28,22:00,00:30,Table Tennis,TTE35,LA Convention Center Hall 3,Mixed Team Semifinals,0,0
+2028-07-28,11:00,14:30,Taekwondo,TKW07,LA Convention Center Hall 1,Women -67kg Round of 16; Men -80kg Round of 16,0,0
+2028-07-28,17:00,20:00,Taekwondo,TKW08,LA Convention Center Hall 1,Women -67kg Quarterfinals; Men -80kg Quarterfinals; Women -67kg Semifinals; Men -80kg Semifinals,0,0
+2028-07-28,21:30,00:45,Taekwondo,TKW09,LA Convention Center Hall 1,Women -67kg Repechages; Men -80kg Repechages; Women -67kg Bronze Medal Contests; Men -80kg Bronze Medal Contests; Women -67kg Gold Medal Contest; Men -80kg Gold Medal Contest,2,4
+2028-07-28,13:00,18:30,Tennis,TEN40,Carson Courts,Men's Singles Bronze Medal Match; Men's Singles Gold Medal Match,1,1
+2028-07-28,20:30,02:00,Tennis,TEN41,Carson Courts,Women's Doubles Bronze Medal Match; Women's Doubles Gold Medal Match,1,1
+2028-07-28,22:30,01:00,Volleyball,VVO49,Honda Center,Men's Bronze Medal Match,0,1
+2028-07-28,18:50,21:00,Weightlifting,WLF07,Peacock Theater,Women's 86kg,1,0
+2028-07-28,22:50,01:00,Weightlifting,WLF08,Peacock Theater,Men's 110kg,1,0
+2028-07-28,13:00,15:30,Wrestling,WRE09,LA Convention Center Hall 2,MFS 57kg Repechage; MFS 86kg Repechage; WFS 62kg Repechage; MFS 125kg 1/8 Finals; MFS 74kg 1/8 Finals; WFS 68kg 1/8 Finals; MFS 125kg 1/4 Finals; MFS 74kg 1/4 Finals; WFS 68kg 1/4 Finals,0,0
+2028-07-28,21:00,00:30,Wrestling,WRE10,LA Convention Center Hall 2,MFS 74kg Semifinals; MFS 125kg Semifinals; WFS 68kg Semifinals; MFS 57kg Bronze Medal Match; MFS 57kg Final; MFS 86kg Bronze Medal Match; MFS 86kg Final; WFS 62kg Bronze Medal Match; WFS 62kg Final,3,6
+2028-07-29,12:45,14:30,Artistic Swimming,SWA05,Long Beach Aquatics Center,Open Team Acrobatic Routine,1,0
+2028-07-29,09:15,12:15,Athletics,ATH19,Venice Beach Boardwalk,Women's Marathon,1,0
+2028-07-29,09:00,11:45,Baseball/Softball,BSB29,OKC Softball Park,Softball Gold Medal Game,1,0
+2028-07-29,14:00,16:00,Basketball,BKB41,Intuit Dome,Men's Bronze Medal Game,0,1
+2028-07-29,18:00,20:15,Basketball,BKB42,Intuit Dome,Women's Gold Medal Game,1,0
+2028-07-29,21:00,00:00,Beach Volleyball,VBV39,Allianz Beach Arena,Men's Bronze Medal Match; Men's Gold Medal Match,1,1
+2028-07-29,14:00,15:30,Boxing,BOX22,DTLA Arena,Women's 57kg - Semifinal; Women's 65kg - Final; Men's 90kg - Final,2,1
+2028-07-29,20:00,22:00,Boxing,BOX23,DTLA Arena,Men's 60kg - Final; Men's 80kg - Final; Women's 54kg - Final; Women's 60kg - Final,4,0
+2028-07-29,11:30,12:45,Climbing,CLB10,Long Beach Climbing Theater,Women's Lead Final,1,0
+2028-07-29,11:00,15:00,Cricket,CKT28,Fairgrounds Cricket Stadium,Men's Gold Medal Match,1,0
+2028-07-29,12:30,15:50,Cycling BMX Freestyle,BMF02,Valley Complex 1,Women's Park Final; Men's Park Final,2,0
+2028-07-29,13:00,16:35,Cycling Track,CTR08,Carson Velodrome,"Women's Sprint, 1/8 Finals; Men's Keirin, First Round; Women's Sprint, 1/8 Finals Repechages; Men's Madison, Final; Women's Sprint, Quarterfinals; Men's Keirin, Repechages; Women's Sprint, Final for 5th-8th Places",1,0
+2028-07-29,11:00,13:00,Equestrian,EQU16,Santa Anita Park,Jumping Individual Final,1,0
+2028-07-29,14:30,17:30,Football,FBL58,Rose Bowl Stadium,Women's Gold Medal Match,1,0
+2028-07-29,11:00,20:30,Golf,GLF10,Riviera Country Club,Women's Round 4,1,0
+2028-07-29,12:30,14:30,Hockey,HOC33,Carson Field,Women's Bronze Medal Match,0,1
+2028-07-29,23:00,01:30,Hockey,HOC34,Carson Field,Women's Gold Medal Match,1,0
+2028-07-29,15:30,18:15,Lacrosse,LAC11,Exposition Park Stadium,Men's Bronze Medal Game; Men's Gold Medal Game,1,1
+2028-07-29,22:30,01:15,Lacrosse,LAC12,Exposition Park Stadium,Women's Bronze Medal Game; Women's Gold Medal Game,1,1
+2028-07-29,15:00,16:45,Rhythmic Gymnastics,GRY05,Galen Center,Group All-Around Final,1,0
+2028-07-29,11:00,14:55,Sprint Paddle,PSP05,Marine Stadium,Women's Canoe Single 200m Semifinals; Men's Canoe Double 500m Semifinals; Women's Kayak Four 500m Semifinals; Men's Kayak Four 500m Semifinals; Women's Canoe Single 200m Final B; Men's Canoe Double 500m Final B; Women's Canoe Single 200m Final A; Men's Canoe Double 500m Final A; Women's Kayak Four 500m Final A; Men's Kayak Four 500m Final A,4,0
+2028-07-29,11:30,13:30,Swimming,SWM15,2028 Stadium,Men's 4x100m Medley Relay - Heats; Women's 200m Butterfly - Heats; Women's 4x100m Medley Relay - Heats; Women's 50m Freestyle - Heats; Women's 800m Freestyle - Heats,0,0
+2028-07-29,20:00,22:15,Swimming,SWM16,2028 Stadium,Women's 50m Freestyle Semifinals; Men's 100m Butterfly Final; Men's 50m Backstroke Final; Women's 50m Breaststroke Final; Men's 800m Freestyle Final; Women's 200m Butterfly Semifinals; Mixed 4x100m Medley Relay Final,5,0
+2028-07-29,14:30,17:00,Table Tennis,TTE36,LA Convention Center Hall 3,Mixed Team Bronze Medal Team Match,0,1
+2028-07-29,22:00,00:45,Table Tennis,TTE37,LA Convention Center Hall 3,Mixed Team Gold Medal Match,1,0
+2028-07-29,11:00,14:30,Taekwondo,TKW10,LA Convention Center Hall 1,Men +80kg Round of 16; Women +67kg Round of 16,0,0
+2028-07-29,17:00,20:00,Taekwondo,TKW11,LA Convention Center Hall 1,Men +80kg Quarterfinals; Women +67kg Quarterfinals; Men +80kg Semifinals; Women +67kg Semifinals,0,0
+2028-07-29,21:30,00:45,Taekwondo,TKW12,LA Convention Center Hall 1,Men +80kg Repechages; Women +67kg Repechages; Men +80kg Bronze Medal Contests; Women +67kg Bronze Medal Contests; Men +80kg Gold Medal Contest; Women +67kg Gold Medal Contest,2,4
+2028-07-29,12:00,15:15,Volleyball,VVO50,Honda Center,Men's Gold Medal Match,1,0
+2028-07-29,16:45,19:15,Volleyball,VVO51,Honda Center,Women's Bronze Medal Match,0,1
+2028-07-29,18:50,21:00,Weightlifting,WLF09,Peacock Theater,Men's +110kg,1,0
+2028-07-29,22:50,01:00,Weightlifting,WLF10,Peacock Theater,Women's +86kg,1,0
+2028-07-29,13:00,15:30,Wrestling,WRE11,LA Convention Center Hall 2,MFS 125kg Repechage; MFS 74kg Repechage; WFS 68kg Repechage; MFS 65kg 1/8 Finals; MFS 97kg 1/8 Finals; WFS 76kg 1/8 Finals; MFS 65kg 1/4 Finals; MFS 97kg 1/4 Finals; WFS 76kg 1/4 Finals,0,0
+2028-07-29,21:00,00:30,Wrestling,WRE12,LA Convention Center Hall 2,MFS 65kg Semifinals; MFS 97kg Semifinals; WFS 76kg Semifinals; MFS 74kg Bronze Medal Match; MFS 74kg Final; MFS 125kg Bronze Medal Match; MFS 125kg Final; WFS 68kg Bronze Medal Match; WFS 68kg Final,3,6
+2028-07-30,09:15,12:15,Athletics,ATH20,Venice Beach Boardwalk,Men's Marathon,1,0
+2028-07-30,14:45,17:00,Basketball,BKB43,Intuit Dome,Men's Gold Medal Game,1,0
+2028-07-30,14:00,16:00,Boxing,BOX24,DTLA Arena,Women's 57kg - Final; Women's 75kg - Final; Men's 65kg - Final; Men's 70kg - Final,4,0
+2028-07-30,19:00,,Ceremonies,CER02,LA Memorial Coliseum,Closing Ceremony,0,0
+2028-07-30,10:45,14:35,Cycling Track,CTR09,Carson Velodrome,"Women's Omnium, Scratch Race 1/4; Women's Sprint, Semifinals; Men's Keirin, Quarterfinals; Women's Omnium, Tempo Race 2/4; Men's Keirin, Semifinals; Women's Sprint, Finals - Gold; Women's Omnium, Elimination Race 3/4; Men's Keirin, Final for places 7-12; Men's Keirin, Final for Gold; Women's Omnium, Points Race 4/4",3,0
+2028-07-30,17:00,18:45,Swimming,SWM17,2028 Stadium,Women's 50m Freestyle Final; Women's 200m Butterfly Final; Women's 800m Freestyle Final; Men's 4x100m Medley Relay Final; Women's 4x100m Medley Relay Final,5,0
+2028-07-30,12:00,15:15,Volleyball,VVO52,Honda Center,Women's Gold Medal Match,1,0
+2028-07-30,13:00,16:15,Wrestling,WRE13,LA Convention Center Hall 2,MFS 65kg Repechage; MFS 97kg Repechage; WFS 76kg Repechage; MFS 65kg Bronze Medal Match; MFS 65kg Final; MFS 97kg Bronze Medal Match; MFS 97kg Final; WFS 76kg Bronze Medal Match; WFS 76kg Final,3,6

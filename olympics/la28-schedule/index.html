@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LA28 Olympic Games schedule</title>
+<meta name="claude:search" content="A schedule of every session at the LA28 Olympic Games, July 10 to 30, 2028, in Central Time. A sport-by-day grid shows where gold medals are decided, a day view lists each session in newspaper agate style, and a session finder filters by group, round, day and session code. Includes a spreadsheet and printable agate PDFs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Old+Standard+TT:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141414;--paper:#f7f4ec;--soft:#6b6559;--rule:#c9c2b0;--hl:#e9e3d3}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:"Roboto Condensed","Arial Narrow",Arial,sans-serif;font-size:14px;line-height:1.35;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 60px}
+a{color:inherit}
+header{border-bottom:4px double var(--ink);padding-bottom:10px}
+header .home{font-size:12.5px;text-decoration:none;color:var(--soft)}
+header .home:hover{text-decoration:underline}
+h1{font-family:"Old Standard TT",Georgia,serif;font-weight:700;font-size:clamp(30px,5vw,48px);line-height:1.04;margin:4px 0 0}
+.dek{margin:8px 0 0;font-size:16px;max-width:66ch}
+.dek b{font-variant-numeric:tabular-nums}
+.bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:10px;border-bottom:1px solid var(--ink)}
+.tabs{display:flex;gap:2px}
+.tabs button{font:inherit;font-size:15px;font-weight:700;background:none;border:0;border-bottom:3px solid transparent;color:var(--soft);padding:8px 12px 6px;cursor:pointer;margin-bottom:-1px;min-height:44px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.tabs button:focus-visible,.dl:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.dl{font-size:13.5px;padding:6px 12px;border:1px solid var(--ink);border-radius:3px;text-decoration:none;margin-bottom:6px;display:inline-flex;align-items:center;min-height:36px}
+.dls{display:flex;gap:6px;flex-wrap:wrap}
+.dl:hover{background:var(--ink);color:var(--paper)}
+h2{font-size:15px;font-weight:700;margin:0;padding:4px 0 3px;border-bottom:1px solid var(--ink)}
+.sec{margin-top:20px}
+.load{color:var(--soft);padding:20px 0}
+
+/* grid */
+.gw{overflow-x:auto;margin-top:4px}
+.grid{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;min-width:780px}
+.grid th,.grid td{padding:0;text-align:center;font-weight:400}
+.grid thead th{font-size:12px;color:var(--soft);line-height:1.1;padding:4px 0 5px;border-bottom:1px solid var(--ink);min-width:28px}
+.grid thead th b{display:block;color:var(--ink);font-size:14px}
+.grid thead button{all:unset;cursor:pointer;display:block;width:100%;padding:1px 0}
+.grid thead button:focus-visible,.cell:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.grid .sp{text-align:left;white-space:nowrap;padding-right:10px;position:sticky;left:0;background:var(--paper);z-index:1}
+.grid tbody tr{border-bottom:1px solid var(--rule)}
+.grid .tot{padding-left:8px;text-align:right;min-width:36px}
+.grid .sel{background:var(--hl)}
+.grid .sp.sel{background:var(--paper)}
+.cell{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;width:100%;height:22px}
+.on{display:inline-block;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--ink)}
+.g{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 3px;border-radius:2px;background:var(--ink);color:var(--paper);font-size:11.5px;font-weight:700;font-style:normal}
+.grid tfoot td,.grid tfoot th{padding:4px 0}
+.grid tfoot tr:first-child>*{border-top:1px solid var(--ink)}
+.grid tfoot th.sp{font-weight:700}
+.grid tfoot .sub>*{color:var(--soft);font-size:12.5px}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--soft);margin-top:6px}
+.key span{display:inline-flex;align-items:center;gap:5px}
+
+/* day */
+.dayhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding:4px 0}
+.dayhead h2{border:0;padding:0;font-family:"Old Standard TT",Georgia,serif;font-size:clamp(22px,3vw,30px);line-height:1.1}
+.daysub{font-size:13.5px;color:var(--soft);margin-top:2px}
+.step{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.step .dl{margin:0;min-height:40px}
+.step button{font:inherit;font-size:13.5px;padding:6px 12px;min-height:40px;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:3px;cursor:pointer}
+.step button:disabled{opacity:.35;cursor:default}
+.prog{column-width:290px;column-gap:24px;column-rule:1px solid var(--rule);margin-top:10px}
+.blk{break-inside:avoid;margin:0 0 12px}
+.blk h3{font-size:13.5px;font-weight:700;margin:0 0 2px;padding-bottom:1px;border-bottom:1px solid var(--ink)}
+.ln{display:grid;grid-template-columns:8.8em minmax(0,1fr) auto;gap:0 8px;padding:2px 0;border-bottom:1px dotted var(--rule);font-variant-numeric:tabular-nums}
+.ln:last-child{border-bottom:0}
+.ln .t{white-space:nowrap}
+.ven{display:block;color:var(--soft);font-size:12.5px}
+
+/* finder */
+.sf{font-family:Inter,system-ui,sans-serif;font-size:13px;margin-top:16px}
+.sf h2{font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:600;border:0;padding:0}
+.sf .sub{color:var(--soft);margin:2px 0 12px}
+.lab{display:block;font-size:11.5px;letter-spacing:.06em;margin:10px 0 5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:34px;border-radius:999px;border:1.5px solid var(--c,#9a948a);background:transparent;color:var(--c,var(--soft));cursor:pointer}
+.chip .n{font-size:11px;padding:0 5px;border-radius:999px;background:var(--hl);color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--c,#6b6559);border-color:var(--c,#6b6559);color:#fff}
+.chip[aria-pressed=true] .n{background:rgba(255,255,255,.3);color:#fff}
+.chip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.row input,.row select{font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--rule);border-radius:6px;background:#fff;color:var(--ink);min-height:40px}
+.row input{width:min(320px,100%)}
+.count{margin-left:auto}
+.tw{max-height:640px;overflow:auto;margin-top:8px;border-top:1px solid var(--rule)}
+.st{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.st th{position:sticky;top:0;background:var(--paper);text-align:left;font-weight:600;padding:8px 10px;white-space:nowrap;border-bottom:1px solid var(--rule);z-index:1}
+.st td{padding:6px 10px;border-bottom:1px solid #e3ddcd;vertical-align:top}
+.st .nw{white-space:nowrap}
+.st .code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;white-space:nowrap}
+.st .dn{text-align:right}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c,#9a948a);margin-right:6px;vertical-align:1px}
+.pill{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:999px;border:1px solid var(--rule);white-space:nowrap}
+.pill.f{border-color:var(--ink);font-weight:600}
+.empty{color:var(--soft);padding:14px 10px}
+footer{margin-top:30px;border-top:4px double var(--ink);padding-top:8px;font-size:12.5px;color:var(--soft)}
+@media(max-width:700px){.st .hm{display:none}.count{margin-left:0}.ln{grid-template-columns:7.8em minmax(0,1fr) auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" href="/">nicholasncarr.com</a>
+    <h1>LA28 Olympic Games schedule</h1>
+    <p class="dek" id="dek">Loading the schedule…</p>
+  </header>
+
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-schedule" aria-controls="schedule" aria-selected="true">Schedule</button>
+      <button type="button" role="tab" id="tab-finder" aria-controls="finder" aria-selected="false" tabindex="-1">Session finder</button>
+    </div>
+    <div class="dls"><a class="dl" href="pdf/la28-agate-grid.pdf">Grid agate (PDF)</a><a class="dl" href="la28-schedule.xlsx">Spreadsheet (.xlsx)</a></div>
+  </div>
+
+  <div id="schedule" role="tabpanel" aria-labelledby="tab-schedule">
+    <section class="sec" id="grid-sec">
+      <h2>Competition schedule</h2>
+      <div class="gw">
+        <table class="grid" aria-label="Competition schedule by sport and day. Pick a day to see its sessions.">
+          <thead id="ghead"></thead><tbody id="gbody"></tbody><tfoot id="gfoot"></tfoot>
+        </table>
+      </div>
+      <div class="key"><span><i class="on"></i>Competition</span><span><i class="g">3</i>Gold-medal events that day</span></div>
+    </section>
+
+    <section class="sec" id="day">
+      <div class="dayhead">
+        <div><h2 id="dayname">&nbsp;</h2><div class="daysub" id="daysub"></div></div>
+        <div class="step"><a class="dl" id="daypdf" href="#">Day agate (PDF)</a><button type="button" id="prev">Previous day</button><button type="button" id="next">Next day</button></div>
+      </div>
+      <div class="prog" id="prog"><p class="load">Loading…</p></div>
+    </section>
+  </div>
+
+  <section id="finder" class="sf" role="tabpanel" aria-labelledby="tab-finder" hidden>
+    <h2>LA28 Olympic Games search</h2>
+    <p class="sub">Use the session code for the fastest search on the official ticketing site.</p>
+    <span class="lab" id="glab">GROUP</span>
+    <div class="chips" role="group" aria-labelledby="glab" id="groups"></div>
+    <span class="lab" id="tlab">SESSION TYPE</span>
+    <div class="chips" role="group" aria-labelledby="tlab" id="types"></div>
+    <div class="row">
+      <input type="search" id="q" placeholder="Search sport, event, venue or code" aria-label="Search sessions">
+      <select id="dayf" aria-label="Day"><option value="">All days</option></select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="tw">
+      <table class="st">
+        <thead><tr><th>Sport</th><th>Venue</th><th>Code</th><th>Date</th><th class="hm">Day</th><th class="hm">Type</th><th>Description</th><th>Start</th><th class="hm">End</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>From the olympics.com LA28 schedule, read Dec. 24, 2026. All times Central.</footer>
+</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DOW = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const dObj = s => new Date(Date.UTC(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10)));
+const fLong = s => { const d = dObj(s); return DOW[d.getUTCDay()] + ', ' + MON[d.getUTCMonth()] + ' ' + d.getUTCDate(); };
+const fShort = s => { const d = dObj(s); return DOW[d.getUTCDay()].slice(0,3) + ', ' + MON[d.getUTCMonth()].slice(0,3) + ' ' + d.getUTCDate(); };
+const fmt = n => n.toLocaleString('en-US');
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const byName = (a, b) => (a === 'Ceremonies' ? -1 : b === 'Ceremonies' ? 1 : a.localeCompare(b));
+
+function ap(hm) {
+  const [h, m] = hm.split(':').map(Number);
+  if (h === 12 && m === 0) return 'Noon';
+  if (h % 24 === 0 && m === 0) return 'Midnight';
+  return { t: (h % 12 || 12) + (m ? ':' + String(m).padStart(2, '0') : ''), m: h % 24 < 12 ? 'a.m.' : 'p.m.' };
+}
+const one = hm => { const a = ap(hm); return typeof a === 'string' ? a : a.t + ' ' + a.m; };
+function range(s, e) {
+  if (!e) return one(s);
+  const a = ap(s), b = ap(e);
+  const as = typeof a === 'string' ? a : a.t + (typeof b !== 'string' && a.m === b.m ? '' : ' ' + a.m);
+  return as + '\u2013' + one(e);
+}
+const goldBox = n => el('i', 'g', String(n));
+
+let S = [], DAYS = [], sel = null;
+
+/* ---------- schedule ---------- */
+function drawGrid() {
+  const by = new Map(), sp = new Map();
+  S.forEach(r => {
+    const k = r.sport + '|' + r.date, c = by.get(k) || { n: 0, g: 0 }; c.n++; c.g += r.gold; by.set(k, c);
+    sp.set(r.sport, (sp.get(r.sport) || 0) + r.gold);
+  });
+  const sports = [...sp.keys()].sort(byName);
+
+  const tr = el('tr'); const th0 = el('th', 'sp', 'July'); th0.scope = 'col'; tr.append(th0);
+  DAYS.forEach(d => {
+    const th = el('th', d.date === sel ? 'sel' : ''); th.scope = 'col';
+    const b = el('button'); b.type = 'button'; b.setAttribute('aria-label', fLong(d.date)); b.setAttribute('aria-pressed', d.date === sel);
+    b.append(fShort(d.date).slice(0, 3), el('b', null, String(+d.date.slice(8))));
+    b.onclick = () => pick(d.date); th.append(b); tr.append(th);
+  });
+  const tt = el('th', 'tot', 'Golds'); tt.scope = 'col'; tr.append(tt);
+  $('ghead').replaceChildren(tr);
+
+  $('gbody').replaceChildren(...sports.map(s => {
+    const tr = el('tr'); const th = el('th', 'sp', s); th.scope = 'row'; tr.append(th);
+    DAYS.forEach(d => {
+      const td = el('td', d.date === sel ? 'sel' : ''), c = by.get(s + '|' + d.date);
+      if (c) {
+        const b = el('button', 'cell'); b.type = 'button';
+        b.setAttribute('aria-label', `${s}, ${fLong(d.date)}: ${c.n} session${c.n > 1 ? 's' : ''}${c.g ? `, ${c.g} gold-medal event${c.g > 1 ? 's' : ''}` : ''}`);
+        b.append(c.g ? goldBox(c.g) : el('i', 'on')); b.onclick = () => pick(d.date); td.append(b);
+      }
+      tr.append(td);
+    });
+    tr.append(el('td', 'tot', sp.get(s) ? String(sp.get(s)) : '')); return tr;
+  }));
+
+  const total = f => DAYS.reduce((a, d) => a + d[f], 0);
+  const frow = (label, f, cls) => {
+    const tr = el('tr', cls); const th = el('th', 'sp', label); th.scope = 'row'; tr.append(th);
+    DAYS.forEach(d => tr.append(el('td', d.date === sel ? 'sel' : '', d[f] ? String(d[f]) : '')));
+    tr.append(el('td', 'tot', fmt(total(f)))); return tr;
+  };
+  $('gfoot').replaceChildren(frow('Gold-medal events', 'golds', ''), frow('Sessions', 'sessions', 'sub'));
+}
+
+function drawDay() {
+  const d = DAYS.find(x => x.date === sel); if (!d) return;
+  $('dayname').textContent = fLong(sel);
+  $('daysub').textContent = `${d.sessions} session${d.sessions > 1 ? 's' : ''}` + (d.golds ? `, ${d.golds} gold-medal event${d.golds > 1 ? 's' : ''}` : '');
+  const groups = new Map();
+  S.filter(r => r.date === sel).forEach(r => { if (!groups.has(r.sport)) groups.set(r.sport, []); groups.get(r.sport).push(r); });
+  $('prog').replaceChildren(...[...groups.keys()].sort(byName).map(sp => {
+    const blk = el('div', 'blk'); blk.append(el('h3', null, sp));
+    groups.get(sp).sort((a, b) => a.start.localeCompare(b.start) || a.code.localeCompare(b.code)).forEach(r => {
+      const ln = el('div', 'ln'), ev = el('span', null, r.event);
+      if (r.venue) ev.append(el('span', 'ven', r.venue));
+      const g = el('span'); if (r.gold) g.append(goldBox(r.gold));
+      ln.append(el('span', 't', range(r.start, r.end)), ev, g); blk.append(ln);
+    });
+    return blk;
+  }));
+  const i = DAYS.findIndex(x => x.date === sel);
+  $('daypdf').href = 'pdf/la28-agate-jul-' + sel.slice(8) + '.pdf';
+  $('prev').disabled = i <= 0; $('next').disabled = i >= DAYS.length - 1;
+}
+
+function pick(date) { sel = date; drawGrid(); drawDay(); }
+$('prev').onclick = () => { const i = DAYS.findIndex(x => x.date === sel); if (i > 0) pick(DAYS[i - 1].date); };
+$('next').onclick = () => { const i = DAYS.findIndex(x => x.date === sel); if (i < DAYS.length - 1) pick(DAYS[i + 1].date); };
+
+/* ---------- session finder ---------- */
+const GROUPS = [
+  { name: 'Headliners', c: '#a8740f', sports: ['Athletics','Swimming','Artistic Gymnastics','Basketball','Football','Volleyball','Beach Volleyball','Tennis','Diving','Baseball/Softball'] },
+  { name: 'Aquatics', c: '#2f7fc4', sports: ['Swimming','Diving','Artistic Swimming','Water Polo','Open Water Swimming'] },
+  { name: 'Combat', c: '#c4453c', sports: ['Boxing','Fencing','Judo','Taekwondo','Wrestling'] },
+  { name: 'Team Sports', c: '#178a6e', sports: ['3x3 Basketball','Basketball','Baseball/Softball','Beach Volleyball','Cricket','Flag Football','Football','Handball','Hockey','Lacrosse','Rugby Sevens','Volleyball','Water Polo'] },
+  { name: 'Individual', c: '#6a55c8', sports: null },
+  { name: 'Ceremonies', c: '#8c6418', sports: ['Ceremonies'] }
+];
+const grouped = new Set(GROUPS.filter(g => g.sports && g.name !== 'Headliners').flatMap(g => g.sports));
+const inGroup = (g, s) => g.sports ? g.sports.includes(s) : !grouped.has(s);
+const colorOf = s => (['Ceremonies','Combat','Aquatics','Team Sports','Individual'].map(n => GROUPS.find(g => g.name === n)).find(g => inGroup(g, s)) || {}).c;
+const TYPES = ['All types','Preliminary','Quarterfinal','Semifinal','Bronze','Final'];
+function stype(r) {
+  if (r.sport === 'Ceremonies') return 'Ceremony';
+  if (r.gold) return 'Final';
+  if (r.bronze) return 'Bronze';
+  const e = r.event.toLowerCase();
+  return e.includes('semi') ? 'Semifinal' : e.includes('quarter') ? 'Quarterfinal' : 'Preliminary';
+}
+const dayNum = s => Math.round((dObj(s) - dObj('2028-07-14')) / 864e5);
+const F = { groups: [], type: 'All types', q: '', day: '' };
+
+function drawChips() {
+  const sports = [...new Set(S.map(r => r.sport))];
+  $('groups').replaceChildren(...GROUPS.map(g => {
+    const b = el('button', 'chip'); b.type = 'button'; b.style.setProperty('--c', g.c);
+    const n = sports.filter(s => inGroup(g, s)).length;
+    b.setAttribute('aria-pressed', F.groups.includes(g.name)); b.setAttribute('aria-label', `${g.name}, ${n} sport${n > 1 ? 's' : ''}`);
+    b.append(g.name, el('span', 'n', String(n)));
+    b.onclick = () => { const i = F.groups.indexOf(g.name); i >= 0 ? F.groups.splice(i, 1) : F.groups.push(g.name); drawChips(); drawRows(); };
+    return b;
+  }));
+  $('types').replaceChildren(...TYPES.map(t => {
+    const b = el('button', 'chip', t); b.type = 'button'; b.setAttribute('aria-pressed', F.type === t);
+    b.onclick = () => { F.type = t; drawChips(); drawRows(); }; return b;
+  }));
+}
+function drawRows() {
+  const q = F.q.trim().toLowerCase();
+  const rows = S.filter(r =>
+    (!F.groups.length || F.groups.some(n => inGroup(GROUPS.find(g => g.name === n), r.sport))) &&
+    (F.type === 'All types' || stype(r) === F.type) &&
+    (!F.day || r.date === F.day) &&
+    (!q || (r.sport + ' ' + r.event + ' ' + r.venue + ' ' + r.code).toLowerCase().includes(q)));
+  $('count').textContent = `${fmt(rows.length)} session${rows.length === 1 ? '' : 's'} shown`;
+  if (!rows.length) { const tr = el('tr'), td = el('td', 'empty', 'No sessions match. Clear a filter or the search to see more.'); td.colSpan = 9; tr.append(td); $('rows').replaceChildren(tr); return; }
+  $('rows').replaceChildren(...rows.map(r => {
+    const tr = el('tr'), td = (t, c) => { const x = el('td', c, t); tr.append(x); return x; };
+    const c1 = td(null, 'nw'), dot = el('i', 'dot'); dot.style.setProperty('--c', colorOf(r.sport)); c1.append(dot, r.sport);
+    td(r.venue || 'TBD', 'nw'); td(r.code, 'code'); td(fShort(r.date), 'nw'); td(String(dayNum(r.date)), 'dn hm');
+    const t = stype(r); td(null, 'hm').append(el('span', 'pill' + (t === 'Final' ? ' f' : ''), t));
+    td(r.event); td(one(r.start), 'nw'); td(r.end ? one(r.end) : '', 'nw hm');
+    return tr;
+  }));
+}
+$('q').addEventListener('input', e => { F.q = e.target.value; drawRows(); });
+$('dayf').addEventListener('change', e => { F.day = e.target.value; drawRows(); });
+
+/* ---------- tabs ---------- */
+const tabs = [...document.querySelectorAll('[role=tab]')];
+function show(name, push) {
+  tabs.forEach(t => { const on = t.getAttribute('aria-controls') === name; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; });
+  $('schedule').hidden = name !== 'schedule'; $('finder').hidden = name !== 'finder';
+  if (push) history.replaceState(null, '', name === 'finder' ? '#finder' : location.pathname);
+}
+tabs.forEach(t => {
+  t.onclick = () => show(t.getAttribute('aria-controls'), true);
+  t.onkeydown = e => { if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return; const n = tabs[(tabs.indexOf(t) + 1) % tabs.length]; n.focus(); show(n.getAttribute('aria-controls'), true); };
+});
+addEventListener('hashchange', () => show(location.hash === '#finder' ? 'finder' : 'schedule'));
+show(location.hash === '#finder' ? 'finder' : 'schedule');
+
+/* ---------- load ---------- */
+fetch('sessions.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+  S = data.map(([date, start, end, sport, code, venue, event, gold, bronze]) => ({ date, start, end, sport, code, venue, event, gold, bronze }));
+  const m = new Map();
+  S.forEach(r => { const d = m.get(r.date) || { date: r.date, sessions: 0, golds: 0 }; d.sessions++; d.golds += r.gold; m.set(r.date, d); });
+  DAYS = [...m.values()].sort((a, b) => a.date.localeCompare(b.date));
+  const peak = DAYS.reduce((a, b) => (b.golds > a.golds ? b : a));
+  const nSports = new Set(S.filter(r => r.sport !== 'Ceremonies').map(r => r.sport)).size;
+  const golds = DAYS.reduce((a, d) => a + d.golds, 0);
+  $('dek').replaceChildren(el('b', null, fmt(S.length)), ' sessions in ', el('b', null, String(nSports)), ' sports from ',
+    el('b', null, fLong(DAYS[0].date)), ', to ', el('b', null, fLong(DAYS[DAYS.length - 1].date)), ', with ', el('b', null, String(golds)),
+    ' gold-medal events. The biggest medal day is ', el('b', null, fLong(peak.date)), ', with ', el('b', null, String(peak.golds)), '.');
+  DAYS.forEach(d => $('dayf').append(new Option(fLong(d.date), d.date)));
+  pick(peak.date); drawChips(); drawRows();
+}).catch(() => {
+  $('dek').textContent = 'The schedule could not load. Reload the page to try again.';
+  $('prog').replaceChildren();
+});
+}
+</script>
+</body>
+</html>
