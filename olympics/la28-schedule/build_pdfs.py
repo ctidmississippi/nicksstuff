@@ -32,22 +32,27 @@ h1{font-family:"WSJ";font-weight:700;font-size:30pt;line-height:1;margin:2pt 0 2
 .dl span{font-weight:400}
 .cols{column-count:%(nc)s;column-gap:8pt;column-rule:0.5pt solid #b9b5ab;margin-top:5pt}
 h3.tm{font-family:"RC";font-weight:700;font-size:%(fs)spt;margin:2pt 0 0.5pt;border-bottom:0.5pt solid #161616;break-after:avoid}
-p{margin:0;padding:0.3pt 0 0.3pt 6pt;text-indent:-6pt;border-bottom:0.4pt dotted #b9b5ab;break-inside:avoid}
+p{margin:0;padding:0.3pt 0 0.3pt 4.5em;text-indent:-4.5em;border-bottom:0.4pt dotted #b9b5ab;break-inside:avoid}
+.t{display:inline-block;width:4.5em;text-indent:0;font-variant-numeric:tabular-nums}
 .sp{font-weight:700;font-size:.87em;letter-spacing:.03em;text-transform:uppercase}
 .v{font-style:italic;color:#363533}
 .gm{font-style:italic}
 """
 
 def day_page(date, fs, lh, nc):
-    rs = sorted([r for r in rows if r["date"] == date], key=lambda r: (r["start"], r["sport"], r["session"]))
-    body, cur = [], None
-    for r in rs:
-        if r["start"] != cur:
-            body.append(f'<h3 class="tm">{ap(r["start"])}</h3>'); cur = r["start"]
-        end = f' to {ap(r["end"])}' if r["end"] else ""
-        g = f' <span class="gm">({r["g"]} gold{"s" if r["g"] > 1 else ""})</span>' if r["g"] else ""
-        ven = f', <span class="v">{E(r["venue"])}</span>' if r["venue"] else ""
-        body.append(f'<p><span class="sp">{E(r["sport"])}</span> {E(r["event"])}{ven}{end}.{g}</p>')
+    rs = [r for r in rows if r["date"] == date]
+    groups = collections.OrderedDict()
+    for r in sorted(rs, key=lambda r: (r["sport"] != "Ceremonies", r["sport"], r["start"], r["session"])):
+        groups.setdefault(r["sport"], []).append(r)
+    body = []
+    for sport, items in groups.items():
+        body.append(f'<h3 class="tm">{E(sport)}</h3>')
+        prev = None
+        for r in items:
+            t = ap(r["start"]) if r["start"] != prev else ""; prev = r["start"]
+            g = f' <span class="gm">({r["g"]} gold{"s" if r["g"] > 1 else ""})</span>' if r["g"] else ""
+            ven = f', <span class="v">{E(r["venue"])}</span>' if r["venue"] else ""
+            body.append(f'<p><span class="t">{t}</span>{E(r["event"])}{ven}{g}</p>')
     n = len(rs); golds = sum(r["g"] for r in rs); day = (dt.date.fromisoformat(date) - OPEN).days
     right = f'{n} sessions' + (f' <span>|</span> {golds} gold-medal events' if golds else "")
     left = f'Day {day}' if day >= 1 else ('Opening Ceremony day' if day == 0 else 'Before the Opening Ceremony')
@@ -104,12 +109,11 @@ def gold_page(fs, lh, nc, lo, hi):
         rs = sorted([r for r in rows if r["date"] == d and r["g"]], key=lambda r: (r["start"], r["sport"], r["session"]))
         n = sum(r["g"] for r in rs); total += n
         body.append(f'<h2 class="day">{E(dap(d))} <span>{n}</span></h2>')
-        cur = None
+        prev = None
         for r in rs:
-            if r["start"] != cur:
-                body.append(f'<h3 class="tm">{ap(r["start"])}</h3>'); cur = r["start"]
+            t = ap(r["start"]) if r["start"] != prev else ""; prev = r["start"]
             ev = "; ".join(E(name(r["sport"], u)) for u in pick(r["sport"], r["event"], r["g"]))
-            body.append(f'<p><span class="sp">{E(r["sport"])}</span> {ev}</p>')
+            body.append(f'<p><span class="t">{t}</span><span class="sp">{E(r["sport"])}</span> {ev}</p>')
     css = CSS % dict(fs=fs, lh=lh, nc=nc) + """
 h2.day{font:900 1em "LF";letter-spacing:.06em;text-transform:uppercase;border-top:1.5pt solid #161616;border-bottom:0.5pt solid #161616;margin:4pt 0 1.5pt;padding:1pt 0;break-after:avoid;display:flex;justify-content:space-between}
 h2.day span{font-weight:400}
