@@ -37,6 +37,8 @@ p{margin:0;padding:0.3pt 0 0.3pt 4.5em;text-indent:-4.5em;border-bottom:0.4pt do
 .sp{font-weight:700;font-size:.87em;letter-spacing:.03em;text-transform:uppercase}
 .v{font-style:italic;color:#363533}
 .gm{font-style:italic}
+p.fin{font-weight:700}
+p.fin .v{color:#161616}
 """
 
 def day_page(date, fs, lh, nc):
@@ -52,7 +54,8 @@ def day_page(date, fs, lh, nc):
             t = ap(r["start"]) if r["start"] != prev else ""; prev = r["start"]
             g = f' <span class="gm">({r["g"]} gold{"s" if r["g"] > 1 else ""})</span>' if r["g"] else ""
             ven = f', <span class="v">{E(r["venue"])}</span>' if r["venue"] else ""
-            body.append(f'<p><span class="t">{t}</span>{E(r["event"])}{ven}{g}</p>')
+            cls = ' class="fin"' if r["g"] else ""
+            body.append(f'<p{cls}><span class="t">{t}</span>{E(r["event"])}{ven}{g}</p>')
     n = len(rs); golds = sum(r["g"] for r in rs); day = (dt.date.fromisoformat(date) - OPEN).days
     right = f'{n} sessions' + (f' <span>|</span> {golds} gold-medal events' if golds else "")
     left = f'Day {day}' if day >= 1 else ('Opening Ceremony day' if day == 0 else 'Before the Opening Ceremony')
