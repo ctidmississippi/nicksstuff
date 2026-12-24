@@ -1,7 +1,13 @@
-# Winter Agate refresh · Dec. 23, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 24, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
+  sub('Slalom · Madonna di Campiglio, Italy · Wed., Dec. 23 (night)'),
+  row('1. Paco Rassat, France (third career win; first podium of the season)', 'winner', H),
+  row('2. Lucas Pinheiro Braathen, Brazil', '+0.43'),
+  row('3. Tanguy Nef, Switzerland (sixth after run one)', '+1.05'),
+  row('4. Clément Noël, France (0.04 out of third) · 8. Fabian Ax Swartz, Sweden · 12. Oscar Andreas Sandvik, Norway · 13. Antoine Azzolin, France', ''),
+  nt('Rassat, bib 6, led after the first run and started last in the second. Pinheiro Braathen, who was denied a seventh win this season, said he “didn’t have the guts” on the second run; it was his eighth podium in 11 technical races. He leads the overall standings by 272 points over Marco Odermatt and the slalom standings by 82 over Noël. Loïc Meillard skied out of the second run while in position to take the lead. Winning time, top American and the full top 10 were not in the reports available. Next: Bormio downhill Mon., Dec. 28 and super-G Tue., Dec. 29.'),
   sub('Slalom · Alta Badia, Italy · Mon., Dec. 21 (night)'),
   row('1. Loïc Meillard, Switzerland (first win of the season)', '1:42.65', H),
   row('2. Clément Noël, France', '+0.48'),
@@ -121,7 +127,6 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
   sub('Men'),
   row('Val Gardena · super-G (Dec. 18)', 'cancelled; no make-up date announced'),
   row('Val Gardena · downhill (Dec. 19)', 'cancelled; no make-up date announced'),
-  row('Madonna di Campiglio, Italy · slalom', 'Wed., Dec. 23'),
   sub('Women'),
   row('St. Moritz, Switzerland · second super-G (Dec. 19)', 'cancelled; no make-up date announced'),
   row('St. Moritz, Switzerland · giant slalom (Dec. 20)', 'cancelled; no make-up date announced'),
@@ -540,7 +545,7 @@ hockey = block('Hockey', [
   row('United States 5, Latvia 0 · Red Deer, Alta. · Cullen Potter scored twice; Sean Barnhill, Ethan Wyttenbach and Teddy Mutryn also scored', 'Mon., Dec. 21', H),
   row('Canada 3, Sweden 2 · Edmonton · Brady Martin and Mathis Preston scored power-play goals 14 seconds apart in the second period; Tommy Lafreniere also scored. Canada opens the tournament vs. Switzerland Sat., Dec. 26', 'Tue., Dec. 22', H),
   row('Canada 5, Sweden 2 · Red Deer, Alta. · Caleb Desnoyers 2; Caleb Malhotra, Brady Martin, Mathis Preston', 'Sun., Dec. 20'),
-  row('United States vs. Czechia · Blackfalds, Alta. · 8 p.m. CT', 'Wed., Dec. 23', H),
+  row('United States 7, Czechia 1 · Blackfalds, Alta. · final U.S. exhibition · Carter Sanderson 2, Cole McKinney 2, Wyatt Cullen, Sammy Nelson, Tommy Bleyl; Ryder Fetterolf stopped 22 of 23 shots', 'Wed., Dec. 23', H),
   sub('Women’s World Championship · Herning, Denmark · Nov. 16'),
   row('<b>United States 6, Canada 2</b> (gold) · Knight 2, Pannek 2', 'Final', H),
   sub('Milano Cortina Olympics · gold medal games'),
