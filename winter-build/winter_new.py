@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 24, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 25, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -124,16 +124,10 @@ alpine_w = block('Alpine World Cup · Women · 2026-27', [
 ])
 
 alpine_sched = block('Alpine World Cup · Next two weeks', [
-  sub('Men'),
-  row('Val Gardena · super-G (Dec. 18)', 'cancelled; no make-up date announced'),
-  row('Val Gardena · downhill (Dec. 19)', 'cancelled; no make-up date announced'),
-  sub('Women'),
-  row('St. Moritz, Switzerland · second super-G (Dec. 19)', 'cancelled; no make-up date announced'),
-  row('St. Moritz, Switzerland · giant slalom (Dec. 20)', 'cancelled; no make-up date announced'),
   row('Gosau, Austria · giant slalom, slalom', 'Mon.-Tue., Dec. 28-29'),
-  sub('Holidays'),
+  sub('Next'),
   row('Bormio, Italy · men’s downhill, super-G', 'Mon.-Tue., Dec. 28-29'),
-  nt('Dates from the FIS calendar; weather has already moved or cancelled many races this season. Start times are not yet listed except where shown.'),
+  nt('Dates from the FIS calendar; weather has already moved or cancelled many races this season, including Val Gardena (men, Dec. 18-19) and St. Moritz (women, Dec. 19-20), with no make-up dates announced. Start times are not yet listed except where shown.'),
 ])
 
 # ---- Nordic
@@ -538,8 +532,7 @@ hockey = block('Hockey', [
   *_sch,
   nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
   sub('World Juniors · rosters'),
-  row('USA: 28 players in camp at Plymouth, Mich.; final 25 expected by Dec. 24', 'opened Tue.'),
-  row('USA forward Will Horcoff is missing camp (illness)', ''),
+  row('USA opens vs. Germany, Red Deer (Marchant Crane Centrium), 7:30 p.m. CT', 'Sat., Dec. 26'),
   row('Canada: 22-player roster includes defenseman Landon DuPont and forward Dima Zhilkin; camp in Calgary', 'Dec. 13-20'),
   sub('World Juniors · exhibitions'),
   row('United States 5, Latvia 0 · Red Deer, Alta. · Cullen Potter scored twice; Sean Barnhill, Ethan Wyttenbach and Teddy Mutryn also scored', 'Mon., Dec. 21', H),
