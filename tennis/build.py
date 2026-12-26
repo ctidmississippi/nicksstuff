@@ -13,6 +13,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "agatekit"))
 sys.path.insert(0, HERE)
 from kit import *  # noqa
 from lead import EVENTS  # noqa
+import unitedcup  # noqa
 HERE = os.path.dirname(os.path.abspath(__file__))   # after the kit import, which has its own HERE
 
 D, DAY = dt.date, dt.timedelta(days=1)
@@ -222,9 +223,32 @@ def sched_block(L, printing=False):
     return "".join(out)
 
 
+UC_L = next((x for x in EVENTS if x["key"] == "uc"), None)
+UC = None
+if UC_L and UC_L["first"] - 40 * DAY <= TODAY <= UC_L["last"] + 10 * DAY:
+    try:
+        UC = unitedcup.build(UC_L)
+        print(" ", UC["log"])
+    except Exception as ex:
+        print("  United Cup build failed:", repr(ex)[:200])
+
+
+def uc_section(L, printing):
+    """The United Cup inside the Tennis Agate: standings, schedule, knockout, results and teams; its own PDF has more."""
+    pairs = [("Dates", dates_of(L["first"], L["last"])), ("Where", e_(L["where"])), ("Holders", e_(L["holders"])),
+             ("U.S. TV", e_(L["tv"]))]
+    if not printing: pairs.append(("Print", '<a href="united-cup.pdf">The United Cup Agate, one page (PDF)</a>'))
+    parts = [facts("The event", pairs)]
+    if printing:
+        return "".join(parts + UC["standings_print"]) + sched_block(L, True)
+    w = UC["web"]
+    return "".join(parts + w["standings"] + w["schedule"] + [w["ko"]] + w["results"] + w["teams"])
+
+
 def event_section(e, L, printing=False):
     """One event: facts, then (once ESPN has its draws) live and next matches and results by round;
     before that, the announced field by ranking. printing keeps it short for the one-page PDF."""
+    if L and L["key"] == "uc" and UC and not (e or {}).get("draws"): return uc_section(L, printing)
     name = (L or {}).get("name") or e["name"]
     first = (L or {}).get("first") or (e or {}).get("first")
     last = (L or {}).get("last") or (e or {}).get("last")
@@ -388,5 +412,12 @@ if RACE:
 
 kicker = "The Agate Page · ATP and WTA tours" + (", the road to Melbourne" if LEAD_ON else "")
 page(HERE, "The Tennis Agate", kicker, SECTIONS,
-     "Source: ESPN, the ATP, the WTA and the tournaments.",
+     "Source: ESPN, the ATP, the WTA and the tournaments; United Cup results from Wikipedia's tournament page.",
      filter_hint="Find a player…", pdf="tennis-agate", pdf_sections=PRINT)
+if UC:  # The United Cup's own one-page PDF, linked from its section.
+    import pdf as pdfmod
+    try:
+        pdfmod.make(HERE, "united-cup", "The United Cup Agate", "The Agate Page · Perth and Sydney · all times Central",
+                    UC["print_sections"], "nicholasncarr.com/tennis/united-cup.pdf")
+    except Exception as ex:
+        print("  United Cup PDF failed:", str(ex)[:200])
