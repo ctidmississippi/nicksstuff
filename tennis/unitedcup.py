@@ -191,7 +191,7 @@ def build(L):
         nats = sorted(seed, key=lambda n: (-st[n]["tw"], -st[n]["mw"], -(st[n]["sw"] - st[n]["sl"]), seed.index(n))) if played else seed
         rows = [[f"{i + 1}.&nbsp;" if played else "", e_(n), f'{st[n]["tw"]}-{st[n]["tl"]}', f'{st[n]["mw"]}-{st[n]["ml"]}',
                  f'{st[n]["sw"]}-{st[n]["sl"]}'] for i, n in enumerate(nats)]
-        tb = table(f"Group {g} · {city}", ["", "Nation", "Ties", "Matches", "Sets"], rows)
+        tb = table(f"Group {g} · {city}", ["", "Nation", "Ties", "Matches", "Sets"], rows, "rank")
         stand_blocks.append(tb); stand_print.append(tb)
 
     # Results, newest first, one block per tie.
