@@ -208,7 +208,7 @@ CLUB = [
  ("wom", "Women", [("uefa.wchampions", "UEFA Women's Champions League", True), ("eng.w.1", "Women's Super League", True),
                    ("esp.w.1", "Liga F", False), ("fra.w.1", "Première Ligue", False)]),
  ("asia", "Asia, Oceania & Africa", [("afc.champions", "AFC Champions League Elite", False), ("afc.cup", "AFC Champions League Two", False),
-                                     ("jpn.1", "J1 League", False), ("aus.1", "A-League Men", False),
+                                     ("jpn.1", "J1 League", False), ("aus.1", "A-League Men", False), ("aus.w.1", "A-League Women", False),
                                      ("caf.champions", "CAF Champions League", False), ("caf.confed", "CAF Confederation Cup", False)]),
 ]
 TOP_TODAY = {"ger.1": "Bundesliga", "ita.1": "Serie A", "esp.1": "La Liga", "fra.1": "Ligue 1", "usa.1": "MLS",
@@ -294,6 +294,7 @@ def parse(ev, slug):
     for b in c.get("broadcasts", []) or []:
         for n in b.get("names", []) or []:
             if n not in tv: tv.append(n)
+    if not tv and slug in ("aus.1", "aus.w.1"): tv = ["ESPN+"]  # every A-League match streams on ESPN+ in the U.S.
     grp, st = stage_of(ev, c)
     return dict(id=ev["id"], slug=slug, when=when, state=s.get("state"), detail=s.get("shortDetail", ""),
                 clock=ev["status"].get("displayClock", ""), timevalid=c.get("timeValid", True),

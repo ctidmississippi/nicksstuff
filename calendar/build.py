@@ -62,6 +62,8 @@ LEAGUES = [
     ("mls", "soccer/usa.1", "MLS", "Soccer", "soccer", "range", "", 14),
     ("nwsl", "soccer/usa.nwsl", "NWSL", "Soccer", "soccer", "range", "", 14),
     ("ligamx", "soccer/mex.1", "Liga MX", "Soccer", "soccer", "range", "", 14),
+    ("aleague", "soccer/aus.1", "A-League Men", "Soccer", "soccer", "range", "", 14),
+    ("alw", "soccer/aus.w.1", "A-League Women", "Soccer", "soccer", "range", "", 14),
     ("wwc", "soccer/fifa.wwc", "Women's World Cup", "Soccer", "soccer", "range", "", 14),
     ("f1", "racing/f1", "Formula 1", "Motorsport", "motor", "event", "", 14),
     ("nascar", "racing/nascar-premier", "NASCAR Cup", "Motorsport", "motor", "event", "", 14),
@@ -80,6 +82,8 @@ OM = [
     ("csoft", "baseball/college-softball"), ("wvb", "volleyball/womens-college-volleyball"),
 ]
 PRO_NAMES = {"pro"}
+# leagues whose every match streams on ESPN+ in the U.S. (ESPN+ catalog, Dec. 2026); used when ESPN lists no TV
+ESPN_PLUS_ONLY = {"aleague", "alw"}
 
 
 def fetch(reqs):
@@ -191,6 +195,8 @@ def parse_team_game(ev, key, group):
     notes = " ".join((n.get("headline") or n.get("text") or "") for n in comp.get("notes", []) or [] if (n.get("headline") or n.get("text")))
     g = dict(i=str(ev.get("id")), l=key, t=utc(ev.get("date") or comp.get("date")), s=state, d=det,
              a=team(cs[0], group), h=team(cs[1], group), tv=tv_names(comp))
+    if not g["tv"] and key in ESPN_PLUS_ONLY:
+        g["tv"] = ["ESPN+"]  # every A-League match streams on ESPN+ in the U.S.
     if comp.get("neutralSite"):
         g["x"] = 1
     if notes:

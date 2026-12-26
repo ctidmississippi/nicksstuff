@@ -22,7 +22,7 @@ NATIONAL = {"ESPN", "ESPN2", "ESPNU", "ESPNEWS", "ABC", "CBS", "CBSSN", "CBS Spo
             "Universo", "Telemundo", "UNIVISION", "Univision", "TUDN", "Fox Deportes", "ESPN Deportes", "NBCSN", "FOX Sports 1"}
 SHORT = {"cfb": "CFB", "fcs": "FCS", "mcbb": "MBB", "wcbb": "WBB", "chm": "CHKY", "cbase": "BSB", "csoft": "SB",
          "wvb": "WVB", "epl": "EPL", "laliga": "LIGA", "seriea": "SA", "bund": "BUN", "ligue1": "L1", "ucl": "UCL",
-         "uel": "UEL", "uecl": "UECL", "facup": "FAC", "eflc": "EFL", "ligamx": "LMX", "wwc": "WWC"}
+         "uel": "UEL", "uecl": "UECL", "facup": "FAC", "eflc": "EFL", "ligamx": "LMX", "aleague": "ALM", "alw": "ALW", "wwc": "WWC"}
 
 
 def ct(t):
@@ -30,7 +30,8 @@ def ct(t):
 
 
 def national(g):
-    return any(n in NATIONAL for n in g.get("tv") or [])
+    # A-League (ESPN+ only) is always listed: Nick asked for it Dec. 26
+    return g.get("l") in ("aleague", "alw") or any(n in NATIONAL for n in g.get("tv") or [])
 
 
 def is_om(g):
