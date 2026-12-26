@@ -1,0 +1,64 @@
+name: Kindle edition
+
+# Builds The Daily Mississippian as an EPUB every morning (5:30 a.m. Central in
+# winter, 6:30 in summer) and emails it to the Kindle.
+# Sending is off until the repository variable KINDLE_SEND is set to "on" and the
+# secrets SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS and KINDLE_TO exist.
+# Newsletter feeds come from the repository variable KINDLE_FEEDS (JSON).
+# A push to the kindle-daily branch builds a sample into kindle/samples/ on that
+# branch and never sends.
+on:
+  schedule:
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+  push:
+    branches: [kindle-daily]
+    paths: ["kindle/*.py", "kindle/*.png", ".github/workflows/kindle.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kindle
+  cancel-in-progress: false
+
+jobs:
+  kindle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          pip install -q beautifulsoup4 pillow
+          sudo apt-get install -y -qq fonts-liberation >/dev/null || true
+      - name: Build the paper
+        run: python3 mississippian/build.py /tmp/paper
+      - name: Build the Kindle edition
+        env:
+          KINDLE_FEEDS: ${{ vars.KINDLE_FEEDS }}
+        run: python3 kindle/build_kindle.py /tmp/paper/index.html /tmp/kindle
+      - name: Save a sample on the branch
+        if: github.event_name == 'push'
+        run: |
+          mkdir -p kindle/samples
+          cp /tmp/kindle/*.epub /tmp/kindle/edition.json /tmp/kindle/cover.png kindle/samples/
+          rm -f kindle/samples/today.epub
+          git config user.name "kindle-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add kindle/samples
+          git diff --cached --quiet || (git commit -qm "Kindle edition sample" && git push -q origin HEAD:${GITHUB_REF_NAME})
+      - name: Email it to the Kindle
+        if: github.event_name != 'push' && vars.KINDLE_SEND == 'on'
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          KINDLE_TO: ${{ secrets.KINDLE_TO }}
+        run: |
+          F=$(python3 -c "import json;print(json.load(open('/tmp/kindle/edition.json'))['file'])")
+          T=$(python3 -c "import json;print(json.load(open('/tmp/kindle/edition.json'))['title'])")
+          python3 kindle/send_kindle.py "/tmp/kindle/$F" "$T"
