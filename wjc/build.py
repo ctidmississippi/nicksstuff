@@ -235,11 +235,10 @@ med_rows = "".join(
 med_html = f'<div class="blk med"><table class="st"><tr><th>Year</th><th>Gold</th><th>Silver</th><th>Bronze</th></tr>{med_rows}</table></div>'
 
 SECTIONS = [
-    ("event", "The Tournament", about_html),
     ("standings", "Group Standings", st_html),
     ("schedule", "Preliminary Round", sch_html),
     ("medal", "Relegation and Medal Round", po_html),
-    ("warmups", "Exhibitions", ex_html),
+    ("event", "The Tournament", about_html),
     ("rosters", "Rosters", ros_html),
     ("history", "Recent Medalists", med_html),
 ]
