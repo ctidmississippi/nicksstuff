@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T19:43:53.254483+00:00",
+ "generated": "2026-12-26T19:52:09.613900+00:00",
  "raw_items": 10969,
  "raw_women": 158,
- "after_filters": 4936,
+ "after_filters": 4935,
  "women_after_filters": 104,
  "clusters": 2197,
  "women_clusters": 71,
@@ -16,7 +16,7 @@
    "sport": "nba",
    "outlets": 4,
    "rank_in_sport": 1,
-   "score": 9.8
+   "score": 9.7
   },
   {
    "title": "Volleyball star Zehra Gunes draws fans with London snapshots",
@@ -30,14 +30,14 @@
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 6.3
+   "score": 6.2
   },
   {
    "title": "BREAKING NEWS: Nakai claims 1st women's figure skating national title",
    "sport": "other",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 5.8
+   "score": 5.7
   },
   {
    "title": "USC women's basketball must remember one truth for Big Ten season",
@@ -163,14 +163,14 @@
    "sport": "cbb",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 3.4
+   "score": 3.3
   },
   {
    "title": "Five ATP and WTA players who had seasons to forget in 2026",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 3.4
+   "score": 3.3
   },
   {
    "title": "The WNBA's best individual seasons: Where do former Houston Comets stars rank?",
@@ -212,7 +212,7 @@
    "sport": "nba",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 3.2
+   "score": 3.1
   },
   {
    "title": "Two Mothers Built a Montgomery County Volleyball Club. Four Years Later, It Leads to Lawsuits",
@@ -292,7 +292,7 @@
    "title": "Micah Parsons didn't talk to reporters after loss to Bears",
    "sport": "nfl",
    "n": 39,
-   "score": 51.3,
+   "score": 51.0,
    "sources": [
     "AP News",
     "Athlon Sports",
@@ -402,7 +402,7 @@
    "title": "Broncos most to blame for Christmas Day loss to Bills",
    "sport": "nfl",
    "n": 22,
-   "score": 42.3,
+   "score": 42.1,
    "sources": [
     "Athlon Sports",
     "Bleacher Report",
@@ -512,7 +512,7 @@
    "title": "Seahawks Playoff Scenarios: Seattle\u2019s Christmas Win Over the Rams Has Massive Postseason Implications",
    "sport": "nfl",
    "n": 28,
-   "score": 39.9,
+   "score": 39.7,
    "sources": [
     "247Sports",
     "AL.com",
@@ -622,7 +622,7 @@
    "title": "Bucks Reacts Survey Results: Gary Trent Jr. Punishment Deemed Fair",
    "sport": "nba",
    "n": 21,
-   "score": 34.9,
+   "score": 34.8,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -730,7 +730,7 @@
    "title": "NBA roundup: Victor Wembanyama, Spurs edge Knicks in Finals rematch",
    "sport": "nba",
    "n": 22,
-   "score": 32.5,
+   "score": 32.3,
    "sources": [
     "247Sports",
     "AP News",
@@ -839,7 +839,7 @@
    "title": "Celtics validated 11-game win streak in sleighing of Heat on Christmas Day",
    "sport": "nba",
    "n": 19,
-   "score": 27.7,
+   "score": 27.6,
    "sources": [
     "AP News",
     "Boston Globe Sports",
@@ -943,7 +943,7 @@
    "title": "Jokic leads Nuggets past Curry, Warriors win 116-108",
    "sport": "nba",
    "n": 19,
-   "score": 27.6,
+   "score": 27.4,
    "sources": [
     "AP News",
     "CBS NBA",
@@ -1048,7 +1048,7 @@
    "title": "Cowboys' game plan vs. Jaguars compromised? Brian Schottenheimer explains what really happened",
    "sport": "nfl",
    "n": 12,
-   "score": 27.4,
+   "score": 27.2,
    "sources": [
     "Bleacher Report",
     "CBS NFL",
@@ -1146,7 +1146,7 @@
    "title": "LeBron, 76ers spoil Luka-less Lakers\u2019 Christmas with blowout loss",
    "sport": "nba",
    "n": 13,
-   "score": 23.0,
+   "score": 22.8,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -1246,7 +1246,7 @@
    "title": "49ers\u2019 Mike Evans, Deebo Samuel ruled out against Chiefs",
    "sport": "nfl",
    "n": 12,
-   "score": 22.5,
+   "score": 22.4,
    "sources": [
     "AP News",
     "ClutchPoints",
@@ -1343,7 +1343,7 @@
    "title": "Aston Villa 2 Leeds 0: Gruev scores horror own goal as Farke's side come unstuck",
    "sport": "soccer",
    "n": 11,
-   "score": 22.4,
+   "score": 22.2,
    "sources": [
     "AP News",
     "BBC",
@@ -1440,7 +1440,7 @@
    "title": "Karl-Anthony Towns, Knicks Finalize Four-Year Extension",
    "sport": "nba",
    "n": 12,
-   "score": 20.0,
+   "score": 19.9,
    "sources": [
     "AP News",
     "Bleacher Report",
@@ -1537,7 +1537,7 @@
    "title": "Bijan Robinson, Drake London, Bucky Irving to miss Falcons-Buccaneers game",
    "sport": "nfl",
    "n": 10,
-   "score": 19.9,
+   "score": 19.8,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
@@ -1635,7 +1635,7 @@
    "title": "South African sprinter Munyai dies aged 28",
    "sport": "other",
    "n": 11,
-   "score": 19.8,
+   "score": 19.7,
    "sources": [
     "7NEWS",
     "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
@@ -1721,7 +1721,7 @@
    "title": "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles",
    "sport": "nba",
    "n": 13,
-   "score": 19.8,
+   "score": 19.7,
    "sources": [
     "Bleacher Report",
     "College Football Network",
@@ -1821,7 +1821,7 @@
    "title": "Steelers get bad news on Pat Freiermuth injury",
    "sport": "nfl",
    "n": 8,
-   "score": 19.3,
+   "score": 19.2,
    "sources": [
     "Athlon Sports",
     "Charlotte Observer",
@@ -1894,7 +1894,7 @@
    "title": "Gilgeous-Alexander\u2019s hot hand helps Thunder beat Timberwolves",
    "sport": "nba",
    "n": 9,
-   "score": 18.8,
+   "score": 18.7,
    "sources": [
     "AP News",
     "Charlotte Observer",
@@ -1993,7 +1993,7 @@
    "title": "Texans' last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly",
    "sport": "nfl",
    "n": 9,
-   "score": 18.6,
+   "score": 18.5,
    "sources": [
     "AL.com",
     "AP News",
@@ -2090,7 +2090,7 @@
    "title": "Unai Emery says Alejandro Garnacho has asked to leave Aston Villa",
    "sport": "soccer",
    "n": 8,
-   "score": 18.4,
+   "score": 18.3,
    "sources": [
     "BBC Sport",
     "ESPN",
@@ -2184,7 +2184,7 @@
    "title": "Bills' DJ Moore rebounds from injury, plays hero with epic catch: 'Pure willpower'",
    "sport": "nfl",
    "n": 8,
-   "score": 18.4,
+   "score": 18.3,
    "sources": [
     "Bleacher Report",
     "Buffalo News",
@@ -2278,7 +2278,7 @@
    "title": "The Cricket Briefing: England seize the initiative as South Africa lean on Bavuma",
    "sport": "other",
    "n": 9,
-   "score": 17.5,
+   "score": 17.4,
    "sources": [
     "AOL.com",
     "BBC",
@@ -2373,7 +2373,7 @@
    "title": "Bears, Lions clinch playoffs after Chicago edges Green Bay",
    "sport": "nfl",
    "n": 9,
-   "score": 17.4,
+   "score": 17.3,
    "sources": [
     "CBS News",
     "Chicago Tribune",
@@ -2459,7 +2459,7 @@
    "title": "Kim Jong-un cheers on skiing daughter at opening of resort",
    "sport": "other",
    "n": 8,
-   "score": 15.0,
+   "score": 14.9,
    "sources": [
     "Al Jazeera",
     "Fox News",
@@ -2517,7 +2517,7 @@
    "title": "Nets\u2019 Trey Murphy III says his \u2018heart sank\u2019 when Pelicans traded him away in one call",
    "sport": "nba",
    "n": 6,
-   "score": 14.3,
+   "score": 14.2,
    "sources": [
     "Biloxi Sun Herald",
     "Bleacher Report",
@@ -2613,7 +2613,7 @@
    "title": "College football TV schedule 2026: Bowl games today, December 26",
    "sport": "cfb",
    "n": 6,
-   "score": 14.2,
+   "score": 14.1,
    "sources": [
     "AP News",
     "Austin American-Statesman",
@@ -2699,7 +2699,7 @@
    "title": "Georgia safety Rasean Dinkins arrested for speeding ahead of Bulldogs' CFP quarterfinal game",
    "sport": "cfb",
    "n": 5,
-   "score": 13.9,
+   "score": 13.8,
    "sources": [
     "CBS College Football",
     "CBS Sports",
@@ -2766,7 +2766,7 @@
    "title": "Lulamba becomes joint-youngest King George winner",
    "sport": "other",
    "n": 5,
-   "score": 13.7,
+   "score": 13.6,
    "sources": [
     "AP News",
     "BBC Sport",
@@ -2811,7 +2811,7 @@
    "title": "Bronny James gets stop on LeBron as father and son face off",
    "sport": "nba",
    "n": 6,
-   "score": 13.6,
+   "score": 13.5,
    "sources": [
     "AP News",
     "Globe and Mail",
@@ -2892,7 +2892,7 @@
    "title": "Dan Campbell provides latest update on Lions WR Amon-Ra St. Brown",
    "sport": "nfl",
    "n": 6,
-   "score": 13.4,
+   "score": 13.3,
    "sources": [
     "Bleacher Report",
     "Detroit Free Press",
@@ -3012,7 +3012,7 @@
    "title": "Wisconsin football QB Colton Joseph agrees to new deal to return in 2027",
    "sport": "cfb",
    "n": 4,
-   "score": 13.1,
+   "score": 13.0,
    "sources": [
     "ESPN",
     "On3",
@@ -3062,7 +3062,7 @@
    "title": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
    "sport": "nfl",
    "n": 4,
-   "score": 13.0,
+   "score": 12.9,
    "sources": [
     "ClutchPoints",
     "ESPN",
@@ -3145,7 +3145,7 @@
    "title": "'Devastated' rugby star announces divorce on Christmas Day",
    "sport": "other",
    "n": 5,
-   "score": 12.3,
+   "score": 12.2,
    "sources": [
     "Daily Express",
     "EVOKE",
@@ -3266,7 +3266,7 @@
    "title": "Clemson OC Chad Morris Talks Future with Football Program, Recaps 2026",
    "sport": "cfb",
    "n": 5,
-   "score": 11.9,
+   "score": 11.8,
    "sources": [
     "Football Scoop",
     "Post and Courier",
@@ -3306,7 +3306,7 @@
    "title": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
    "sport": "nfl",
    "n": 5,
-   "score": 11.9,
+   "score": 11.8,
    "sources": [
     "Bleacher Report",
     "Fox Sports",
@@ -3489,7 +3489,7 @@
    "title": "Do Rams\u2019players know their season is about over?",
    "sport": "nfl",
    "n": 5,
-   "score": 11.7,
+   "score": 11.6,
    "sources": [
     "AL.com",
     "Diario AS",
@@ -3529,7 +3529,7 @@
    "title": "Colts Lose Starting Cornerback to Injury Before Bengals Game",
    "sport": "nfl",
    "n": 5,
-   "score": 11.6,
+   "score": 11.5,
    "sources": [
     "Athlon Sports",
     "Bengals Wire",
@@ -3579,7 +3579,7 @@
    "title": "Aryna Sabalenka vs Mirra Andreeva \u00b7 Final \u00b7 The Six",
    "sport": "other",
    "n": 5,
-   "score": 11.4,
+   "score": 11.3,
    "sources": [
     "Punto de Break",
     "Tennis World USA",
@@ -3649,7 +3649,7 @@
    "title": "Raiders\u2019 Maxx Crosby questionable vs Titans; Michael Mayer, Jeremy Chinn out",
    "sport": "nfl",
    "n": 6,
-   "score": 11.2,
+   "score": 11.1,
    "sources": [
     "AP News",
     "ESPN",
@@ -3820,7 +3820,7 @@
    "title": "tODAY~ Sale Sharks VS Gloucester Rugby Live \ud835\udc12\ud835\udc2d\ud835\udc2b\ud835\udc1e\ud835\udc1a\ud835\udc26 Free Rugby",
    "sport": "other",
    "n": 4,
-   "score": 10.8,
+   "score": 10.7,
    "sources": [
     "BBC",
     "Steady",
@@ -3859,7 +3859,7 @@
    "title": "Josh Allen\u2019s late 46-yard TD stuns the Broncos, snapping Denver\u2019s 18-game one-score streak",
    "sport": "nfl",
    "n": 6,
-   "score": 10.7,
+   "score": 10.6,
    "sources": [
     "247Sports",
     "AP News",
@@ -3940,7 +3940,7 @@
    "title": "2027 World Junior Championship: Full Roster List",
    "sport": "nhl",
    "n": 4,
-   "score": 10.7,
+   "score": 10.6,
    "sources": [
     "Bleacher Report",
     "NHL.com",
@@ -4024,7 +4024,7 @@
    "title": "Jake Paul vows to fight on after \u2018embarrassing\u2019 knockout loss to Doumb\u00e9",
    "sport": "other",
    "n": 5,
-   "score": 10.6,
+   "score": 10.5,
    "sources": [
     "Bleacher Report",
     "ClutchPoints",
@@ -4108,7 +4108,7 @@
    "title": "Tottenham press conference LIVE - De Zerbi on Fernandes, Solanke and Marmoush",
    "sport": "soccer",
    "n": 3,
-   "score": 10.4,
+   "score": 10.3,
    "sources": [
     "ESPN",
     "Football London",
@@ -4141,7 +4141,7 @@
    "title": "More On Rams HC Sean McVay\u2019s Future",
    "sport": "nfl",
    "n": 4,
-   "score": 10.4,
+   "score": 10.3,
    "sources": [
     "ClutchPoints",
     "Pro Football Network",
@@ -4219,7 +4219,7 @@
    "title": "What's next for Erling Haaland? Man City hero destined for a new challenge in 2027",
    "sport": "soccer",
    "n": 4,
-   "score": 10.1,
+   "score": 10.0,
    "sources": [
     "FourFourTwo",
     "Goal.com",
@@ -4258,7 +4258,7 @@
    "title": "Photo shows Pat Bryant down by contact before getting back up and fumbling",
    "sport": "nfl",
    "n": 4,
-   "score": 9.9,
+   "score": 9.8,
    "sources": [
     "Athlon Sports",
     "Pro Football Talk",
@@ -4336,7 +4336,7 @@
    "title": "What A\u2019ja Wilson\u2019s pregnancy means for her WNBA season, Aces and Bam Adebayo",
    "sport": "nba",
    "n": 4,
-   "score": 9.8,
+   "score": 9.7,
    "sources": [
     "MARCA",
     "NDTV Sports",
@@ -4414,7 +4414,7 @@
    "title": "Nikola Jokic ruined Golden State\u2019s Christmas with a 22-point triple-double",
    "sport": "nba",
    "n": 4,
-   "score": 9.7,
+   "score": 9.6,
    "sources": [
     "ClutchPoints",
     "Reuters",
@@ -4479,10 +4479,10 @@
   }
  ],
  "by_sport_women": {
-  "nba": 14,
   "other": 44,
-  "soccer": 2,
+  "cbb": 10,
+  "nba": 14,
   "nfl": 1,
-  "cbb": 10
+  "soccer": 2
  }
 }
