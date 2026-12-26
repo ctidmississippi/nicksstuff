@@ -1,62 +1,167 @@
 {
- "generated": "2026-12-26T11:49:13.180216+00:00",
- "raw_items": 10443,
- "raw_women": 154,
- "after_filters": 4512,
- "women_after_filters": 93,
- "clusters": 2115,
- "women_clusters": 67,
- "women_n2": 4,
- "all_n2": 198,
+ "generated": "2026-12-26T12:52:37.550133+00:00",
+ "raw_items": 10219,
+ "raw_women": 146,
+ "after_filters": 4533,
+ "women_after_filters": 87,
+ "clusters": 2046,
+ "women_clusters": 62,
+ "women_n2": 3,
+ "all_n2": 197,
  "women_n5": 0,
- "all_n5": 37,
+ "all_n5": 44,
  "top_women_clusters": [
   {
-   "title": "Gilbert Arenas wants WNBA players\u2019 relationships restricted",
+   "title": "What A\u2019ja Wilson\u2019s pregnancy means for her WNBA season, Aces and Bam Adebayo",
    "sport": "nba",
-   "outlets": 2,
+   "outlets": 3,
+   "rank_in_sport": 1,
+   "score": 8.1
+  },
+  {
+   "title": "Opinion: It's Beyond Time For The IIHF To Close The Final Gap With A Women's World Junior Tournament",
+   "sport": "cbb",
+   "outlets": 1,
    "rank_in_sport": 1,
    "score": 4.6
+  },
+  {
+   "title": "Murad Junior urges volleyball revolution",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.4
+  },
+  {
+   "title": "Vietnamese track and field heartthrob marries volleyball star",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.4
   },
   {
    "title": "A 7% limited partner stake in the Golden State Group, which owns the NBA\u2019s Warriors and the WNBA\u2019s Valkyries, is being s",
    "sport": "nba",
    "outlets": 2,
    "rank_in_sport": 1,
-   "score": 4.5
+   "score": 4.4
   },
   {
-   "title": "What A\u2019ja Wilson\u2019s pregnancy means for her WNBA season, Aces and Bam Adebayo",
-   "sport": "nba",
-   "outlets": 2,
+   "title": "Byron's Kaydence Fjerstad heading to SDSU after record-breaking volleyball season",
+   "sport": "other",
+   "outlets": 1,
    "rank_in_sport": 1,
-   "score": 3.7
+   "score": 4.4
   },
   {
-   "title": "Huggins helps West win all-star volleyball game",
+   "title": "BREAKING NEWS: Nakai claims 1st women's figure skating national title",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.4
+  },
+  {
+   "title": "Five ATP and WTA players who had seasons to forget in 2026",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.3
+  },
+  {
+   "title": "The WNBA's best individual seasons: Where do former Houston Comets stars rank?",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.2
+  },
+  {
+   "title": "Aleksandar Nikolov named the world's No. 2 volleyball player",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.2
+  },
+  {
+   "title": "Ireland women's rugby team marks historic year with seven wins from 10 Tests",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.2
+  },
+  {
+   "title": "Winning teams produce county\u2019s top volleyball talent - The Daily Reporter",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.2
+  },
+  {
+   "title": "Add to Calendar - New York Liberty - WNBA",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.1
+  },
+  {
+   "title": "Two Mothers Built a Montgomery County Volleyball Club. Four Years Later, It Leads to Lawsuits",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.1
+  },
+  {
+   "title": "PSC eyes return of Rizal Memorial Coliseum as tennis venue for WTA 250",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.0
+  },
+  {
+   "title": "\u201cNot Elena Rybakina With The Trump Dance\u201d; \u201cSaving WTA\u201d \u2013 Fans Joke As Naomi Osaka, Iga Swiatek & Co. celebrate Christma",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.0
+  },
+  {
+   "title": "Cass City, North Branch Lead All-Advertiser Volleyball Squad",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 4.0
+  },
+  {
+   "title": "WNBA Finals MVP Gabby Williams Earns 5th Place Among France\u2019s Athletes of the Year",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 3.9
+  },
+  {
+   "title": "Women's Slalom Related Videos: Live Alpine Skiing Updates",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
    "score": 3.5
+  },
+  {
+   "title": "Pitt star Olivia Babcock isn\u2019t sure she\u2019s the best volleyball player in the world \u2014 yet",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 3.4
+  },
+  {
+   "title": "Ksenia Rakhmanchik commits to Wisconsin volleyball via transfer portal",
+   "sport": "other",
+   "outlets": 2,
+   "rank_in_sport": 1,
+   "score": 3.4
   },
   {
    "title": "Shreyanka Patil sets World record in women's List A cricket",
    "sport": "other",
    "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 3.5
-  },
-  {
-   "title": "2026 All-Northeast Indiana Volleyball",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 3.5
-  },
-  {
-   "title": "Marquette Golden Eagles Womens Basketball vs. Xavier Womens Basketball",
-   "sport": "nfl",
-   "outlets": 2,
    "rank_in_sport": 1,
    "score": 3.4
   },
@@ -65,219 +170,125 @@
    "sport": "nba",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 3.3
-  },
-  {
-   "title": "ICC Men's Cricket World Cup 2027 Points Table",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 3.3
-  },
-  {
-   "title": "Sharapova admires Eala's ability to turn game mode on against WTA pals",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
    "score": 3.1
   },
   {
-   "title": "What Did Oklahoma Softball Ask Santa for Christmas?",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 3.0
-  },
-  {
-   "title": "CAVA Cup volleyball begins",
-   "sport": "other",
+   "title": "2026-27 Eredivisie Schedule 31/05/2027 - The Athletic",
+   "sport": "soccer",
    "outlets": 1,
    "rank_in_sport": 1,
    "score": 2.9
+  },
+  {
+   "title": "Washington Women's Wrestling - Schedule",
+   "sport": "other",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 2.7
   },
   {
    "title": "Sophie Cunningham has a fair question about the WNBA commissioner search",
    "sport": "nba",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 2.8
+   "score": 2.7
   },
   {
-   "title": "Ashland Eagles 2021-22 Men's College Basketball Stats",
-   "sport": "cbb",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.8
-  },
-  {
-   "title": "Vice Chancellor for Intercollegiate Athletics Chris Pezman speaks on A-State Volleyball HC search",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.8
-  },
-  {
-   "title": "\u201cEverything in Place Except for the Teams\u201d: WNBA Legend Explains Why NBA Support Was Crucial to the League's Survival",
+   "title": "Gilbert Arenas Says WNBA Will Never Be Taken Seriously Until It Stops Dating Among Players After Brittney Griner Rumor",
    "sport": "nba",
    "outlets": 1,
    "rank_in_sport": 1,
    "score": 2.7
   },
   {
-   "title": "Five ATP and WTA players who had seasons to forget in 2026",
+   "title": "Vice Chancellor for Intercollegiate Athletics Chris Pezman speaks on A-State Volleyball HC search",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 2.5
+   "score": 2.7
+  },
+  {
+   "title": "\u201cEverything in Place Except for the Teams\u201d: WNBA Legend Explains Why NBA Support Was Crucial to the League's Survival",
+   "sport": "nba",
+   "outlets": 1,
+   "rank_in_sport": 1,
+   "score": 2.6
   },
   {
    "title": "Louisville Pittsburgh Volleyball",
    "sport": "other",
    "outlets": 1,
    "rank_in_sport": 1,
-   "score": 2.5
-  },
-  {
-   "title": "Syracuse Basketball: Best Gifts For Syracuse Men's, Women's Basketball Fans",
-   "sport": "cbb",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.5
-  },
-  {
-   "title": "WNBA All-Star\u2019s Sister Leaves French Club Landerneau Bretagne Basket for \"Personal Reasons\" Ahead of EuroCup Playoffs",
-   "sport": "nba",
-   "outlets": 1,
-   "rank_in_sport": 1,
    "score": 2.4
-  },
-  {
-   "title": "Check out Elgin vs. Ridgedale volleyball from Sept. 10",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.4
-  },
-  {
-   "title": "Keegan Cook joins Pitt Volleyball as top assistant/GM without many moves to make",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.4
-  },
-  {
-   "title": "Three Christmas Wishes for Oklahoma Women's Gymnastics",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.4
-  },
-  {
-   "title": "Highest-paid female athletes of 2026 revealed with WNBA star Caitlin Clark in top 10 as tennis players dominate",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.3
-  },
-  {
-   "title": "Volleyball Scholarships: Limits, Contact Dates and Rules",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.3
-  },
-  {
-   "title": "Paige Bueckers Facing Unfortunate Development After 2nd WNBA Season",
-   "sport": "nba",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.3
-  },
-  {
-   "title": "Susquehanna River Hawks 2026-27 Women's College Basketball Stats",
-   "sport": "cbb",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.3
-  },
-  {
-   "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
-   "sport": "soccer",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.3
-  },
-  {
-   "title": "Penn State volleyball's bringing in 2 key recruits to keep this offense humming in 2027",
-   "sport": "other",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.2
-  },
-  {
-   "title": "\"Your Bag Deep as Hell\": WNBA Player Raves About Guarding Paige Bueckers in Brutal Workouts",
-   "sport": "nba",
-   "outlets": 1,
-   "rank_in_sport": 1,
-   "score": 2.2
   }
  ],
  "women_dropped_by_filters": [
   "Syracuse.com\u2019s weekly winter girls volleyball rankings (through Dec. 24): New team surges into top 5",
+  "The WNBA's best individual seasons: Where do former Houston Comets stars rank?",
   "Sophie Cunningham has a fair question about the WNBA commissioner search",
-  "5 Unrivaled Connections That Could Influence 2027 WNBA Free Agency",
-  "\"Not One Of the Recycled WNBA Coaches\": Former College Player Drops Bold Prediction Around Stephanie White\u2019s Successor a",
   "The WNBA Has a Politics Problem",
-  "Bassett: What I want for Christmas in women's sports",
+  "DeWanna Bonner, Cameron Brink & Others Draw Attention of WNBA Stars Over Their Viral Social Media Activity on Christmas",
+  "5 Unrivaled Connections That Could Influence 2027 WNBA Free Agency",
   "Brittney Griner's Rumored Teammate Romance Emerges Ahead of WNBA Free Agency",
+  "Sydney Colson Eyes New Opportunity in Minnesota as She Continues Life Beyond the WNBA",
+  "\"Not One Of the Recycled WNBA Coaches\": Former College Player Drops Bold Prediction Around Stephanie White\u2019s Successor a",
+  "Bassett: What I want for Christmas in women's sports",
+  "WNBA broadcaster throws Paige Bueckers under the bus to disprove Caitlin Clark myth",
   "Portland Thorns star Sophia Wilson leaving after six seasons with NWSL club",
   "Indiana Fever Legend Set to Receive $100,000 From WNBA\u2019s New Labor Deal Before Year-End",
-  "Caitlin Clark breaks the WNBA's dress code and makes it clear she has a style of her own",
-  "A\u2019ja Wilson's $1.4 million WNBA salary reportedly remains protected as new CBA brings major maternity lea",
   "Caitlin Clark Immediately Rallies Behind Aliyah Boston \ud83d\ude4c\ud83d\udd25 WNBA Highlights",
   "Portland Thorns FC vs Kansas City Current | February 14, 2027 | NWSL Matchup",
   "San Diego Wave FC vs Racing Louisville FC | March 14, 2027 | NWSL Matchup",
   "\u201cThat Makes No Sense\u201d: WNBA Broadcaster Uses Paige Bueckers & A\u2019ja Wilson to Debunk Caitlin Clark Efficiency Narrative",
   "Gotham FC 2026 NWSL Fixtures",
-  "Brittney Griner\u2019s Wife Cherelle Griner Alleges WNBA Star \u201cCheated\u201d On Her in Front of Their Two-Year Old",
-  "Denver Summit FC vs Washington Spirit | April 11, 2027 | NWSL Matchup",
-  "WNBA Star Brittney Griner Responds After Cheating Allegations From Estranged Wife Cherelle",
+  "Denver Summit FC 2026 Season NWSL Scoring Stats",
+  "Paige Bueckers Can't Be Paid the Max Until 2028 Despite Two All-WNBA Selections",
   "USWNT's Michelle Cooper takes apparent shot at KC Current leadership in farewell message",
   "USWNT's Michelle Cooper takes apparent shot at KC Current leadership in farewell message",
-  "Kate Martin Sends Strong Message on Career News Away From WNBA",
-  "Washington Spirit vs Denver Summit FC | July 31, 2027 | NWSL Matchup",
+  "A\u2019ja Wilson's $1.4 million WNBA salary reportedly remains protected as new CBA brings major maternity lea",
   "Angel City FC vs Seattle Reign FC | June 6, 2027 | NWSL Matchup",
-  "Hailey Van Lith NBA Crush \ud83d\ude33 Let me know in the comments who yall think it is \ud83d\udc40 #basketball #wnba",
   "Tamika Catchings qualifies for $100,000 WNBA payment under new CBA after 15 seasons with Fever",
   "A\u2019ja Wilson Reportedly to Receive Her Entire $1,400,000 Salary During Her Maternity Leave Under WNBA\u2019s New CBA",
-  "Women's Tennis Announces Spring 2027 Schedule - University of Nebraska - Official Athletics Website",
+  "Caitlin Clark Faces WNBA Extension Limits as Fever Weighs Future",
+  "\u201cThat Makes No Sense\u201d: WNBA Broadcaster Uses Paige Bueckers & A\u2019ja Wilson to Debunk Caitlin Clark Efficiency Narrative",
+  "\u201cNot Elena Rybakina With The Trump Dance\u201d; \u201cSaving WTA\u201d \u2013 Fans Joke As Naomi Osaka, Iga Swiatek & Co. celebrate Christma",
+  "Mirra Andreeva Brings an End to Iga Swiatek\u2019s Four-Year WTA Reign With One Decisive Record",
   "Where will the ATP and WTA top 20 play in January? Complete schedule for the first month of 2027",
-  "Mirra Andreeva ends Iga Swiatek's four-year reign as WTA's bagel queen",
-  "Georgia Southern Eagles at Georgia Lady Bulldogs - WNCAAB Game Summary - Dec 28, 2026",
-  "Texas Longhorns at Georgia Lady Bulldogs - WNCAAB Game Summary - Dec 31, 2026",
+  "Georgia Lady Bulldogs at Alabama Crimson Tide - WNCAAB Game Summary - Jan 03, 2027",
   "Georgia Lady Bulldogs at Oklahoma Sooners - WNCAAB Game Summary - Jan 07, 2027",
-  "Colombia vs Denmark | June 25, 2027 | Women's World Cup Matchup",
-  "2026 All-News-Herald Girls Volleyball Second Team",
-  "All-Valley Girls Volleyball: White capped off a special prep career with a special senior season",
-  "2026 All-News-Herald Girls Volleyball First Team",
-  "Syracuse.com\u2019s weekly winter girls volleyball rankings (through Dec. 24): New team surges into top 5",
-  "Serra Catholic Girls Volleyball Players Earn Postseason Honors",
-  "Chrisman vs Westville JH - Girls Middle School Volleyball 01/25/2027 | Watch Live & On Demand"
+  "\u201cNot Elena Rybakina With The Trump Dance\u201d; \u201cSaving WTA\u201d \u2013 Fans Joke As Naomi Osaka, Iga Swiatek & Co. celebrate Christma",
+  "Huggins helps West win all-star volleyball game",
+  "2026 ALL-COUNTY VOLLEYBALL: Wealth of talent highlights first, second teams",
+  "2026 All-Northeast Indiana Volleyball",
+  "Staunton vs Harrisonburg - Girls Junior Varsity Volleyball 09/13/2027 | Watch Live & On Demand",
+  "Meet the 2026 Herald & Review All-Area Volleyball Team",
+  "TEAM LEADER: GC\u2019s Muegge is county\u2019s girls volleyball athlete of the year - The Daily Reporter"
  ],
- "tone_dropped": [
-  "\u2018Jackass\u2019 star Bam Margera arrested on DUI, blood alcohol twice legal limit, police say",
-  "\u2018Jackass\u2019 star Bam Margera arrested on DUI, blood alcohol twice legal limit, police say"
+ "tone_dropped": [],
+ "women_page": [
+  {
+   "title": "What A\u2019ja Wilson\u2019s pregnancy means for her WNBA season, Aces and Bam Adebayo",
+   "sport": "nba",
+   "n": 3,
+   "sources": [
+    "NDTV Sports",
+    "NewsBreak: Local News & Alerts",
+    "Yahoo Sports"
+   ]
+  }
  ],
- "women_page": [],
  "top_all": [
   {
-   "title": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
+   "title": "Packers not happy with calls, mistakes after loss to Bears",
    "sport": "nfl",
-   "n": 34,
-   "score": 39.9,
+   "n": 40,
+   "score": 55.4,
    "sources": [
+    "247Sports",
     "AP News",
+    "Athlon Sports",
     "Awful Announcing",
+    "Bears Wire",
     "Bleacher Report",
     "Boston Globe Sports",
     "CBS NFL",
@@ -287,7 +298,7 @@
     "Chicago Sun-Times",
     "Chicago Tribune",
     "ClutchPoints",
-    "Detroit Free Press",
+    "College Football Network",
     "Diario AS",
     "ESPN",
     "Fox News",
@@ -295,12 +306,9 @@
     "Globe and Mail",
     "Kansas City Star",
     "Lexington Herald Leader",
+    "MARCA",
     "Miami Herald",
-    "Milwaukee Journal Sentinel",
-    "NBC Sports",
-    "NFL.com",
-    "Orange County Register",
-    "Packers Wire"
+    "Milwaukee Journal Sentinel"
    ],
    "members": [
     [
@@ -325,13 +333,13 @@
     ],
     [
      "ESPN",
-     "other",
-     "Zaire Franklin defends himself after Kyle Monangai's injury"
+     "nfl",
+     "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai"
     ],
     [
      "ESPN",
-     "nfl",
-     "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai"
+     "other",
+     "Zaire Franklin defends himself after Kyle Monangai's injury"
     ],
     [
      "CBS Sports",
@@ -381,36 +389,36 @@
    ]
   },
   {
-   "title": "Greg Rousseau is active for the Bills against the Broncos",
+   "title": "Broncos can\u2019t afford to let Christmas loss to Bills linger",
    "sport": "nfl",
-   "n": 26,
-   "score": 33.0,
+   "n": 25,
+   "score": 50.9,
    "sources": [
     "AP News",
     "Athlon Sports",
-    "Biloxi Sun Herald",
     "Bleacher Report",
     "Buffalo News",
     "Charlotte Observer",
     "ClutchPoints",
+    "College Football Network",
     "Diario AS",
     "ESPN",
-    "FOX News Radio",
     "Fort Worth Star-Telegram",
+    "Fox News",
     "Globe and Mail",
     "Kansas City Star",
-    "MARCA",
     "NFL.com",
     "Orange County Register",
     "Pro Football Network",
     "Pro Football Talk",
-    "Sky Sports",
-    "Sporting News",
+    "Reuters",
     "Sports Illustrated",
     "Sportsnet",
     "Syracuse.com",
     "TSN",
-    "The Athletic"
+    "The Athletic",
+    "The Athletic NFL",
+    "The Denver Post"
    ],
    "members": [
     [
@@ -429,9 +437,9 @@
      "Josh Allen\u2019s late 46-yard TD stuns the Broncos, snapping Denver\u2019s 18-game one-score streak"
     ],
     [
-     "AP News",
+     "Reuters",
      "nfl",
-     "Josh Allen\u2019s late 46-yard TD stuns the Broncos, snapping Denver\u2019s 18-game one-score streak"
+     "NFL roundup: Josh Allen's late TD strike lifts Bills past Broncos"
     ],
     [
      "AP News",
@@ -444,9 +452,9 @@
      "Josh Allen\u2019s late 46-yard TD stuns the Broncos, snapping Denver\u2019s 18-game one-score streak"
     ],
     [
-     "Pro Football Network",
+     "AP News",
      "nfl",
-     "\u2018That Is an MVP Throw,\u2019 \u2018Season-Defining Play\u2019 \u2014 NFL World Reacts to Josh Allen\u2019s Stunning 46-Yard G"
+     "Josh Allen\u2019s late 46-yard TD stuns the Broncos, snapping Denver\u2019s 18-game one-score streak"
     ],
     [
      "Globe and Mail",
@@ -454,14 +462,29 @@
      "Bills stun the Broncos, snapping Denver\u2019s 18-game one-score streak"
     ],
     [
-     "Buffalo News",
+     "theScore",
      "nfl",
-     "Josh Allen after win over Broncos: 'We're just taking it one game at a time'"
+     "Allen steals Christmas from Broncos with late TD launch"
+    ],
+    [
+     "theScore",
+     "nfl",
+     "Allen launches deep TD late as Bills beat Broncos, inch toward No. 1 seed"
+    ],
+    [
+     "theScore",
+     "nfl",
+     "Allen launches deep TD late as Bills beat Broncos, inch toward No. 1 seed"
     ],
     [
      "Orange County Register",
      "nfl",
      "Josh Allen, Bills strike late to stun the Broncos"
+    ],
+    [
+     "Athlon Sports",
+     "nfl",
+     "Why the Broncos Lost to the Bills 24-20 and Lost Their One-Score Streak"
     ],
     [
      "Athlon Sports",
@@ -472,156 +495,249 @@
      "Athlon Sports",
      "nfl",
      "Josh Allen's 46-Yard Touchdown Pass to DJ Moore Lifts Bills Past Broncos, 24-20"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "DJ Moore shakes off knee injury, catches 46-yard TD as Bills gain inside track to AFC's top seed"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Bills' DJ Moore returns from injury scare to catch game-winning TD"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Bills' DJ Moore returns from injury scare to catch game-winning TD"
     ]
    ]
   },
   {
-   "title": "Seahawks outlast Rams to take stranglehold on playoff spot, all but burying L.A.\u2019s hopes",
+   "title": "The Rams took what feels like one final hit in Christmas loss to the Seahawks",
    "sport": "nfl",
-   "n": 23,
-   "score": 31.6,
+   "n": 29,
+   "score": 45.4,
    "sources": [
-    "247Sports",
     "AP News",
     "Athlon Sports",
     "Bleacher Report",
+    "CBS NFL",
     "ClutchPoints",
+    "College Football Network",
     "Diario AS",
     "ESPN",
     "Fox News",
     "Fox Sports",
     "Globe and Mail",
+    "LA Times Sports",
     "Miami Herald",
     "NBC Sports",
+    "NFL.com",
+    "NY Post Sports",
     "Orange County Register",
     "Pro Football Network",
     "Pro Football Talk",
     "Reuters",
     "Sacramento Bee",
+    "Sky Sports",
+    "Sporting News",
     "Sports Illustrated",
-    "Sportsnet",
-    "Sun Herald",
-    "TSN",
-    "The Athletic",
-    "The Athletic NFL",
-    "The New York Times",
-    "The Seattle Times"
+    "Sportsnet"
    ],
    "members": [
     [
-     "Sports Illustrated",
+     "Reuters",
      "nfl",
-     "Are the Seahawks in the Playoffs? Postseason Update After Win vs. Rams"
+     "Jaxon Smith-Njigba, Seahawks emerge with key victory over Rams"
     ],
     [
-     "NBC Sports",
+     "Fox Sports",
      "nfl",
-     "Rams at Seahawks"
+     "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead"
+    ],
+    [
+     "Sporting News",
+     "other",
+     "Jaxon Smith-Njigba makes more history with dominant performance on Christmas night"
     ],
     [
      "Yahoo NFL",
      "nfl",
-     "Seahawks deal Rams another crushing loss, pushing them to brink of playoff elimination"
+     "How Jaxon Smith-Njigba made more NFL history against the Rams"
     ],
     [
-     "Yahoo NFL",
+     "Bleacher Report",
      "nfl",
-     "Seahawks-Rams score: 10-5! Seahawks on cusp of playoffs after beating the Rams"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Rams vs. Seahawks Game chat for Week 16"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Seahawks Hope to Make History in First Christmas Game vs. Rams"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Are the Seahawks in the Playoffs? Postseason Update After Win vs. Rams"
-    ],
-    [
-     "www.west42sports.com",
-     "nfl",
-     "NFL: Seahawks WIN! Huge victory over Rams nearly clinches postseason for Seattle"
+     "Jaxon Smith-Njigba Makes NFL History in Seahawks' Win vs. Rams, WR Nearing Calvin Johnson's Record"
     ],
     [
      "Pro Football Network",
      "nfl",
-     "Seahawks Playoff Scenarios: Seattle\u2019s Christmas Win Over the Rams Has Massive Postseason Implication"
+     "\u2018Filthy!\u2019 \u2018Jaxon Smith-Njigba Just Ended The Rams\u2019 Season\u2019 \u2014 NFL World Running Out of Words for Seah"
     ],
     [
-     "247Sports",
+     "LA Times Sports",
      "nfl",
-     "Pick to Win: Rams at Seahawks"
+     "Trent McDuffie and Rams on a mission to shut down Seahawks star Jaxon Smith-Njigba"
     ],
     [
-     "The Seattle Times",
+     "Bleacher Report",
      "nfl",
-     "Photos: Seahawks host Rams in Christmas Day showdown"
+     "Jaxon Smith-Njigba Makes NFL History in Seahawks' Win vs. Rams, WR Nearing Calvin Johnson's Record"
     ],
     [
-     "The Seattle Times",
+     "Bleacher Report",
      "nfl",
-     "Seahawks take big step toward playoffs by beating NFC West rival Rams"
+     "Jaxon Smith-Njigba Makes NFL History in Seahawks' Win vs. Rams, WR Nearing Calvin Johnson's Record"
     ],
     [
-     "The Seattle Times",
+     "ClutchPoints",
      "nfl",
-     "Two plays that define Seahawks' win over Rams | Instant impressions"
+     "Rams\u2019 Trent McDuffie apologies to teammates, fans for getting burned by Jaxon Smith-Njigba"
     ],
     [
-     "The Seattle Times",
+     "ClutchPoints",
      "nfl",
-     "Seahawks\u2019 playoff picture becomes clear after Christmas win vs. Rams"
+     "Seahawks\u2019 Jaxon Smith-Njigba makes all sorts of NFL history during massive Christmas game vs. Rams"
     ],
     [
-     "Orange County Register",
+     "Athlon Sports",
      "nfl",
-     "Rams at Seattle Seahawks: Who has the edge?"
+     "Jaxon Smith-Njigba, Cooper Kupp Among 4 Winners and 2 Losers from Seahawks Win Over Rams"
+    ],
+    [
+     "Fox News",
+     "nfl",
+     "Seahawks' Jaxon Smith-Njigba, Mike Macdonald, Sam Darnold & more on clutch Christmas Day win vs Rams"
     ]
    ]
   },
   {
-   "title": "Bucks waive Gary Trent Jr. after cap circumvention penalty; guard to join Trail Blazers",
+   "title": "\u2018Tonight, he won\u2019: LeBron and Bronny James become first father and son to face off in NBA",
    "sport": "nba",
-   "n": 22,
-   "score": 28.7,
+   "n": 24,
+   "score": 34.7,
+   "sources": [
+    "AP News",
+    "Bleacher Report",
+    "ClutchPoints",
+    "College Football Network",
+    "ESPN",
+    "Fox News",
+    "Globe and Mail",
+    "HoopsHype",
+    "LA Times Sports",
+    "NBA.com",
+    "NBC Sports",
+    "Orange County Register",
+    "Pro Football Network",
+    "Reuters",
+    "Sports Illustrated",
+    "Sportsnet",
+    "TSN",
+    "The Arkansas Democrat-Gazette",
+    "The Athletic",
+    "The Athletic NBA",
+    "The Guardian US Sport",
+    "Toronto Star",
+    "Yahoo NBA",
+    "Yardbarker",
+    "theScore"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nba",
+     "Luka Don\u010di\u0107 to miss Lakers' Christmas game vs. 76ers with thigh contusion"
+    ],
+    [
+     "The Athletic NBA",
+     "nba",
+     "Luka Don\u010di\u0107 to miss Lakers' Christmas game vs. 76ers with thigh contusion"
+    ],
+    [
+     "NBC Sports",
+     "nba",
+     "Luka Doncic out for Lakers Christmas Day game against 76ers, LeBron"
+    ],
+    [
+     "NBC Sports",
+     "nba",
+     "Luka Doncic out for Lakers Christmas Day game against 76ers, LeBron"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "LeBron, 76ers spoil Luka-less Lakers\u2019 Christmas with blowout loss"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Luka Doncic Reportedly Has Flu, Won't Attend Lakers vs. LeBron James, 76ers on Christmas"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Luka Doncic Gives Lakers Arena Workers $100 Gift Cards Ahead of NBA Christmas Game"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "Luka Doncic won't attend 76ers-Lakers Christmas game due to flu"
+    ],
+    [
+     "LA Times Sports",
+     "nba",
+     "Lakers star Luka Doncic will not play in Christmas game vs. 76ers"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Luka Doncic Reportedly Has Flu, Won't Attend Lakers vs. LeBron James, 76ers on Christmas"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Luka Doncic Reportedly Has Flu, Won't Attend Lakers vs. LeBron James, 76ers on Christmas"
+    ],
+    [
+     "College Football Network",
+     "nba",
+     "Skip Bayless Calls Out LeBron James\u2019 \u2018Miraculous\u2019 Injury Return Against Lakers After Luka Doncic Sit"
+    ],
+    [
+     "Orange County Register",
+     "nba",
+     "Lakers\u2019 Luka Doncic out as LeBron and Bronny James reunite on Christmas"
+    ],
+    [
+     "Fox News",
+     "nba",
+     "Luka Doncic and the Los Angeles Lakers hold the edge over Philadelphia 76ers in NBA Christmas Day sh"
+    ],
+    [
+     "AP News",
+     "nba",
+     "LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return"
+    ]
+   ]
+  },
+  {
+   "title": "Gary Trent Jr. Signs With Blazers After Being Cut By Bucks",
+   "sport": "nba",
+   "n": 20,
+   "score": 33.8,
    "sources": [
     "AP News",
     "Bleacher Report",
     "CBS NBA",
     "CBS Sports",
     "Chicago Tribune",
-    "ClutchPoints",
     "ESPN",
     "Hoops Rumors",
     "HoopsHype",
     "Milwaukee Journal Sentinel",
     "NBA.com",
     "OregonLive.com",
-    "Pro Football Network",
     "RealGM",
     "Reuters",
-    "Sportando",
+    "SLAM Online",
     "Sports Illustrated",
     "Sportsnet",
     "TSN",
@@ -647,11 +763,6 @@
      "AP News",
      "nba",
      "Bucks terminate Gary Trent Jr.'s contract after NBA cap-circumvention probe"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Sources: Trent to sign with Blazers after release from Bucks"
     ],
     [
      "CBS Sports",
@@ -674,11 +785,6 @@
      "Bucks waive Gary Trent Jr. after cap circumvention penalty; guard to join Trail Blazers - The Athlet"
     ],
     [
-     "ESPN",
-     "nba",
-     "Sources: Trent to sign with Blazers after release from Bucks"
-    ],
-    [
      "The New York Times",
      "nba",
      "Bucks waive Gary Trent Jr. after cap circumvention penalty; guard to join Trail Blazers - The Athlet"
@@ -706,249 +812,95 @@
     [
      "Hoops Rumors",
      "nba",
-     "Gary Trent Jr. To Sign With Blazers After Being Cut By Bucks"
+     "Gary Trent Jr. Signs With Blazers After Being Cut By Bucks"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Trail Blazers Sign Gary Trent Jr. | Portland Trail Blazers"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Trail Blazers sign veteran guard Gary Trent Jr."
     ]
    ]
   },
   {
-   "title": "Tatum carries Celtics to rout of Heat in a battle of East\u2019s top teams",
+   "title": "Wembanyama\u2019s big game leads Spurs past Knicks in Christmas NBA Finals rematch",
    "sport": "nba",
    "n": 20,
-   "score": 27.9,
-   "sources": [
-    "AP News",
-    "Boston Globe Sports",
-    "Boston Herald",
-    "Boston.com",
-    "ClutchPoints",
-    "ESPN",
-    "Fox News",
-    "Globe and Mail",
-    "HoopsHype",
-    "MARCA",
-    "Miami Herald",
-    "NBA.com",
-    "Pro Football Network",
-    "Reuters",
-    "Sports Illustrated",
-    "Sportsnet",
-    "Sun Sentinel",
-    "TSN",
-    "Yahoo NBA",
-    "Yahoo Sports",
-    "theScore"
-   ],
-   "members": [
-    [
-     "AP News",
-     "nba",
-     "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Keys to the Game: Celtics 131, Heat 85 | Boston Celtics"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Jayson Tatum scores 30 in 3 quarters in big Christmas Day win vs. Heat"
-    ],
-    [
-     "HoopsHype",
-     "nba",
-     "Jayson Tatum, Celtics demolish Heat on Christmas"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Tatum carries Celtics to rout over Heat in a battle of East\u2019s top teams"
-    ],
-    [
-     "Globe and Mail",
-     "nba",
-     "Tatum carries Celtics to rout of Heat in a battle of East\u2019s top teams"
-    ],
-    [
-     "Sun Sentinel",
-     "nba",
-     "It goes from bad to worse for Heat, this time with 131-85 Christmas calamity in Boston"
-    ],
-    [
-     "Boston Herald",
-     "nba",
-     "Celtics notebook: Jayson Tatum makes history in Christmas Day beatdown of Heat"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "What went wrong for Miami Heat in Boston Celtics Christmas blowout: Erik Spoelstra"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Heat Coach Erik Spoelstra Sends Blunt Message After Blowout Loss"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Miami Heat Exposed by Celtics in Christmas Day Rout"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Miami Heat vs Boston Celtics Dec 25, 2026 Play-by-Play"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "The Boston Celtics overwhelm Miami with a dominant third-quarter surge"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "The Boston Celtics overwhelm Miami with a dominant third-quarter surge"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Heat\u2019s Erik Spoelstra Christmas Day streak dashed in ugly fashion by Celtics"
-    ]
-   ]
-  },
-  {
-   "title": "LeBron James Faces Bronny In Successful Return To L.A.",
-   "sport": "nba",
-   "n": 19,
-   "score": 25.3,
-   "sources": [
-    "AP News",
-    "Bleacher Report",
-    "CBS News",
-    "ClutchPoints",
-    "Globe and Mail",
-    "Hoops Rumors",
-    "HoopsHype",
-    "LA Times Sports",
-    "NBC Sports",
-    "Orange County Register",
-    "Pro Football Network",
-    "Reuters",
-    "Sports Illustrated",
-    "Sportsnet",
-    "The Athletic",
-    "The Athletic NBA",
-    "Toronto Star",
-    "Yahoo NBA",
-    "Yardbarker",
-    "theScore"
-   ],
-   "members": [
-    [
-     "AP News",
-     "nba",
-     "LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return"
-    ],
-    [
-     "Reuters",
-     "nba",
-     "LeBron James powers Sixers past Luka-less Lakers in LA return"
-    ],
-    [
-     "Hoops Rumors",
-     "nba",
-     "LeBron James Faces Bronny In Successful Return To L.A."
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "LeBron James shines in his L.A. return, sending Luka-less Lakers to Christmas loss"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Real reason Luka Doncic missed LeBron James\u2019 LA return revealed"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "LeBron James leads 76ers past Lakers, guards Bronny in L.A. return"
-    ],
-    [
-     "Globe and Mail",
-     "nba",
-     "LeBron James leads 76ers past Lakers 126-104 and in his LA return"
-    ],
-    [
-     "CBS News",
-     "nba",
-     "LeBron James leads 76ers to win over Lakers 126-104 on Christmas in his LA return"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "LeBron James\u2019 message for Bronny immediately after 76ers-Lakers Christmas game"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "LeBron James, Bronny share special handshake before 76ers-Lakers\u2019 Christmas clash"
-    ],
-    [
-     "Toronto Star",
-     "nba",
-     "LeBron James, Maxey lead 76ers past Lakers 126-104"
-    ],
-    [
-     "theScore",
-     "nba",
-     "LeBron leads 76ers past Lakers in return to L.A."
-    ],
-    [
-     "theScore",
-     "nba",
-     "LeBron leads 76ers past Lakers in return to L.A."
-    ],
-    [
-     "Yardbarker",
-     "nba",
-     "LeBron, Bronny James make history in 76ers-Lakers Christmas game"
-    ],
-    [
-     "The Athletic",
-     "nba",
-     "Luka Don\u010di\u0107 to miss Lakers' Christmas game vs. 76ers with thigh contusion"
-    ]
-   ]
-  },
-  {
-   "title": "Wembanyama, Spurs stuff Knicks\u2019 stockings on Christmas Day",
-   "sport": "nba",
-   "n": 18,
-   "score": 25.2,
+   "score": 31.5,
    "sources": [
     "247Sports",
     "AP News",
     "Bleacher Report",
     "ClutchPoints",
+    "College Football Network",
     "Fox News",
     "HoopsHype",
+    "MARCA",
     "NBA.com",
     "NBC Sports",
     "Newsday",
-    "Pro Football Network",
     "Reuters",
     "SLAM Online",
     "San Antonio Express-News",
     "Sports Illustrated",
     "Sportsnet",
     "TSN",
+    "The Arkansas Democrat-Gazette",
     "The Athletic",
     "The Athletic NBA",
     "The New York Times",
     "Yahoo NBA"
    ],
    "members": [
+    [
+     "AP News",
+     "nba",
+     "San Antonio Spurs"
+    ],
+    [
+     "AP News",
+     "nba",
+     "San Antonio Spurs"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "San Antonio Spurs vs New York Knicks Dec 25, 2026 Play-by-Play"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "The San Antonio Spurs held off New York's fourth-quarter surge"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "NATIONAL BASKETBALL ASSOCIATION OFFICIAL SCORER'S REPORT 1st QUARTER (12:00) - 1st QUARTER (05:15) V"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "Knicks on the Court: Friday, December 25 vs. San Antonio Spurs"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "New York Knicks Best Plays vs. San Antonio Spurs"
+    ],
+    [
+     "TSN",
+     "nba",
+     "San Antonio Spurs vs. New York Knicks - 2026-12-25"
+    ],
+    [
+     "Fox News",
+     "nba",
+     "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks"
+    ],
     [
      "The Athletic",
      "nba",
@@ -978,374 +930,227 @@
      "The New York Times",
      "nba",
      "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they\u2019ve grown up - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they\u2019ve grown up - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they\u2019ve grown up - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they\u2019ve grown up - The Athlet"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they\u2019ve grown up - The Athlet"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018Nasty Hoops,\u2019 \u2018It\u2019s Disgusting\u2019 \u2014 NBA Fans Accuse Victor Wembanyama of \u2018Foul Baiting\u2019 During Spurs "
-    ],
-    [
-     "TSN",
-     "nba",
-     "Wembanyama\u2019s big game leads Spurs past Knicks in Christmas NBA Finals rematch"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Wembanyama comes up big as Spurs hold off Knicks in finals rematch"
-    ],
-    [
-     "Newsday",
-     "nba",
-     "Knicks fall to Spurs in NBA Finals rematch"
-    ],
-    [
-     "AP News",
-     "nba",
-     "San Antonio Spurs"
     ]
    ]
   },
   {
-   "title": "Jaguars QB Trevor Lawrence clears concussion protocol, will start vs. Cowboys",
-   "sport": "nfl",
-   "n": 13,
-   "score": 23.7,
-   "sources": [
-    "AP News",
-    "Bleacher Report",
-    "CBS NFL",
-    "Dallas News",
-    "Diario AS",
-    "Miami Herald",
-    "Orlando Sentinel",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The Athletic NFL",
-    "The Florida Times-Union",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "nfl",
-     "Jaguars QB Trevor Lawrence clears concussion protocol, will start vs. Cowboys"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys"
-    ],
-    [
-     "The Athletic NFL",
-     "nfl",
-     "Jaguars QB Trevor Lawrence clears concussion protocol, will start vs. Cowboys"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
-    ],
-    [
-     "AP News",
-     "nfl",
-     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
-    ],
-    [
-     "CBS NFL",
-     "nfl",
-     "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Trevor Lawrence Injury Update, Latest on Jaguars QB's Return vs. Cowboys amid NFL Playoff Race"
-    ],
-    [
-     "Sportsnet",
-     "nfl",
-     "Jaguars\u2019 Trevor Lawrence clears concussion protocol, to start vs. Cowboys"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Jaguars\u2019 Lawrence clears concussion protocol, to start"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Trevor Lawrence Injury Update, Latest on Jaguars QB's Return vs. Cowboys amid NFL Playoff Race"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Trevor Lawrence Injury Update, Latest on Jaguars QB's Return vs. Cowboys amid NFL Playoff Race"
-    ],
-    [
-     "Orlando Sentinel",
-     "nfl",
-     "Jaguars QB Lawrence clears NFL concussion protocol, will start at Cowboys"
-    ]
-   ]
-  },
-  {
-   "title": "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources",
+   "title": "Tatum carries Celtics to rout of Heat in a battle of East\u2019s top teams",
    "sport": "nba",
-   "n": 13,
-   "score": 18.3,
+   "n": 18,
+   "score": 31.0,
    "sources": [
     "AP News",
-    "Bleacher Report",
-    "Chicago Tribune",
-    "College Football Network",
+    "Boston Globe Sports",
+    "Boston Herald",
+    "Boston.com",
+    "ClutchPoints",
+    "ESPN",
+    "Globe and Mail",
     "HoopsHype",
-    "Newsday",
+    "MARCA",
+    "Miami Herald",
+    "NBA.com",
+    "Pro Football Network",
+    "Reuters",
     "Sports Illustrated",
     "Sportsnet",
+    "Sun Sentinel",
     "TSN",
-    "The Athletic",
-    "The Athletic NBA",
-    "The Guardian US Sport",
-    "The Independent",
-    "Yahoo NBA"
+    "theScore"
    ],
    "members": [
     [
-     "The Athletic",
+     "AP News",
      "nba",
-     "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources"
+     "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams"
     ],
     [
      "AP News",
      "nba",
-     "Karl-Anthony Towns says he was surprised to get extension from Knicks after they had delayed talks"
+     "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams"
     ],
     [
-     "AP News",
+     "NBA.com",
      "nba",
-     "Knicks and Karl-Anthony Towns agree to 4-year, $220 million extension, AP source says"
-    ],
-    [
-     "The Athletic NBA",
-     "nba",
-     "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources"
-    ],
-    [
-     "AP News",
-     "nba",
-     "Karl-Anthony Towns says he was surprised to get extension from Knicks after they had delayed talks"
-    ],
-    [
-     "The Guardian US Sport",
-     "nba",
-     "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "Karl-Anthony Towns explains motivation behind taking discount with Knicks extension"
+     "Keys to the Game: Celtics 131, Heat 85 | Boston Celtics"
     ],
     [
      "HoopsHype",
      "nba",
-     "Knicks raised extension offer twice before reaching $220 million deal with Karl-Anthony Towns"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "Karl-Anthony Towns Extension Shows Danger of Warriors' Cap-Space Plan"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Towns says he was surprised to get Knicks extension after delayed talks"
+     "Jayson Tatum, Celtics demolish Heat on Christmas"
     ],
     [
      "TSN",
      "nba",
-     "Towns says he was surprised to get extension from Knicks after they had delayed talks"
+     "Tatum carries Celtics to rout over Heat in a battle of East\u2019s top teams"
     ],
     [
-     "TSN",
+     "Globe and Mail",
      "nba",
-     "Knicks lock up Towns with four-year, $220 million extension"
+     "Tatum carries Celtics to rout of Heat in a battle of East\u2019s top teams"
     ],
     [
-     "The Independent",
+     "Sun Sentinel",
      "nba",
-     "New York Knicks and Karl-Anthony Towns agree to huge $220m extension"
+     "It goes from bad to worse for Heat, this time with 131-85 Christmas calamity in Boston"
     ],
     [
-     "Bleacher Report",
+     "Boston Herald",
      "nba",
-     "Knicks' Josh Hart Congratulates Karl-Anthony Towns on $220M Contract Extension Amid NBA Trade Rumors"
+     "Jayson Tatum, Celtics destroy Heat in Christmas blowout for 11th straight win"
     ],
     [
-     "Bleacher Report",
+     "Boston Herald",
      "nba",
-     "Knicks' Updated NBA Salary Cap Outlook After Karl-Anthony Towns' $220M Contract Extension"
+     "Celtics notebook: Jayson Tatum makes history in Christmas Day beatdown of Heat"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Celtics shoot down Heat, notch 11th consecutive win"
+    ],
+    [
+     "theScore",
+     "nba",
+     "Celtics clobber Heat on Christmas Day for 11th straight win"
+    ],
+    [
+     "theScore",
+     "nba",
+     "Celtics clobber Heat on Christmas Day for 11th straight win"
+    ],
+    [
+     "Boston.com",
+     "nba",
+     "Tatum, Celtics crush the Heat on Christmas Day to claim 11th straight win: 8 takeaways"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Celtics run win streak to 11 with blowout victory over Heat"
+    ],
+    [
+     "ESPN",
+     "nba",
+     "Celtics run win streak to 11 with blowout victory over Heat"
     ]
    ]
   },
   {
-   "title": "Texans' last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly",
+   "title": "Cowboys deny college team found their game plan for Sunday\u2019s clash with Jaguars",
    "sport": "nfl",
-   "n": 17,
-   "score": 18.1,
+   "n": 10,
+   "score": 29.7,
    "sources": [
-    "AL.com",
-    "AP News",
     "Bleacher Report",
-    "Fort Worth Star-Telegram",
-    "Houston Chronicle",
-    "NBC Sports",
-    "NFL.com",
-    "NJ.com",
-    "Orange County Register",
-    "OregonLive.com",
-    "PennLive",
-    "Pro Football Network",
+    "Dallas News",
+    "ESPN",
+    "Miami Herald",
     "Reuters",
-    "Sky Sports",
     "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The Athletic NFL",
+    "The Florida Times-Union",
     "The Guardian US Sport",
-    "The New York Times",
+    "Yahoo Sports",
     "Yardbarker"
    ],
    "members": [
     [
-     "The Athletic",
+     "ESPN",
      "nfl",
-     "Texans' last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+     "Schottenheimer -- Cowboys' scout team cards found, not game plan"
     ],
     [
-     "The Athletic NFL",
+     "ESPN",
      "nfl",
-     "Texans' last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+     "Schottenheimer -- Cowboys' scout team cards found, not game plan"
     ],
     [
      "Reuters",
      "nfl",
-     "Last-minute touchdown pass pushes Texans past Eagles"
-    ],
-    [
-     "The New York Times",
-     "nfl",
-     "Texans\u2019 last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+     "Schottenheimer: Found cards were for scout team, not Cowboys' game plan"
     ],
     [
      "The Guardian US Sport",
      "nfl",
-     "Marvin Harrison Jr\u2019s late touchdown lifts Texans past Eagles in rain-soaked Philly"
+     "Cowboys deny college team found their game plan for Sunday\u2019s clash with Jaguars"
     ],
     [
-     "The New York Times",
+     "Bleacher Report",
      "nfl",
-     "Texans\u2019 last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+     "Brian Schottenheimer Addresses Report of Cowboys' Game Plan Being Found After CFB Bowl Game"
     ],
     [
-     "The New York Times",
+     "Sports Illustrated",
      "nfl",
-     "Texans\u2019 last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+     "Brian Schottenheimer, Dallas Cowboys Deny Game Plan Leak For Jaguars Game"
     ],
     [
-     "The New York Times",
+     "Bleacher Report",
      "nfl",
-     "Texans\u2019 last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+     "Brian Schottenheimer Addresses Report of Cowboys' Game Plan Being Found After CFB Bowl Game"
     ],
     [
-     "The New York Times",
+     "Miami Herald",
      "nfl",
-     "Texans\u2019 last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+     "Was Cowboys' game plan discovered before Jaguars game?"
     ],
     [
-     "Sportsnet",
+     "Sports Illustrated",
      "nfl",
-     "Stroud\u2019s late TD pass sends Texans to win over Eagles in rain"
+     "Dallas Cowboys Can Decide AFC No. 1 Seed In NFL Playoffs In Week 16 vs Jaguars"
     ],
     [
-     "AL.com",
+     "Sports Illustrated",
      "nfl",
-     "Houston Texans stun the struggling Eagles with last-minute score"
+     "Dallas Cowboys Make Defensive Coaching Change For Week 16 vs Jaguars"
     ],
     [
-     "NJ.com",
+     "Sports Illustrated",
      "nfl",
-     "Winners, losers from the Eagles\u2019 Christmas Eve loss to Texans"
+     "Cowboys' Latest Embarrassment Features College Team Finding Dallas' Playbook For Week 16"
     ],
     [
-     "Fort Worth Star-Telegram",
+     "Sports Illustrated",
      "nfl",
-     "Studs and duds from Texans' 17-13 win vs Eagles on Christmas Eve"
+     "Dallas Cowboys Can Decide AFC No. 1 Seed In NFL Playoffs In Week 16 vs Jaguars"
     ],
     [
-     "OregonLive.com",
+     "Yardbarker",
      "nfl",
-     "Polymarket unlocks $70 Referral Code \u201cOREGON\u201d for Texans-Eagles on Christmas Eve"
+     "Cowboys Announce Coaching Decision Before Jaguars Game"
     ],
     [
-     "Orange County Register",
+     "Yahoo Sports",
      "nfl",
-     "C.J. Stroud rallies Texans past Eagles on Christmas Eve"
+     "Coen: Jaguars' Washington has 'chip on shoulder' entering Cowboys game"
+    ],
+    [
+     "Miami Herald",
+     "nfl",
+     "Jaguars coach Liam Coen unaware that New Mexico discovered Cowboys playsheets"
     ]
    ]
   },
   {
-   "title": "Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game",
+   "title": "Jokic posts 205th career triple-double as Nuggets beat Warriors in Christmas nightcap",
    "sport": "nba",
-   "n": 11,
-   "score": 17.9,
+   "n": 16,
+   "score": 27.6,
    "sources": [
     "AP News",
     "ClutchPoints",
     "College Football Network",
+    "HoopsHype",
     "NBA.com",
     "Sacramento Bee",
+    "San Francisco Chronicle",
+    "Sports Illustrated",
     "Sportsnet",
-    "Sportsnet.ca",
+    "TSN",
+    "The Denver Post",
     "The Mercury News",
     "The Washington Post",
+    "Toronto Star",
     "Yahoo NBA",
     "theScore"
    ],
@@ -1353,37 +1158,57 @@
     [
      "AP News",
      "nba",
-     "Warriors coach Steve Kerr expects Stephen Curry to play Christmas night game against Nuggets"
+     "Stephen Curry scores 23 points in Warriors' 116-108 Christmas night loss to Nuggets with hurt elbow"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale"
     ],
     [
      "The Washington Post",
      "nba",
-     "Stephen Curry starts Christmas night game against Nuggets after being questionable with hurt elbow"
+     "Jokic posts 205th career triple-double as Nuggets beat Warriors 116-108 in Christmas nightcap"
     ],
     [
-     "Yahoo NBA",
+     "HoopsHype",
      "nba",
-     "Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game"
+     "On Friday, it was a 116-108 triumph over Steph Curry\u2019s Warriors to celebrate Christmas."
     ],
     [
-     "Sportsnet.ca",
+     "TSN",
      "nba",
-     "Warriors coach Steve Kerr expects Stephen Curry to play Christmas night"
+     "Jokic posts 205th career triple-double as Nuggets beat Warriors in Christmas nightcap"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nba",
+     "Warriors coach Steve Kerr expects Stephen Curry to play Christmas night game against Nuggets"
     ],
     [
      "The Mercury News",
      "nba",
-     "Steph Curry\u2019s status uncertain for Warriors-Nuggets Christmas Day game"
+     "Curry, Green go cold in Warriors\u2019 Christmas Day loss to Nuggets"
     ],
     [
-     "The Mercury News",
+     "Toronto Star",
      "nba",
-     "Curry leads Warriors against new-look Nuggets on Christmas"
+     "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108"
     ],
     [
-     "College Football Network",
+     "TSN",
      "nba",
-     "\u201cPlease Play GOAT\u201d \u2013 Warriors Fans Panic Amid Steph Curry\u2019s Uncertain Status Update For Christmas Da"
+     "Jokic posts 205th career triple-double as Nuggets beat Warriors in Christmas nightcap"
     ],
     [
      "theScore",
@@ -1391,24 +1216,19 @@
      "Kerr expects Curry to play Christmas night game against Nuggets"
     ],
     [
-     "Sacramento Bee",
+     "Yahoo NBA",
      "nba",
-     "Injuries: Stephen Curry, Rui Hachimura and more ahead of Warriors/Nuggets"
+     "Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game"
     ],
     [
-     "ClutchPoints",
+     "San Francisco Chronicle",
      "nba",
-     "Draymond Green exits Warriors-Nuggets clash after forcing turnover"
+     "With Steph Curry not at his best, Warriors fall flat in loss to Nuggets"
     ],
     [
-     "Sportsnet",
+     "The Denver Post",
      "nba",
-     "NBA on Sportsnet: Nuggets vs. Warriors"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "NBA on Christmas Day Spotlight: Nuggets vs. Warriors, two franchise icons close out today's action"
+     "Nuggets fight off Steph Curry, Warriors to complete 3-0 road trip on Christmas"
     ]
    ]
   },
@@ -1416,9 +1236,8 @@
    "title": "Bijan Robinson, Drake London, Bucky Irving to miss Falcons-Buccaneers game",
    "sport": "nfl",
    "n": 10,
-   "score": 17.6,
+   "score": 22.6,
    "sources": [
-    "Biloxi Sun Herald",
     "Bleacher Report",
     "ClutchPoints",
     "ESPN",
@@ -1511,26 +1330,142 @@
    ]
   },
   {
-   "title": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
-   "sport": "nfl",
-   "n": 10,
-   "score": 17.2,
+   "title": "South African sprinter Munyai dies aged 28",
+   "sport": "other",
+   "n": 12,
+   "score": 21.6,
    "sources": [
+    "7NEWS",
+    "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+    "BBC",
+    "Elbotola",
+    "Informat.ro",
+    "Inshorts",
+    "NewsBreak: Local News & Alerts",
+    "Nine.com.au",
+    "Oz Arab Media",
+    "Reuters",
+    "The Big Lead",
+    "T\u00fcrkiye Today"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "other",
+     "South African sprinter Munyai dies aged 28"
+    ],
+    [
+     "BBC",
+     "other",
+     "Clarence Munyai: South African sprinter dies aged 28"
+    ],
+    [
+     "T\u00fcrkiye Today",
+     "other",
+     "South African Olympic sprinter Clarence Munyai dies at 28"
+    ],
+    [
+     "The Big Lead",
+     "other",
+     "Two-time Olympic sprinter, Enhanced Games participant, dies at 28"
+    ],
+    [
+     "BBC",
+     "other",
+     "Clarence Munyai: South African sprinter dies aged 28"
+    ],
+    [
+     "BBC",
+     "other",
+     "Clarence Munyai and Sbahle Mpsiane dead: South Africa mourn death of 33-year-old popular influencer "
+    ],
+    [
+     "BBC",
+     "other",
+     "Clarence Munyai: South African sprinter dies aged 28"
+    ],
+    [
+     "BBC",
+     "other",
+     "Clarence Munyai: South African sprinter dies aged 28"
+    ],
+    [
+     "T\u00fcrkiye Today",
+     "other",
+     "South African Olympic sprinter Clarence Munyai dies at 28"
+    ],
+    [
+     "Reuters",
+     "other",
+     "South African sprinter Munyai dies aged 28"
+    ],
+    [
+     "7NEWS",
+     "other",
+     "Champion sprinter and Enhanced Games runner Clarence Munyai dies aged 28"
+    ],
+    [
+     "Nine.com.au",
+     "other",
+     "\u2018Left a great void\u2019: Record-breaking sprinter dies aged 28"
+    ],
+    [
+     "NewsBreak: Local News & Alerts",
+     "other",
+     "Olympic Sprinter Clarence Munyai Dies at 28 on Christmas Eve"
+    ],
+    [
+     "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+     "other",
+     "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28"
+    ],
+    [
+     "Inshorts",
+     "other",
+     "South African sprinter Clarence Munyai dies at 28 | Tap to know more | Inshorts"
+    ]
+   ]
+  },
+  {
+   "title": "Raiders\u2019 Maxx Crosby questionable vs Titans; Michael Mayer, Jeremy Chinn out",
+   "sport": "nfl",
+   "n": 9,
+   "score": 21.0,
+   "sources": [
+    "AP News",
     "ClutchPoints",
     "ESPN",
+    "FOX Sports",
     "Fort Worth Star-Telegram",
     "Miami Herald",
     "NBC Sports",
-    "Raiders Wire",
     "Raleigh News & Observer",
-    "RealGM",
     "Reuters",
     "Sacramento Bee",
-    "The Washington Post",
     "Yardbarker",
     "theScore"
    ],
    "members": [
+    [
+     "AP News",
+     "nfl",
+     "Raiders\u2019 Maxx Crosby questionable vs Titans; Michael Mayer, Jeremy Chinn out"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Michael Mayer (knee) ruled out vs. Titans"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Raiders get Maxx Crosby, other injury updates for Titans clash"
+    ],
+    [
+     "theScore",
+     "nfl",
+     "Raiders' Crosby questionable vs. Titans; Mayer, Chinn ruled out"
+    ],
     [
      "ESPN",
      "nfl",
@@ -1557,29 +1492,9 @@
      "Titans Rule Out Carnell Tate, John Franklin-Myers for Raiders Game"
     ],
     [
-     "The Washington Post",
+     "FOX Sports",
      "nfl",
-     "Raiders' Maxx Crosby questionable vs Titans; Michael Mayer, Jeremy Chinn out"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Michael Mayer (knee) ruled out vs. Titans"
-    ],
-    [
-     "ClutchPoints",
-     "nfl",
-     "Raiders get Maxx Crosby, other injury updates for Titans clash"
-    ],
-    [
-     "theScore",
-     "nfl",
-     "Raiders' Crosby questionable vs. Titans; Mayer, Chinn ruled out"
-    ],
-    [
-     "Raiders Wire",
-     "nfl",
-     "Officiating crew for Week 16 Raiders-Titans set"
+     "Raiders Weekly - Week 16 vs. Tennessee Titans"
     ],
     [
      "Miami Herald",
@@ -1612,20 +1527,16 @@
    "title": "Bears, Lions clinch playoffs after Chicago edges Green Bay",
    "sport": "nfl",
    "n": 10,
-   "score": 17.2,
+   "score": 20.5,
    "sources": [
     "CBS News",
     "Chicago Tribune",
     "ClutchPoints",
     "FOX News Radio",
-    "Fort Worth Star-Telegram",
-    "Fox News",
     "Fox Sports",
-    "Kansas City Star",
-    "Miami Herald",
+    "Milwaukee Journal Sentinel",
     "NBC Sports",
     "NFL.com",
-    "Sacramento Bee",
     "Sports Illustrated",
     "Sportsnet",
     "TSN"
@@ -1637,14 +1548,9 @@
      "Chicago Leaves Green Bay Coal For Christmas: 3 Takeaways From Bears' Win vs. Packers"
     ],
     [
-     "Sports Illustrated",
+     "NFL.com",
      "nfl",
-     "Biggest Takeaways From Chicago Bears' Week 16 Win Over Green Bay Packers"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Winners and Losers From the Chicago Bears Week 16 Win over the Packers"
+     "Week 16 Christmas inactives: Green Bay Packers at Chicago Bears; Buffalo Bills at Denver Broncos; Lo"
     ],
     [
      "NFL.com",
@@ -1659,7 +1565,7 @@
     [
      "Sports Illustrated",
      "nfl",
-     "Winners and Losers From the Chicago Bears Week 16 Win over the Packers"
+     "Biggest Takeaways From Chicago Bears' Week 16 Win Over Green Bay Packers"
     ],
     [
      "Sports Illustrated",
@@ -1677,12 +1583,7 @@
      "Detroit Lions headed to NFL playoffs after Chicago beats Green Bay"
     ],
     [
-     "Miami Herald",
-     "nfl",
-     "Green Bay Packers roster, jersey numbers for Christmas day game vs Chicago Bears"
-    ],
-    [
-     "Kansas City Star",
+     "Milwaukee Journal Sentinel",
      "nfl",
      "Green Bay Packers roster, jersey numbers for Christmas day game vs Chicago Bears"
     ],
@@ -1697,33 +1598,224 @@
      "Week 16 photos: Chicago Bears vs. Green Bay Packers"
     ],
     [
-     "Fort Worth Star-Telegram",
+     "FOX News Radio",
      "nfl",
-     "Green Bay Packers roster, jersey numbers for Christmas day game vs Chicago Bears"
+     "Chicago Bears Win Against the Green Bay Packers"
     ],
     [
-     "Sacramento Bee",
+     "ClutchPoints",
      "nfl",
-     "Green Bay Packers roster, jersey numbers for Christmas day game vs Chicago Bears"
+     "Lions get playoff Christmas present from Bears"
     ]
    ]
   },
   {
-   "title": "Thunder hold off Timberwolves behind Gilgeous-Alexander\u2019s 38 points",
-   "sport": "nba",
-   "n": 8,
-   "score": 16.9,
+   "title": "Mike Evans, Deebo Samuel ruled out for Sunday",
+   "sport": "nfl",
+   "n": 11,
+   "score": 20.2,
    "sources": [
     "AP News",
-    "CBS NBA",
-    "CBS Sports",
+    "ClutchPoints",
+    "Kansas City Star",
+    "NBC Sports",
+    "Pro Football Talk",
+    "San Francisco Chronicle",
+    "Sports Illustrated",
+    "Sportsnet",
+    "TSN",
+    "Yardbarker",
+    "theScore"
+   ],
+   "members": [
+    [
+     "AP News",
+     "nfl",
+     "Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs"
+    ],
+    [
+     "Pro Football Talk",
+     "nfl",
+     "Mike Evans, Deebo Samuel ruled out for Sunday"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "Mike Evans (Achilles) ruled out vs. Chiefs"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "How the Absence of Mike Evans Will Impact the 49ers Against the Chiefs"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "What Is at Stake for the 49ers Against the Chiefs"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Chiefs Catch Major Break With Latest 49ers Injury News on Mike Evans, Deebo Samuel"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "49ers Have 2 Major Threats to Overcome Against the Chiefs"
+    ],
+    [
+     "Sportsnet",
+     "nfl",
+     "49ers\u2019 Mike Evans, Deebo Samuel ruled out against Chiefs"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Receivers Evans, Samuel among four 49ers ruled out Sunday"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nfl",
+     "Receivers Mike Evans, Deebo Samuel among 49ers ruled out for game against Chiefs"
+    ],
+    [
+     "Kansas City Star",
+     "nfl",
+     "The Chiefs are underdogs against the 49ers. That used to bring out their best"
+    ]
+   ]
+  },
+  {
+   "title": "Bronny 1, LeBron 0: How the Father-Son Duo Made NBA History on Christmas",
+   "sport": "nba",
+   "n": 8,
+   "score": 19.1,
+   "sources": [
+    "AP News",
+    "HoopsHype",
+    "MARCA",
+    "Sky Sports",
+    "Sports Illustrated",
+    "Sportsnet",
+    "The Independent",
+    "Yahoo NBA"
+   ],
+   "members": [
+    [
+     "AP News",
+     "nba",
+     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+    ],
+    [
+     "Sky Sports",
+     "nba",
+     "History! LeBron and Bronny James become first father-son duo to face each other in NBA"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Bronny 1, LeBron 0: How the Father-Son Duo Made NBA History on Christmas"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "LeBron James, Bronny James make NBA history as first father-son duo to face off in a game: 'It was p"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "LeBron, Bronny James make history \u2014 again \u2014 in Christmas Day spectacle"
+    ],
+    [
+     "HoopsHype",
+     "nba",
+     "Sixers forward LeBron James and Lakers guard Bronny James became the first father-son duo to play ag"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Bronny 1, LeBron 0: How the Father-Son Duo Made NBA History on Christmas"
+    ],
+    [
+     "Sportsnet",
+     "nba",
+     "Bronny James gets stop on LeBron as father and son face off"
+    ],
+    [
+     "Sportsnet",
+     "nba",
+     "LeBron and Bronny James guard each other on Christmas in another NBA first"
+    ],
+    [
+     "The Independent",
+     "nba",
+     "LeBron James and son Bronny make NBA history in Christmas Day clash"
+    ],
+    [
+     "The Independent",
+     "other",
+     "Happy Christmas for LeBron James as he beats son Bronny and makes history"
+    ]
+   ]
+  },
+  {
+   "title": "Gilgeous-Alexander\u2019s hot hand helps Thunder beat Timberwolves",
+   "sport": "nba",
+   "n": 9,
+   "score": 18.2,
+   "sources": [
+    "AP News",
+    "Charlotte Observer",
     "ClutchPoints",
     "ESPN",
+    "Fort Worth Star-Telegram",
     "Globe and Mail",
+    "Kansas City Star",
+    "Raleigh News & Observer",
     "Sports Illustrated",
-    "Toronto Star",
-    "Yahoo NBA",
-    "Yahoo Sports"
+    "TSN",
+    "The Oklahoman",
+    "Toronto Star"
    ],
    "members": [
     [
@@ -1732,14 +1824,9 @@
      "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain"
     ],
     [
-     "Yahoo Sports",
+     "TSN",
      "nba",
-     "Photos: Best images from Thunder's 114-107 win over Timberwolves"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "Player grades: Thunder hold off Timberwolves in 114-107 win on Christmas Day"
+     "Gilgeous-Alexander\u2019s hot hand helps Thunder beat Timberwolves"
     ],
     [
      "Globe and Mail",
@@ -1747,24 +1834,39 @@
      "Thunder hold off Timberwolves behind Gilgeous-Alexander\u2019s 38 points"
     ],
     [
+     "Kansas City Star",
+     "nba",
+     "Photos: Best images from Thunder's 114-107 win over Timberwolves"
+    ],
+    [
+     "Raleigh News & Observer",
+     "nba",
+     "Player grades: Thunder hold off Timberwolves in 114-107 win on Christmas Day"
+    ],
+    [
+     "The Oklahoman",
+     "nba",
+     "Shai Gilgeous-Alexander, Thunder vs Timberwolves NBA Christmas Day game, see top photos"
+    ],
+    [
      "Toronto Star",
      "nba",
      "Thunder tip Timberwolves 114-107 behind hot-shooting Gilgeous-Alexander, McCain"
     ],
     [
-     "CBS Sports",
+     "Fort Worth Star-Telegram",
      "nba",
-     "Winners and losers of NBA's Christmas slate: Thunder take down Timberwolves; LeBron James wins in re"
+     "Player grades: Thunder hold off Timberwolves in 114-107 win on Christmas Day"
     ],
     [
-     "CBS NBA",
+     "Charlotte Observer",
      "nba",
-     "Winners and losers of NBA's Christmas slate: Thunder take down Timberwolves; LeBron James wins in re"
+     "Photos: Best images from Thunder's 114-107 win over Timberwolves"
     ],
     [
-     "Yahoo NBA",
+     "Charlotte Observer",
      "nba",
-     "NBA on Christmas winners, losers: Thunder triumph; LeBron James shines in LA return"
+     "Player grades: Thunder hold off Timberwolves in 114-107 win on Christmas Day"
     ],
     [
      "ESPN",
@@ -1787,16 +1889,6 @@
      "OKC Thunder Reveal Christmas Day Starting Five vs. Minnesota Timberwolves"
     ],
     [
-     "Sports Illustrated",
-     "nba",
-     "OKC Thunder Reveal Christmas Day Starting Five vs. Minnesota Timberwolves"
-    ],
-    [
-     "Sports Illustrated",
-     "nba",
-     "3 Critical Storylines to Watch in OKC Thunder vs. Minnesota Timberwolves"
-    ],
-    [
      "ClutchPoints",
      "nba",
      "Timberwolves\u2019 LaMelo Ball-Rudy Gobert duo is turning heads, even catching Thunder head coach Mark Da"
@@ -1804,411 +1896,156 @@
    ]
   },
   {
-   "title": "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles",
+   "title": "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources",
    "sport": "nba",
-   "n": 9,
-   "score": 16.5,
+   "n": 12,
+   "score": 17.3,
    "sources": [
     "AP News",
-    "Athlon Sports",
     "Bleacher Report",
-    "Fox News",
-    "NBA.com",
+    "Chicago Tribune",
+    "College Football Network",
+    "Hoops Rumors",
+    "Newsday",
+    "RealGM",
+    "Sports Illustrated",
+    "Sportsnet",
     "TSN",
     "The Athletic",
     "The Athletic NBA",
-    "The New York Times",
-    "USA Today",
     "Yahoo NBA"
    ],
    "members": [
     [
      "The Athletic",
      "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles"
+     "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources"
     ],
     [
      "AP News",
      "nba",
-     "Los Angeles Lakers"
+     "Karl-Anthony Towns says he was surprised to get extension from Knicks after they had delayed talks"
+    ],
+    [
+     "AP News",
+     "nba",
+     "Knicks and Karl-Anthony Towns agree to 4-year, $220 million extension, AP source says"
     ],
     [
      "The Athletic NBA",
      "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles"
+     "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources"
     ],
     [
-     "The New York Times",
+     "Hoops Rumors",
      "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "nba",
-     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Philadelphia 76ers vs Los Angeles Lakers Dec 25, 2026 Play-by-Play"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Denver Nuggets Best Plays vs. Los Angeles Lakers"
-    ],
-    [
-     "USA Today",
-     "nba",
-     "Will LeBron get booed in LA? James' Lakers legacy divides fans"
+     "Karl-Anthony Towns, Knicks Finalize Four-Year Extension"
     ],
     [
      "Yahoo NBA",
      "nba",
-     "LeBron James reflects on Lakers legacy after emotional return to LA"
+     "Karl-Anthony Towns explains motivation behind taking discount with Knicks extension"
     ],
     [
-     "Yahoo NBA",
+     "Sports Illustrated",
      "nba",
-     "Shame on Lakers fans: LeBron James deserved more love in his return to LA"
-    ],
-    [
-     "Bleacher Report",
-     "nba",
-     "Watch Lakers Fans Boo 76ers' LeBron James in Return to LA After Leaving in Free Agency"
-    ]
-   ]
-  },
-  {
-   "title": "Cedric Doumbe sends Jake Paul to second straight knockout defeat in sixth round",
-   "sport": "other",
-   "n": 10,
-   "score": 14.8,
-   "sources": [
-    "Bleacher Report",
-    "Bloody Elbow",
-    "Boxing Scene",
-    "MMA Fighting",
-    "Sherdog",
-    "Sportsnet",
-    "TSN",
-    "The Athletic",
-    "The Independent",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "The Athletic",
-     "other",
-     "Cedric Doumbe sends Jake Paul to second straight knockout defeat in sixth round"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Jake Paul Explains \u201cSorry, Daddy\u201d Remark to Cedric Doumb\u00e9 After Knockout Defeat"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "When is Jake Paul vs KSI? YouTubers \u2018sign\u2019 contracts for fight despite Cedric Doumbe knockout loss"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Jake Paul vowed to hang up his boxing gloves if he lost to Cedric Doumb\u00e9, but he appears to backtrac"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Jake Paul vowed to hang up his boxing gloves if he lost to Cedric Doumb\u00e9, but he appears to backtrac"
-    ],
-    [
-     "MMA Fighting",
-     "other",
-     "Cedric Doumbe destroys Jake Paul with devastating 6th-round knockout; Paul nearly brawls with KSI af"
+     "Karl-Anthony Towns Extension Shows Danger of Warriors' Cap-Space Plan"
     ],
     [
      "Sportsnet",
-     "nhl",
-     "Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in sixth round"
+     "nba",
+     "Towns says he was surprised to get Knicks extension after delayed talks"
     ],
     [
      "TSN",
-     "other",
-     "Doumbe knocks out YouTuber-turned-boxer Paul in 6th round"
+     "nba",
+     "Towns says he was surprised to get extension from Knicks after they had delayed talks"
     ],
     [
-     "MMA Fighting",
-     "other",
-     "\u2018I feel very good to knock my boss out\u2019: Cedric Doumbe reacts to brutal knockout win over Jake Paul"
-    ],
-    [
-     "The Independent",
-     "other",
-     "Jake Paul hospitalised after brutal knockout loss as next fight emerges"
-    ],
-    [
-     "The Independent",
-     "other",
-     "When is Jake Paul vs KSI? YouTubers set to clash despite knockout loss"
+     "TSN",
+     "nba",
+     "Knicks lock up Towns with four-year, $220 million extension"
     ],
     [
      "Bleacher Report",
-     "other",
-     "3 Takeaways From Jake Paul vs. Cedric Doumbe MVP Boxing Card"
+     "nba",
+     "Knicks' Josh Hart Congratulates Karl-Anthony Towns on $220M Contract Extension Amid NBA Trade Rumors"
     ],
     [
      "Bleacher Report",
-     "other",
-     "3 Takeaways From Jake Paul vs. Cedric Doumbe MVP Boxing Card"
+     "nba",
+     "Knicks' Updated NBA Salary Cap Outlook After Karl-Anthony Towns' $220M Contract Extension"
     ],
     [
-     "Sherdog",
-     "other",
-     "Cedric Doumbe knocks out Jake Paul in sixth round of Dubai main event"
+     "Bleacher Report",
+     "nba",
+     "Karl-Anthony Towns, Knicks Agree to $220M Contract Extension Amid NBA Trade Rumors, Details Revealed"
     ],
     [
-     "Boxing Scene",
-     "other",
-     "Cedric Doumbe finishes Jake Paul with one-punch knockout"
+     "Bleacher Report",
+     "nba",
+     "Jordyn Woods Shows Love to Karl-Anthony Towns in Photo After $220M Knicks Contract on Christmas Eve"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Karl-Anthony Towns, Knicks Agree to $220M Contract Extension Amid NBA Trade Rumors, Details Revealed"
     ]
    ]
   },
   {
-   "title": "Sirianni Takes Blames For Eagles Failure To Target Zach Ertz For Record Reception",
-   "sport": "nfl",
-   "n": 8,
-   "score": 14.4,
+   "title": "Scorecard: South Africa vs England, second Test, Centurion",
+   "sport": "other",
+   "n": 6,
+   "score": 17.0,
    "sources": [
-    "Athlon Sports",
-    "Bleacher Report",
-    "ESPN",
-    "Fox Sports",
-    "NBC Sports",
+    "AOL.com",
+    "AP News",
     "Reuters",
-    "TSN",
-    "theScore"
+    "Sky Sports",
+    "Steady",
+    "The National"
    ],
    "members": [
     [
-     "ESPN",
-     "nfl",
-     "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
+     "AP News",
+     "other",
+     "South Africa wins the toss and elects to bat against England in the second cricket test"
     ],
     [
      "Reuters",
-     "nfl",
-     "Eagles\u2019 Nick Sirianni regrets lack of targets for Zach Ertz"
+     "other",
+     "South Africa win toss at start of second test against England"
     ],
     [
-     "Fox Sports",
-     "nfl",
-     "Sirianni Takes Blames For Eagles Failure To Target Zach Ertz For Record Reception"
+     "Sky Sports",
+     "other",
+     "Scorecard: South Africa vs England, second Test, Centurion"
     ],
     [
-     "NBC Sports",
-     "nfl",
-     "Nick Sirianni: I take responsibility for Zach Ertz not getting the Eagles receptions record"
+     "Sky Sports",
+     "other",
+     "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he praises Joe R"
     ],
     [
-     "NBC Sports",
-     "nfl",
-     "Nick Sirianni: I take responsibility for Zach Ertz not getting the Eagles receptions record"
+     "Sky Sports",
+     "other",
+     "England enter Boxing Day Test match against South Africa eyeing series victory after 'year of comple"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "Eagles' Sirianni Takes Blame for Zach Ertz Having 0 Targets With Chance to Set Record in Home Finale"
+     "Steady",
+     "other",
+     "\u3010WATCHLIVE\u3011South Africa vs England 2nd Test Live Cricket Match 2026"
     ],
     [
-     "TSN",
-     "nfl",
-     "Ertz gets no targets, denied shot at Eagles record in likely home finale"
+     "AOL.com",
+     "other",
+     "Cricket-South Africa win toss at start of second test against England"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Eagles' Sirianni Takes Blame for Zach Ertz Having 0 Targets With Chance to Set Record in Home Finale"
-    ],
-    [
-     "theScore",
-     "nfl",
-     "Eagles' Zach Ertz: Denied chance at history on Christmas Eve"
-    ],
-    [
-     "Athlon Sports",
-     "nfl",
-     "Nick Sirianni Confident Zach Ertz Will Break Eagles Receiving Record"
-    ]
-   ]
-  },
-  {
-   "title": "Mike Evans, Deebo Samuel ruled out for Sunday",
-   "sport": "nfl",
-   "n": 9,
-   "score": 13.9,
-   "sources": [
-    "NBC Sports",
-    "Pro Football Talk",
-    "San Francisco Chronicle",
-    "Sports Illustrated",
-    "Sportsnet",
-    "TSN",
-    "The Washington Post",
-    "Yardbarker",
-    "theScore"
-   ],
-   "members": [
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Mike Evans, Deebo Samuel ruled out for Sunday"
-    ],
-    [
-     "The Washington Post",
-     "nfl",
-     "Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "How the Absence of Mike Evans Will Impact the 49ers Against the Chiefs"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Mike Evans (Achilles) ruled out vs. Chiefs"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "How the Absence of Mike Evans Will Impact the 49ers Against the Chiefs"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Chiefs Catch Major Break With Latest 49ers Injury News on Mike Evans, Deebo Samuel"
-    ],
-    [
-     "Sportsnet",
-     "nfl",
-     "49ers\u2019 Mike Evans, Deebo Samuel ruled out against Chiefs"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Receivers Evans, Samuel among four 49ers ruled out Sunday"
-    ],
-    [
-     "San Francisco Chronicle",
-     "nfl",
-     "Receivers Mike Evans, Deebo Samuel among 49ers ruled out for game against Chiefs"
-    ],
-    [
-     "theScore",
-     "nfl",
-     "49ers' Evans, Samuel ruled out vs. Chiefs"
-    ],
-    [
-     "theScore",
-     "nfl",
-     "49ers' Keenan Allen: Larger role sans Evans and Samuel"
-    ],
-    [
-     "theScore",
-     "nfl",
-     "49ers' Evans, Samuel ruled out vs. Chiefs"
-    ],
-    [
-     "Yardbarker",
-     "nfl",
-     "49ers\u2019 Mike Evans, Deebo Samuel miss practice again before Chiefs game"
-    ],
-    [
-     "Yardbarker",
-     "nfl",
-     "49ers rule out Evans, Samuel, Puni and Lenoir for Chiefs game"
-    ]
-   ]
-  },
-  {
-   "title": "Bears cash in on 4th down with D'Andre Swift's TD",
-   "sport": "nfl",
-   "n": 6,
-   "score": 13.2,
-   "sources": [
-    "ESPN",
-    "NBC Sports",
-    "NFL.com",
-    "Saturday Down South",
-    "Sportsnet.ca",
-    "The Independent"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nfl",
-     "Bears cash in on 4th down with D'Andre Swift's TD"
-    ],
-    [
-     "NFL.com",
-     "nfl",
-     "Chicago Bears running back D'Andre Swift's best plays from 2-TD game on Christmas Day | Week 16"
-    ],
-    [
-     "NFL.com",
-     "nfl",
-     "Seattle Seahawks running back Emanuel Wilson's best plays from 119-yard game on Christmas Day | Week"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "D\u2019Andre Swift ties Bears rushing TD record in win"
-    ],
-    [
-     "The Independent",
-     "nfl",
-     "D\u2019Andre Swift equals record as Bears deny Packers in thriller"
-    ],
-    [
-     "Sportsnet.ca",
-     "nfl",
-     "Swift ties Bears franchise record with 14th rushing TD of season vs. Packers"
-    ],
-    [
-     "Saturday Down South",
-     "cfb",
-     "Former Georgia RB D\u2019Andre Swift ties Chicago Bears franchise record vs. Packers"
+     "The National",
+     "other",
+     "Cricket in 2026: Sandpapergate returns, India triumph despite infighting, South Africa and England r"
     ]
    ]
   },
@@ -2216,15 +2053,15 @@
    "title": "Seahawks To Elevate Joe Mixon In Week 16",
    "sport": "nfl",
    "n": 7,
-   "score": 13.0,
+   "score": 16.9,
    "sources": [
+    "College Football Network",
     "ESPN",
     "Fox Sports",
     "NBC Sports",
     "Pro Football Rumors",
     "Reuters",
-    "USA Today",
-    "Yardbarker"
+    "USA Today"
    ],
    "members": [
     [
@@ -2273,385 +2110,169 @@
      "Seahawks To Elevate Joe Mixon In Week 16"
     ],
     [
-     "Yardbarker",
+     "College Football Network",
      "nfl",
-     "Rams Elevate LB Jon Rhattigan For Week 16"
+     "\u201cFeels Like an Absolute Set Up,\u201d \u201cThis Gotta Be a Joke\u201d: Fans Disappointed as Seahawks Reportedly Tu"
     ]
    ]
   },
   {
-   "title": "Seahawks WR Jaxon Smith-Njigba stands alone in NFL history",
-   "sport": "nfl",
-   "n": 7,
-   "score": 13.0,
-   "sources": [
-    "Athlon Sports",
-    "Bleacher Report",
-    "ClutchPoints",
-    "LA Times Sports",
-    "Pro Football Talk",
-    "Reuters",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "nfl",
-     "\u2018Filthy!\u2019 \u2018Jaxon Smith-Njigba Just Ended The Rams\u2019 Season\u2019 \u2014 NFL World Running Out of Words for Seah"
-    ],
-    [
-     "Yahoo Sports",
-     "nfl",
-     "Seahawks WR Jaxon Smith-Njigba stands alone in NFL history"
-    ],
-    [
-     "Yahoo Sports",
-     "nfl",
-     "Jaxon Smith-Njigba makes more history with dominant performance on Christmas night"
-    ],
-    [
-     "Reuters",
-     "nfl",
-     "Jaxon Smith-Njigba, Seahawks emerge with key victory over Rams"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night"
-    ],
-    [
-     "Pro Football Talk",
-     "nfl",
-     "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Jaxon Smith-Njigba Makes NFL History in Seahawks' Win vs. Rams, WR Nearing Calvin Johnson's Record"
-    ],
-    [
-     "LA Times Sports",
-     "nfl",
-     "Trent McDuffie and Rams on a mission to shut down Seahawks star Jaxon Smith-Njigba"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Jaxon Smith-Njigba Makes NFL History in Seahawks' Win vs. Rams, WR Nearing Calvin Johnson's Record"
-    ],
-    [
-     "ClutchPoints",
-     "nfl",
-     "Jaxon Smith-Njigba leads Seahawks past Rams on Christmas"
-    ],
-    [
-     "ClutchPoints",
-     "nfl",
-     "Seahawks\u2019 Jaxon Smith-Njigba makes all sorts of NFL history during massive Christmas game vs. Rams"
-    ],
-    [
-     "Athlon Sports",
-     "nfl",
-     "Jaxon Smith-Njigba, Cooper Kupp Among 4 Winners and 2 Losers from Seahawks Win Over Rams"
-    ]
-   ]
-  },
-  {
-   "title": "South African sprinter Munyai dies aged 28",
-   "sport": "other",
-   "n": 9,
-   "score": 12.7,
-   "sources": [
-    "7NEWS",
-    "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-    "Elbotola",
-    "Nine.com.au",
-    "Oz Arab Media",
-    "PM News Nigeria",
-    "RTE.ie",
-    "Reuters",
-    "Vanguard News"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "other",
-     "South African sprinter Munyai dies aged 28"
-    ],
-    [
-     "Reuters",
-     "other",
-     "South African sprinter Munyai dies aged 28"
-    ],
-    [
-     "7NEWS",
-     "other",
-     "Champion sprinter and Enhanced Games runner Clarence Munyai dies aged 28"
-    ],
-    [
-     "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-     "other",
-     "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28"
-    ],
-    [
-     "Nine.com.au",
-     "other",
-     "\u2018Left a great void\u2019: Record-breaking sprinter dies aged 28"
-    ],
-    [
-     "Elbotola",
-     "other",
-     "South African sprinter Clarence Munyai dies at 28 without cause disclosed"
-    ],
-    [
-     "Oz Arab Media",
-     "other",
-     "South African Sprinter Clarence Munyai Dies at 28"
-    ],
-    [
-     "RTE.ie",
-     "other",
-     "South African sprinter Clarence Munyai dies aged 28"
-    ],
-    [
-     "Vanguard News",
-     "other",
-     "South African 200m sprinter Clarence Munyai dies at 28"
-    ],
-    [
-     "PM News Nigeria",
-     "other",
-     "South African sprinter Clarence Munyai is dead"
-    ]
-   ]
-  },
-  {
-   "title": "Patrick Mahomes and Chiefs receive unexpected Christmas boost ahead of 49ers showdown",
-   "sport": "nfl",
-   "n": 6,
-   "score": 12.0,
-   "sources": [
-    "CBS NFL",
-    "Kansas City Star",
-    "NBC Sports",
-    "Sacramento Bee",
-    "San Francisco Chronicle",
-    "Sporting News",
-    "Sports Illustrated"
-   ],
-   "members": [
-    [
-     "CBS NFL",
-     "nfl",
-     "Patrick Mahomes vs. Brock Purdy: 10 storylines to watch as Chiefs host 49ers in battle of stars"
-    ],
-    [
-     "Sporting News",
-     "nfl",
-     "Patrick Mahomes and Chiefs receive unexpected Christmas boost ahead of 49ers showdown"
-    ],
-    [
-     "San Francisco Chronicle",
-     "nfl",
-     "After big-game heartbreak, can 49ers beat Chiefs\u2019 Patrick Mahomes when he appears vulnerable?"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "49ers Have 2 Major Threats to Overcome Against the Chiefs"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "What Is at Stake for the 49ers Against the Chiefs"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "49ers Have 2 Major Threats to Overcome Against the Chiefs"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "The Chiefs are underdogs against the 49ers. That used to bring out their best"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Chiefs Get Holiday Boost as Creed Humphrey Trends Up Ahead of 49ers"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Chiefs C Creed Humphrey remains out of practice"
-    ],
-    [
-     "NBC Sports",
-     "nfl",
-     "Chiefs C Creed Humphrey remains out of practice"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Chiefs Get Holiday Boost as Creed Humphrey Trends Up Ahead of 49ers"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "How the 49ers have brought out the best in Chiefs, and what else to watch Sunday"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "From gut punch to gut check as Chiefs face the 49ers: Download our game-day poster"
-    ],
-    [
-     "Sacramento Bee",
-     "nfl",
-     "Chiefs DC reveals which 49ers weapon they need to stop in Week 16"
-    ]
-   ]
-  },
-  {
-   "title": "Cowboys coach Brian Schottenheimer denies team left game plan on bench before Frisco Bowl, says it was just sc",
-   "sport": "nfl",
-   "n": 4,
-   "score": 11.2,
-   "sources": [
-    "ESPN",
-    "Reuters",
-    "The Guardian US Sport",
-    "Yahoo College Football",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nfl",
-     "Schottenheimer -- Cowboys' scout team cards found, not game plan"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Schottenheimer -- Cowboys' scout team cards found, not game plan"
-    ],
-    [
-     "Reuters",
-     "nfl",
-     "Schottenheimer: Found cards were for scout team, not Cowboys' game plan"
-    ],
-    [
-     "The Guardian US Sport",
-     "nfl",
-     "Cowboys deny college team found their game plan for Sunday\u2019s clash with Jaguars"
-    ],
-    [
-     "Yahoo College Football",
-     "nfl",
-     "Cowboys coach Brian Schottenheimer denies team left game plan on bench before Frisco Bowl, says it w"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Cowboys coach Brian Schottenheimer denies team left game plan on bench before Frisco Bowl, says it w"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Cowboys coach Brian Schottenheimer denies team left game plan on bench before Frisco Bowl, says it w"
-    ]
-   ]
-  },
-  {
-   "title": "Jake Paul vows to fight on after \u2018embarrassing\u2019 knockout loss to Doumb\u00e9",
+   "title": "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery",
    "sport": "other",
    "n": 6,
-   "score": 11.2,
+   "score": 16.9,
    "sources": [
-    "Bloody Elbow",
-    "Diario AS",
-    "MMA Fighting",
-    "Max Boxing",
-    "TMZ",
-    "The Guardian US Sport"
-   ],
-   "members": [
-    [
-     "The Guardian US Sport",
-     "other",
-     "Jake Paul vows to fight on after \u2018embarrassing\u2019 knockout loss to Doumb\u00e9"
-    ],
-    [
-     "Max Boxing",
-     "other",
-     "C\u00e9dric Doumb\u00e9 next fight: what comes after Jake Paul?"
-    ],
-    [
-     "TMZ",
-     "other",
-     "Jake Paul Knocked Out Cold by C\u00e9dric Doumb\u00e9 During Boxing Match"
-    ],
-    [
-     "MMA Fighting",
-     "other",
-     "KSI claims Jake Paul fight already signed, calls knockout loss a reality check: \u2018You are not going t"
-    ],
-    [
-     "MMA Fighting",
-     "other",
-     "Jake Paul releases defiant statement after 2nd straight knockout loss: \u2018I didn\u2019t come this far to le"
-    ],
-    [
-     "MMA Fighting",
-     "other",
-     "Jake Paul promoter slams KSI for \u2018bullsh*t\u2019 antics after near brawl in ring after knockout loss"
-    ],
-    [
-     "Diario AS",
-     "other",
-     "Will Jake Paul retire from boxing? YouTuber loses to C\u00e9dric Doumb\u00e9"
-    ],
-    [
-     "Bloody Elbow",
-     "other",
-     "Floyd Mayweather in line for $3 million payout after Jake Paul knockout loss"
-    ]
-   ]
-  },
-  {
-   "title": "Shai Gilgeous-Alexander to debut new Nike shoe in Christmas Day game",
-   "sport": "nba",
-   "n": 6,
-   "score": 11.1,
-   "sources": [
-    "Athlon Sports",
-    "Bleacher Report",
-    "HoopsHype",
-    "Sports Illustrated",
+    "AP News",
+    "BBC Sport",
+    "Sky Sports",
     "The Athletic",
-    "The Athletic NBA",
-    "The Oklahoman"
+    "The Guardian US Sport",
+    "The Herald Journal"
    ],
    "members": [
     [
      "The Athletic",
      "other",
-     "Shai Gilgeous-Alexander to debut new Nike shoe in Christmas Day game"
+     "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery"
     ],
     [
-     "The Athletic NBA",
-     "nba",
-     "Shai Gilgeous-Alexander to debut new Nike shoe in Christmas Day game"
-    ],
-    [
-     "Sports Illustrated",
+     "The Guardian US Sport",
      "other",
-     "Shai Gilgeous-Alexander Debuts Nike Shai 002"
+     "Asa Tribe to miss rest of England\u2019s Test series in South Africa after eye surgery"
     ],
     [
-     "Bleacher Report",
+     "BBC Sport",
+     "other",
+     "Tribe out of tour after Christmas Eve eye surgery"
+    ],
+    [
+     "Sky Sports",
+     "other",
+     "England's Tribe ruled out of Test series after emergency eye surgery"
+    ],
+    [
+     "The Herald Journal",
+     "other",
+     "South Africa England Cricket"
+    ],
+    [
+     "AP News",
+     "other",
+     "Tribe to miss rest of England\u2019s cricket tour of South Africa after eye surgery"
+    ]
+   ]
+  },
+  {
+   "title": "Bills' DJ Moore rebounds from injury, plays hero with epic catch: 'Pure willpower'",
+   "sport": "nfl",
+   "n": 6,
+   "score": 16.5,
+   "sources": [
+    "Buffalo News",
+    "ClutchPoints",
+    "ESPN",
+    "NBC Sports",
+    "The Athletic",
+    "The New York Times",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nfl",
+     "Bills' DJ Moore rebounds from injury, plays hero with epic catch: 'Pure willpower'"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Bills' DJ Moore returns from injury scare to catch game-winning TD"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Bills' DJ Moore returns from injury scare to catch game-winning TD"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Bills\u2019 DJ Moore rebounds from injury, plays hero with epic catch: \u2018Pure willpower\u2019 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Bills\u2019 DJ Moore rebounds from injury, plays hero with epic catch: \u2018Pure willpower\u2019 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Bills\u2019 DJ Moore rebounds from injury, plays hero with epic catch: \u2018Pure willpower\u2019 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Bills\u2019 DJ Moore rebounds from injury, plays hero with epic catch: \u2018Pure willpower\u2019 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Bills\u2019 DJ Moore rebounds from injury, plays hero with epic catch: \u2018Pure willpower\u2019 - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nfl",
+     "Bills\u2019 DJ Moore rebounds from injury, plays hero with epic catch: \u2018Pure willpower\u2019 - The Athletic"
+    ],
+    [
+     "NBC Sports",
+     "nfl",
+     "DJ Moore rebounds for game-winning touchdown"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Bills receiver DJ Moore limps off field, returns to catch game-winning touchdown vs. Broncos"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Bills receiver DJ Moore limps off field, returns to catch game-winning touchdown vs. Broncos"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Bills\u2019 Joe Brady compares DJ Moore to Willis Reed after injury return TD"
+    ],
+    [
+     "Buffalo News",
+     "nfl",
+     "DJ Moore returns \u2013 and delivers \u2013 a Christmas miracle of a win for the Bills"
+    ]
+   ]
+  },
+  {
+   "title": "Shai Gilgeous-Alexander Now Better Than Kevin Durant In OKC Thunder History",
+   "sport": "nba",
+   "n": 7,
+   "score": 15.9,
+   "sources": [
+    "ClutchPoints",
+    "HoopsHype",
+    "Reuters",
+    "Sportsnet",
+    "The Oklahoman",
+    "The State",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "Yahoo Sports",
      "nba",
-     "SGA Unveils Nike Shai 002, Thunder Star's 2nd Signature Shoe with Brand, in New Photos"
+     "Shai Gilgeous-Alexander Now Better Than Kevin Durant In OKC Thunder History"
+    ],
+    [
+     "Reuters",
+     "nba",
+     "Shai Gilgeous-Alexander (38), Thunder keep rolling vs. Wolves"
     ],
     [
      "HoopsHype",
@@ -2659,9 +2280,19 @@
      "Shai Gilgeous-Alexander, Jared McCain combine for 69 as Thunder spoil Wolves' first Christmas home g"
     ],
     [
-     "Bleacher Report",
+     "Sportsnet",
      "nba",
-     "SGA Unveils Nike Shai 002, Thunder Star's 2nd Signature Shoe with Brand, in New Photos"
+     "Shai Gigeous-Alexander scores 38 points, Thunder top Timberwolves"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Shai Gilgeous-Alexander, Jared McCain combine for Thunder Christmas history"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "Shai Gilgeous-Alexander passes Kevin Durant for top mark in Thunder history"
     ],
     [
      "The Oklahoman",
@@ -2671,161 +2302,1480 @@
     [
      "The Oklahoman",
      "nba",
-     "Shai Gilgeous-Alexander, Thunder vs Timberwolves NBA Christmas Day game, see top photos"
+     "Shai Gilgeous-Alexander says 17-14 OKC Thunder 'staying present' amid injury woes"
     ],
     [
-     "Athlon Sports",
-     "other",
-     "Nike Shai 002 Has Arrived: First Full Look, the Lore, and More"
+     "The State",
+     "nba",
+     "Shai Gilgeous-Alexander, Thunder keep rolling vs. Wolves"
     ]
    ]
   },
   {
-   "title": "Jeremiyah Love will play for the Cardinals on Sunday",
+   "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
    "sport": "nfl",
-   "n": 8,
-   "score": 10.9,
+   "n": 6,
+   "score": 15.4,
    "sources": [
-    "Bleacher Report",
+    "AP News",
     "ClutchPoints",
-    "NFL.com",
-    "Pro Football Rumors",
+    "College Football Network",
+    "Pro Football Network",
     "Pro Football Talk",
-    "Sacramento Bee",
-    "Yardbarker",
-    "azcentral.com and The Arizona Republic"
+    "Yahoo NFL"
    ],
    "members": [
     [
+     "AP News",
+     "nfl",
+     "McVay doesn\u2019t mince words: \u2018There\u2019s no excuse\u2019 after 4th-down play call in Rams\u2019 loss to Seahawks"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "McVay doesn\u2019t mince words: \u2018There\u2019s no excuse\u2019 after 4th-down play call in Rams\u2019 loss to Seahawks"
+    ],
+    [
      "Pro Football Talk",
      "nfl",
-     "Jeremiyah Love will play for the Cardinals on Sunday"
+     "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called"
     ],
     [
-     "NFL.com",
+     "Yahoo NFL",
      "nfl",
-     "NFL news roundup: Cardinals RB Jeremiyah Love to play Sunday vs. Saints"
+     "Sean McVay\u2019s 4th & 1 call haunts Rams in Christmas Day loss"
     ],
     [
-     "Pro Football Rumors",
+     "Pro Football Network",
      "nfl",
-     "Cardinals Activate Jeremiyah Love From IR"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Jeremiyah Love Admits He Hasn't 'Felt 100%' Since He Got Drafted Ahead of Return for Cardinals"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Jeremiyah Love Admits He Hasn't 'Felt 100%' Since He Got Drafted Ahead of Return for Cardinals"
+     "\u2018No Excuse For It,\u2019 \u2018It\u2019s Terrible,\u2019 \u2018Hard To Overcome Bad Coaching\u2019 \u2014 Rams HC Sean McVay Beats Hims"
     ],
     [
      "ClutchPoints",
      "nfl",
-     "Cardinals\u2019 Jeremiyah Love playing vs. Saints comes with a catch"
+     "Rams\u2019 Sean McVay apologizes for \u2018bad coaching\u2019 vs. Seahawks"
     ],
     [
-     "azcentral.com and The Arizona Republic",
+     "College Football Network",
      "nfl",
-     "Cardinals reveal Jeremiyah Love update, and what Love had to say"
-    ],
-    [
-     "Sacramento Bee",
-     "nfl",
-     "Cardinals reveal Jeremiyah Love update, offer troubling news on Reiman"
-    ],
-    [
-     "Sacramento Bee",
-     "nfl",
-     "Jeremiyah Love to play vs. Saints, will be in limited capacity"
-    ],
-    [
-     "Yardbarker",
-     "nfl",
-     "Cardinals Land Major Jeremiyah Love Update Before Saints Game"
+     "\u201cSean McVay Deserves To Get Fired Right Now,\u201d \u201cAtrocious Play Calling\u201d: Rams Fans Call for HC\u2019s Exit"
     ]
    ]
   },
   {
-   "title": "LeBron, Bronny James make history \u2014 again \u2014 in Christmas Day spectacle",
-   "sport": "nba",
+   "title": "Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes",
+   "sport": "nhl",
    "n": 5,
-   "score": 10.7,
+   "score": 15.3,
    "sources": [
     "AP News",
-    "MARCA",
-    "NBA.com",
-    "Sportsnet",
-    "Yahoo NBA",
-    "Yahoo Sports"
+    "Houston Chronicle",
+    "Nacionale",
+    "Reuters",
+    "San Francisco Chronicle",
+    "The Guardian US Sport"
    ],
    "members": [
     [
      "AP News",
-     "nba",
-     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+     "other",
+     "Tribeca Loyal first out of the harbor in the annual Sydney to Hobart yacht race"
+    ],
+    [
+     "Reuters",
+     "other",
+     "Favourite Tribeca Loyal takes lead in choppy start to Sydney-to-Hobart race"
     ],
     [
      "AP News",
-     "nba",
-     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+     "other",
+     "Tribeca Loyal first out of the harbor in the annual Sydney to Hobart yacht race"
+    ],
+    [
+     "The Guardian US Sport",
+     "nhl",
+     "Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes"
+    ],
+    [
+     "Nacionale",
+     "other",
+     "Who is Tom Slingsby? The Olympic champion sailing Tribeca LOYAL in the Sydney to Hobart"
+    ],
+    [
+     "San Francisco Chronicle",
+     "other",
+     "Tribeca Loyal first out of Sydney Harbour in the annual Sydney to Hobart yacht race"
+    ],
+    [
+     "Houston Chronicle",
+     "other",
+     "Tribeca Loyal first out of Sydney Harbour in the annual Sydney to Hobart yacht race"
+    ]
+   ]
+  },
+  {
+   "title": "Texans' last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly",
+   "sport": "nfl",
+   "n": 13,
+   "score": 15.3,
+   "sources": [
+    "AL.com",
+    "AP News",
+    "Bleacher Report",
+    "College Football Network",
+    "Fort Worth Star-Telegram",
+    "NBC Sports",
+    "NJ.com",
+    "Orange County Register",
+    "OregonLive.com",
+    "PennLive",
+    "Sky Sports",
+    "Sportsnet",
+    "TSN",
+    "The Athletic",
+    "The Athletic NFL",
+    "The Guardian US Sport",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nfl",
+     "Texans' last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+    ],
+    [
+     "The Athletic NFL",
+     "nfl",
+     "Texans' last-minute touchdown pass stuns Eagles on rainy Christmas Eve in Philly"
+    ],
+    [
+     "AL.com",
+     "nfl",
+     "Houston Texans stun the struggling Eagles with last-minute score"
+    ],
+    [
+     "NJ.com",
+     "nfl",
+     "Winners, losers from the Eagles\u2019 Christmas Eve loss to Texans"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "nfl",
+     "Studs and duds from Texans' 17-13 win vs Eagles on Christmas Eve"
+    ],
+    [
+     "OregonLive.com",
+     "nfl",
+     "Polymarket unlocks $70 Referral Code \u201cOREGON\u201d for Texans-Eagles on Christmas Eve"
+    ],
+    [
+     "Orange County Register",
+     "nfl",
+     "C.J. Stroud rallies Texans past Eagles on Christmas Eve"
+    ],
+    [
+     "PennLive",
+     "nfl",
+     "Winners, losers from the Eagles\u2019 Christmas Eve loss to Texans"
     ],
     [
      "AP News",
-     "nba",
-     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+     "nfl",
+     "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly"
     ],
     [
      "AP News",
-     "nba",
-     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+     "nfl",
+     "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly"
     ],
     [
      "AP News",
+     "nfl",
+     "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly"
+    ],
+    [
+     "The Guardian US Sport",
+     "nfl",
+     "Marvin Harrison Jr\u2019s late touchdown lifts Texans past Eagles in rain-soaked Philly"
+    ],
+    [
+     "Sportsnet",
+     "nfl",
+     "Stroud\u2019s late TD pass sends Texans to win over Eagles in rain"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Stroud connects with Harrison to rally Texans past Eagles in rainy Philly"
+    ]
+   ]
+  },
+  {
+   "title": "Top 4 Reasons Why Ravens Will Be Upset By The Browns Sunday",
+   "sport": "nfl",
+   "n": 5,
+   "score": 15.2,
+   "sources": [
+    "Baltimore Sun",
+    "Biloxi Sun Herald",
+    "Charlotte Observer",
+    "Cleveland.com Sports",
+    "ESPN",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Sacramento Bee",
+    "Sports Illustrated"
+   ],
+   "members": [
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Top 4 Reasons Why Ravens Will Be Upset By The Browns Sunday"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Top 3 Reasons Why Ravens Will Be Upset By The Browns Sunday"
+    ],
+    [
+     "Charlotte Observer",
+     "nfl",
+     "Injuries playing factor for Browns, Ravens ahead of AFC North battle"
+    ],
+    [
+     "Baltimore Sun",
+     "nfl",
+     "Ravens vs. Browns scouting report: A lane for Lane in Week 16"
+    ],
+    [
+     "Cleveland.com Sports",
+     "nfl",
+     "Browns at Ravens: Storylines, scouting report and picks for Sunday"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Browns RB Judkins to return from 2-game absence vs. Ravens"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Browns RB Judkins to return from 2-game absence vs. Ravens"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Ravens sack leader Green ruled out vs. Browns with foot injury"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Ravens sack leader Green ruled out vs. Browns with foot injury"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Ravens sack leader Green ruled out vs. Browns with foot injury"
+    ],
+    [
+     "Cleveland.com Sports",
+     "nfl",
+     "Shedeur Sanders won\u2019t have to face 1 of the Ravens\u2019 2 best defenders; Quincy Williams\u2019 status for th"
+    ],
+    [
+     "Kansas City Star",
+     "nfl",
+     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
+    ],
+    [
+     "Charlotte Observer",
+     "nfl",
+     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
+    ],
+    [
+     "Lexington Herald Leader",
+     "nfl",
+     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
+    ],
+    [
+     "Sacramento Bee",
+     "nfl",
+     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
+    ]
+   ]
+  },
+  {
+   "title": "North Korea's Kim opens ski resort as daughter hits slopes",
+   "sport": "other",
+   "n": 7,
+   "score": 14.6,
+   "sources": [
+    "Fox News",
+    "France 24",
+    "Sky News",
+    "The Economic Times",
+    "The Independent",
+    "news.sbs.co.kr",
+    "\uc870\uc120\uc77c\ubcf4"
+   ],
+   "members": [
+    [
+     "Sky News",
+     "other",
+     "Kim Jong Un watches daughter skiing down slopes as North Korea ski resort opens"
+    ],
+    [
+     "The Independent",
+     "other",
+     "Kim Jong Un\u2019s daughter seen skiing at new North Korean resort built to promote \u2018civilised life\u2019"
+    ],
+    [
+     "France 24",
+     "other",
+     "North Korea's Kim opens ski resort as daughter hits slopes"
+    ],
+    [
+     "\uc870\uc120\uc77c\ubcf4",
+     "other",
+     "North Korea Releases Another Ski Photo of Kim Ju-ae in Leather Coat"
+    ],
+    [
+     "The Economic Times",
+     "other",
+     "North Korea's Kim Jong Un opens new tourist spot near China border, daughter Ju Ae seen skiing in la"
+    ],
+    [
+     "news.sbs.co.kr",
+     "other",
+     "North Korea Releases Another Solo Shot of Kim Ju-ae Skiing in Fur-Trimmed Coat"
+    ],
+    [
+     "Fox News",
+     "other",
+     "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border"
+    ],
+    [
+     "Fox News",
+     "other",
+     "Kim Jong Un Opens New North Korean Ski Resort as Daughter Skis in Leather Coat"
+    ]
+   ]
+  },
+  {
+   "title": "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles",
+   "sport": "nba",
+   "n": 6,
+   "score": 14.3,
+   "sources": [
+    "Bleacher Report",
+    "MARCA",
+    "TSN",
+    "The Athletic",
+    "The Athletic NBA",
+    "The New York Times",
+    "USA Today",
+    "Yahoo NBA"
+   ],
+   "members": [
+    [
+     "The Athletic",
      "nba",
-     "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles"
+    ],
+    [
+     "The Athletic NBA",
+     "nba",
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
+    ],
+    [
+     "The New York Times",
+     "nba",
+     "LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic"
+    ],
+    [
+     "USA Today",
+     "nba",
+     "Will LeBron get booed in LA? James' Lakers legacy divides fans"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "LeBron James reflects on Lakers legacy after emotional return to LA"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Shame on Lakers fans: LeBron James deserved more love in his return to LA"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Watch Lakers Fans Boo 76ers' LeBron James in Return to LA After Leaving in Free Agency"
+    ],
+    [
+     "TSN",
+     "nba",
+     "LeBron plays the villain in return to Los Angeles to lead 76ers past Lakers"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Watch Lakers Fans Boo 76ers' LeBron James in Return to LA After Leaving in Free Agency"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Watch Lakers Fans Boo 76ers' LeBron James in Return to LA After Leaving in Free Agency"
+    ]
+   ]
+  },
+  {
+   "title": "Jaguars\u2019 Lawrence clears concussion protocol, to start",
+   "sport": "nfl",
+   "n": 5,
+   "score": 14.1,
+   "sources": [
+    "AP News",
+    "Bleacher Report",
+    "Miami Herald",
+    "Orlando Sentinel",
+    "TSN"
+   ],
+   "members": [
+    [
+     "AP News",
+     "nfl",
+     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Jaguars\u2019 Lawrence clears concussion protocol, to start"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Trevor Lawrence Injury Update, Latest on Jaguars QB's Return vs. Cowboys amid NFL Playoff Race"
+    ],
+    [
+     "Miami Herald",
+     "nfl",
+     "Jaguars Trevor Lawrence has 'great week' of practice before Cowboys game"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Trevor Lawrence Injury Update, Latest on Jaguars QB's Return vs. Cowboys amid NFL Playoff Race"
+    ],
+    [
+     "Orlando Sentinel",
+     "nfl",
+     "Jaguars QB Lawrence clears NFL concussion protocol, will start at Cowboys"
+    ]
+   ]
+  },
+  {
+   "title": "Cincinnati Bengals vs Indianapolis Colts: previous stats",
+   "sport": "nfl",
+   "n": 6,
+   "score": 13.7,
+   "sources": [
+    "Diario AS",
+    "Fort Worth Star-Telegram",
+    "IndyStar",
+    "Kansas City Star",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "Sports Illustrated",
+    "The Arkansas Democrat-Gazette",
+    "Yahoo NFL"
+   ],
+   "members": [
+    [
+     "IndyStar",
+     "nfl",
+     "9 things to watch as Colts try to slow down Joe Burrow, Cincinnati Bengals"
+    ],
+    [
+     "Diario AS",
+     "nfl",
+     "Cincinnati Bengals vs Indianapolis Colts: previous stats"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "How Lou Anarumo\u2019s defense has performed this season as Bengals get set to face Colts"
+    ],
+    [
+     "The Arkansas Democrat-Gazette",
+     "nfl",
+     "NFL Capsule \u2014 Bengals at Colts"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Bengals Waive Veteran, Make Flurry of Roster Moves Ahead of Colts Showdown"
+    ],
+    [
+     "Miami Herald",
+     "nfl",
+     "Bengals playoff scenarios stress importance of Colts encounter"
+    ],
+    [
+     "Kansas City Star",
+     "nfl",
+     "Bengals playoff scenarios stress importance of Colts encounter"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "nfl",
+     "Bengals playoff scenarios stress importance of Colts encounter"
+    ],
+    [
+     "Lexington Herald Leader",
+     "nfl",
+     "Bengals playoff scenarios stress importance of Colts encounter"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Cam Taylor-Britt Sends Strong Message to Bengals Ahead of Colts Showdown"
+    ]
+   ]
+  },
+  {
+   "title": "Cedric Doumbe sends Jake Paul to second straight knockout defeat in sixth round",
+   "sport": "other",
+   "n": 9,
+   "score": 13.3,
+   "sources": [
+    "Bleacher Report",
+    "Bloody Elbow",
+    "Boxing Scene",
+    "MMA Fighting",
+    "Sherdog",
+    "Sportsnet",
+    "TSN",
+    "The Athletic",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "other",
+     "Cedric Doumbe sends Jake Paul to second straight knockout defeat in sixth round"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Jake Paul Explains \u201cSorry, Daddy\u201d Remark to Cedric Doumb\u00e9 After Knockout Defeat"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Jake Paul vowed to hang up his boxing gloves if he lost to Cedric Doumb\u00e9, but he appears to backtrac"
+    ],
+    [
+     "Sportsnet",
+     "nhl",
+     "Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in sixth round"
+    ],
+    [
+     "TSN",
+     "other",
+     "Doumbe knocks out YouTuber-turned-boxer Paul in 6th round"
+    ],
+    [
+     "MMA Fighting",
+     "other",
+     "\u2018I feel very good to knock my boss out\u2019: Cedric Doumbe reacts to brutal knockout win over Jake Paul"
+    ],
+    [
+     "Bleacher Report",
+     "other",
+     "3 Takeaways From Jake Paul vs. Cedric Doumbe MVP Boxing Card"
+    ],
+    [
+     "Bleacher Report",
+     "other",
+     "3 Takeaways From Jake Paul vs. Cedric Doumbe MVP Boxing Card"
+    ],
+    [
+     "Sherdog",
+     "other",
+     "Cedric Doumbe knocks out Jake Paul in sixth round of Dubai main event"
+    ],
+    [
+     "Boxing Scene",
+     "other",
+     "Cedric Doumbe finishes Jake Paul with one-punch knockout"
+    ],
+    [
+     "Bloody Elbow",
+     "other",
+     "Cedric Doumbe criticizes Jake Paul over \u2018very weird\u2019 post-fight stunt with KSI"
+    ],
+    [
+     "Bloody Elbow",
+     "other",
+     "Jake Paul makes retirement U-turn after knockout loss to Cedric Doumbe"
+    ],
+    [
+     "Bloody Elbow",
+     "other",
+     "Jake Paul KNOCKED OUT: Cedric Doumbe puts Paul to sleep in dramatic Dubai bout"
+    ]
+   ]
+  },
+  {
+   "title": "Elena Rybakina vs Aryna Sabalenka \u00b7 Semifinal \u00b7 The Six",
+   "sport": "other",
+   "n": 5,
+   "score": 13.2,
+   "sources": [
+    "Punto de Break",
+    "Tennis.com",
+    "Tennis365",
+    "Yahoo Sports",
+    "\uc2a4\ud0c0\ub274\uc2a4"
+   ],
+   "members": [
+    [
+     "Tennis.com",
+     "other",
+     "Elena Rybakina vs Aryna Sabalenka \u00b7 Semifinal \u00b7 The Six"
+    ],
+    [
+     "Tennis365",
+     "other",
+     "\u2018When she\u2019s in this kind of mood\u2019 \u2013 Aryna Sabalenka sends warning to WTA Tour after Elena Rybakina w"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Why Elena Rybakina vs Aryna Sabalenka is clearly the best rivalry in tennis right now"
+    ],
+    [
+     "Punto de Break",
+     "other",
+     "Sabalenka defeats Rybakina at The Six with impressive tennis"
+    ],
+    [
+     "\uc2a4\ud0c0\ub274\uc2a4",
+     "other",
+     "Sabalenka Beats No. 1 Rybakina to Reach The Six Tennis Final [Incheon]"
+    ],
+    [
+     "Yahoo Sports",
+     "other",
+     "Why Elena Rybakina vs Aryna Sabalenka is clearly the best rivalry in tennis right now"
+    ],
+    [
+     "Tennis.com",
+     "other",
+     "Aryna Sabalenka vs Mirra Andreeva \u00b7 Final \u00b7 The Six"
+    ],
+    [
+     "Tennis.com",
+     "other",
+     "Aryna Sabalenka vs Naomi Osaka \u00b7 Quarterfinal \u00b7 The Six"
+    ],
+    [
+     "Tennis.com",
+     "other",
+     "Elena Rybakina vs Aryna Sabalenka \u00b7 Semifinal \u00b7 The Six"
+    ]
+   ]
+  },
+  {
+   "title": "Australia reach 81-3 as rain affects third Test against New Zealand",
+   "sport": "other",
+   "n": 5,
+   "score": 13.1,
+   "sources": [
+    "AP News",
+    "GazetteXtra",
+    "Houston Chronicle",
+    "San Francisco Chronicle",
+    "Sky Sports",
+    "The Guardian"
+   ],
+   "members": [
+    [
+     "AP News",
+     "other",
+     "Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand"
+    ],
+    [
+     "AP News",
+     "other",
+     "Fast bowlers Cummins, Hazlewood back for Australia in 3rd cricket test against New Zealand"
+    ],
+    [
+     "AP News",
+     "other",
+     "Fast bowlers Cummins, Hazlewood back for Australia in 3rd cricket test against New Zealand"
+    ],
+    [
+     "Sky Sports",
+     "other",
+     "Australia reach 81-3 as rain affects third Test against New Zealand"
+    ],
+    [
+     "The Guardian",
+     "other",
+     "Australia stumble before rain halts New Zealand momentum in Boxing Day Test"
+    ],
+    [
+     "The Guardian",
+     "other",
+     "Australia stumble before rain halts New Zealand momentum in Boxing Day Test"
+    ],
+    [
+     "GazetteXtra",
+     "other",
+     "Australia New Zealand Cricket"
+    ],
+    [
+     "GazetteXtra",
+     "other",
+     "CORRECTION Australia New Zealand Cricket"
+    ],
+    [
+     "The Guardian",
+     "other",
+     "Australia stumble before rain halts New Zealand momentum in Boxing Day Test"
+    ],
+    [
+     "San Francisco Chronicle",
+     "other",
+     "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG"
+    ],
+    [
+     "Houston Chronicle",
+     "other",
+     "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG"
+    ]
+   ]
+  },
+  {
+   "title": "Newcastle January Transfer DealSheet: Latest on Younes Ebnoutalib interest",
+   "sport": "soccer",
+   "n": 5,
+   "score": 12.8,
+   "sources": [
+    "Goal.com",
+    "London Evening Standard",
+    "Soccer America",
+    "The Athletic",
+    "The New York Times",
+    "Yahoo Soccer"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "soccer",
+     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid "
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Brighton January Transfer DealSheet: Latest on Cozier-Duberry and other loans ahead of window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Forest January Transfer DealSheet: Latest on Aina future and Mamardashvili interest"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Leeds January Transfer DealSheet: Latest on Bahoya and other plans ahead of window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Liverpool January Transfer DealSheet: Latest on Araujo and Camara ahead of window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Aston Villa January Transfer DealSheet: Latest on Garnacho, Buendia and Guessand ahead of window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Tottenham Hotspur January Transfer DealSheet: Latest on striker hopes for the window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Man City January Transfer DealSheet: Latest on appeal impact ahead of the window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Arsenal January Transfer DealSheet: Latest on Antonio Nusa and Breno Sales ahead of window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Chelsea January Transfer DealSheet: Latest on Scott and Kone ahead of window"
+    ],
+    [
+     "The Athletic",
+     "soccer",
+     "Newcastle January Transfer DealSheet: Latest on Younes Ebnoutalib interest"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Man Utd January Transfer DealSheet - The New York Times"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Arsenal January Transfer DealSheet - The New York Times"
+    ],
+    [
+     "The New York Times",
+     "soccer",
+     "Newcastle January Transfer DealSheet - The New York Times"
+    ]
+   ]
+  },
+  {
+   "title": "College Football Schedule Today: Bowl Games to Watch on Saturday, Dec. 26",
+   "sport": "cfb",
+   "n": 4,
+   "score": 12.4,
+   "sources": [
+    "AP News",
+    "Austin American-Statesman",
+    "IndyStar",
+    "Miami Herald",
+    "Milwaukee Journal Sentinel",
+    "Sports Illustrated",
+    "USA Today"
+   ],
+   "members": [
+    [
+     "AP News",
+     "cfb",
+     "College Football Full FBS Schedule"
+    ],
+    [
+     "AP News",
+     "cfb",
+     "College Football Full FBS Schedule"
+    ],
+    [
+     "Sports Illustrated",
+     "cfb",
+     "College Football Schedule Today: Bowl Games to Watch on Saturday, Dec. 26"
+    ],
+    [
+     "USA Today",
+     "cfb",
+     "Bowl game schedule today: Previewing five college football bowls on Dec. 26"
+    ],
+    [
+     "Miami Herald",
+     "cfb",
+     "What college football games are on today? When does Miami football play?"
+    ],
+    [
+     "Milwaukee Journal Sentinel",
+     "cfb",
+     "Bowl game schedule today: Previewing five college football bowls on Dec. 26"
+    ],
+    [
+     "IndyStar",
+     "cfb",
+     "Bowl game schedule today: Previewing five college football bowls on Dec. 26"
+    ],
+    [
+     "Austin American-Statesman",
+     "cfb",
+     "Does Texas play today? Longhorns' schedule for College Football Playoff 2026-27"
+    ]
+   ]
+  },
+  {
+   "title": "Follow Boxing Day's Premier League games live",
+   "sport": "soccer",
+   "n": 5,
+   "score": 12.4,
+   "sources": [
+    "Diario AS",
+    "FourFourTwo",
+    "London Evening Standard",
+    "Radio Times",
+    "Yahoo Soccer"
+   ],
+   "members": [
+    [
+     "Yahoo Soccer",
+     "soccer",
+     "Follow Boxing Day's Premier League games live"
+    ],
+    [
+     "Radio Times",
+     "soccer",
+     "Is the Saturday 3pm blackout lifted on Boxing Day? Premier League and EFL TV rules explained"
+    ],
+    [
+     "Diario AS",
+     "soccer",
+     "What is the origin of Boxing Day football in the Premier League? Who\u2019s playing on December 26?"
+    ],
+    [
+     "FourFourTwo",
+     "soccer",
+     "RANKED! The best Boxing Day matches in Premier League history"
+    ],
+    [
+     "Diario AS",
+     "soccer",
+     "What is the origin of Boxing Day football in the Premier League? Who\u2019s playing on December 26?"
+    ],
+    [
+     "London Evening Standard",
+     "soccer",
+     "Why you can\u2019t watch every Premier League game live on Boxing Day - but can in EFL"
+    ]
+   ]
+  },
+  {
+   "title": "Is Amon-Ra St. Brown playing this week? Latest updates on Lions WR",
+   "sport": "nfl",
+   "n": 5,
+   "score": 12.1,
+   "sources": [
+    "Bleacher Report",
+    "Detroit Free Press",
+    "Fort Worth Star-Telegram",
+    "Kansas City Star",
+    "Yahoo NFL",
+    "Yardbarker"
+   ],
+   "members": [
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Is Amon-Ra St. Brown playing this week? Latest updates on Lions WR"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Amon-Ra St. Brown Injured, Latest on Lions WR's Recovery from Broken Rib"
+    ],
+    [
+     "Kansas City Star",
+     "nfl",
+     "Detroit Lions upgrade WR Amon-Ra St. Brown's injury status on Friday"
+    ],
+    [
+     "Detroit Free Press",
+     "nfl",
+     "Lions WR Amon-Ra St. Brown: 'I want to be out there' despite broken rib"
+    ],
+    [
+     "Detroit Free Press",
+     "nfl",
+     "Lions WR Amon-Ra St. Brown has positive injury update ahead of Giants game"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "nfl",
+     "Detroit Lions upgrade WR Amon-Ra St. Brown's injury status on Friday"
+    ],
+    [
+     "Yardbarker",
+     "nfl",
+     "NFC Notes: Amon-Ra St. Brown, Nick Sirianni, Cowboys, Eagles, Lions"
+    ]
+   ]
+  },
+  {
+   "title": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
+   "sport": "nfl",
+   "n": 3,
+   "score": 11.5,
+   "sources": [
+    "ClutchPoints",
+    "ESPN",
+    "Yahoo NFL",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "other",
+     "Smith-Njigba keeps pace for single-season receiving record with 121 yards"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards"
+    ],
+    [
+     "Yahoo NFL",
+     "nfl",
+     "Jaxon Smith-Njigba continues NFL record push with 121 yards in Week 16"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "How many yards is Seahawks\u2019 Jaxson Smith-Njigba away from Calvin Johnson\u2019s record after Christmas?"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Jaxon Smith-Njigba leads Seahawks past Rams on Christmas"
+    ]
+   ]
+  },
+  {
+   "title": "Sirianni Takes Blames For Eagles Failure To Target Zach Ertz For Record Reception",
+   "sport": "nfl",
+   "n": 7,
+   "score": 11.2,
+   "sources": [
+    "Bleacher Report",
+    "College Football Network",
+    "ESPN",
+    "Fox Sports",
+    "Reuters",
+    "TSN",
+    "theScore"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nfl",
+     "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
+    ],
+    [
+     "Reuters",
+     "nfl",
+     "Eagles\u2019 Nick Sirianni regrets lack of targets for Zach Ertz"
+    ],
+    [
+     "Fox Sports",
+     "nfl",
+     "Sirianni Takes Blames For Eagles Failure To Target Zach Ertz For Record Reception"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Eagles' Sirianni Takes Blame for Zach Ertz Having 0 Targets With Chance to Set Record in Home Finale"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Ertz gets no targets, denied shot at Eagles record in likely home finale"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale"
+    ],
+    [
+     "Bleacher Report",
+     "nfl",
+     "Eagles' Sirianni Takes Blame for Zach Ertz Having 0 Targets With Chance to Set Record in Home Finale"
+    ],
+    [
+     "College Football Network",
+     "nfl",
+     "\u201cSo Tired of His \u2018My Fault\u2019 Excuses\u201d: Eagles Fans Don\u2019t Believe Nick Sirianni as He Takes Responsibi"
+    ],
+    [
+     "College Football Network",
+     "nfl",
+     "\u201cNick Sirianni Deserves To Be Fired for That Alone\u201d: NFL Fans React As Zach Ertz Misses Out On Eagle"
+    ],
+    [
+     "theScore",
+     "nfl",
+     "Eagles' Zach Ertz: Denied chance at history on Christmas Eve"
+    ]
+   ]
+  },
+  {
+   "title": "Boston 'pounded' Miami on Christmas with a blueprint for beating the Heat",
+   "sport": "nba",
+   "n": 4,
+   "score": 10.9,
+   "sources": [
+    "Fox News",
+    "NBA.com",
+    "TSN",
+    "The Athletic"
+   ],
+   "members": [
+    [
+     "The Athletic",
+     "nba",
+     "Boston 'pounded' Miami on Christmas with a blueprint for beating the Heat"
     ],
     [
      "NBA.com",
      "nba",
-     "LeBron, Bronny make NBA history by facing off against each other"
+     "Miami Heat vs Boston Celtics Dec 25, 2026 Play-by-Play"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "The Boston Celtics overwhelm Miami with a dominant third-quarter surge"
+    ],
+    [
+     "TSN",
+     "nba",
+     "Miami Heat vs. Boston Celtics - 2026-12-25"
+    ],
+    [
+     "Fox News",
+     "nba",
+     "Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best t"
+    ]
+   ]
+  },
+  {
+   "title": "49ers vs. Chiefs: free picks & statistics 12/27/2026",
+   "sport": "nfl",
+   "n": 7,
+   "score": 10.7,
+   "sources": [
+    "AP News",
+    "Kansas City Star",
+    "RealGM",
+    "San Francisco Chronicle",
+    "Sports Illustrated",
+    "TSN",
+    "The Mercury News"
+   ],
+   "members": [
+    [
+     "RealGM",
+     "nfl",
+     "Cardinals vs. Saints: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "Titans vs. Raiders: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "Buccaneers vs. Falcons: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "49ers vs. Chiefs: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "Panthers vs. Steelers: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "Chargers vs. Dolphins: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "Patriots vs. Jets: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "Commanders vs. Vikings: free picks & statistics 12/27/2026"
+    ],
+    [
+     "RealGM",
+     "nfl",
+     "Browns vs. Ravens: free picks & statistics 12/27/2026"
+    ],
+    [
+     "TSN",
+     "nfl",
+     "Cleveland Browns vs. Baltimore Ravens - 2026-12-27"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Chiefs Get Holiday Boost as Creed Humphrey Trends Up Ahead of 49ers"
+    ],
+    [
+     "San Francisco Chronicle",
+     "nfl",
+     "After big-game heartbreak, can 49ers beat Chiefs\u2019 Patrick Mahomes when he appears vulnerable?"
+    ],
+    [
+     "Kansas City Star",
+     "nfl",
+     "How the 49ers have brought out the best in Chiefs, and what else to watch Sunday"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "MVP favorite Brock Purdy tries to get the 49ers past the hurdle of the Chiefs"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "MVP favorite Brock Purdy tries to get the 49ers past the hurdle of the Chiefs"
+    ]
+   ]
+  },
+  {
+   "title": "Nikola Jokic ruined Golden State\u2019s Christmas with a 22-point triple-double",
+   "sport": "nba",
+   "n": 4,
+   "score": 10.6,
+   "sources": [
+    "ClutchPoints",
+    "Reuters",
+    "Sportsnet",
+    "Yahoo NBA"
+   ],
+   "members": [
+    [
+     "Reuters",
+     "nba",
+     "Nikola Jokic's triple-double powers Nuggets to victory over Warriors"
     ],
     [
      "Yahoo NBA",
      "nba",
-     "LeBron James, Bronny James make NBA history as first father-son duo to face off in a game: 'It was p"
-    ],
-    [
-     "Yahoo NBA",
-     "nba",
-     "LeBron, Bronny James make history \u2014 again \u2014 in Christmas Day spectacle"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "LeBron James, Bronny James make NBA history as first father-son duo to face off in a game: 'It was p"
-    ],
-    [
-     "Yahoo Sports",
-     "nba",
-     "LeBron James, Bronny James make NBA history as first father-son duo to face off in a game: 'It was p"
+     "Nikola Jokic ruined Golden State\u2019s Christmas with a 22-point triple-double"
     ],
     [
      "Sportsnet",
      "nba",
-     "Bronny James gets stop on LeBron as father and son face off"
+     "Nikola Jokic, Jamal Murray shine, Nuggets beat Warriors"
     ],
     [
-     "Sportsnet",
+     "ClutchPoints",
      "nba",
-     "LeBron and Bronny James guard each other on Christmas in another NBA first"
+     "Nuggets\u2019 Nikola Jokic records third Christmas triple-double and surpasses Russell Westbrook"
+    ]
+   ]
+  },
+  {
+   "title": "Cardinals \u2013 Saints Week 16 injury reports",
+   "sport": "nfl",
+   "n": 4,
+   "score": 10.6,
+   "sources": [
+    "Biloxi Sun Herald",
+    "Fort Worth Star-Telegram",
+    "NOLA.com",
+    "Pro Football Rumors",
+    "Yahoo NFL"
+   ],
+   "members": [
+    [
+     "Pro Football Rumors",
+     "nfl",
+     "Saints Sticking With Charlie Smyth For Week 16 After K Competition"
     ],
     [
-     "MARCA",
-     "nba",
-     "LeBron and Bronny James officially make NBA history, this time on opposite teams and on Christmas"
+     "Yahoo NFL",
+     "nfl",
+     "Cardinals \u2013 Saints Week 16 injury reports"
+    ],
+    [
+     "NOLA.com",
+     "nfl",
+     "4 factors that will determine whether Saints can beat Cardinals"
+    ],
+    [
+     "Fort Worth Star-Telegram",
+     "nfl",
+     "Improved Saints run game looks to continue momentum against Cardinals"
+    ],
+    [
+     "Biloxi Sun Herald",
+     "nfl",
+     "Improved Saints run game looks to continue momentum against Cardinals"
+    ]
+   ]
+  },
+  {
+   "title": "Bears Start C Logan Jones For Week 16",
+   "sport": "nfl",
+   "n": 5,
+   "score": 10.3,
+   "sources": [
+    "Chicago Sun-Times",
+    "Chicago Tribune",
+    "ESPN",
+    "Pro Football Rumors",
+    "Sports Illustrated"
+   ],
+   "members": [
+    [
+     "ESPN",
+     "nfl",
+     "Bears center Logan Jones draws praise after first NFL start"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Bears center Logan Jones draws praise after first NFL start"
+    ],
+    [
+     "ESPN",
+     "nfl",
+     "Bears center Logan Jones draws praise after first NFL start"
+    ],
+    [
+     "Pro Football Rumors",
+     "nfl",
+     "Bears Start C Logan Jones For Week 16"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Why Logan Jones is Starting Over Garrett Bradbury For Bears in Week 16 vs. Packers"
+    ],
+    [
+     "Sports Illustrated",
+     "nfl",
+     "Logan Jones is Proving Bears Were Right to Start Him vs Packers"
+    ],
+    [
+     "Chicago Sun-Times",
+     "nfl",
+     "Bears notes: C Logan Jones blames high snaps on 'nerves' in first start"
+    ],
+    [
+     "Chicago Tribune",
+     "nfl",
+     "Rookie center Logan Jones makes 1st start and helps D\u2019Andre Swift and Chicago Bears send Green Bay \u2018"
+    ]
+   ]
+  },
+  {
+   "title": "Bills\u2019 Josh Allen stumps for Joe Brady Coach of the Year award",
+   "sport": "nfl",
+   "n": 6,
+   "score": 10.1,
+   "sources": [
+    "Bleacher Report",
+    "Buffalo News",
+    "ClutchPoints",
+    "College Football Network",
+    "Fox News",
+    "Syracuse.com"
+   ],
+   "members": [
+    [
+     "Bleacher Report",
+     "nfl",
+     "Josh Allen Hypes Joe Brady as NFL Coach of the Year After Bills' Christmas Day Win vs. Broncos"
+    ],
+    [
+     "ClutchPoints",
+     "nfl",
+     "Bills\u2019 Josh Allen stumps for Joe Brady Coach of the Year award"
+    ],
+    [
+     "College Football Network",
+     "nfl",
+     "\u201cYou Do Your Job!\u201d: Cam Newton Calls Out Joe Brady for Choosing Josh Allen Over James Cook With RB C"
+    ],
+    [
+     "Buffalo News",
+     "nfl",
+     "Bills coach Joe Brady after win over Broncos: 'I have so much trust in these short weeks'"
+    ],
+    [
+     "Syracuse.com",
+     "other",
+     "Josh Allen doesn't like advocating for awards, but he made an exception for Joe Brady"
+    ],
+    [
+     "Fox News",
+     "nfl",
+     "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year e"
     ]
    ]
   },
@@ -2833,7 +3783,7 @@
    "title": "Lions clinch playoff berth thanks to Bears' win over Packers on Christmas Day",
    "sport": "nfl",
    "n": 5,
-   "score": 10.4,
+   "score": 10.0,
    "sources": [
     "Charlotte Observer",
     "ESPN",
@@ -2918,42 +3868,79 @@
    ]
   },
   {
-   "title": "2027 World Junior Championship: Full Roster List",
-   "sport": "nhl",
-   "n": 5,
-   "score": 10.3,
+   "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+   "sport": "nfl",
+   "n": 3,
+   "score": 10.0,
    "sources": [
-    "Daily Faceoff",
-    "NHL.com",
-    "TSN",
-    "The Detroit News",
-    "The Hockey News"
+    "AP News",
+    "BBC Sport",
+    "MARCA"
    ],
    "members": [
     [
-     "NHL.com",
-     "nhl",
-     "On Tap: Day 1 of 2027 World Junior Championship"
+     "AP News",
+     "nfl",
+     "DJ Moore shakes off knee injury, catches 46-yard TD as Bills gain inside track to AFC's top seed"
     ],
     [
-     "Daily Faceoff",
-     "nhl",
-     "World Junior Championship: Top 10 players of the 21st century"
+     "AP News",
+     "nfl",
+     "DJ Moore shakes off knee injury, catches 46-yard TD as Bills gain inside track to AFC's top seed"
     ],
     [
-     "The Hockey News",
-     "nhl",
-     "2027 World Junior Championship: Full Roster List"
+     "AP News",
+     "nfl",
+     "DJ Moore shakes off knee injury, catches 46-yard TD as Bills gain inside track to AFC's top seed"
     ],
     [
-     "The Detroit News",
-     "nhl",
-     "Red Wings well represented at prestigious World Junior Championship"
+     "BBC Sport",
+     "nfl",
+     "Bears seal play-off spot as Bills close in on AFC top seed"
     ],
     [
-     "TSN",
-     "other",
-     "Classic Games: 2015 World Junior Championship Gold"
+     "MARCA",
+     "nfl",
+     "Josh Allen and DJ Moore save the day as Bills gain inside track to AFC's No. 1 seed"
+    ]
+   ]
+  },
+  {
+   "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Joki\u0107 triple-double",
+   "sport": "nba",
+   "n": 3,
+   "score": 10.0,
+   "sources": [
+    "CBS NBA",
+    "CBS Sports",
+    "Sports Illustrated",
+    "Yahoo NBA"
+   ],
+   "members": [
+    [
+     "CBS Sports",
+     "nba",
+     "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Joki\u0107 triple-"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Winners and Losers From the NBA\u2019s 2026 Christmas Day Slate"
+    ],
+    [
+     "CBS NBA",
+     "nba",
+     "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Joki\u0107 triple-"
+    ],
+    [
+     "Yahoo NBA",
+     "nba",
+     "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners"
+    ],
+    [
+     "Sports Illustrated",
+     "nba",
+     "Winners and Losers From the NBA\u2019s 2026 Christmas Day Slate"
     ]
    ]
   },
@@ -2961,7 +3948,7 @@
    "title": "Lakers\u2019 Doncic out with quad injury for Christmas Day clash with Sixers",
    "sport": "nba",
    "n": 5,
-   "score": 10.3,
+   "score": 9.9,
    "sources": [
     "College Football Network",
     "ESPN",
@@ -3008,32 +3995,56 @@
    ]
   },
   {
-   "title": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
+   "title": "Rugby star announces divorce on Christmas Day only five months after wedding",
+   "sport": "other",
+   "n": 4,
+   "score": 9.9,
+   "sources": [
+    "AOL.co.uk",
+    "NZ Herald",
+    "Ruck.co.uk",
+    "Wales Online"
+   ],
+   "members": [
+    [
+     "NZ Herald",
+     "other",
+     "'Devastated' rugby star announces divorce on Christmas Day"
+    ],
+    [
+     "Ruck.co.uk",
+     "other",
+     "Rugby star announces heartbreaking divorce on Christmas Day just five months after wedding"
+    ],
+    [
+     "Wales Online",
+     "other",
+     "Rugby star announces divorce on Christmas Day just months after Welsh wedding"
+    ],
+    [
+     "AOL.co.uk",
+     "other",
+     "Rugby star announces divorce on Christmas Day only five months after wedding"
+    ]
+   ]
+  },
+  {
+   "title": "NFL playoff picture: How the Rams can be eliminated in Week 16",
    "sport": "nfl",
    "n": 5,
-   "score": 10.2,
+   "score": 9.8,
    "sources": [
     "Bleacher Report",
     "Fox Sports",
     "SB Nation",
     "Sports Illustrated",
-    "Yahoo NFL"
+    "Yahoo Sports"
    ],
    "members": [
     [
      "Fox Sports",
      "nfl",
      "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "What Seahawks win over Rams means for playoff picture in Week 16"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Where the Broncos stand in the AFC playoff picture after Week 16"
     ],
     [
      "Bleacher Report",
@@ -3044,6 +4055,16 @@
      "Sports Illustrated",
      "nfl",
      "2026 NFL Playoff Picture, Week 16: Seahawks on the Verge of Returning to Postseason"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Week 16 NFL playoff scenarios: Bills close in on 1 seed; Giants can wrap up NFC East"
+    ],
+    [
+     "Yahoo Sports",
+     "nfl",
+     "Week 16 NFL playoff scenarios: Bills close in on 1 seed; Giants can wrap up NFC East"
     ],
     [
      "Bleacher Report",
@@ -3098,1242 +4119,367 @@
    ]
   },
   {
-   "title": "The Cleveland Browns are underdogs against a 4-9-1 Ravens team",
+   "title": "Jeremiyah Love will play for the Cardinals on Sunday",
    "sport": "nfl",
-   "n": 6,
-   "score": 10.2,
-   "sources": [
-    "AP News",
-    "Baltimore Sun",
-    "Biloxi Sun Herald",
-    "Charlotte Observer",
-    "Cleveland.com Sports",
-    "ESPN",
-    "Kansas City Star",
-    "Lexington Herald Leader",
-    "Raleigh News & Observer",
-    "Sacramento Bee",
-    "TSN"
-   ],
-   "members": [
-    [
-     "Cleveland.com Sports",
-     "nfl",
-     "The Cleveland Browns are underdogs against a 4-9-1 Ravens team"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Cleveland Browns vs. Baltimore Ravens - 2026-12-27"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Browns RB Judkins to return from 2-game absence vs. Ravens"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Browns RB Judkins to return from 2-game absence vs. Ravens"
-    ],
-    [
-     "Baltimore Sun",
-     "nfl",
-     "Ravens vs. Browns scouting report: A lane for Lane in Week 16"
-    ],
-    [
-     "Cleveland.com Sports",
-     "nfl",
-     "Browns at Ravens: Storylines, scouting report and picks for Sunday"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Ravens sack leader Green ruled out vs. Browns with foot injury"
-    ],
-    [
-     "ESPN",
-     "nfl",
-     "Ravens sack leader Green ruled out vs. Browns with foot injury"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
-    ],
-    [
-     "Charlotte Observer",
-     "nfl",
-     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
-    ],
-    [
-     "Lexington Herald Leader",
-     "nfl",
-     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
-    ],
-    [
-     "Sacramento Bee",
-     "nfl",
-     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
-    ],
-    [
-     "Biloxi Sun Herald",
-     "nfl",
-     "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "How Ravens are completely different flock in rematch with Browns"
-    ],
-    [
-     "Raleigh News & Observer",
-     "nfl",
-     "How Ravens are completely different flock in rematch with Browns"
-    ]
-   ]
-  },
-  {
-   "title": "Report: Timberwolves\u2019 DiVincenzo to return on Christmas from torn Achilles",
-   "sport": "nba",
-   "n": 4,
-   "score": 10.1,
-   "sources": [
-    "AP News",
-    "ClutchPoints",
-    "Sportsnet",
-    "TSN"
-   ],
-   "members": [
-    [
-     "AP News",
-     "nba",
-     "Donte DiVincenzo rejoins the Timberwolves for Christmas, 8 months after tearing his Achilles tendon"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "DiVincenzo rejoins T-wolves on Christmas, eight months after Achilles tear"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Report: Timberwolves\u2019 DiVincenzo to return on Christmas from torn Achilles"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Timberwolves\u2019 Donte DiVincenzo gets standing ovation after Achilles injury return"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Celtics\u2019 Jayson Tatum eager to see Donte DiVincenzo make return from Achilles"
-    ]
-   ]
-  },
-  {
-   "title": "Amon-Ra St. Brown Injured, Latest on Lions WR's Recovery from Broken Rib",
-   "sport": "nfl",
-   "n": 6,
-   "score": 9.9,
+   "n": 7,
+   "score": 9.7,
    "sources": [
     "Bleacher Report",
-    "Detroit Free Press",
-    "Fort Worth Star-Telegram",
-    "Kansas City Star",
-    "TSN",
-    "The Detroit News",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "Bleacher Report",
-     "nfl",
-     "Amon-Ra St. Brown Injured, Latest on Lions WR's Recovery from Broken Rib"
-    ],
-    [
-     "TSN",
-     "nfl",
-     "Lions\u2019 St. Brown hopes to play through broken rib against Giants"
-    ],
-    [
-     "Bleacher Report",
-     "nfl",
-     "Amon-Ra St. Brown Injured, Latest on Lions WR's Recovery from Broken Rib"
-    ],
-    [
-     "The Detroit News",
-     "nfl",
-     "Lions' Amon-Ra St. Brown has broken rib, wants to play vs. Giants"
-    ],
-    [
-     "Kansas City Star",
-     "nfl",
-     "Detroit Lions upgrade WR Amon-Ra St. Brown's injury status on Friday"
-    ],
-    [
-     "Detroit Free Press",
-     "nfl",
-     "Lions WR Amon-Ra St. Brown: 'I want to be out there' despite broken rib"
-    ],
-    [
-     "Detroit Free Press",
-     "nfl",
-     "Lions WR Amon-Ra St. Brown has positive injury update ahead of Giants game"
-    ],
-    [
-     "Fort Worth Star-Telegram",
-     "nfl",
-     "Detroit Lions upgrade WR Amon-Ra St. Brown's injury status on Friday"
-    ],
-    [
-     "Yardbarker",
-     "nfl",
-     "NFC Notes: Amon-Ra St. Brown, Nick Sirianni, Cowboys, Eagles, Lions"
-    ]
-   ]
-  },
-  {
-   "title": "Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes",
-   "sport": "nhl",
-   "n": 3,
-   "score": 9.1,
-   "sources": [
-    "AP News",
-    "Reuters",
-    "The Guardian US Sport"
-   ],
-   "members": [
-    [
-     "AP News",
-     "other",
-     "Tribeca Loyal first out of Sydney Harbour in the annual Sydney to Hobart yacht race"
-    ],
-    [
-     "Reuters",
-     "other",
-     "Favourite Tribeca Loyal takes lead in choppy start to Sydney-to-Hobart race"
-    ],
-    [
-     "AP News",
-     "other",
-     "Tribeca Loyal first out of the harbor in the annual Sydney to Hobart yacht race"
-    ],
-    [
-     "The Guardian US Sport",
-     "nhl",
-     "Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes"
-    ]
-   ]
-  },
-  {
-   "title": "Shai Gilgeous-Alexander passes Kevin Durant for top mark in Thunder history",
-   "sport": "nba",
-   "n": 4,
-   "score": 9.0,
-   "sources": [
-    "ClutchPoints",
-    "Reuters",
-    "Sportsnet",
-    "The State"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nba",
-     "Shai Gilgeous-Alexander (38), Thunder keep rolling vs. Wolves"
-    ],
-    [
-     "Sportsnet",
-     "nba",
-     "Shai Gigeous-Alexander scores 38 points, Thunder top Timberwolves"
-    ],
-    [
-     "ClutchPoints",
-     "nba",
-     "Shai Gilgeous-Alexander passes Kevin Durant for top mark in Thunder history"
-    ],
-    [
-     "The State",
-     "nba",
-     "Shai Gilgeous-Alexander, Thunder keep rolling vs. Wolves"
-    ]
-   ]
-  },
-  {
-   "title": "Alabama CB Dijon Lee plans to enter NCAA transfer portal",
-   "sport": "cfb",
-   "n": 8,
-   "score": 9.0,
-   "sources": [
-    "247Sports",
-    "AL.com",
-    "Bleacher Report",
-    "College Football Network",
-    "Fort Worth Star-Telegram",
-    "Knoxville News Sentinel",
-    "Miami Herald",
-    "Milwaukee Journal Sentinel",
-    "On3",
-    "Saturday Down South",
-    "Sun Herald",
-    "Syracuse.com",
-    "The Tennessean"
-   ],
-   "members": [
-    [
-     "On3",
-     "cfb",
-     "Alabama CB Dijon Lee plans to enter NCAA transfer portal"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Tennessee DL Ethan Utley plans to enter NCAA transfer portal"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Tennessee LB Christian Gass plans to enter NCAA transfer portal"
-    ],
-    [
-     "On3",
-     "cfb",
-     "LSU safety Jhase Thomas plans to enter NCAA Transfer Portal"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Mississippi State CB Jett Jefferson plans to enter NCAA transfer portal"
-    ],
-    [
-     "247Sports",
-     "cfb",
-     "Tennessee DB Tim Merritt plans to enter transfer portal"
-    ],
-    [
-     "Bleacher Report",
-     "cfb",
-     "Alabama's Dijon Lee Jr. Enters Transfer Portal, Projecting Landing Spots for Starting CB"
-    ],
-    [
-     "Miami Herald",
-     "cfb",
-     "Former Auburn QB Walker White plans to enter the transfer portal for third time"
-    ],
-    [
-     "Bleacher Report",
-     "cfb",
-     "Alabama's Dijon Lee Jr. Enters Transfer Portal, Projecting Landing Spots for Starting CB"
-    ],
-    [
-     "AL.com",
-     "cfb",
-     "3 questions for Alabama football before transfer portal opens"
-    ],
-    [
-     "AL.com",
-     "cfb",
-     "Alabama CB Dijon Lee plans to enter transfer portal"
-    ],
-    [
-     "Milwaukee Journal Sentinel",
-     "cfb",
-     "Wisconsin safety Matt Traynor plans to enter transfer portal"
-    ],
-    [
-     "College Football Network",
-     "cfb",
-     "\u201cKalen DeBoer Has Lost the Locker Room,\u201d \u201cWon\u2019t Be Missed\u201d: Fans React as Alabama Faces Major Defens"
-    ],
-    [
-     "The Tennessean",
-     "cfb",
-     "Tennessee DL Ethan Utley plans to enter transfer portal, per report"
-    ],
-    [
-     "Fort Worth Star-Telegram",
-     "cfb",
-     "LSU offensive lineman plans to enter transfer portal"
-    ]
-   ]
-  },
-  {
-   "title": "Bears Start C Logan Jones For Week 16",
-   "sport": "nfl",
-   "n": 4,
-   "score": 8.9,
-   "sources": [
-    "Chicago Sun-Times",
-    "ESPN",
+    "NFL.com",
     "Pro Football Rumors",
-    "Sports Illustrated"
+    "Pro Football Talk",
+    "Sacramento Bee",
+    "Yardbarker",
+    "azcentral.com and The Arizona Republic"
    ],
    "members": [
     [
-     "ESPN",
+     "Pro Football Talk",
      "nfl",
-     "Bears center Logan Jones draws praise after first NFL start"
+     "Jeremiyah Love will play for the Cardinals on Sunday"
     ],
     [
-     "ESPN",
+     "NFL.com",
      "nfl",
-     "Bears center Logan Jones draws praise after first NFL start"
+     "NFL news roundup: Cardinals RB Jeremiyah Love to play Sunday vs. Saints"
     ],
     [
      "Pro Football Rumors",
      "nfl",
-     "Bears Start C Logan Jones For Week 16"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Why Logan Jones is Starting Over Garrett Bradbury For Bears in Week 16 vs. Packers"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Logan Jones is Proving Bears Were Right to Start Him vs Packers"
-    ],
-    [
-     "Chicago Sun-Times",
-     "nfl",
-     "Bears notes: C Logan Jones blames high snaps on 'nerves' in first start"
-    ]
-   ]
-  },
-  {
-   "title": "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG",
-   "sport": "other",
-   "n": 4,
-   "score": 8.7,
-   "sources": [
-    "The Herald Journal",
-    "Toronto Star",
-    "Yahoo Sports",
-    "myMotherLode.com"
-   ],
-   "members": [
-    [
-     "The Herald Journal",
-     "other",
-     "Australia New Zealand Cricket"
-    ],
-    [
-     "myMotherLode.com",
-     "other",
-     "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Australia cricket team Boxing Day Test record at the MCG by opponent"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Fast bowlers Cummins, Hazlewood back for Australia in 3rd cricket test against New Zealand"
-    ],
-    [
-     "Toronto Star",
-     "other",
-     "New Zealand takes 2 early wickets in rain-interrupted 1st session of 3rd test vs Australia"
-    ]
-   ]
-  },
-  {
-   "title": "\u2018Tonight, he won\u2019: LeBron and Bronny James become first father and son to face off in NBA",
-   "sport": "nba",
-   "n": 3,
-   "score": 8.6,
-   "sources": [
-    "ESPN",
-    "Pro Football Network",
-    "The Guardian US Sport"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Bronny James defends LeBron, bests dad in NBA's first father-son duel"
-    ],
-    [
-     "ESPN",
-     "nba",
-     "Bronny James defends LeBron, bests dad in NBA's first father-son duel"
-    ],
-    [
-     "The Guardian US Sport",
-     "nba",
-     "\u2018Tonight, he won\u2019: LeBron and Bronny James become first father and son to face off in NBA"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018Bronny James Had His Dad Locked Down,\u2019 \u2018Michael Jordan Would\u2019ve Scored\u2019 \u2014 Fans Troll LeBron James A"
-    ]
-   ]
-  },
-  {
-   "title": "The Oklahoma City Thunder surge past Minnesota in the fourth quarter",
-   "sport": "nba",
-   "n": 3,
-   "score": 8.6,
-   "sources": [
-    "ESPN",
-    "NBA.com",
-    "TSN"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "nba",
-     "Oklahoma City Thunder Roster"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Oklahoma City Thunder vs Minnesota Timberwolves Dec 25, 2026 Play-by-Play"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "The Oklahoma City Thunder surge past Minnesota in the fourth quarter"
-    ],
-    [
-     "TSN",
-     "nba",
-     "Oklahoma City Thunder vs. Minnesota Timberwolves - 2026-12-26"
-    ]
-   ]
-  },
-  {
-   "title": "\u2018That\u2019s a Dirty Play!\u2019 \u2018You Can Hurt Somebody Like That\u2019 \u2014 Charles Barkley Calls Out Karl-Anthony Towns Over V",
-   "sport": "nba",
-   "n": 4,
-   "score": 8.5,
-   "sources": [
-    "Athlon Sports",
-    "Bleacher Report",
-    "Pro Football Network",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "Bleacher Report",
-     "nba",
-     "Victor Wembanyama Injured on Karl-Anthony Towns Flagrant Foul, Returns for Spurs vs. Knicks"
-    ],
-    [
-     "Pro Football Network",
-     "nba",
-     "\u2018That\u2019s a Dirty Play!\u2019 \u2018You Can Hurt Somebody Like That\u2019 \u2014 Charles Barkley Calls Out Karl-Anthony To"
+     "Cardinals Activate Jeremiyah Love From IR"
     ],
     [
      "Bleacher Report",
-     "nba",
-     "Victor Wembanyama Injured on Karl-Anthony Towns Flagrant Foul, Returns for Spurs vs. Knicks"
+     "nfl",
+     "Jeremiyah Love Admits He Hasn't 'Felt 100%' Since He Got Drafted Ahead of Return for Cardinals"
     ],
     [
      "Bleacher Report",
-     "nba",
-     "Victor Wembanyama Injured on Karl-Anthony Towns Flagrant Foul, Returns for Spurs vs. Knicks"
+     "nfl",
+     "Jeremiyah Love Admits He Hasn't 'Felt 100%' Since He Got Drafted Ahead of Return for Cardinals"
     ],
     [
-     "Athlon Sports",
-     "nba",
-     "NBA Legend Takes Issue With Karl-Anthony Towns' Actions Against Victor Wembanyama"
+     "azcentral.com and The Arizona Republic",
+     "nfl",
+     "Cardinals reveal Jeremiyah Love update, and what Love had to say"
+    ],
+    [
+     "Sacramento Bee",
+     "nfl",
+     "Cardinals reveal Jeremiyah Love update, offer troubling news on Reiman"
+    ],
+    [
+     "Sacramento Bee",
+     "nfl",
+     "Jeremiyah Love to play vs. Saints, will be in limited capacity"
     ],
     [
      "Yardbarker",
-     "nba",
-     "Watch: Victor Wembanyama swats Karl-Anthony Towns, then dunks at Knicks"
+     "nfl",
+     "Cardinals Land Major Jeremiyah Love Update Before Saints Game"
     ]
    ]
   },
   {
-   "title": "Cowboys star Lamb lets his frustation known over what he calls constant NFL fines",
-   "sport": "nfl",
-   "n": 4,
-   "score": 8.4,
+   "title": "Six Kings Slam 2026: players, draw, schedule and prize money",
+   "sport": "other",
+   "n": 3,
+   "score": 9.5,
    "sources": [
-    "AP News",
     "Bleacher Report",
-    "Dallas News",
-    "TSN"
+    "Radio Times",
+    "Tennisnerd"
    ],
    "members": [
     [
-     "AP News",
-     "nfl",
-     "Cowboys star CeeDee Lamb lets his frustation known over what he calls constant NFL fines"
+     "Radio Times",
+     "other",
+     "Six Kings Slam 2026 tennis order of play and TV coverage: Schedule today \u2013 Sunday 27 December"
     ],
     [
-     "AP News",
-     "nfl",
-     "Cowboys star CeeDee Lamb lets his frustation known over what he calls constant NFL fines"
+     "Bleacher Report",
+     "other",
+     "Six Kings Slam 2026 Bracket, Schedule, Prize Money and More for Tennis Exhibition"
     ],
     [
-     "AP News",
-     "nfl",
-     "Cowboys star CeeDee Lamb lets his frustation known over what he calls constant NFL fines"
+     "Tennisnerd",
+     "other",
+     "Six Kings Slam 2026: players, draw, schedule and prize money"
+    ]
+   ]
+  },
+  {
+   "title": "A list of every NHL prospect at the 2027 World Juniors",
+   "sport": "nhl",
+   "n": 3,
+   "score": 9.4,
+   "sources": [
+    "Daily Faceoff",
+    "TSN",
+    "Yahoo NHL"
+   ],
+   "members": [
+    [
+     "Daily Faceoff",
+     "nhl",
+     "A list of every NHL prospect at the 2027 World Juniors"
     ],
     [
-     "AP News",
-     "nfl",
-     "Cowboys star CeeDee Lamb lets his frustation known over what he calls constant NFL fines"
+     "Yahoo NHL",
+     "nhl",
+     "World juniors hockey players to watch include projected No. 1 pick in NHL draft"
     ],
     [
      "TSN",
-     "nfl",
-     "Cowboys star Lamb lets his frustation known over what he calls constant NFL fines"
+     "nhl",
+     "Seven Canadian NHL team prospects to watch at 2027 World Juniors"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "CeeDee Lamb Fined Again, Cowboys Star Reveals How Much Money He's Paid in NFL Fines This Season"
+     "TSN",
+     "nhl",
+     "Canada's youngest defenceman, NHL prospect Landon DuPont faces world junior test"
     ],
     [
-     "Bleacher Report",
-     "nfl",
-     "CeeDee Lamb Fined Again, Cowboys Star Reveals How Much Money He's Paid in NFL Fines This Season"
-    ],
-    [
-     "Dallas News",
-     "nfl",
-     "CeeDee Lamb says NFL takes 'the fun out of it' with constant uniform infraction fines"
+     "TSN",
+     "nhl",
+     "Seven Canadian NHL team prospects to watch at 2027 World Juniors"
     ]
    ]
   },
   {
-   "title": "Olympic Track Star Clarence Munyai Dead at 28",
-   "sport": "other",
-   "n": 4,
-   "score": 8.4,
-   "sources": [
-    "EssentiallySports",
-    "New York Post",
-    "NewsBreak: Local News & Alerts",
-    "TMZ"
-   ],
-   "members": [
-    [
-     "NewsBreak: Local News & Alerts",
-     "other",
-     "Two-time Olympic sprinter, Enhanced Games participant, dies at 28"
-    ],
-    [
-     "New York Post",
-     "other",
-     "Olympic track star who joined controversial Enhanced Games dead at 28"
-    ],
-    [
-     "TMZ",
-     "other",
-     "Olympic Track Star Clarence Munyai Dead at 28"
-    ],
-    [
-     "EssentiallySports",
-     "other",
-     "Usain Bolt-Inspired Sprinter Dies at 28 With Olympic Dreams Unfulfilled"
-    ],
-    [
-     "NewsBreak: Local News & Alerts",
-     "other",
-     "Two-time Olympic sprinter, Enhanced Games participant, dies at 28"
-    ],
-    [
-     "EssentiallySports",
-     "other",
-     "Usain Bolt-Inspired Sprinter Dies at 28 With Olympic Dreams Unfulfilled"
-    ],
-    [
-     "TMZ",
-     "other",
-     "Olympic Track Star Clarence Munyai Dead at 28"
-    ]
-   ]
-  },
-  {
-   "title": "AFC No. 1 Seed Race: Bills Could Lock Up the Bye in Week 16 With 2 Results",
-   "sport": "nfl",
-   "n": 4,
-   "score": 8.4,
-   "sources": [
-    "Athlon Sports",
-    "Fox News",
-    "Pro Football Network",
-    "Reuters"
-   ],
-   "members": [
-    [
-     "Reuters",
-     "nfl",
-     "Bills beat Broncos in dramatic fashion, close in on AFC's No.1 seed"
-    ],
-    [
-     "Pro Football Network",
-     "nfl",
-     "AFC No. 1 Seed Race: Bills Inch Closer to Clinching Bye Week After Christmas Win vs. Broncos"
-    ],
-    [
-     "Pro Football Network",
-     "nfl",
-     "AFC No. 1 Seed Race: Bills Could Lock Up the Bye in Week 16 With 2 Results"
-    ],
-    [
-     "Athlon Sports",
-     "nfl",
-     "How the Bills Beat the Broncos 24-20 and Moved Within One Win of the No. 1 Seed"
-    ],
-    [
-     "Athlon Sports",
-     "nfl",
-     "Broncos Lose Shot at No. 1 Seed With 24-20 Defeat vs. Bills on Christmas"
-    ],
-    [
-     "Fox News",
-     "nfl",
-     "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top"
-    ]
-   ]
-  },
-  {
-   "title": "The 2026 Premier League Boxing Day Schedule",
-   "sport": "soccer",
+   "title": "Nets\u2019 Trey Murphy III says his \u2018heart sank\u2019 when Pelicans traded him away in one call",
+   "sport": "nba",
    "n": 3,
-   "score": 8.2,
+   "score": 9.2,
    "sources": [
-    "Arsenal.com",
-    "ESPN",
-    "beIN SPORTS"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "soccer",
-     "Which Premier League players are banned for Boxing Day?"
-    ],
-    [
-     "Arsenal.com",
-     "soccer",
-     "Watch all our Premier League Boxing Day goals!"
-    ],
-    [
-     "beIN SPORTS",
-     "soccer",
-     "The 2026 Premier League Boxing Day Schedule"
-    ]
-   ]
-  },
-  {
-   "title": "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery",
-   "sport": "other",
-   "n": 6,
-   "score": 8.0,
-   "sources": [
-    "BBC",
-    "BBC Sport",
-    "Sky Sports",
+    "Biloxi Sun Herald",
+    "Lexington Herald Leader",
+    "Miami Herald",
+    "NBA.com",
+    "Raleigh News & Observer",
+    "Sacramento Bee",
     "The Athletic",
-    "The Guardian US Sport",
-    "The New York Times",
-    "The Washington Post"
+    "The New York Times"
    ],
    "members": [
     [
      "The Athletic",
-     "other",
-     "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery - The Athletic"
-    ],
-    [
-     "The Guardian US Sport",
-     "other",
-     "Asa Tribe to miss rest of England\u2019s Test series in South Africa after eye surgery"
-    ],
-    [
-     "BBC Sport",
-     "other",
-     "Tribe out of tour after Christmas Eve eye surgery"
-    ],
-    [
-     "BBC Sport",
-     "other",
-     "Tribe out of tour after Christmas Eve eye surgery"
-    ],
-    [
-     "The Washington Post",
-     "other",
-     "Tribe to miss rest of England\u2019s cricket tour of South Africa after eye surgery"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery - The Athletic"
-    ],
-    [
-     "The New York Times",
-     "other",
-     "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery - The Athletic"
-    ],
-    [
-     "Sky Sports",
-     "other",
-     "England's Tribe ruled out of Test series after emergency eye surgery"
-    ],
-    [
-     "BBC",
-     "other",
-     "Asa Tribe injury: England batter out of South Africa tour after eye surgery on Christmas Eve"
-    ],
-    [
-     "Sky Sports",
-     "other",
-     "South Africa vs England cricket: Asa Tribe ruled out of rest of Test series after illness and eye su"
-    ],
-    [
-     "BBC",
-     "other",
-     "Asa Tribe injury: England batter out of South Africa tour after eye surgery on Christmas Eve"
-    ],
-    [
-     "BBC",
-     "other",
-     "Asa Tribe injury: England batter out of South Africa tour after eye surgery on Christmas Eve"
-    ],
-    [
-     "BBC",
-     "other",
-     "Asa Tribe injury: England batter out of South Africa tour after eye surgery on Christmas Eve"
-    ],
-    [
-     "BBC",
-     "other",
-     "Asa Tribe injury: England batter out of South Africa tour after eye surgery on Christmas Eve"
-    ]
-   ]
-  },
-  {
-   "title": "Bills stun Broncos with late TD, Bears clinch NFL playoff berth",
-   "sport": "nfl",
-   "n": 3,
-   "score": 8.0,
-   "sources": [
-    "Reuters",
-    "The Guardian",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "nfl",
-     "Bills stun Broncos with late TD, Bears clinch NFL playoff berth"
-    ],
-    [
-     "Reuters",
-     "nfl",
-     "Bears deny archrival Packers late, clinch playoff berth"
-    ],
-    [
-     "The Guardian",
-     "nfl",
-     "NFL Christmas round-up: Allen\u2019s late TD pass lifts Bills past Broncos as Bears clinch playoff berth"
-    ],
-    [
-     "The Guardian",
-     "nfl",
-     "NFL Christmas round-up: Allen\u2019s late TD pass lifts Bills past Broncos as Bears clinch playoff berth"
-    ],
-    [
-     "The Guardian",
-     "nfl",
-     "NFL Christmas round-up: Allen\u2019s late TD pass lifts Bills past Broncos as Bears clinch playoff berth"
-    ]
-   ]
-  },
-  {
-   "title": "Bills\u2019 Josh Allen stumps for Joe Brady Coach of the Year award",
-   "sport": "nfl",
-   "n": 4,
-   "score": 8.0,
-   "sources": [
-    "Bills Wire",
-    "ClutchPoints",
-    "DAZN",
-    "Syracuse.com"
-   ],
-   "members": [
-    [
-     "Bills Wire",
-     "nfl",
-     "Bills' Joe Brady makes great joke about Josh Allen's Christmas gifts to O-line"
-    ],
-    [
-     "ClutchPoints",
-     "nfl",
-     "Bills\u2019 Josh Allen stumps for Joe Brady Coach of the Year award"
-    ],
-    [
-     "Syracuse.com",
-     "other",
-     "Josh Allen doesn't like advocating for awards, but he made an exception for Joe Brady"
-    ],
-    [
-     "DAZN",
-     "other",
-     "Golf clubs and a quad bike: the Christmas gifts of Josh Allen and his offensive line"
-    ]
-   ]
-  },
-  {
-   "title": "Sean McVay\u2019s 4th & 1 call haunts Rams in Christmas Day loss",
-   "sport": "nfl",
-   "n": 3,
-   "score": 7.9,
-   "sources": [
-    "NY Post Sports",
-    "Sports Illustrated",
-    "Yahoo NFL",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
-     "nfl",
-     "Sean McVay made his worst call yet with the Rams' season on the line"
-    ],
-    [
-     "Yahoo Sports",
-     "nfl",
-     "Sean McVay\u2019s 4th & 1 call haunts Rams in Christmas Day loss"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Sean McVay May Have Cost the Rams Their Season With One Play Call"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Sean McVay\u2019s 4th & 1 call haunts Rams in Christmas Day loss"
-    ],
-    [
-     "Yahoo NFL",
-     "nfl",
-     "Rams studs and duds: Matthew Stafford, Sean McVay falter in crushing Christmas Day loss to Seahawks"
-    ],
-    [
-     "Sports Illustrated",
-     "nfl",
-     "Sean McVay May Have Cost the Rams Their Season With One Play Call"
-    ],
-    [
-     "NY Post Sports",
-     "other",
-     "Controversial play call by Sean McVay for Matthew Stafford continues to age worse"
-    ]
-   ]
-  },
-  {
-   "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-   "sport": "soccer",
-   "n": 2,
-   "score": 7.8,
-   "sources": [
-    "Sky Sports",
-    "The Times"
-   ],
-   "members": [
-    [
-     "Sky Sports",
-     "soccer",
-     "Sinckler eligible for England at 2027 World Cup after joining Saracens"
-    ],
-    [
-     "Sky Sports",
-     "other",
-     "England rugby union: Kyle Sinckler eligible for 2027 World Cup after joining Saracens from French cl"
-    ],
-    [
-     "The Times",
-     "soccer",
-     "Kyle Sinckler signs for Saracens in bid to make World Cup"
-    ]
-   ]
-  },
-  {
-   "title": "David Adelman has \u2018nothing\u2019 to say on DeMar DeRozan stepping away from Nuggets",
-   "sport": "nba",
-   "n": 3,
-   "score": 7.6,
-   "sources": [
-    "Athlon Sports",
-    "Hoops Rumors",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Yahoo Sports",
      "nba",
-     "David Adelman has \u2018nothing\u2019 to say on DeMar DeRozan stepping away from Nuggets"
+     "Nets\u2019 Trey Murphy III says his \u2018heart sank\u2019 when Pelicans traded him away in one call"
     ],
+    [
+     "The New York Times",
+     "nba",
+     "Nets\u2019 Trey Murphy III says his \u2018heart sank\u2019 when Pelicans traded him away in one call"
+    ],
+    [
+     "Miami Herald",
+     "nba",
+     "Michael Porter Jr., Trey Murphy III face former teams as Nets, Pelicans clash"
+    ],
+    [
+     "Raleigh News & Observer",
+     "nba",
+     "Michael Porter Jr., Trey Murphy III face former teams as Nets, Pelicans clash"
+    ],
+    [
+     "Lexington Herald Leader",
+     "nba",
+     "Michael Porter Jr., Trey Murphy III face former teams as Nets, Pelicans clash"
+    ],
+    [
+     "Sacramento Bee",
+     "nba",
+     "Michael Porter Jr., Trey Murphy III face former teams as Nets, Pelicans clash"
+    ],
+    [
+     "Biloxi Sun Herald",
+     "nba",
+     "Michael Porter Jr., Trey Murphy III face former teams as Nets, Pelicans clash"
+    ],
+    [
+     "NBA.com",
+     "nba",
+     "New Orleans Pelicans vs Brooklyn Nets Dec 26, 2026 Box Scores"
+    ]
+   ]
+  },
+  {
+   "title": "Virat Kohli Auction Price & Team - IPL 2027",
+   "sport": "other",
+   "n": 2,
+   "score": 9.0,
+   "sources": [
+    "Cricbuzz",
+    "Yahoo Sports"
+   ],
+   "members": [
+    [
+     "Yahoo Sports",
+     "other",
+     "India's most important player for 2027 World Cup: Coach and selectors banking on Hardik Pandya's ret"
+    ],
+    [
+     "Cricbuzz",
+     "other",
+     "Hardik Pandya Auction Price & Team - IPL 2027"
+    ],
+    [
+     "Cricbuzz",
+     "other",
+     "Virat Kohli Auction Price & Team - IPL 2027"
+    ]
+   ]
+  },
+  {
+   "title": "David Adelman Addresses DeMar DeRozan\u2019s Absence, Says Front Office \u2018Will Handle It\u2019",
+   "sport": "nba",
+   "n": 4,
+   "score": 8.9,
+   "sources": [
+    "Bleacher Report",
+    "ClutchPoints",
+    "Hoops Rumors",
+    "Yahoo NBA"
+   ],
+   "members": [
     [
      "Hoops Rumors",
      "nba",
      "David Adelman Addresses DeMar DeRozan\u2019s Absence, Says Front Office \u2018Will Handle It\u2019"
     ],
     [
-     "Athlon Sports",
+     "Yahoo NBA",
      "nba",
-     "Nuggets Coach Breaks Silence On DeMar DeRozan Stepping Away From The Team"
+     "Nuggets coach David Adelman addresses DeMar DeRozan situation, status with team"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Nuggets HC Addresses DeMar DeRozan Being Away from Team, Subbing Himself Out of Game vs. Lakers"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Nuggets HC Addresses DeMar DeRozan Being Away from Team, Subbing Himself Out of Game vs. Lakers"
+    ],
+    [
+     "Bleacher Report",
+     "nba",
+     "Nuggets HC Addresses DeMar DeRozan Being Away from Team, Subbing Himself Out of Game vs. Lakers"
+    ],
+    [
+     "ClutchPoints",
+     "nba",
+     "David Adelman has \u2018nothing\u2019 to say on DeMar DeRozan stepping away from Nuggets"
     ]
    ]
   },
   {
-   "title": "Mitch Johnson, Pre\u2011Game vs New York Knicks | 12/25/26",
-   "sport": "nba",
-   "n": 3,
-   "score": 7.6,
-   "sources": [
-    "AP News",
-    "MARCA",
-    "NBA.com"
-   ],
-   "members": [
-    [
-     "AP News",
-     "nba",
-     "New York Knicks"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Mitch Johnson, Pre\u2011Game vs New York Knicks | 12/25/26"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Mitch Johnson, Post\u2011Game vs New York Knicks | 12/25/26"
-    ],
-    [
-     "NBA.com",
-     "nba",
-     "Photos: Spurs vs. New York Knicks | 12/25/26"
-    ],
-    [
-     "MARCA",
-     "nba",
-     "Victor Wembanyama gets revenge on the New York Knicks and storms Madison on Christmas"
-    ]
-   ]
-  },
-  {
-   "title": "Elena Rybakina vs Aryna Sabalenka \u00b7 Semifinal \u00b7 The Six",
-   "sport": "other",
-   "n": 3,
-   "score": 7.6,
-   "sources": [
-    "College Football Network",
-    "Tennis.com",
-    "Yahoo Sports"
-   ],
-   "members": [
-    [
-     "Tennis.com",
-     "other",
-     "Elena Rybakina vs Aryna Sabalenka \u00b7 Semifinal \u00b7 The Six"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Why Elena Rybakina vs Aryna Sabalenka is clearly the best rivalry in tennis right now"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Why Elena Rybakina vs Aryna Sabalenka is clearly the best rivalry in tennis right now"
-    ],
-    [
-     "Tennis.com",
-     "other",
-     "Aryna Sabalenka vs Naomi Osaka \u00b7 Quarterfinal \u00b7 The Six"
-    ],
-    [
-     "Tennis.com",
-     "other",
-     "Elena Rybakina vs Aryna Sabalenka \u00b7 Semifinal \u00b7 The Six"
-    ],
-    [
-     "College Football Network",
-     "other",
-     "\u201cThis Is My KATSEYE\u201d \u2013 Fans React as Naomi Osaka, Iga Swiatek, Aryna Sabalenka & Others Bring K-pop "
-    ]
-   ]
-  },
-  {
-   "title": "Iowa OL Kade Pieper, DB Zach Lutmer announce returns for 2027 season",
-   "sport": "cfb",
-   "n": 4,
-   "score": 7.5,
-   "sources": [
-    "ESPN",
-    "On3",
-    "The Des Moines Register",
-    "Yardbarker"
-   ],
-   "members": [
-    [
-     "ESPN",
-     "other",
-     "Iowa OL Pieper, DB Lutmer announce returns for 2027 season"
-    ],
-    [
-     "On3",
-     "cfb",
-     "Iowa OL Kade Pieper, DB Zach Lutmer announce returns for 2027 season"
-    ],
-    [
-     "The Des Moines Register",
-     "other",
-     "Kade Pieper, Zach Lutmer to return to Iowa football for 2027 season"
-    ],
-    [
-     "Yardbarker",
-     "other",
-     "Iowa Hawkeyes Get Big Kade Pieper Update Before Notre Dame Game"
-    ]
-   ]
-  },
-  {
-   "title": "Maro Itoje: World Cup will be my last and winning it is one thing missing",
+   "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
    "sport": "soccer",
    "n": 3,
-   "score": 7.5,
+   "score": 8.9,
    "sources": [
-    "Ruck.co.uk",
-    "Rugby Addict",
-    "The Times"
-   ],
-   "members": [
-    [
-     "Ruck.co.uk",
-     "other",
-     "England captain Maro Itoje makes retirement decision ahead of 2027 Rugby World Cup"
-    ],
-    [
-     "The Times",
-     "soccer",
-     "Maro Itoje: World Cup will be my last and winning it is one thing missing"
-    ],
-    [
-     "Rugby Addict",
-     "other",
-     "Rassie Erasmus makes major Siya Kolisi decision ahead of 2027 Rugby World Cup"
-    ],
-    [
-     "The Times",
-     "soccer",
-     "Maro Itoje: World Cup will be my last and winning it is one thing missing"
-    ]
-   ]
-  },
-  {
-   "title": "Jack Draper withdraws from Australian Open to manage latest tennis comeback",
-   "sport": "other",
-   "n": 6,
-   "score": 7.4,
-   "sources": [
-    "ESPN",
-    "Sky Sports",
-    "The Athletic",
+    "Football London",
     "The Guardian US Sport",
-    "The New York Times",
-    "Yahoo Sports",
-    "Yardbarker"
+    "Yahoo Soccer"
    ],
    "members": [
-    [
-     "The Athletic",
-     "other",
-     "Jack Draper withdraws from Australian Open to manage latest tennis comeback"
-    ],
     [
      "The Guardian US Sport",
-     "other",
-     "Jack Draper to miss Australian Open as he continues recovery from arm injury"
+     "soccer",
+     "De Zerbi says Tottenham must spend in January to keep up with competition"
     ],
     [
-     "Sky Sports",
-     "other",
-     "Draper to skip Australian Open as comeback delayed"
+     "Yahoo Soccer",
+     "soccer",
+     "Roberto De Zerbi explains why Tottenham must \u2018spend money\u2019 in January"
     ],
     [
-     "ESPN",
-     "other",
-     "Jack Draper out of Australian Open, to miss fifth grand slam in a row"
+     "Football London",
+     "soccer",
+     "Roberto De Zerbi picks out biggest Tottenham change and the stats that back up his claim"
     ],
     [
-     "The New York Times",
-     "other",
-     "Jack Draper withdraws from Australian Open to manage latest tennis comeback"
+     "Football London",
+     "soccer",
+     "Tottenham's first January transfer 'decided' as Roberto De Zerbi has \u00a383.8m answer"
     ],
     [
-     "Sky Sports",
-     "other",
-     "Jack Draper: British tennis player to miss Australian Open as comeback from arm injury delayed"
-    ],
-    [
-     "Yardbarker",
-     "other",
-     "'Too Severe'- ATP Tour Confronts Growing Concern as Jack Draper\u2019s Australian Open Withdrawal Trigger"
-    ],
-    [
-     "Yahoo Sports",
-     "other",
-     "Jack Draper pulls out of Australian Open in fresh injury comeback plan"
+     "Football London",
+     "soccer",
+     "Tottenham may add \u00a360m to January transfer warchest as Roberto De Zerbi allowed to splash cash"
     ]
    ]
   },
   {
-   "title": "\u2018He\u2019s getting grounded\u2019 - NBA fans react to Bronny James \u2018clamping\u2019 LeBron James",
-   "sport": "nba",
+   "title": "Biggest storylines for Panthers vs. Steelers in Week 16",
+   "sport": "nfl",
    "n": 3,
-   "score": 7.4,
+   "score": 8.7,
    "sources": [
-    "Athlon Sports",
-    "College Football Network",
-    "Yahoo Sports"
+    "ClutchPoints",
+    "Sports Illustrated",
+    "The State"
    ],
    "members": [
     [
-     "Yahoo Sports",
-     "nba",
-     "\u2018He\u2019s getting grounded\u2019 - NBA fans react to Bronny James \u2018clamping\u2019 LeBron James"
+     "The State",
+     "nfl",
+     "Biggest storylines for Panthers vs. Steelers in Week 16"
     ],
     [
-     "College Football Network",
-     "nba",
-     "\u201cClearly Unhappy With Being Out of Rotation\u201d \u2013 Lakers Fans React to Bronny James\u2019 Candid Admission o"
+     "ClutchPoints",
+     "nfl",
+     "Panthers get multiple injury updates for Steelers"
     ],
     [
-     "Athlon Sports",
-     "nba",
-     "Bronny James' Christmas Day Moment With LeBron Has NBA Fans Talking"
+     "Sports Illustrated",
+     "nfl",
+     "Steelers vs. Panthers Game Pulls Massive TV Coverage"
+    ]
+   ]
+  },
+  {
+   "title": "New York Giants vs Detroit Lions: previous stats",
+   "sport": "nfl",
+   "n": 3,
+   "score": 8.5,
+   "sources": [
+    "AP News",
+    "Diario AS",
+    "The Detroit News"
+   ],
+   "members": [
+    [
+     "Diario AS",
+     "nfl",
+     "New York Giants vs Detroit Lions: previous stats"
+    ],
+    [
+     "Diario AS",
+     "nfl",
+     "New England Patriots vs New York Jets: previous stats"
+    ],
+    [
+     "The Detroit News",
+     "nfl",
+     "Lions know what Giants' J.J. McCarthy can do after last season's upset"
+    ],
+    [
+     "AP News",
+     "nfl",
+     "Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title"
     ]
    ]
   }
  ],
  "by_sport_women": {
-  "other": 38,
-  "soccer": 4,
-  "cbb": 8,
-  "nfl": 1,
-  "nba": 16
+  "soccer": 2,
+  "nba": 16,
+  "other": 36,
+  "cbb": 7,
+  "nfl": 1
  }
 }
