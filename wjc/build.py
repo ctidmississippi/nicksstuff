@@ -28,9 +28,10 @@ def sn(t):
 
 
 def ct(date, mt):
-    """Local Mountain time -> Central (one hour later), AP style."""
+    """Local Alberta time -> Central. Alberta Time (ABT) has been UTC-6 year-round since Nov. 1, 2026, so a
+    start in Edmonton or Red Deer is the same clock time in Central (the field keeps its old name, "mt")."""
     h, m = map(int, mt.split(":"))
-    w = dt.datetime.combine(dparse(date), dt.time(h, m)) + dt.timedelta(hours=1)
+    w = dt.datetime.combine(dparse(date), dt.time(h, m))
     return "Noon" if (w.hour, w.minute) == (12, 0) else tstr(w)
 
 

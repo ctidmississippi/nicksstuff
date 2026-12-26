@@ -55,6 +55,8 @@ jobs:
           (cd hub/winter-build && python3 build_winter2.py && test -s out/index.html && grep -q "The Winter Agate" out/index.html && cp out/index.html ../winter/index.html) \
             || echo "Winter build failed; keeping the committed page"
       - name: Assemble the site
+        env:
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
         run: |
           mkdir site
           (cd hub && tar --exclude=.git --exclude=.github -cf - .) | (cd site && tar xf -)
@@ -115,6 +117,8 @@ jobs:
           # NFL, NBA, NHL, Golf, Racing, Fight, Olympic and Offseason agates (Dec. 14) build the same way.
           # Cycling, Minor League, Summer Cups, Mississippi Prep, On This Date and 2027 Preview agates and the Agate Specials
           # page (Dec. 17) build the same way, from their own data.json; On This Date turns to the new date each day.
+          # World Juniors scores (Dec. 26): filled into wjc/data.json from API-Sports when the APISPORTS_KEY secret is set.
+          python3 hub/tools/wjc_scores.py hub/wjc/data.json || echo "World Juniors scores not updated"
           for a in playoffs sec tennis madness worldcup nfl nba nhl golf racing fights olympics offseason college \
                    cycling minors summer-cups prep on-this-date preview-2027 specials wjc afcon-qualifiers; do
             if (cd hub && python3 $a/build.py) && test -s hub/$a/index.html; then
