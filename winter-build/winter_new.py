@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 25, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 27, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -531,8 +531,13 @@ hockey = block('Hockey', [
   sub('PWHL · coming up (CT)'),
   *_sch,
   nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
+  sub('World Juniors · opening day · Sat., Dec. 26'),
+  row('Canada 7, Switzerland 3 · Rogers Place, Edmonton · Braeden Cootes hat trick; Caleb Desnoyers, Landon DuPont, Maddox Dagenais, Caleb Malhotra also scored. Jack Ivankovic made 20 saves', 'Group B', H),
+  row('United States 6, Germany 3 · Red Deer · Ethan Wyttenbach 2 goals, 2 assists; Cole McKinney, Chase Reid (short-handed), Sean Barnhill, Wyatt Cullen also scored. Ryder Fetterolf made 20 saves', 'Group A', H),
+  row('Finland 5, Sweden 2 · Red Deer · Oliver Suvanto hat trick (all on the power play); Matias Vanhanen, Oscar Hemming also scored', 'Group A'),
+  row('Czechia 8, Norway 3 · Edmonton · Vojtech Cihar had a goal and three assists; Czechia scored on three power plays and one short-handed', 'Group B'),
+  nt('Sweden trailed 4-0 before scoring twice early in the third period. Czechia defenseman Radim Mrtka left the game after being high-sticked and is expected to play Sunday vs. Latvia. Standings were not in the reports available.'),
   sub('World Juniors · rosters'),
-  row('USA opens vs. Germany, Red Deer (Marchant Crane Centrium), 7:30 p.m. CT', 'Sat., Dec. 26'),
   row('Canada: 22-player roster includes defenseman Landon DuPont and forward Dima Zhilkin; camp in Calgary', 'Dec. 13-20'),
   sub('World Juniors · exhibitions'),
   row('United States 5, Latvia 0 · Red Deer, Alta. · Cullen Potter scored twice; Sean Barnhill, Ethan Wyttenbach and Teddy Mutryn also scored', 'Mon., Dec. 21', H),

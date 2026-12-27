@@ -6,8 +6,7 @@ def _ct(t):
     if hh<=0: hh+=12
     if hh==0: hh=12
     return (f'{hh}:{mm}' if mm!='00' else f'{hh}')+' '+rest
-G=[('Sat., Dec. 26',[('Czechia vs. Norway','E','2 p.m.'),('Sweden vs. Finland','R','4:30 p.m.'),('Canada vs. Switzerland','E','7 p.m.'),('United States vs. Germany','R','9:30 p.m.')]),
- ('Sun., Dec. 27',[('Latvia vs. Czechia','E','2 p.m.'),('Slovakia vs. Sweden','R','4:30 p.m.'),('Switzerland vs. Norway','E','7 p.m.'),('Germany vs. Finland','R','9:30 p.m.')]),
+G=[ ('Sun., Dec. 27',[('Latvia vs. Czechia','E','2 p.m.'),('Slovakia vs. Sweden','R','4:30 p.m.'),('Switzerland vs. Norway','E','7 p.m.'),('Germany vs. Finland','R','9:30 p.m.')]),
  ('Mon., Dec. 28',[('Slovakia vs. United States','R','4:30 p.m.'),('Canada vs. Latvia','E','7 p.m.')]),
  ('Tue., Dec. 29',[('Switzerland vs. Czechia','E','2 p.m.'),('Finland vs. United States','R','4:30 p.m.'),('Norway vs. Canada','E','7 p.m.'),('Sweden vs. Germany','R','9:30 p.m.')]),
  ('Wed., Dec. 30',[('Norway vs. Latvia','E','3 p.m.'),('Germany vs. Slovakia','R','6:30 p.m.')]),
