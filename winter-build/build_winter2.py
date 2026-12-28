@@ -2,7 +2,7 @@ import re, os
 s=open('index.html').read()
 head=s[:s.index('</head>')]
 head=re.sub(r'<title>.*?</title>','<title>The Winter Agate</title>',head,flags=re.S)
-head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Sunday, December 27, 2026')
+head=head.replace('The Agate Page · Monday, November 16, 2026','The Winter Agate · Monday, December 28, 2026')
 head+='<style>.agblock.watch{border:1px solid currentColor;padding:4px 6px 2px;background:rgba(127,127,127,.07)}.agblock.watch h5{margin-top:0}@media print{.seasonpage{break-before:page;margin-top:0}}</style>'+'<style id="fullwidth">/* Full screen width (Dec. 14): sport groups and long lists run on across every column instead of stacking down a few. */\n@media screen and (min-width:1100px){.wrap{max-width:none!important}html:not(.compact) .agate{column-count:auto!important;column-width:265px!important}.agate .sportgrp{break-inside:auto!important}.agate h3.sport,.agate .agblock h5,.agate .agblock div.sub,.agate table.ag caption{break-after:avoid}.agate .agblock{break-inside:auto!important}.agate .agblock>div,.agate .agblock>h5{break-inside:avoid}}</style>'+'<style id="readable">/* Readability first (Dec. 14): bold only for heads (sport, block and table captions, column heads), Ole Miss and live games. Results, winners, times and labels are plain type, as on a newspaper agate page. */\n.agate b,.agate strong,.strip b,.ticker span b,.dl b,.num b{font-weight:inherit!important}\n.g .w,.agate .g .w,.card .r.w,.card .r.w b,.agate p.bq,.agate table.lsc td,.agate table.ag tr.hl td,.agate .agblock div.hlr{font-weight:400!important}\n.agate table.ag tr.hl.om td,.agate .agblock div.hlr.om,.agate div.hl.om,.strip .card .r.om b,.strip .card .r.om span{font-weight:700!important}\n</style>'
 scripts=s[s.index('<script>', s.index('<div class="colophon">')):]
 exec(open('winter_more.py').read())
@@ -35,7 +35,14 @@ def _pwhl_card():
         return [card('PWHL',f"{pwhl._nm(w)} {max(sa,sh)}, {pwhl._nm(l)} {min(sa,sh)}",'Final',g['when'].strftime('%a.'))]
     except Exception:
         return []
-strip='<section class="strip"><div class="hd">Latest Winners<span>Through Saturday, Dec. 26</span></div>'+''.join([
+strip='<section class="strip"><div class="hd">Latest Winners<span>Through Monday, Dec. 28</span></div>'+''.join([
+ card('Alpine · M downhill','Marco Odermatt, SUI','1:53.24','Bormio · Mon.'),
+ card('Alpine · W giant slalom','Zrinka Ljutic, CRO','2:14.31','Gosau · Mon.'),
+ card('Ski jumping · women','Eirin Maria Kvandal, NOR','294.8','Oberstdorf · Mon.'),
+ card('Hockey · World Juniors','Switzerland 3, Norway 2 (OT)','Final','Edmonton · Sun.'),
+ card('Hockey · World Juniors','Sweden 5, Slovakia 2','Final','Red Deer · Sun.'),
+ card('Hockey · World Juniors','Finland 5, Germany 2','Final','Red Deer · Sun.'),
+ card('Hockey · World Juniors','Czechia 4, Latvia 1','Final','Edmonton · Sun.'),
  card('Hockey · World Juniors','Canada 7, Switzerland 3','Final','Edmonton · Sat.'),
  card('Hockey · World Juniors','United States 6, Germany 3','Final','Red Deer · Sat.'),
  card('Hockey · World Juniors','Czechia 8, Norway 3','Final','Edmonton · Sat.'),
@@ -70,13 +77,13 @@ body=f'''</head>
 <h1>The Winter Agate</h1>
 <div class="motto">“Every slalom, every jump, every split. The Olympic winter sports, in small type.”</div>
 </header>
-<div class="dl"><span><b>Sunday Edition</b> · December 27, 2026</span><span>Oxford, Miss. — Results through Saturday, Dec. 26 · checked Sunday</span><span><b>World Juniors open: Canada 7, Switzerland 3; USA 6, Germany 3</b> · Czechia beat Norway 8-3 and Finland beat Sweden 5-2 · No World Cup results found for the weekend break · Bormio downhill and Gosau giant slalom Monday</span></div>
+<div class="dl"><span><b>Monday Edition</b> · December 28, 2026</span><span>Oxford, Miss. — Results through Monday, Dec. 28 · checked Monday</span><span><b>Odermatt wins Bormio downhill; Ljutic wins Gosau giant slalom as Shiffrin skis out</b> · Kvandal wins the women’s Four Hills opener in Oberstdorf · World Juniors: Switzerland beat Norway in OT, Sweden, Finland and Czechia won · Super-G and slalom Tuesday</span></div>
 {nav}
 {strip}
 <div class="agate">
 {grp(names[0],cal)}{grp(names[2],alpine_m,alpine_w,alpine_sched)}{grp(names[3],nordic,xc,biath)}{grp(names[4],speed)}{grp(names[5],figure)}{grp(names[6],shorttrack)}{grp(names[7],sliding)}{grp(names[8],snow)}{grp(names[9],free)}{grp(names[10],curling)}{grp(names[11],hockey,wjc_block)}</div>
 <div class="agate seasonpage">{grp(names[1],season_blocks)}</div>
-<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing, FasterSkier, Ski Racing and NHL.com reports, checked Sunday, Dec. 27. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
+<div class="colophon"><b>How this page was made.</b> Results and calendars come from FIS, IBU, ISU, FIL, IBSF and PWHL pages and from Reuters, AP, NBC Sports, CBC, Xinhua, U.S. Speedskating, U.S. Figure Skating, The Grand Slam of Curling, ProXCskiing, FasterSkier, Ski Racing and NHL.com reports, checked Monday, Dec. 28. Where a report did not give a full podium or time, the box shows what was found or says so. A companion to <a href="https://claude.ai/artifact/AEBpiEbxopYwtfHZMAaZTe"><u>The Agate Page</u></a>, <a href="https://claude.ai/artifact/3xGavDcn49S4NSbAuKtFP1"><u>The Track Agate</u></a>, <a href="https://claude.ai/artifact/L7dqn6fcaiNo9crMmxJRsf"><u>The Summer Agate</u></a> and <a href="https://claude.ai/artifact/XHn4FBXXGveWK3EDbCg7DR"><u>The Daily Mississippian</u></a>; not affiliated with the University of Mississippi student newspaper.</div>
 </div>
 '''
 os.makedirs('out',exist_ok=True)

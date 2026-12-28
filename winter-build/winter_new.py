@@ -1,13 +1,18 @@
-# Winter Agate refresh · Dec. 27, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 28, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
+  sub('Downhill · Bormio, Italy (Stelvio) · Mon., Dec. 28'),
+  row('1. Marco Odermatt, Switzerland (first Bormio downhill win; 57th World Cup win)', '1:53.24', H),
+  row('2. Cameron Alexander, Canada', '+0.33'),
+  row('3. Alexis Monney, Switzerland', '+0.50'),
+  nt('Odermatt has three wins this season and is second in the overall standings behind Lucas Pinheiro Braathen. The top American and the full top 10 were not in the reports available. Next: super-G Tue., Dec. 29.'),
   sub('Slalom · Madonna di Campiglio, Italy · Wed., Dec. 23 (night)'),
   row('1. Paco Rassat, France (third career win; first podium of the season)', 'winner', H),
   row('2. Lucas Pinheiro Braathen, Brazil', '+0.43'),
   row('3. Tanguy Nef, Switzerland (sixth after run one)', '+1.05'),
   row('4. Clément Noël, France (0.04 out of third) · 8. Fabian Ax Swartz, Sweden · 12. Oscar Andreas Sandvik, Norway · 13. Antoine Azzolin, France', ''),
-  nt('Rassat, bib 6, led after the first run and started last in the second. Pinheiro Braathen, who was denied a seventh win this season, said he “didn’t have the guts” on the second run; it was his eighth podium in 11 technical races. He leads the overall standings by 272 points over Marco Odermatt and the slalom standings by 82 over Noël. Loïc Meillard skied out of the second run while in position to take the lead. Winning time, top American and the full top 10 were not in the reports available. Next: Bormio downhill Mon., Dec. 28 and super-G Tue., Dec. 29.'),
+  nt('Rassat, bib 6, led after the first run and started last in the second. Pinheiro Braathen, who was denied a seventh win this season, said he “didn’t have the guts” on the second run; it was his eighth podium in 11 technical races. He leads the overall standings by 272 points over Marco Odermatt and the slalom standings by 82 over Noël. Loïc Meillard skied out of the second run while in position to take the lead. Winning time, top American and the full top 10 were not in the reports available.'),
   sub('Slalom · Alta Badia, Italy · Mon., Dec. 21 (night)'),
   row('1. Loïc Meillard, Switzerland (first win of the season)', '1:42.65', H),
   row('2. Clément Noël, France', '+0.48'),
@@ -67,6 +72,13 @@ alpine_m = block('Alpine World Cup · Men · 2026-27', [
 ])
 
 alpine_w = block('Alpine World Cup · Women · 2026-27', [
+  sub('Giant slalom · Gosau (Dachstein West), Austria · Mon., Dec. 28'),
+  row('1. Zrinka Ljutic, Croatia (first World Cup giant slalom win)', '2:14.31', H),
+  row('2. Alice Robinson, New Zealand (10th after run one)', '+0.23'),
+  row('3. Vanessa Kasper, Switzerland (from seventh; career-best result)', '+0.43'),
+  row('4. Anna Trocker, Italy (bib 34) +0.54 · 5. Camille Rast, Switzerland · 6. Franziska Gritsch, Austria +0.66 · 7. Britt Richardson, Canada +0.67 · T-8. Julia Scheib, Austria, and Mina Fürst Holtmann, Norway +0.81 · 10. Thea Louise Stjernesund, Norway', ''),
+  row('11. Nina O’Brien, USA (top American; third after run one)', '+0.94'),
+  nt('Mikaela Shiffrin, fourth after the first run and 0.01 off the podium, did not finish: she lost her balance in a rut on the upper flat and went straight on in the second run. Paula Moltzan fell and was 28th (+4.50). Lara Colturi had the fastest second run and moved up to 13th. Rain and fog worsened visibility. Next: slalom in Gosau Tue., Dec. 29.'),
   sub('Slalom · Courchevel, France · Tue., Dec. 22 (night)'),
   row('1. Lara Colturi, Albania (second career win, first World Cup win for Albania)', 'winner', H),
   row('2. Camille Rast, Switzerland', '+1.07'),
@@ -124,14 +136,20 @@ alpine_w = block('Alpine World Cup · Women · 2026-27', [
 ])
 
 alpine_sched = block('Alpine World Cup · Next two weeks', [
-  row('Gosau, Austria · giant slalom, slalom', 'Mon.-Tue., Dec. 28-29'),
+  row('Gosau, Austria · women’s slalom', 'Tue., Dec. 29'),
   sub('Next'),
-  row('Bormio, Italy · men’s downhill, super-G', 'Mon.-Tue., Dec. 28-29'),
+  row('Bormio, Italy · men’s super-G', 'Tue., Dec. 29 · 4:30 a.m. CT'),
   nt('Dates from the FIS calendar; weather has already moved or cancelled many races this season, including Val Gardena (men, Dec. 18-19) and St. Moritz (women, Dec. 19-20), with no make-up dates announced. Start times are not yet listed except where shown.'),
 ])
 
 # ---- Nordic
 nordic = block('Ski Jumping · World Cup · 2026-27', [
+  sub('Four Hills Tournament, women · Oberstdorf, Germany · Mon., Dec. 28 (opening event)'),
+  row('1. Eirin Maria Kvandal, Norway (134.0 m and 131.5 m; 12th career win, second of the season)', '294.8', H),
+  row('2. Nika Prevc, Slovenia (128.5 m in round two)', '-3.6'),
+  row('3. Nozomi Maruyama, Japan (second after round one)', ''),
+  row('4. Frida Westman, Sweden · 5. Selina Freitag, Germany · 8. Josephine Pagnier, France', ''),
+  nt('Prevc still leads the World Cup overall standings. Overall Four Hills standings were not in the reports available. Men’s qualifying in Oberstdorf Dec. 28; men’s competition Dec. 29. Next: women in Garmisch-Partenkirchen Dec. 31, men Jan. 1.'),
   sub('Engelberg, Switzerland · Sun., Dec. 20'),
   row('Men: 1. Marius Lindvik, Norway (136 m and 138 m; second win in two days); 2. Stephan Embacher, Austria 332.9; 3. Ren Nikaido, Japan 328.2', '335.6', H),
   row('4. Jan Hörl, Austria · 5. Ryoyu Kobayashi, Japan · 6. Clemens Aigner, Austria · 7. Domen Prevc, Slovenia', ''),
@@ -531,12 +549,18 @@ hockey = block('Hockey', [
   sub('PWHL · coming up (CT)'),
   *_sch,
   nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
+  sub('World Juniors · day 2 · Sun., Dec. 27'),
+  row('Switzerland 3, Norway 2 (OT) · Edmonton · Marc Bissig won it 4:47 into overtime; Nik Lehmann, Maxime Sauthier also scored; Elis Hansson scored both Norway goals', 'Group B', H),
+  row('Sweden 5, Slovakia 2 · Red Deer · Eddie Genborg hat trick; Sascha Boumedienne 1 goal, 3 assists; Bosse Meijer also scored', 'Group A'),
+  row('Finland 5, Germany 2 · Red Deer · Oscar Hemming 2, Anttoni Uronen 2, Matias Vanhanen 3 assists', 'Group A'),
+  row('Czechia 4, Latvia 1 · Edmonton · Jakub Lev, Vit Macek, Petr Tomek, Vaclav Nestrasil (empty net); Ricards Lisovskis scored for Latvia on the power play', 'Group B'),
+  nt('Finland and Czechia are 2-0. Monday, Dec. 28: United States vs. Slovakia 2:30 p.m. CT (Red Deer) and Canada vs. Latvia 5 p.m. CT (Edmonton). Standings were not in the reports available.'),
   sub('World Juniors · opening day · Sat., Dec. 26'),
   row('Canada 7, Switzerland 3 · Rogers Place, Edmonton · Braeden Cootes hat trick; Caleb Desnoyers, Landon DuPont, Maddox Dagenais, Caleb Malhotra also scored. Jack Ivankovic made 20 saves', 'Group B', H),
   row('United States 6, Germany 3 · Red Deer · Ethan Wyttenbach 2 goals, 2 assists; Cole McKinney, Chase Reid (short-handed), Sean Barnhill, Wyatt Cullen also scored. Ryder Fetterolf made 20 saves', 'Group A', H),
   row('Finland 5, Sweden 2 · Red Deer · Oliver Suvanto hat trick (all on the power play); Matias Vanhanen, Oscar Hemming also scored', 'Group A'),
   row('Czechia 8, Norway 3 · Edmonton · Vojtech Cihar had a goal and three assists; Czechia scored on three power plays and one short-handed', 'Group B'),
-  nt('Sweden trailed 4-0 before scoring twice early in the third period. Czechia defenseman Radim Mrtka left the game after being high-sticked and is expected to play Sunday vs. Latvia. Standings were not in the reports available.'),
+  nt('Sweden trailed 4-0 before scoring twice early in the third period. Czechia defenseman Radim Mrtka left the game after being high-sticked and was expected to play Sunday vs. Latvia.'),
   sub('World Juniors · rosters'),
   row('Canada: 22-player roster includes defenseman Landon DuPont and forward Dima Zhilkin; camp in Calgary', 'Dec. 13-20'),
   sub('World Juniors · exhibitions'),
