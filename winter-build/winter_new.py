@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 29, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 30, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -153,12 +153,18 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
 
 # ---- Nordic
 nordic = block('Ski Jumping · World Cup · 2026-27', [
+  sub('Four Hills Tournament, men · Oberstdorf, Germany · Tue., Dec. 29 (opening event)'),
+  row('1. Marius Lindvik, Norway (135 m and 137 m; fourth World Cup win of the season; first Norwegian to win a Four Hills event since Halvor Egner Granerud in January 2023)', '308.4', H),
+  row('2. Domen Prevc, Slovenia (defending champion)', '294.5'),
+  row('3. Stephan Embacher, Austria', '280.0'),
+  row('4. Gregor Deschwanden, Switzerland', '277.9'),
+  row('5. Ryoyu Kobayashi, Japan (points were not in the reports available)', ''),
   sub('Four Hills Tournament, women · Oberstdorf, Germany · Mon., Dec. 28 (opening event)'),
   row('1. Eirin Maria Kvandal, Norway (134.0 m and 131.5 m; 12th career win, second of the season)', '294.8', H),
   row('2. Nika Prevc, Slovenia (128.5 m in round two)', '-3.6'),
   row('3. Nozomi Maruyama, Japan (second after round one)', ''),
   row('4. Frida Westman, Sweden · 5. Selina Freitag, Germany · 8. Josephine Pagnier, France', ''),
-  nt('Prevc still leads the World Cup overall standings. Overall Four Hills standings were not in the reports available. Men’s competition in Oberstdorf Tue., Dec. 29, 9:30 a.m. CT (results were not in yet when this page was built). Next: women in Garmisch-Partenkirchen Dec. 31, men Jan. 1.'),
+  nt('Prevc still leads the World Cup overall standings. Overall Four Hills standings were not in the reports available. Next: women in Garmisch-Partenkirchen Dec. 31, men Jan. 1.'),
   sub('Engelberg, Switzerland · Sun., Dec. 20'),
   row('Men: 1. Marius Lindvik, Norway (136 m and 138 m; second win in two days); 2. Stephan Embacher, Austria 332.9; 3. Ren Nikaido, Japan 328.2', '335.6', H),
   row('4. Jan Hörl, Austria · 5. Ryoyu Kobayashi, Japan · 6. Clemens Aigner, Austria · 7. Domen Prevc, Slovenia', ''),
@@ -558,10 +564,15 @@ hockey = block('Hockey', [
   sub('PWHL · coming up (CT)'),
   *_sch,
   nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
+  sub('World Juniors · day 4 · Tue., Dec. 29'),
+  row('United States 2, Finland 1 (OT) · Red Deer · Jacob Kvasnicka won it with 1:28 left in overtime, assisted by Wyatt Cullen; Sammy Nelson tied it for the U.S.; Jere Somervuori scored for Finland. The U.S. moved atop Group A', 'Group A', H),
+  row('Canada 7, Norway 1 · Edmonton · Cole Reschny had a goal and three assists; Braeden Cootes a goal and two assists. Canada is 3-0', 'Group B', H),
+  row('Czechia 4, Switzerland 1 · Vaclav Nestrasil scored twice', 'Group B'),
+  row('Sweden 2, Germany 1 · Eric Nilson and Theo Stockselius each had a goal and an assist', 'Group A'),
+  nt('Full standings were not in the reports available. Wednesday, Dec. 30 (CT): Norway vs. Latvia (Edmonton) and Germany vs. Slovakia (Red Deer), games at 1 p.m. and 4:30 p.m.'),
   sub('World Juniors · day 3 · Mon., Dec. 28'),
   row('Canada 8, Latvia 1 · Rogers Place, Edmonton · Maddox Schultz hat trick; Beckett Hamilton goal and six points; Keaton Verhoeff, Jack Nesbitt, Caleb Desnoyers also scored; Daniels Reidzans scored for Latvia. Jack Ivankovic made 15 saves', 'Group B', H),
   row('United States 4, Slovakia 3 · Red Deer · Wyatt Cullen scored the winner at 18:40 of the third period on a power play; Carter Sanderson, Mikey Berchild, Tommy Bleyl also scored; Timothy Kazda, Tomas Chrenko, Adam Goljer scored for Slovakia. Ryder Fetterolf made 29 saves', 'Group A', H),
-  nt('Canada is 2-0 and the United States 2-0; Slovakia is 0-2. Tuesday, Dec. 29 (CT): Switzerland vs. Czechia noon, Finland vs. United States 2:30 p.m., Norway vs. Canada 5 p.m., Sweden vs. Germany 7:30 p.m. Full standings were not in the reports available.'),
   sub('World Juniors · day 2 · Sun., Dec. 27'),
   row('Switzerland 3, Norway 2 (OT) · Edmonton · Marc Bissig won it 4:47 into overtime; Nik Lehmann, Maxime Sauthier also scored; Elis Hansson scored both Norway goals', 'Group B', H),
   row('Sweden 5, Slovakia 2 · Red Deer · Eddie Genborg hat trick; Sascha Boumedienne 1 goal, 3 assists; Bosse Meijer also scored', 'Group A'),

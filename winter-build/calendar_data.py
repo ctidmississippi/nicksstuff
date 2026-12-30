@@ -25,7 +25,7 @@ EV = [
  (D(12,23), D(12,23), 'World Juniors exhibition · United States vs. Czechia · Blackfalds, Alta.', 'Wed., Dec. 23 · 8 p.m. CT', False, False),
  (D(12,26), D(12,26), 'World Junior Hockey Championship opens · Edmonton &amp; Red Deer, Alta. · Czechia-Norway noon, Sweden-Finland 2:30, Canada-Switzerland 5 p.m. (Rogers Place), United States-Germany 7:30 p.m. (Red Deer)', 'Sat., Dec. 26 · times CT', True, False),
  (D(12,27), D(12,27), 'World Juniors · Czechia-Latvia noon (Edmonton), Sweden-Slovakia 2:30 (Red Deer), Switzerland-Norway 5 p.m. (Edmonton), Germany-Finland 7:30 p.m. (Red Deer)', 'Sun., Dec. 27 · times CT', False, False),
- (D(12,29), D(12,29), 'World Juniors · Switzerland-Czechia noon (Edmonton), Finland-United States 2:30 p.m. (Red Deer), Norway-Canada 5 p.m. (Edmonton), Sweden-Germany 7:30 p.m. (Red Deer)', 'Tue., Dec. 29 · times CT', True, False),
+ (D(12,29), D(12,29), 'World Juniors · Switzerland-Czechia noon (Edmonton), Finland-United States 2:30 p.m. (Red Deer), Norway-Canada 5 p.m. (Edmonton), Sweden-Germany 7:30 p.m. (Red Deer)', 'Tue., Dec. 29 · times CT (done)', False, False),
  (D(12,30), D(12,30), 'World Juniors · games at 1 p.m. and 4:30 p.m. CT (Norway-Latvia in Edmonton; Germany-Slovakia in Red Deer)', 'Wed., Dec. 30 · times CT', False, False),
  (D(12,31), D(1,1,2027), 'Four Hills ski jumping · Garmisch-Partenkirchen · women Dec. 31; men Jan. 1', 'Dec. 31-Jan. 1', False, False),
  (D(1,2,2027), D(1,3,2027), 'Biathlon World Cup · Pokljuka, Slovenia', 'Jan. 2-3', False, False),
