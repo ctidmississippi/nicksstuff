@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 30, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Dec. 31, 2026 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -564,12 +564,15 @@ hockey = block('Hockey', [
   sub('PWHL · coming up (CT)'),
   *_sch,
   nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
+  sub('World Juniors · day 5 · Wed., Dec. 30'),
+  row('Latvia 3, Norway 2 · Rogers Place, Edmonton · Rudolfs Berzkalns scored the winner with 4:34 left; Daniels Serkins had a goal and an assist; Karlis Tamenieks also scored; Niklas Aaram-Olsen scored twice for Norway. Latvia clinched a quarterfinal spot', 'Group B', H),
+  row('Slovakia 3, Germany 2 (OT) · Red Deer · Luka Radivojevic scored the overtime winner. Slovakia clinched a quarterfinal spot', 'Group A', H),
+  nt('Germany, last in Group A, plays Norway in a relegation game Saturday. Full standings were not in the reports available. Thursday, Dec. 31 (CT): Latvia vs. Switzerland noon (Edmonton), Finland vs. Slovakia 2:30 p.m. (Red Deer), Czechia vs. Canada 5 p.m. (Edmonton), United States vs. Sweden 7:30 p.m. (Red Deer).'),
   sub('World Juniors · day 4 · Tue., Dec. 29'),
   row('United States 2, Finland 1 (OT) · Red Deer · Jacob Kvasnicka won it with 1:28 left in overtime, assisted by Wyatt Cullen; Sammy Nelson tied it for the U.S.; Jere Somervuori scored for Finland. The U.S. moved atop Group A', 'Group A', H),
   row('Canada 7, Norway 1 · Edmonton · Cole Reschny had a goal and three assists; Braeden Cootes a goal and two assists. Canada is 3-0', 'Group B', H),
   row('Czechia 4, Switzerland 1 · Vaclav Nestrasil scored twice', 'Group B'),
   row('Sweden 2, Germany 1 · Eric Nilson and Theo Stockselius each had a goal and an assist', 'Group A'),
-  nt('Full standings were not in the reports available. Wednesday, Dec. 30 (CT): Norway vs. Latvia (Edmonton) and Germany vs. Slovakia (Red Deer), games at 1 p.m. and 4:30 p.m.'),
   sub('World Juniors · day 3 · Mon., Dec. 28'),
   row('Canada 8, Latvia 1 · Rogers Place, Edmonton · Maddox Schultz hat trick; Beckett Hamilton goal and six points; Keaton Verhoeff, Jack Nesbitt, Caleb Desnoyers also scored; Daniels Reidzans scored for Latvia. Jack Ivankovic made 15 saves', 'Group B', H),
   row('United States 4, Slovakia 3 · Red Deer · Wyatt Cullen scored the winner at 18:40 of the third period on a power play; Carter Sanderson, Mikey Berchild, Tommy Bleyl also scored; Timothy Kazda, Tomas Chrenko, Adam Goljer scored for Slovakia. Ryder Fetterolf made 29 saves', 'Group A', H),
