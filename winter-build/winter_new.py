@@ -1,4 +1,4 @@
-# Winter Agate refresh · Dec. 31, 2026 (overrides blocks from winter.py / winter_more.py)
+# Winter Agate refresh · Jan. 1, 2027 (overrides blocks from winter.py / winter_more.py)
 H='hlr'
 
 alpine_m = block('Alpine World Cup · Men · 2026-27', [
@@ -153,6 +153,12 @@ alpine_sched = block('Alpine World Cup · Next two weeks', [
 
 # ---- Nordic
 nordic = block('Ski Jumping · World Cup · 2026-27', [
+  sub('Four Hills Tournament, women · Garmisch-Partenkirchen, Germany · Thu., Dec. 31 (second event)'),
+  row('1. Anna Odine Strøm, Norway (135 m in the deciding jump)', '268.7', H),
+  row('2. Nika Prevc, Slovenia', '265.2'),
+  row('3. Anna-Fay Scharfenberg, Germany (points from one source)', '262.7'),
+  row('Eirin Maria Kvandal, Norway, who won the opener and led the tour, was 16th', ''),
+  nt('Prevc leads the women’s Four Hills standings after two of four events with 556.4, 12.9 ahead of Nozomi Maruyama, Japan (543.5); Frida Westman, Sweden, is third (543.1). Kvandal said she had likely lost the overall title. Next: Innsbruck Jan. 2, Bischofshofen Jan. 5.'),
   sub('Four Hills Tournament, men · Oberstdorf, Germany · Tue., Dec. 29 (opening event)'),
   row('1. Marius Lindvik, Norway (135 m and 137 m; fourth World Cup win of the season; first Norwegian to win a Four Hills event since Halvor Egner Granerud in January 2023)', '308.4', H),
   row('2. Domen Prevc, Slovenia (defending champion)', '294.5'),
@@ -164,7 +170,7 @@ nordic = block('Ski Jumping · World Cup · 2026-27', [
   row('2. Nika Prevc, Slovenia (128.5 m in round two)', '-3.6'),
   row('3. Nozomi Maruyama, Japan (second after round one)', ''),
   row('4. Frida Westman, Sweden · 5. Selina Freitag, Germany · 8. Josephine Pagnier, France', ''),
-  nt('Prevc still leads the World Cup overall standings. Overall Four Hills standings were not in the reports available. Next: women in Garmisch-Partenkirchen Dec. 31, men Jan. 1.'),
+  nt('Prevc still leads the World Cup overall standings. Overall Four Hills standings were not in the reports available. Next: men in Garmisch-Partenkirchen Jan. 1 (result not in the reports available).'),
   sub('Engelberg, Switzerland · Sun., Dec. 20'),
   row('Men: 1. Marius Lindvik, Norway (136 m and 138 m; second win in two days); 2. Stephan Embacher, Austria 332.9; 3. Ren Nikaido, Japan 328.2', '335.6', H),
   row('4. Jan Hörl, Austria · 5. Ryoyu Kobayashi, Japan · 6. Clemens Aigner, Austria · 7. Domen Prevc, Slovenia', ''),
@@ -564,10 +570,23 @@ hockey = block('Hockey', [
   sub('PWHL · coming up (CT)'),
   *_sch,
   nt('PWHL results and schedule update automatically. Defending Walter Cup champion: Montréal Victoire. Detroit, Hamilton, Las Vegas and San Jose are the new teams. Toronto’s Kirsten Simms set a league record with five points in one game on Dec. 8.'),
+  sub('World Juniors · quarterfinals · Sat., Jan. 2 (CT)'),
+  row('Switzerland vs. Finland · Red Deer', '12 p.m.'),
+  row('Sweden vs. Czechia · Edmonton', '2:30 p.m.'),
+  row('Latvia vs. United States · Red Deer', '5 p.m.'),
+  row('Slovakia vs. Canada · Edmonton', '7:30 p.m.'),
+  row('Relegation game: Norway vs. Germany · Rogers Place, Edmonton', '10 a.m.'),
+  nt('Quarterfinal times are converted from Eastern listings. Semifinal and medal-game times were not in the reports available.'),
+  sub('World Juniors · day 6 · Thu., Dec. 31 · final day of the group stage'),
+  row('United States 6, Sweden 2 · Red Deer · the U.S. finished first in Group A (4 games, 3 wins, 11 points)', 'Group A', H),
+  row('Canada 5, Czechia 1 · Rogers Place, Edmonton · Maddox Schultz 2, Mathis Preston, Tynan Lawrence (short-handed), Caleb Malhotra; Petr Tomek scored for Czechia. Jack Ivankovic made 22 saves, Michal Orsulak 47 for Czechia. Canada finished 4-0', 'Group B', H),
+  row('Finland 6, Slovakia 2 · Red Deer · Oliver Suvanto, Rasmus Kamarainen, Jesse Parssinen, Matias Vanhanen, Max Westergard, Oscar Hemming; Timothy Kazda and Ivan Matta scored for Slovakia', 'Group A'),
+  row('Switzerland 7, Latvia 3 · Edmonton · Jonah Neuenschwander 2, Nik Lehmann, Gael Haas, Lars Steiner, Marc Bissig, Anton Besanidis; Karlis Tamenieks 2 and Reinis Auzins scored for Latvia', 'Group B'),
+  nt('Final Group A: United States 11 points, Finland 10, Sweden 6, Slovakia 2, Germany 1. Group B: Canada 12, Czechia 9, Switzerland 5, Latvia 3, Norway 1. The top four in each group advance.'),
   sub('World Juniors · day 5 · Wed., Dec. 30'),
   row('Latvia 3, Norway 2 · Rogers Place, Edmonton · Rudolfs Berzkalns scored the winner with 4:34 left; Daniels Serkins had a goal and an assist; Karlis Tamenieks also scored; Niklas Aaram-Olsen scored twice for Norway. Latvia clinched a quarterfinal spot', 'Group B', H),
   row('Slovakia 3, Germany 2 (OT) · Red Deer · Luka Radivojevic scored the overtime winner. Slovakia clinched a quarterfinal spot', 'Group A', H),
-  nt('Germany, last in Group A, plays Norway in a relegation game Saturday. Full standings were not in the reports available. Thursday, Dec. 31 (CT): Latvia vs. Switzerland noon (Edmonton), Finland vs. Slovakia 2:30 p.m. (Red Deer), Czechia vs. Canada 5 p.m. (Edmonton), United States vs. Sweden 7:30 p.m. (Red Deer).'),
+  nt('Germany, last in Group A, plays Norway in a relegation game Saturday. Full standings were not in the reports available.'),
   sub('World Juniors · day 4 · Tue., Dec. 29'),
   row('United States 2, Finland 1 (OT) · Red Deer · Jacob Kvasnicka won it with 1:28 left in overtime, assisted by Wyatt Cullen; Sammy Nelson tied it for the U.S.; Jere Somervuori scored for Finland. The U.S. moved atop Group A', 'Group A', H),
   row('Canada 7, Norway 1 · Edmonton · Cole Reschny had a goal and three assists; Braeden Cootes a goal and two assists. Canada is 3-0', 'Group B', H),
