@@ -1,96 +1,85 @@
 {
- "as_of": "Dec. 31, 2026",
+ "as_of": "Jan. 1, 2027",
  "brief": [
-  "Ole Miss plays USC in the Las Vegas Bowl today at 2:45 p.m. Central on ESPN; Fox 5 Las Vegas lists No. 12 USC against No. 21 Ole Miss.",
-  "Ole Miss beat Jackson State 94-49 Monday to reach 13-1 and hosts Georgia Saturday at noon Central.",
-  "The S&P 500 closed Tuesday at 7,393.40, down 0.3%; these are closing figures and we could not retrieve Wednesday's close or intraday numbers.",
-  "The Mississippi Highway Patrol's New Year's travel period began 6 p.m. Wednesday and ends 11:59 p.m. Sunday, Jan. 3, WTVA reported.",
-  "Ole Miss hired Texas Tech's Mack Leftwich as offensive coordinator, Sports Illustrated's Ole Miss site reported Dec. 28.",
-  "Profile News, citing Reuters, said 1,400 Russian and Ukrainian prisoners of war would be exchanged Dec. 30-31; we could not confirm it happened."
+  "Ole Miss beat USC 35-24 in the Las Vegas Bowl Thursday to finish 9-4; Trinidad Chambliss threw for 345 yards and three touchdowns.",
+  "No. 19 Ole Miss (13-1) hosts Georgia Saturday at noon Central, per the school's earlier schedule.",
+  "The S&P 500 closed 2026 at 7,265.61, down 0.9% Thursday and up 6.1% for the year; these are closing figures.",
+  "Brent crude rose 7.1% to $90.33 a barrel Thursday, and the 10-year Treasury yield reached 5.21%, the Post-Gazette reported.",
+  "Fed minutes showed policymakers expect further rate increases in 2027, the Post-Gazette said.",
+  "The Mississippi Highway Patrol's New Year's travel period runs through 11:59 p.m. Sunday, Jan. 3, per WTVA's earlier report."
  ],
  "world": [
   {
+   "kicker": "Economy",
+   "hed": "Fed Minutes Signal More Rate Hikes Ahead",
+   "body": [
+    "Minutes of the Federal Reserve's December meeting showed policymakers expect further rate increases in 2027, the Pittsburgh Post-Gazette reported Dec. 31. The report tied the news to a fourth straight daily market decline. We did not read the minutes directly."
+   ],
+   "src": "Source: Pittsburgh Post-Gazette, Dec. 31."
+  },
+  {
+   "kicker": "Middle East",
+   "hed": "Oil Jumps on Iran Report",
+   "body": [
+    "Brent crude rose 7.1% to $90.33 a barrel after a report that the Trump administration was weighing military options against Iran, the Post-Gazette said. It added that oil has stayed elevated since the U.S. and Israel attacked Iran in February. We could not confirm the underlying report."
+   ],
+   "src": "Source: Pittsburgh Post-Gazette, Dec. 31."
+  },
+  {
    "kicker": "Cuba",
-   "hed": "Security Council Meets on U.S. Strikes",
+   "hed": "Earlier Reports Described UN Debate on U.S. Strikes",
    "body": [
-    "Profile News, citing Reuters, said the UN Security Council met in emergency session over U.S. strikes on Cuba from Dec. 28. Britain and France declined to back the strikes, Russia and China criticized them and U.S. Ambassador Mike Waltz defended them, it reported. Cuba said it was cutting diplomatic relations, and UN chief Antonio Guterres urged restraint. We could not independently verify the details."
+    "Profile News, citing Reuters, reported Dec. 29 that the UN Security Council met on U.S. strikes on Cuba. We found no newer reporting today and could not verify those details."
    ],
    "src": "Source: Profile News (citing Reuters), Dec. 29."
-  },
-  {
-   "kicker": "Ukraine",
-   "hed": "Prisoner Exchange Slated for Dec. 30-31",
-   "body": [
-    "Russia's chief negotiator, Vladimir Medinsky, said 1,400 prisoners of war, 700 from each side, would be exchanged Dec. 30-31 as the last stage of a 3,400-prisoner deal, Profile News reported, citing Reuters. President Zelenskyy warned of possible Russian attacks before the New Year ceasefire. We could not confirm where the exchange would occur."
-   ],
-   "src": "Source: Profile News (citing Reuters), Dec. 29."
-  },
-  {
-   "kicker": "Lebanon",
-   "hed": "Strikes Reported in Southern Lebanon",
-   "body": [
-    "Profile News reported Israeli airstrikes, shelling and drone activity in southern Lebanon, including Mais al-Jabal, based on field information. President Joseph Aoun said the south remains a national priority. The report was a secondhand roundup and we could not confirm casualties."
-   ],
-   "src": "Source: Profile News, Dec. 29."
   }
  ],
  "business": [
   {
-   "kicker": "Tuesday's Close (not intraday)",
-   "hed": "Tech Dragged Stocks Lower Tuesday",
+   "kicker": "Thursday's Close (not intraday)",
+   "hed": "Stocks End 2026 on Four-Day Losing Streak",
    "body": [
-    "The S&P 500 fell 25.57 points to 7,393.40 on Tuesday, Dec. 29, the Dow lost 25.98 to 50,455.94, the Nasdaq composite fell 154.30 to 24,936.33 and the Russell 2000 slipped 5.86 to 2,686.33, per Yahoo Finance. StockTitan said big technology shares led the decline. We could not retrieve Wednesday's close or intraday figures today."
+    "The S&P 500 closed Dec. 31 at 7,265.61, down 0.9%, the Dow at 49,520.78 and the Nasdaq at 24,493.17, per market-close reports. Wednesday's closes were 7,331.44, 49,962.51 and 24,729.82, per the AP via ABC News. The S&P gained 6.1% for 2026, the Nasdaq 5.4% and the Dow 3%."
    ],
-   "src": "Sources: Yahoo Finance; StockTitan, Dec. 29 close."
+   "src": "Sources: News Daily About eQuities; ABC News/AP; Post-Gazette."
   },
   {
-   "kicker": "Bonds and the Fed",
-   "hed": "10-Year Yield Edges Up to 5.064%",
+   "kicker": "Bonds and Oil",
+   "hed": "10-Year Yield Climbs to 5.21%",
    "body": [
-    "StockTitan, summarizing wire reports, said the 10-year Treasury yield rose to 5.064% at 5:05 p.m. ET Tuesday from 5.036% Monday, and a $44 billion seven-year note auction showed weak demand. Fed meeting minutes were due Wednesday; we did not confirm what they said. We did not confirm the site's rate-hike odds elsewhere."
+    "The 10-year Treasury yield rose to 5.21% from 5.06% and Brent crude gained 7.1% to $90.33, the Post-Gazette reported. December was the S&P 500's fourth straight monthly loss, the longest such run since 2011. Figures are from Thursday's close."
    ],
-   "src": "Source: StockTitan, Dec. 29."
+   "src": "Source: Pittsburgh Post-Gazette, Dec. 31."
   }
  ],
  "local": [
   {
-   "kicker": "Ole Miss Basketball",
-   "hed": "Rebels Beat Jackson State 94-49",
+   "kicker": "Oxford",
+   "hed": "Oxford Eagle Reviews the Year's Top Stories",
    "body": [
-    "No. 19 Ole Miss improved to 13-1 with a 94-49 win Monday at the Pavilion; Ilias Kamardine had 18 points and Patton Pinkins 17, the school said. Georgia visits Saturday at noon Central."
+    "The Oxford Eagle's year-end review listed Winter Storm Fern's January ice, which closed schools and businesses for days, and Lafayette County supervisors' October approval of the Magnolia Materials asphalt plant site plan over resident opposition. Litigation over a disputed part of the industrial park property is pending, it said.",
+    "The city proposed a $7.6 million, 24-court pickleball facility at the Stone Center, and a free Narcan vending machine went into the downtown parking garage in July, the paper reported."
    ],
-   "src": "Source: Ole Miss Athletics, Dec. 28."
+   "src": "Source: The Oxford Eagle, Dec. 31."
   },
   {
    "kicker": "Ole Miss Football",
-   "hed": "Leftwich Hired as Offensive Coordinator",
+   "hed": "Rebels Win Las Vegas Bowl, Finish 9-4",
    "body": [
-    "Ole Miss hired Texas Tech offensive coordinator Mack Leftwich, 32, Sports Illustrated's Ole Miss site reported Dec. 28. Baker is leaving for Baylor after the bowl. The Oxford Eagle ran a Dec. 28 story on the hire; we saw only its headline."
+    "Ole Miss beat USC 35-24 on New Year's Eve, scoring the last 14 points, USC Athletics' recap said. It was the program's 45th bowl appearance and fourth straight nine-win season."
    ],
-   "src": "Sources: Ole Miss On SI; The Oxford Eagle headline, Dec. 28."
+   "src": "Source: USC Athletics; WLBT (AP), Jan. 1."
   },
   {
-   "kicker": "Courts",
-   "hed": "Ole Miss Baseball Tent Lawsuit Dismissed",
+   "kicker": "Ole Miss Basketball",
+   "hed": "Georgia Visits Saturday",
    "body": [
-    "The Oxford Eagle reported Dec. 29 that a lawsuit over control of a longtime Ole Miss baseball tailgating tent was dismissed. We saw only the headline and summary, so details of the order are not confirmed."
+    "No. 19 Ole Miss (13-1) hosts Georgia Saturday, Jan. 2, at noon Central on SEC Network, per the school's earlier schedule; we did not confirm the time today."
    ],
-   "src": "Source: The Oxford Eagle, Dec. 29."
-  },
-  {
-   "kicker": "University",
-   "hed": "UM Employees Face Unexpected Paycheck Deductions",
-   "body": [
-    "The Oxford Eagle reported Dec. 28 that University of Mississippi employees faced unexpected paycheck deductions. We saw only the headline, so the number affected and the cause are not confirmed today."
-   ],
-   "src": "Source: The Oxford Eagle, Dec. 28."
+   "src": "Source: Ole Miss Athletics, Dec. 28."
   }
  ],
  "around_town": [
-  [
-   "Dec. 31",
-   "Las Vegas Bowl fan fest, Lot C at Allegiant Stadium, 9:30 a.m. to noon Pacific; Ole Miss vs. USC kicks off 2:45 p.m. Central, ESPN."
-  ],
   [
    "Jan. 2",
    "Ole Miss vs. Georgia basketball, noon Central, Oxford, SEC Network."
@@ -98,21 +87,21 @@
  ],
  "crossword": {
   "rows": [
-   "ANGEL",
-   "S#R#A",
-   "TRACK",
-   "E#S#E",
-   "ROSES"
+   "PLANT",
+   "I#T#R",
+   "ALONE",
+   "N#M#E",
+   "OASIS"
   ],
   "across": [
-   "Heavenly messenger",
-   "Running oval",
-   "Garden thorn-bearers"
+   "Factory or greenhouse occupant",
+   "By oneself",
+   "Desert green spot"
   ],
   "down": [
-   "Garden flower with daisy-like blooms",
-   "Lawn cover",
-   "Inland bodies of water"
+   "Keyboard instrument",
+   "Tiny building blocks of matter",
+   "Tall woodland growth"
   ]
  },
  "atlantic": [
